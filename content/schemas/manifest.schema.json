@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "manifest.schema.json",
+  "type": "object",
+  "required": ["version","language","generatedAt","files","counts"],
+  "properties": {
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "language": {"const": "de"},
+    "generatedAt": {"type": "string"},
+    "files": {"type": "array", "items": {"type": "string"}, "minItems": 16, "maxItems": 16},
+    "counts": {"type": "object", "properties": {"words": {"const": 450}, "exercises": {"const": 180}, "lessons": {"const": 100}}}
+  }
+}

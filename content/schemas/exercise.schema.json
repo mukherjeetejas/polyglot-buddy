@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "exercise.schema.json",
+  "title": "Exercise file",
+  "type": "array",
+  "minItems": 20, "maxItems": 20,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id","type","level","title","topic","instructions","estimatedMinutes","wordIds"],
+    "properties": {
+      "id": {"type": "string", "pattern": "^(rd|wr|ls)-(easy|medium|hard)-\\d{2}$"},
+      "type": {"enum": ["READING","WRITING","LISTENING"]},
+      "level": {"enum": ["EASY","MEDIUM","HARD"]},
+      "title": {"type": "string", "minLength": 2},
+      "topic": {"type": "string"},
+      "instructions": {"type": "string"},
+      "estimatedMinutes": {"type": "integer", "minimum": 2, "maximum": 30},
+      "wordIds": {"type": "array", "items": {"type": "string", "pattern": "^w-(easy|medium|hard)-\\d{3}$"}, "minItems": 2},
+      "reading": {
+        "type": "object", "additionalProperties": false,
+        "required": ["passageDe","passageEn","questions"],
+        "properties": {
+          "passageDe": {"type": "string", "minLength": 40},
+          "passageEn": {"type": "string", "minLength": 40},
+          "questions": {"type": "array", "minItems": 5, "maxItems": 8, "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id","kind","prompt","options","answerIndex","explanation"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^q\\d+$"},
+              "kind": {"enum": ["MCQ","TRUE_FALSE"]},
+              "prompt": {"type": "string"},
+              "options": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 4},
+              "answerIndex": {"type": "integer", "minimum": 0, "maximum": 3},
+              "explanation": {"type": "string"}
+            }
+          }}
+        }
+      },
+      "listening": {
+        "type": "object", "additionalProperties": false,
+        "required": ["audioText","speechRate","items"],
+        "properties": {
+          "audioText": {"type": "string", "minLength": 20},
+          "speechRate": {"type": "number", "minimum": 0.6, "maximum": 1.2},
+          "items": {"type": "array", "minItems": 4, "maxItems": 6, "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id","kind","prompt"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^i\\d+$"},
+              "kind": {"enum": ["DICTATION","MCQ"]},
+              "prompt": {"type": "string"},
+              "segmentText": {"type": "string"},
+              "acceptedAnswers": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+              "options": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 4},
+              "answerIndex": {"type": "integer", "minimum": 0, "maximum": 3}
+            },
+            "allOf": [
+              {"if": {"properties": {"kind": {"const": "DICTATION"}}},
+               "then": {"required": ["segmentText","acceptedAnswers"]},
+               "else": {"required": ["options","answerIndex"]}}
+            ]
+          }}
+        }
+      },
+      "writing": {
+        "type": "object", "additionalProperties": false,
+        "required": ["promptEn","requiredWordIds","minWords","maxWords","minSentences","modelAnswerDe","rubricFocus"],
+        "properties": {
+          "promptEn": {"type": "string", "minLength": 20},
+          "requiredWordIds": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 5},
+          "minWords": {"type": "integer", "minimum": 10},
+          "maxWords": {"type": "integer", "maximum": 250},
+          "minSentences": {"type": "integer", "minimum": 2},
+          "modelAnswerDe": {"type": "string", "minLength": 40},
+          "rubricFocus": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 3}
+        }
+      }
+    },
+    "oneOf": [
+      {"properties": {"type": {"const": "READING"}}, "required": ["reading"], "not": {"anyOf": [{"required": ["listening"]}, {"required": ["writing"]}]}},
+      {"properties": {"type": {"const": "LISTENING"}}, "required": ["listening"], "not": {"anyOf": [{"required": ["reading"]}, {"required": ["writing"]}]}},
+      {"properties": {"type": {"const": "WRITING"}}, "required": ["writing"], "not": {"anyOf": [{"required": ["reading"]}, {"required": ["listening"]}]}}
+    ]
+  }
+}

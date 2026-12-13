@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "word.schema.json",
+  "title": "Word list file",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id","level","theme","lemma","article","partOfSpeech","plural","forms","translation","altTranslations","ipa","pronunciationHint","exampleDe","exampleEn","introducedOnDay"],
+    "properties": {
+      "id": {"type": "string", "pattern": "^w-(easy|medium|hard)-\\d{3}$"},
+      "level": {"enum": ["EASY","MEDIUM","HARD"]},
+      "theme": {"type": "string", "minLength": 2},
+      "lemma": {"type": "string", "minLength": 1},
+      "article": {"enum": ["der","die","das",null]},
+      "partOfSpeech": {"enum": ["NOUN","VERB","ADJECTIVE","ADVERB","PRONOUN","PREPOSITION","CONJUNCTION","PHRASE","NUMBER","OTHER"]},
+      "plural": {"type": ["string","null"]},
+      "forms": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+      "translation": {"type": "string", "minLength": 1},
+      "altTranslations": {"type": "array", "items": {"type": "string"}},
+      "ipa": {"type": "string", "pattern": "^/.+/$"},
+      "pronunciationHint": {"type": "string", "minLength": 5},
+      "exampleDe": {"type": "string", "minLength": 3},
+      "exampleEn": {"type": "string", "minLength": 3},
+      "introducedOnDay": {"type": "integer", "minimum": 1, "maximum": 90}
+    },
+    "allOf": [
+      {"if": {"properties": {"partOfSpeech": {"const": "NOUN"}}},
+       "then": {"properties": {"article": {"enum": ["der","die","das"]}, "plural": {"type": "string"}}},
+       "else": {"properties": {"article": {"const": null}}}}
+    ]
+  }
+}

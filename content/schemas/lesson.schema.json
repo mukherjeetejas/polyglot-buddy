@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lesson.schema.json",
+  "title": "Lesson file",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id","day","level","kind","title","theme","objectives","newWordIds","exerciseIds","grammarNote","culturalTip","review"],
+    "properties": {
+      "id": {"type": "string", "pattern": "^day-\\d{3}$"},
+      "day": {"type": "integer", "minimum": 1, "maximum": 100},
+      "level": {"enum": ["EASY","MEDIUM","HARD"]},
+      "kind": {"enum": ["LEARN","REVIEW","FINAL"]},
+      "title": {"type": "string", "minLength": 2},
+      "theme": {"type": "string"},
+      "objectives": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 4},
+      "newWordIds": {"type": "array", "items": {"type": "string"}, "maxItems": 7},
+      "exerciseIds": {"type": "array", "items": {"type": "string"}, "maxItems": 6},
+      "grammarNote": {
+        "type": ["object","null"], "additionalProperties": false,
+        "required": ["title","bodyMarkdown","examples"],
+        "properties": {
+          "title": {"type": "string"},
+          "bodyMarkdown": {"type": "string", "minLength": 80},
+          "examples": {"type": "array", "minItems": 2, "maxItems": 4, "items": {
+            "type": "object", "additionalProperties": false, "required": ["de","en"],
+            "properties": {"de": {"type": "string"}, "en": {"type": "string"}}
+          }}
+        }
+      },
+      "culturalTip": {"type": ["string","null"]},
+      "review": {
+        "type": ["object","null"], "additionalProperties": false,
+        "required": ["weakWords","retakeLowestExercises"],
+        "properties": {"weakWords": {"type": "integer"}, "retakeLowestExercises": {"type": "integer"}}
+      }
+    }
+  }
+}

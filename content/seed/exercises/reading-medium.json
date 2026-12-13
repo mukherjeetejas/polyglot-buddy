@@ -1,0 +1,2175 @@
+[
+  {
+    "id": "rd-medium-01",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Der Weg zur Sprachschule",
+    "topic": "city",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-043",
+      "w-easy-056",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-092",
+      "w-medium-001",
+      "w-medium-002",
+      "w-medium-003",
+      "w-medium-004",
+      "w-medium-005"
+    ],
+    "reading": {
+      "passageDe": "Liebe Ayşe, am Montag beginnt dein Kurs in unserer Sprachschule. Hier ist der Weg vom Bahnhof: Wenn du aus dem Bahnhof kommst, siehst du einen großen Platz. Geh über den Platz und dann links in die Goethestraße. Geh die Straße geradeaus bis zur Ampel. An der Ampel gehst du rechts. Dort ist ein Supermarkt. Die Sprachschule ist direkt neben dem Supermarkt, im zweiten Stock. Die Tür ist grün, und am Eingang steht ein großes Schild. Der Weg dauert nur zehn Minuten. Wenn du lieber mit dem Bus kommen möchtest, nimm die Linie 5 bis zur Haltestelle „Rathaus“. Der Kurs beginnt um neun Uhr. Komm bitte zehn Minuten früher, dann können wir die Anmeldung zusammen machen. Viele Grüße, Jana Hoffmann",
+      "passageEn": "Dear Ayşe, your course at our language school starts on Monday. Here is the way from the station: when you come out of the station, you see a big square. Cross the square and then turn left into Goethestraße. Go straight along the street to the traffic lights. At the lights, turn right. There is a supermarket there. The language school is right next to the supermarket, on the second floor. The door is green, and there is a big sign at the entrance. The walk only takes ten minutes. If you would rather come by bus, take line 5 to the stop \"Rathaus\". The course starts at nine o'clock. Please come ten minutes early, then we can do the registration together. Best wishes, Jana Hoffmann",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wann beginnt Ayşes Kurs?",
+          "options": [
+            "am Montag um neun Uhr",
+            "am Montag um zehn Uhr",
+            "am Dienstag um neun Uhr",
+            "heute um neun Uhr"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Montag beginnt dein Kurs\" and \"Der Kurs beginnt um neun Uhr.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Vom Bahnhof geht man zuerst rechts in die Goethestraße.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Geh über den Platz und dann links in die Goethestraße.\" Right comes later, at the traffic lights."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wo ist die Sprachschule?",
+          "options": [
+            "neben dem Bahnhof",
+            "an der Ampel",
+            "neben dem Supermarkt",
+            "am Rathaus"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Die Sprachschule ist direkt neben dem Supermarkt, im zweiten Stock.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Zu Fuß braucht man ungefähr zehn Minuten.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Der Weg dauert nur zehn Minuten.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Mit welchem Bus kann Ayşe fahren?",
+          "options": [
+            "mit der Linie 2",
+            "mit der Linie 9",
+            "mit der Linie 15",
+            "mit der Linie 5"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... nimm die Linie 5 bis zur Haltestelle „Rathaus“.\""
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ayşe soll genau um neun Uhr kommen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Komm bitte zehn Minuten früher.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-02",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Wie kommen Sie zur Arbeit?",
+    "topic": "transport",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-053",
+      "w-easy-076",
+      "w-easy-087",
+      "w-easy-094",
+      "w-easy-098",
+      "w-easy-099",
+      "w-easy-100",
+      "w-medium-001",
+      "w-medium-006",
+      "w-medium-007",
+      "w-medium-008",
+      "w-medium-010"
+    ],
+    "reading": {
+      "passageDe": "In unserer Firmenzeitung fragen wir diesmal: Wie kommen Sie zur Arbeit? Hier sind drei Antworten. Markus, 34: „Ich fahre jeden Tag mit dem Fahrrad, auch im Winter. Das sind nur sechs Kilometer, und danach bin ich richtig wach.“ Leyla, 28: „Ich wohne außerhalb der Stadt. Ich fahre zuerst mit dem Bus zum Bahnhof und dann mit dem Zug. Die Fahrkarte ist teuer, aber im Zug kann ich lesen.“ Herr Schneider, 58: „Ich nehme das Auto. Mit dem Bus brauche ich eine Stunde, mit dem Auto nur zwanzig Minuten. Aber ich suche oft lange einen Parkplatz.“ Die meisten Kolleginnen und Kollegen fahren übrigens mit Bus und Bahn: 45 Prozent. 30 Prozent kommen mit dem Auto und 25 Prozent mit dem Fahrrad oder zu Fuß.",
+      "passageEn": "In our company newsletter this time we ask: how do you get to work? Here are three answers. Markus, 34: \"I cycle every day, even in winter. It's only six kilometres, and afterwards I'm really awake.\" Leyla, 28: \"I live outside the city. First I take the bus to the station and then the train. The ticket is expensive, but I can read on the train.\" Mr Schneider, 58: \"I take the car. By bus it takes me an hour, by car only twenty minutes. But I often spend a long time looking for a parking space.\" By the way, most colleagues travel by bus and train: 45 per cent. 30 per cent come by car and 25 per cent by bike or on foot.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie kommt Markus zur Arbeit?",
+          "options": [
+            "mit dem Bus",
+            "mit dem Fahrrad",
+            "mit dem Auto",
+            "zu Fuß"
+          ],
+          "answerIndex": 1,
+          "explanation": "Markus: \"Ich fahre jeden Tag mit dem Fahrrad.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Im Winter fährt Markus mit dem Bus.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Markus cycles every day, \"auch im Winter\"."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was macht Leyla im Zug?",
+          "options": [
+            "Sie schläft.",
+            "Sie arbeitet am Computer.",
+            "Sie telefoniert.",
+            "Sie liest."
+          ],
+          "answerIndex": 3,
+          "explanation": "Leyla: \"... aber im Zug kann ich lesen.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Herr Schneider braucht mit dem Bus eine Stunde.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Mit dem Bus brauche ich eine Stunde.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was ist für Herrn Schneider ein Problem?",
+          "options": [
+            "Die Fahrkarte ist teuer.",
+            "Der Zug ist oft zu spät.",
+            "Er sucht oft lange einen Parkplatz.",
+            "Er wohnt außerhalb der Stadt."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Aber ich suche oft lange einen Parkplatz.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wie kommen die meisten Kollegen zur Arbeit?",
+          "options": [
+            "mit dem Auto",
+            "mit Bus und Bahn",
+            "mit dem Fahrrad",
+            "zu Fuß"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die meisten Kolleginnen und Kollegen fahren übrigens mit Bus und Bahn: 45 Prozent.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-03",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Der Tag einer Bäckerin",
+    "topic": "daily routine",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-026",
+      "w-easy-032",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-048",
+      "w-easy-053",
+      "w-easy-056",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-061",
+      "w-easy-062",
+      "w-easy-063",
+      "w-medium-018",
+      "w-medium-020"
+    ],
+    "reading": {
+      "passageDe": "Sophie Lang ist Bäckerin in einem kleinen Dorf in Bayern. Ihr Tag beginnt sehr früh: Sie steht jeden Morgen um drei Uhr auf. Um halb vier fängt sie in der Backstube an. Sie backt Brot, Brötchen und Kuchen. Um sechs Uhr macht die Bäckerei auf, und die ersten Kunden kaufen ein. Um elf Uhr ist Sophies Arbeit zu Ende. Am Nachmittag ruft sie oft ihre Schwester in Kanada an, denn dort ist es dann Morgen. Danach schläft sie zwei Stunden. Am Abend sieht sie ein bisschen fern, aber nicht lange: Um halb neun geht sie ins Bett. „Viele Leute finden meinen Tag komisch“, sagt Sophie, „aber ich liebe die Ruhe am frühen Morgen.“",
+      "passageEn": "Sophie Lang is a baker in a small village in Bavaria. Her day starts very early: she gets up at three o'clock every morning. At half past three she starts in the bakehouse. She bakes bread, rolls and cakes. At six o'clock the bakery opens and the first customers do their shopping. At eleven o'clock Sophie's work is over. In the afternoon she often calls her sister in Canada, because it is morning there then. After that she sleeps for two hours. In the evening she watches a little TV, but not for long: at half past eight she goes to bed. \"Many people think my day is strange,\" says Sophie, \"but I love the quiet of the early morning.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wann steht Sophie auf?",
+          "options": [
+            "um drei Uhr",
+            "um halb vier",
+            "um sechs Uhr",
+            "um elf Uhr"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Sie steht jeden Morgen um drei Uhr auf.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Bäckerei macht um sechs Uhr auf.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Um sechs Uhr macht die Bäckerei auf.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Warum ruft Sophie ihre Schwester am Nachmittag an?",
+          "options": [
+            "Ihre Schwester arbeitet auch in der Bäckerei.",
+            "Am Abend hat Sophie keine Zeit.",
+            "In Kanada ist es dann Morgen.",
+            "Ihre Schwester ist krank."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... ihre Schwester in Kanada an, denn dort ist es dann Morgen.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Sophie sieht am Abend lange fern.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Am Abend sieht sie ein bisschen fern, aber nicht lange.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wann geht Sophie ins Bett?",
+          "options": [
+            "um neun Uhr",
+            "um halb neun",
+            "um halb zehn",
+            "um acht Uhr"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Um halb neun geht sie ins Bett.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was mag Sophie am frühen Morgen?",
+          "options": [
+            "die Kunden",
+            "den Kaffee",
+            "das Fernsehen",
+            "die Ruhe"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... aber ich liebe die Ruhe am frühen Morgen.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-04",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Die Hausordnung",
+    "topic": "rules & abilities",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-044",
+      "w-easy-056",
+      "w-easy-058",
+      "w-easy-076",
+      "w-easy-089",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-024",
+      "w-medium-025"
+    ],
+    "reading": {
+      "passageDe": "Willkommen in der Jugendherberge Bergblick! Hier sind ein paar Regeln für alle Gäste. In den Zimmern darf man nicht rauchen und nicht essen. Essen kann man im Speisesaal oder auf der Terrasse. Das Frühstück gibt es von sieben bis neun Uhr. Wer später kommt, bekommt leider kein Frühstück mehr. Ab 22 Uhr ist Nachtruhe: Dann soll man leise sein. Die Haustür ist ab Mitternacht geschlossen, aber mit Ihrer Zimmerkarte können Sie die Tür immer öffnen. Am Abreisetag müssen Sie das Zimmer bis zehn Uhr verlassen. Ihr Gepäck können Sie danach im Gepäckraum lassen. Haben Sie Fragen? Wir helfen Ihnen gern an der Rezeption. Sie ist von sieben bis 22 Uhr geöffnet.",
+      "passageEn": "Welcome to the Bergblick youth hostel! Here are a few rules for all guests. You are not allowed to smoke or eat in the rooms. You can eat in the dining hall or on the terrace. Breakfast is served from seven to nine o'clock. Anyone who comes later unfortunately gets no breakfast. From 10 p.m. it is quiet time: then you should be quiet. The front door is locked from midnight, but you can always open the door with your room card. On the day of departure you must leave the room by ten o'clock. After that you can leave your luggage in the luggage room. Do you have questions? We are happy to help you at reception. It is open from seven to 10 p.m.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Man darf im Zimmer essen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"In den Zimmern darf man nicht rauchen und nicht essen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wann gibt es Frühstück?",
+          "options": [
+            "von sieben bis neun Uhr",
+            "von sechs bis acht Uhr",
+            "von acht bis zehn Uhr",
+            "von sieben bis zehn Uhr"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Das Frühstück gibt es von sieben bis neun Uhr.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was soll man ab 22 Uhr machen?",
+          "options": [
+            "das Zimmer verlassen",
+            "an der Rezeption bezahlen",
+            "die Haustür schließen",
+            "leise sein"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Ab 22 Uhr ist Nachtruhe: Dann soll man leise sein.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Mit der Zimmerkarte kommt man auch nach Mitternacht ins Haus.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... aber mit Ihrer Zimmerkarte können Sie die Tür immer öffnen.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Bis wann muss man am Abreisetag das Zimmer verlassen?",
+          "options": [
+            "bis neun Uhr",
+            "bis zehn Uhr",
+            "bis zwölf Uhr",
+            "bis 22 Uhr"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Am Abreisetag müssen Sie das Zimmer bis zehn Uhr verlassen.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wo kann man danach das Gepäck lassen?",
+          "options": [
+            "im Gepäckraum",
+            "im Speisesaal",
+            "im Zimmer",
+            "auf der Terrasse"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ihr Gepäck können Sie danach im Gepäckraum lassen.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-05",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Wochenmarkt oder Supermarkt?",
+    "topic": "groceries",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-035",
+      "w-easy-037",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-063",
+      "w-easy-080",
+      "w-easy-094",
+      "w-easy-099",
+      "w-medium-003",
+      "w-medium-030",
+      "w-medium-031",
+      "w-medium-032",
+      "w-medium-033",
+      "w-medium-034",
+      "w-medium-035"
+    ],
+    "reading": {
+      "passageDe": "Jeden Samstag gehe ich auf den Wochenmarkt in unserer Stadt. Dort kaufe ich Obst und Gemüse direkt von den Bauern aus der Region. Die Tomaten schmecken viel besser als im Supermarkt, und ich brauche keine Plastiktüten. Letzte Woche habe ich zwei Kilo Kartoffeln, ein Kilo Äpfel und frische Kräuter gekauft. Fleisch kaufe ich nicht, denn ich esse seit drei Jahren vegetarisch. Aber am Käsestand bleibe ich immer lange stehen! Die Verkäuferin kennt mich schon und gibt mir immer ein Stück zum Probieren. Natürlich ist der Markt manchmal teurer als der Supermarkt. Milch, Reis und eine Flasche Olivenöl kaufe ich deshalb im Supermarkt. Mein Tipp: Gehen Sie kurz vor dem Ende auf den Markt, um 13 Uhr. Dann sind viele Sachen billiger.",
+      "passageEn": "Every Saturday I go to the weekly market in our town. There I buy fruit and vegetables directly from farmers in the region. The tomatoes taste much better than in the supermarket, and I don't need plastic bags. Last week I bought two kilos of potatoes, a kilo of apples and fresh herbs. I don't buy meat, because I have been eating vegetarian for three years. But I always stay at the cheese stall for a long time! The saleswoman already knows me and always gives me a piece to try. Of course the market is sometimes more expensive than the supermarket. That's why I buy milk, rice and a bottle of olive oil in the supermarket. My tip: go to the market shortly before the end, at 1 p.m. Then many things are cheaper.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wann geht die Autorin auf den Markt?",
+          "options": [
+            "jeden Sonntag",
+            "jeden Tag",
+            "jeden Samstag",
+            "einmal im Monat"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Jeden Samstag gehe ich auf den Wochenmarkt.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Tomaten vom Markt schmecken besser als die aus dem Supermarkt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Tomaten schmecken viel besser als im Supermarkt.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie viele Kilo Kartoffeln hat sie letzte Woche gekauft?",
+          "options": [
+            "zwei",
+            "eins",
+            "drei",
+            "vier"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Letzte Woche habe ich zwei Kilo Kartoffeln ... gekauft.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Sie kauft auf dem Markt auch Fleisch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Fleisch kaufe ich nicht, denn ich esse seit drei Jahren vegetarisch.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was kauft sie im Supermarkt?",
+          "options": [
+            "Obst und Gemüse",
+            "Käse und Kräuter",
+            "Milch, Reis und Olivenöl",
+            "Kartoffeln und Äpfel"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Milch, Reis und eine Flasche Olivenöl kaufe ich deshalb im Supermarkt.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Warum soll man um 13 Uhr auf den Markt gehen?",
+          "options": [
+            "Dann ist der Markt leer.",
+            "Dann gibt es frisches Brot.",
+            "Dann beginnt der Markt.",
+            "Dann sind viele Sachen billiger."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Gehen Sie kurz vor dem Ende ... um 13 Uhr. Dann sind viele Sachen billiger.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-06",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Was ziehe ich an?",
+    "topic": "clothing",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-059",
+      "w-easy-070",
+      "w-easy-081",
+      "w-easy-097",
+      "w-medium-025",
+      "w-medium-037",
+      "w-medium-039",
+      "w-medium-040"
+    ],
+    "reading": {
+      "passageDe": "Morgen hat Elena ein Vorstellungsgespräch bei einer Bank. Sie steht vor dem Kleiderschrank und weiß nicht, was sie anziehen soll. Ihre Mitbewohnerin Katja hilft ihr. „Trag doch deine schwarze Hose und die weiße Bluse“, sagt Katja. „Das ist klassisch.“ Aber die Hose ist Elena zu eng. Dann probiert sie ein graues Kleid an. Das Kleid ist schön, aber sehr dünn, und morgen soll es kalt werden. Am Ende findet Katja die Lösung: Elena trägt das graue Kleid mit einer dunkelblauen Jacke und schwarzen Schuhen. „Perfekt!“, sagt Katja. Elena ist zufrieden. Nur ein Problem gibt es noch: Die Schuhe sind neu und ein bisschen unbequem. Deshalb nimmt sie für den Weg ihre alten Turnschuhe mit.",
+      "passageEn": "Tomorrow Elena has a job interview at a bank. She is standing in front of the wardrobe and doesn't know what to wear. Her flatmate Katja helps her. \"Why don't you wear your black trousers and the white blouse,\" says Katja. \"That's classic.\" But the trousers are too tight for Elena. Then she tries on a grey dress. The dress is nice, but very thin, and tomorrow it is supposed to be cold. In the end Katja finds the solution: Elena wears the grey dress with a dark blue jacket and black shoes. \"Perfect!\" says Katja. Elena is satisfied. There is only one problem left: the shoes are new and a bit uncomfortable. That's why she takes her old trainers with her for the way there.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Was hat Elena morgen?",
+          "options": [
+            "eine Party",
+            "ein Vorstellungsgespräch",
+            "eine Prüfung",
+            "einen Arzttermin"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Morgen hat Elena ein Vorstellungsgespräch bei einer Bank.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Katja ist Elenas Schwester.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Katja is \"ihre Mitbewohnerin\" (her flatmate)."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Warum trägt Elena die schwarze Hose nicht?",
+          "options": [
+            "Sie ist zu lang.",
+            "Sie ist schmutzig.",
+            "Sie ist zu dünn.",
+            "Sie ist zu eng."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Aber die Hose ist Elena zu eng.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Das graue Kleid ist sehr dünn.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Das Kleid ist schön, aber sehr dünn.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was trägt Elena am Ende?",
+          "options": [
+            "die schwarze Hose mit der weißen Bluse",
+            "das graue Kleid ohne Jacke",
+            "das graue Kleid mit einer dunkelblauen Jacke",
+            "eine blaue Hose mit einer Jacke"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Elena trägt das graue Kleid mit einer dunkelblauen Jacke und schwarzen Schuhen.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was ist das Problem mit den Schuhen?",
+          "options": [
+            "Sie sind zu groß.",
+            "Sie sind ein bisschen unbequem.",
+            "Sie sind alt.",
+            "Sie passen nicht zur Jacke."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Schuhe sind neu und ein bisschen unbequem.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-07",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Ben ist krank",
+    "topic": "health",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-034",
+      "w-easy-039",
+      "w-easy-048",
+      "w-easy-055",
+      "w-easy-061",
+      "w-easy-063",
+      "w-easy-064",
+      "w-easy-080",
+      "w-easy-087",
+      "w-easy-090",
+      "w-medium-021",
+      "w-medium-046",
+      "w-medium-048",
+      "w-medium-049"
+    ],
+    "reading": {
+      "passageDe": "Ben ist seit Montag erkältet. Er hat Halsschmerzen, Husten und ein bisschen Fieber. Am Dienstag ruft er morgens seinen Chef an: „Tut mir leid, ich bin krank und kann heute nicht kommen.“ Sein Chef sagt: „Kein Problem, gute Besserung! Bleib im Bett.“ Bens Mitbewohnerin Hana kocht ihm eine Hühnersuppe und bringt ihm Tee mit Honig. Ben liest ein bisschen und schläft viel. Am Mittwoch hat Ben immer noch Fieber. Deshalb geht er zum Arzt. Die Ärztin untersucht ihn und schreibt ihn bis Freitag krank. Sie sagt: „Trinken Sie viel und schlafen Sie viel.“ Ben schläft fast den ganzen Donnerstag. Am Freitag geht es ihm schon viel besser. Am Montag kann er wieder arbeiten.",
+      "passageEn": "Ben has had a cold since Monday. He has a sore throat, a cough and a slight temperature. On Tuesday morning he calls his boss: \"I'm sorry, I'm ill and can't come in today.\" His boss says: \"No problem, get well soon! Stay in bed.\" Ben's flatmate Hana cooks him a chicken soup and brings him tea with honey. Ben reads a little and sleeps a lot. On Wednesday Ben still has a temperature. That's why he goes to the doctor. The doctor examines him and gives him a sick note until Friday. She says: \"Drink a lot and sleep a lot.\" Ben sleeps almost all of Thursday. On Friday he already feels much better. On Monday he can work again.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Seit wann ist Ben erkältet?",
+          "options": [
+            "seit Montag",
+            "seit Dienstag",
+            "seit Mittwoch",
+            "seit einer Woche"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ben ist seit Montag erkältet.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Bens Chef ist böse, weil Ben nicht kommt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "His boss says: \"Kein Problem, gute Besserung!\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was macht Hana für Ben?",
+          "options": [
+            "Sie kocht ihm eine Suppe.",
+            "Sie ruft den Arzt an.",
+            "Sie kauft Medikamente.",
+            "Sie ruft seinen Chef an."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Bens Mitbewohnerin Hana kocht ihm eine Hühnersuppe.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ben geht am Mittwoch zum Arzt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Mittwoch hat Ben immer noch Fieber. Deshalb geht er zum Arzt.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Bis wann schreibt die Ärztin Ben krank?",
+          "options": [
+            "bis Mittwoch",
+            "bis Donnerstag",
+            "bis Freitag",
+            "bis Montag"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Die Ärztin ... schreibt ihn bis Freitag krank.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wann arbeitet Ben wieder?",
+          "options": [
+            "am Freitag",
+            "am Donnerstag",
+            "am Mittwoch",
+            "am Montag"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Am Montag kann er wieder arbeiten.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-08",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "In der Zahnarztpraxis",
+    "topic": "health",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-013",
+      "w-easy-015",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-039",
+      "w-easy-056",
+      "w-medium-021",
+      "w-medium-022"
+    ],
+    "reading": {
+      "passageDe": "Zahnarztpraxis Dr. Ahmet Demir – Informationen für Patienten. Unsere Sprechzeiten: Montag bis Freitag von 8 bis 13 Uhr, Dienstag und Donnerstag auch von 15 bis 19 Uhr. Am Mittwochnachmittag ist die Praxis geschlossen. Termine bekommen Sie am Telefon oder online auf unserer Website. Bitte bringen Sie zu jedem Termin Ihre Versichertenkarte mit. Wenn Sie starke Zahnschmerzen haben, kommen Sie bitte ohne Termin zwischen 8 und 9 Uhr. Dann müssen Sie vielleicht ein bisschen warten. Wenn Sie einen Termin nicht wahrnehmen können, sagen Sie ihn bitte mindestens 24 Stunden vorher ab. Kinder unter 12 Jahren behandelt Frau Dr. Lisa Demir, sie ist Kinderzahnärztin. In unserer Praxis sprechen wir Deutsch, Türkisch und Englisch.",
+      "passageEn": "Dental practice Dr Ahmet Demir – information for patients. Our consulting hours: Monday to Friday from 8 a.m. to 1 p.m., Tuesday and Thursday also from 3 to 7 p.m. The practice is closed on Wednesday afternoon. You can get appointments by phone or online on our website. Please bring your health insurance card to every appointment. If you have bad toothache, please come without an appointment between 8 and 9 a.m. You may have to wait a little then. If you cannot keep an appointment, please cancel it at least 24 hours in advance. Children under 12 are treated by Dr Lisa Demir, who is a paediatric dentist. In our practice we speak German, Turkish and English.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Praxis ist am Mittwochnachmittag geschlossen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Mittwochnachmittag ist die Praxis geschlossen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wann ist die Praxis am Donnerstag geöffnet?",
+          "options": [
+            "nur von 8 bis 13 Uhr",
+            "von 8 bis 13 und von 15 bis 19 Uhr",
+            "nur von 15 bis 19 Uhr",
+            "von 8 bis 19 Uhr ohne Pause"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Montag bis Freitag von 8 bis 13 Uhr, Dienstag und Donnerstag auch von 15 bis 19 Uhr.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was sollen Patienten zu jedem Termin mitbringen?",
+          "options": [
+            "ihre Versichertenkarte",
+            "ihren Pass",
+            "Bargeld",
+            "einen Brief vom Hausarzt"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Bitte bringen Sie zu jedem Termin Ihre Versichertenkarte mit.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was soll man bei starken Zahnschmerzen machen?",
+          "options": [
+            "online einen Termin machen",
+            "am Mittwochnachmittag kommen",
+            "24 Stunden warten",
+            "zwischen 8 und 9 Uhr ohne Termin kommen"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Wenn Sie starke Zahnschmerzen haben, kommen Sie bitte ohne Termin zwischen 8 und 9 Uhr.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Dr. Ahmet Demir behandelt auch kleine Kinder.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Kinder unter 12 Jahren behandelt Frau Dr. Lisa Demir.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Welche Sprachen spricht man in der Praxis?",
+          "options": [
+            "nur Deutsch",
+            "Deutsch, Türkisch und Englisch",
+            "Deutsch und Englisch",
+            "Deutsch, Türkisch und Arabisch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"In unserer Praxis sprechen wir Deutsch, Türkisch und Englisch.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-09",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Urlaub an der Ostsee",
+    "topic": "travel",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-031",
+      "w-easy-046",
+      "w-easy-053",
+      "w-easy-060",
+      "w-easy-063",
+      "w-easy-068",
+      "w-easy-069",
+      "w-easy-072",
+      "w-easy-073",
+      "w-easy-100",
+      "w-medium-006",
+      "w-medium-007",
+      "w-medium-061",
+      "w-medium-063",
+      "w-medium-064",
+      "w-medium-065"
+    ],
+    "reading": {
+      "passageDe": "Letzten Sommer sind wir zum ersten Mal an die Ostsee gefahren. Wir, das sind mein Mann Dev, unsere Tochter Anika und ich. Wir sind mit dem Zug nach Rostock gefahren und dann mit dem Bus weiter nach Warnemünde. Die Reise hat sechs Stunden gedauert. Wir haben in einer kleinen Ferienwohnung gewohnt, nur fünf Minuten vom Strand. Das Wetter war wechselhaft: Drei Tage hat die Sonne geschienen, zwei Tage hat es geregnet. Bei Regen sind wir ins Museum gegangen. Anika ist jeden Tag im Meer geschwommen, obwohl das Wasser nur 18 Grad hatte! Dev und ich sind lieber am Strand spazieren gegangen. Am letzten Abend haben wir Fischbrötchen gegessen. Nächstes Jahr fliegen wir vielleicht nach Spanien, aber die Ostsee war wunderschön.",
+      "passageEn": "Last summer we went to the Baltic Sea for the first time. \"We\" means my husband Dev, our daughter Anika and me. We went to Rostock by train and then on by bus to Warnemünde. The journey took six hours. We stayed in a small holiday flat, only five minutes from the beach. The weather was changeable: the sun shone for three days, and it rained for two days. When it rained we went to the museum. Anika swam in the sea every day, although the water was only 18 degrees! Dev and I preferred walking on the beach. On the last evening we ate fish rolls. Next year we might fly to Spain, but the Baltic Sea was beautiful.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie ist die Familie nach Rostock gekommen?",
+          "options": [
+            "mit dem Auto",
+            "mit dem Flugzeug",
+            "mit dem Zug",
+            "mit dem Bus"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Wir sind mit dem Zug nach Rostock gefahren.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Reise hat sechs Stunden gedauert.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Reise hat sechs Stunden gedauert.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wo hat die Familie gewohnt?",
+          "options": [
+            "in einem Hotel",
+            "bei Freunden",
+            "auf einem Campingplatz",
+            "in einer Ferienwohnung"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Wir haben in einer kleinen Ferienwohnung gewohnt.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Es hat die ganze Zeit geregnet.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Drei Tage hat die Sonne geschienen, zwei Tage hat es geregnet.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was haben sie bei Regen gemacht?",
+          "options": [
+            "Sie sind im Meer geschwommen.",
+            "Sie haben Fischbrötchen gegessen.",
+            "Sie sind ins Museum gegangen.",
+            "Sie sind nach Rostock gefahren."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Bei Regen sind wir ins Museum gegangen.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wer ist jeden Tag im Meer geschwommen?",
+          "options": [
+            "Anika",
+            "Dev",
+            "die Mutter",
+            "die ganze Familie"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Anika ist jeden Tag im Meer geschwommen.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-10",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Eine Hotelbewertung",
+    "topic": "travel",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-031",
+      "w-easy-032",
+      "w-easy-033",
+      "w-easy-039",
+      "w-easy-043",
+      "w-easy-044",
+      "w-easy-080",
+      "w-easy-089",
+      "w-medium-032",
+      "w-medium-066",
+      "w-medium-067",
+      "w-medium-068",
+      "w-medium-069"
+    ],
+    "reading": {
+      "passageDe": "Hotel Seeblick, Konstanz – Bewertung von Familie Martins aus Porto. Wir haben das Hotel im Internet gebucht und drei Nächte dort verbracht. Das Hotel liegt direkt am Bodensee, und von unserem Balkon hatten wir einen tollen Blick aufs Wasser. Zum Strand sind es nur zehn Minuten zu Fuß. Das Zimmer war groß und sauber, aber das Bad war ein bisschen alt. Das Frühstück war sehr gut: Es gab frisches Brot, Obst, Käse und sogar portugiesischen Kaffee! Das Personal war freundlich und hat uns viele Tipps für Ausflüge gegeben. Nicht so gut: Unser Koffer war schwer, und es gibt keinen Aufzug. Zum Glück hat uns ein Mitarbeiter geholfen. Auch das WLAN hat im Zimmer nicht funktioniert. Insgesamt sind wir sehr zufrieden und geben vier von fünf Sternen.",
+      "passageEn": "Hotel Seeblick, Konstanz – review by the Martins family from Porto. We booked the hotel online and spent three nights there. The hotel is right on Lake Constance, and from our balcony we had a great view of the water. The beach is only ten minutes away on foot. The room was big and clean, but the bathroom was a bit old. Breakfast was very good: there was fresh bread, fruit, cheese and even Portuguese coffee! The staff were friendly and gave us lots of tips for trips. Not so good: our suitcase was heavy and there is no lift. Luckily a member of staff helped us. The Wi-Fi didn't work in the room either. Overall we are very satisfied and give four out of five stars.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie lange war die Familie im Hotel?",
+          "options": [
+            "eine Woche",
+            "drei Nächte",
+            "zwei Nächte",
+            "fünf Nächte"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Wir haben ... drei Nächte dort verbracht.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Familie hat das Hotel am Telefon gebucht.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Wir haben das Hotel im Internet gebucht.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was war im Zimmer nicht so gut?",
+          "options": [
+            "Das Bad war ein bisschen alt.",
+            "Das Zimmer war schmutzig.",
+            "Das Zimmer war klein.",
+            "Der Balkon war kaputt."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Das Zimmer war groß und sauber, aber das Bad war ein bisschen alt.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Zum Frühstück gab es portugiesischen Kaffee.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Es gab frisches Brot, Obst, Käse und sogar portugiesischen Kaffee!\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wer hat mit dem Koffer geholfen?",
+          "options": [
+            "die Tochter",
+            "niemand",
+            "ein anderer Gast",
+            "ein Mitarbeiter"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Zum Glück hat uns ein Mitarbeiter geholfen.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wie viele Sterne gibt die Familie?",
+          "options": [
+            "fünf",
+            "vier",
+            "drei",
+            "zwei"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... und geben vier von fünf Sternen.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-11",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Eine E-Mail an das Team",
+    "topic": "office",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-013",
+      "w-easy-033",
+      "w-easy-039",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-076",
+      "w-easy-097",
+      "w-medium-021",
+      "w-medium-073",
+      "w-medium-076",
+      "w-medium-077",
+      "w-medium-079",
+      "w-medium-080"
+    ],
+    "reading": {
+      "passageDe": "Betreff: Besprechung am Donnerstag. Liebe Kolleginnen und Kollegen, unsere Teambesprechung ist diese Woche nicht am Dienstag, sondern am Donnerstag um 10 Uhr im Raum 3.12. Wir sprechen über das neue Computersystem. Ab Montag arbeiten alle mit dem neuen Programm. Das alte System funktioniert dann nicht mehr. Bitte bringen Sie Ihren Laptop mit. Die Besprechung dauert ungefähr zwei Stunden. Um 11 Uhr machen wir eine kurze Pause, und es gibt Kaffee und Kuchen. Herr Petrov aus der IT-Abteilung erklärt uns das Programm und beantwortet Fragen. Wer am Donnerstag nicht kommen kann, schreibt mir bitte bis Mittwoch eine E-Mail. Für diese Kollegen gibt es am Freitag von 14 bis 15 Uhr noch einen zweiten Termin. Viele Grüße, Claudia Weiß, Teamleitung",
+      "passageEn": "Subject: Meeting on Thursday. Dear colleagues, this week our team meeting is not on Tuesday but on Thursday at 10 a.m. in room 3.12. We will talk about the new computer system. From Monday everyone will work with the new program. The old system will no longer work then. Please bring your laptop. The meeting will last about two hours. At 11 a.m. we will take a short break, and there will be coffee and cake. Mr Petrov from the IT department will explain the program to us and answer questions. Anyone who cannot come on Thursday, please write me an email by Wednesday. For these colleagues there is a second session on Friday from 2 to 3 p.m. Best regards, Claudia Weiß, team lead",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wann ist die Besprechung?",
+          "options": [
+            "am Dienstag um 10 Uhr",
+            "am Donnerstag um 11 Uhr",
+            "am Donnerstag um 10 Uhr",
+            "am Freitag um 14 Uhr"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... nicht am Dienstag, sondern am Donnerstag um 10 Uhr im Raum 3.12.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "In der Besprechung geht es um ein neues Computersystem.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Wir sprechen über das neue Computersystem.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was sollen die Kollegen mitbringen?",
+          "options": [
+            "Kaffee und Kuchen",
+            "ihr Handy",
+            "ihren Laptop",
+            "ihre Fragen auf Papier"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Bitte bringen Sie Ihren Laptop mit.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Besprechung dauert eine Stunde.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Besprechung dauert ungefähr zwei Stunden.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wer erklärt das Programm?",
+          "options": [
+            "Claudia Weiß",
+            "eine Kollegin aus dem Team",
+            "eine externe Firma",
+            "Herr Petrov"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Herr Petrov aus der IT-Abteilung erklärt uns das Programm.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was sollen Kollegen machen, die am Donnerstag nicht kommen können?",
+          "options": [
+            "Herrn Petrov anrufen",
+            "bis Mittwoch eine E-Mail schreiben",
+            "am Montag ins Büro kommen",
+            "nichts"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Wer am Donnerstag nicht kommen kann, schreibt mir bitte bis Mittwoch eine E-Mail.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-12",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Priyas Deutschprüfung",
+    "topic": "school",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-087",
+      "w-easy-096",
+      "w-easy-097",
+      "w-medium-022",
+      "w-medium-059",
+      "w-medium-080",
+      "w-medium-081",
+      "w-medium-082",
+      "w-medium-083",
+      "w-medium-084"
+    ],
+    "reading": {
+      "passageDe": "Letzten Samstag hat Priya ihre Deutschprüfung gemacht. Sie hat sechs Monate lang einen Kurs an der Volkshochschule besucht. Ihr Lehrer, Herr Schmitt, war sehr streng, aber er hat alles gut erklärt. Jeden Abend hat Priya Hausaufgaben gemacht und neue Wörter gelernt. Die Prüfung hat um neun Uhr begonnen. Zuerst hat Priya einen Text gelesen und Fragen beantwortet. Das war einfach. Dann hat sie einen Brief geschrieben. Der Hörtest war am schwierigsten, denn die Leute haben sehr schnell gesprochen. Am Nachmittag war die mündliche Prüfung. Priya hat mit einer anderen Teilnehmerin über ein Fest gesprochen. Sie war sehr nervös, aber es ist gut gegangen. Jetzt muss sie vier Wochen auf das Ergebnis warten.",
+      "passageEn": "Last Saturday Priya took her German exam. She had attended a course at the adult education centre for six months. Her teacher, Mr Schmitt, was very strict, but he explained everything well. Every evening Priya did homework and learned new words. The exam started at nine o'clock. First Priya read a text and answered questions. That was easy. Then she wrote a letter. The listening test was the most difficult, because the people spoke very fast. In the afternoon there was the oral exam. Priya talked with another candidate about a festival. She was very nervous, but it went well. Now she has to wait four weeks for the result.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie lange hat Priya den Kurs besucht?",
+          "options": [
+            "sechs Monate",
+            "drei Monate",
+            "ein Jahr",
+            "vier Wochen"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Sie hat sechs Monate lang einen Kurs an der Volkshochschule besucht.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Herr Schmitt hat nicht gut erklärt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... er hat alles gut erklärt.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was war für Priya am schwierigsten?",
+          "options": [
+            "der Lesetext",
+            "der Hörtest",
+            "der Brief",
+            "die mündliche Prüfung"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Der Hörtest war am schwierigsten, denn die Leute haben sehr schnell gesprochen.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die mündliche Prüfung war am Nachmittag.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Nachmittag war die mündliche Prüfung.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Worüber hat Priya in der mündlichen Prüfung gesprochen?",
+          "options": [
+            "über ihre Arbeit",
+            "über ihren Lehrer",
+            "über ein Fest",
+            "über ihre Familie"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Priya hat mit einer anderen Teilnehmerin über ein Fest gesprochen.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wie lange muss Priya auf das Ergebnis warten?",
+          "options": [
+            "sechs Monate",
+            "eine Woche",
+            "zwei Tage",
+            "vier Wochen"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Jetzt muss sie vier Wochen auf das Ergebnis warten.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-13",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Neu im Verein",
+    "topic": "hobbies",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-015",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-036",
+      "w-easy-053",
+      "w-easy-056",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-085",
+      "w-easy-096",
+      "w-medium-029",
+      "w-medium-045",
+      "w-medium-056",
+      "w-medium-073",
+      "w-medium-093",
+      "w-medium-094"
+    ],
+    "reading": {
+      "passageDe": "Kofi kommt aus Ghana und wohnt seit einem halben Jahr in Dortmund. In Ghana hat er jeden Tag Fußball gespielt. In Dortmund kannte er am Anfang niemanden, und er hatte keine Mannschaft. Dann hat ihm sein Kollege Jan vom Sportverein TuS Eintracht erzählt. Dort trainiert eine Freizeitmannschaft jeden Dienstag und Donnerstag um 19 Uhr. Kofi ist zum Probetraining gegangen, und es hat ihm sofort gefallen. Der Mitgliedsbeitrag kostet nur 15 Euro im Monat. Inzwischen spielt Kofi jedes Wochenende mit der Mannschaft. Nach dem Spiel essen alle zusammen, und Kofi lernt dabei viel Deutsch. Am liebsten spielt er Fußball, aber im Verein hat er auch Schwimmen ausprobiert. „Schwimmen mache ich gern, aber Fußball ist meine Leidenschaft“, sagt er.",
+      "passageEn": "Kofi comes from Ghana and has been living in Dortmund for half a year. In Ghana he played football every day. In Dortmund he didn't know anyone at first, and he had no team. Then his colleague Jan told him about the sports club TuS Eintracht. A recreational team trains there every Tuesday and Thursday at 7 p.m. Kofi went to a trial session, and he liked it immediately. The membership fee is only 15 euros a month. Now Kofi plays with the team every weekend. After the match everyone eats together, and Kofi learns a lot of German that way. He likes playing football best, but at the club he has also tried swimming. \"I like swimming, but football is my passion,\" he says.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Kofi wohnt seit einem Jahr in Dortmund.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... wohnt seit einem halben Jahr in Dortmund.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wer hat Kofi vom Sportverein erzählt?",
+          "options": [
+            "sein Kollege Jan",
+            "sein Nachbar",
+            "sein Bruder",
+            "ein Trainer"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Dann hat ihm sein Kollege Jan vom Sportverein TuS Eintracht erzählt.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wann trainiert die Mannschaft?",
+          "options": [
+            "jeden Tag um 19 Uhr",
+            "montags und mittwochs um 19 Uhr",
+            "dienstags und donnerstags um 19 Uhr",
+            "nur am Wochenende"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Dort trainiert eine Freizeitmannschaft jeden Dienstag und Donnerstag um 19 Uhr.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet der Verein?",
+          "options": [
+            "50 Euro im Monat",
+            "15 Euro im Jahr",
+            "nichts",
+            "15 Euro im Monat"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Der Mitgliedsbeitrag kostet nur 15 Euro im Monat.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Im Verein lernt Kofi auch Deutsch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Nach dem Spiel essen alle zusammen, und Kofi lernt dabei viel Deutsch.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was macht Kofi am liebsten?",
+          "options": [
+            "schwimmen",
+            "Fußball spielen",
+            "tanzen",
+            "laufen"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Am liebsten spielt er Fußball.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-14",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Eine Einladung",
+    "topic": "going out",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-063",
+      "w-easy-064",
+      "w-easy-085",
+      "w-easy-086",
+      "w-easy-088",
+      "w-easy-097",
+      "w-medium-021",
+      "w-medium-023",
+      "w-medium-060",
+      "w-medium-096",
+      "w-medium-097",
+      "w-medium-098",
+      "w-medium-099"
+    ],
+    "reading": {
+      "passageDe": "Hallo Lukas, hast du Lust, am Freitag mit mir ins Konzert zu gehen? Die Band „Nordlicht“ spielt im Stadtpark. Ich habe zwei Karten gewonnen! Das Konzert beginnt um 20 Uhr. Wir können vorher noch eine Pizza essen. Ich lade dich ein! Liebe Grüße, Mira. – Liebe Mira, vielen Dank für die Einladung! Ich komme sehr gern mit. Die Band kenne ich nicht, aber ich höre gern neue Musik. Leider arbeite ich am Freitag bis 19 Uhr. Für die Pizza habe ich also keine Zeit. Wollen wir uns um Viertel vor acht am Eingang treffen? Und nächste Woche lade ich dich ins Kino ein. Es gibt einen neuen Film von Fatih Akin. Bis Freitag! Lukas",
+      "passageEn": "Hi Lukas, do you feel like going to a concert with me on Friday? The band \"Nordlicht\" is playing in the city park. I won two tickets! The concert starts at 8 p.m. We can have a pizza first. It's on me! Best wishes, Mira. – Dear Mira, thank you very much for the invitation! I'd love to come. I don't know the band, but I like listening to new music. Unfortunately I'm working until 7 p.m. on Friday. So I don't have time for the pizza. Shall we meet at a quarter to eight at the entrance? And next week I'll take you to the cinema. There's a new film by Fatih Akin. See you on Friday! Lukas",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wohin möchte Mira mit Lukas gehen?",
+          "options": [
+            "ins Konzert",
+            "ins Kino",
+            "ins Restaurant",
+            "zu einer Party"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... hast du Lust, am Freitag mit mir ins Konzert zu gehen?\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Mira hat die Karten gekauft.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich habe zwei Karten gewonnen!\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wann beginnt das Konzert?",
+          "options": [
+            "um 19 Uhr",
+            "um 20 Uhr",
+            "um Viertel vor acht",
+            "um 21 Uhr"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Das Konzert beginnt um 20 Uhr.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Lukas möchte mitkommen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich komme sehr gern mit.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Warum kann Lukas vorher keine Pizza essen?",
+          "options": [
+            "Er mag keine Pizza.",
+            "Er hat kein Geld.",
+            "Er geht ins Kino.",
+            "Er arbeitet bis 19 Uhr."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Leider arbeite ich am Freitag bis 19 Uhr. Für die Pizza habe ich also keine Zeit.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wo wollen sie sich treffen?",
+          "options": [
+            "in der Pizzeria",
+            "am Bahnhof",
+            "am Eingang",
+            "bei Mira zu Hause"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Wollen wir uns um Viertel vor acht am Eingang treffen?\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-15",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Wie wichtig ist Ihr Handy?",
+    "topic": "opinions",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-029",
+      "w-easy-039",
+      "w-easy-045",
+      "w-easy-053",
+      "w-easy-057",
+      "w-easy-063",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-083",
+      "w-easy-086",
+      "w-easy-087",
+      "w-easy-088",
+      "w-medium-080",
+      "w-medium-088",
+      "w-medium-089",
+      "w-medium-106",
+      "w-medium-107",
+      "w-medium-108",
+      "w-medium-109",
+      "w-medium-110"
+    ],
+    "reading": {
+      "passageDe": "Wir haben Menschen in der Fußgängerzone von Hannover gefragt: Wie wichtig ist Ihnen Ihr Handy? Frau Kowalski, 67: „Ich glaube, dass junge Leute zu viel Zeit am Handy verbringen. Ich benutze mein Handy nur zum Telefonieren. Aber ich weiß natürlich, dass es praktisch ist.“ Tarek, 19: „Ohne Handy geht gar nichts! Ich lese die Nachrichten, höre Musik und schreibe mit meinen Freunden. Ich bin sicher, dass ich jeden Tag vier Stunden am Handy bin.“ Julia, 35: „Ich hoffe, dass meine Kinder nicht so viel am Handy sind. Deshalb haben wir eine Regel: Beim Essen liegen alle Handys in der Küche, auch meins. Ich finde, dass das gut funktioniert. Wir sprechen jetzt viel mehr miteinander.“",
+      "passageEn": "We asked people in the pedestrian zone in Hanover: how important is your mobile phone to you? Ms Kowalski, 67: \"I think that young people spend too much time on their phones. I only use my phone for calls. But of course I know that it is practical.\" Tarek, 19: \"Nothing works without a phone! I read the news, listen to music and chat with my friends. I'm sure that I'm on my phone for four hours every day.\" Julia, 35: \"I hope that my children aren't on their phones so much. That's why we have a rule: during meals all phones stay in the kitchen, mine too. I think that it works well. We talk to each other much more now.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Frau Kowalski benutzt ihr Handy nur zum Telefonieren.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich benutze mein Handy nur zum Telefonieren.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Was glaubt Frau Kowalski?",
+          "options": [
+            "Junge Leute sind zu viel am Handy.",
+            "Handys sind nicht praktisch.",
+            "Sie braucht ein neues Handy.",
+            "Ältere Leute sind zu viel am Handy."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich glaube, dass junge Leute zu viel Zeit am Handy verbringen.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie lange ist Tarek jeden Tag am Handy?",
+          "options": [
+            "eine Stunde",
+            "ungefähr vier Stunden",
+            "zwei Stunden",
+            "zehn Stunden"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich bin sicher, dass ich jeden Tag vier Stunden am Handy bin.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Tarek liest keine Nachrichten auf dem Handy.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich lese die Nachrichten, höre Musik und schreibe mit meinen Freunden.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was hofft Julia?",
+          "options": [
+            "dass ihre Kinder ein Handy bekommen",
+            "dass das Essen gut schmeckt",
+            "dass Tarek weniger am Handy ist",
+            "dass ihre Kinder nicht so viel am Handy sind"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Ich hoffe, dass meine Kinder nicht so viel am Handy sind.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Welche Regel hat Julias Familie?",
+          "options": [
+            "Beim Essen liegen die Handys in der Küche.",
+            "Nach 20 Uhr gibt es kein Handy.",
+            "Die Kinder haben kein Handy.",
+            "Am Wochenende gibt es kein Handy."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Beim Essen liegen alle Handys in der Küche, auch meins.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-16",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Wandertag im Schwarzwald",
+    "topic": "nature",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-031",
+      "w-easy-034",
+      "w-easy-039",
+      "w-easy-041",
+      "w-easy-056",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-070",
+      "w-easy-082",
+      "w-easy-090",
+      "w-easy-100",
+      "w-medium-007",
+      "w-medium-079",
+      "w-medium-085",
+      "w-medium-094",
+      "w-medium-102",
+      "w-medium-111",
+      "w-medium-112",
+      "w-medium-113",
+      "w-medium-115"
+    ],
+    "reading": {
+      "passageDe": "Am Sonntag hat der Wanderverein „Grüner Weg“ eine Tour im Schwarzwald gemacht. Zwölf Personen sind um acht Uhr mit dem Zug nach Titisee gefahren. Von dort sind sie in den Wald gewandert. Der Weg war nicht schwierig, aber lang: insgesamt 16 Kilometer. Mittags hat die Gruppe auf einem Berg Pause gemacht. Von oben hatte man einen fantastischen Blick auf den See. Jeder hatte etwas zu essen dabei, und Herr Braun hat für alle Tee gekocht. Am Nachmittag ist die Gruppe zurück an den See gegangen. Einige sind sogar im See geschwommen, obwohl das Wasser sehr kalt war. Um 18 Uhr sind alle müde, aber glücklich nach Hause gefahren. Die nächste Wanderung ist im Oktober.",
+      "passageEn": "On Sunday the hiking club \"Grüner Weg\" did a tour in the Black Forest. Twelve people took the train to Titisee at eight o'clock. From there they hiked into the forest. The path was not difficult, but long: 16 kilometres in total. At midday the group took a break on a mountain. From the top there was a fantastic view of the lake. Everyone had brought something to eat, and Mr Braun made tea for everyone. In the afternoon the group went back to the lake. Some even swam in the lake, although the water was very cold. At 6 p.m. everyone went home, tired but happy. The next hike is in October.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie viele Personen waren dabei?",
+          "options": [
+            "zehn",
+            "sechzehn",
+            "zwölf",
+            "zwanzig"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Zwölf Personen sind um acht Uhr mit dem Zug nach Titisee gefahren.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Gruppe ist mit dem Auto nach Titisee gefahren.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "They went \"mit dem Zug\"."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie lang war der Weg?",
+          "options": [
+            "6 Kilometer",
+            "12 Kilometer",
+            "60 Kilometer",
+            "16 Kilometer"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Der Weg war nicht schwierig, aber lang: insgesamt 16 Kilometer.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wo hat die Gruppe Mittagspause gemacht?",
+          "options": [
+            "am See",
+            "auf einem Berg",
+            "in einem Restaurant",
+            "im Zug"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Mittags hat die Gruppe auf einem Berg Pause gemacht.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Einige sind im See geschwommen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Einige sind sogar im See geschwommen, obwohl das Wasser sehr kalt war.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wann ist die nächste Wanderung?",
+          "options": [
+            "im Oktober",
+            "im September",
+            "nächsten Sonntag",
+            "im Frühling"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die nächste Wanderung ist im Oktober.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-17",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Endlich eine Wohnung!",
+    "topic": "moving house",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-027",
+      "w-easy-039",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-062",
+      "w-easy-071",
+      "w-easy-097",
+      "w-medium-021",
+      "w-medium-057",
+      "w-medium-121",
+      "w-medium-122",
+      "w-medium-123"
+    ],
+    "reading": {
+      "passageDe": "Liebe Tara, endlich habe ich eine neue Wohnung gefunden! Ich habe drei Wohnungen besichtigt. Die erste war am billigsten, aber sehr dunkel und weit weg vom Zentrum. Die zweite war am größten, aber die Miete war mit 1.200 Euro zu hoch für mich. Die dritte Wohnung ist nicht so groß, aber am hellsten, und sie hat einen kleinen Balkon. Die Miete ist 780 Euro warm. Am 1. März ziehe ich um. Meine Nachbarn sind ein älteres Ehepaar und eine Familie mit zwei Kindern. Sie sind sehr nett. Kannst du mir beim Umzug helfen? Mein Bruder bringt seinen Transporter mit. Danach machen wir eine kleine Party auf dem Balkon! Liebe Grüße, Lina",
+      "passageEn": "Dear Tara, I have finally found a new flat! I viewed three flats. The first was the cheapest, but very dark and far from the centre. The second was the biggest, but at 1,200 euros the rent was too high for me. The third flat is not so big, but it is the brightest and it has a small balcony. The rent is 780 euros including heating. I am moving on 1 March. My neighbours are an older couple and a family with two children. They are very nice. Can you help me with the move? My brother is bringing his van. Afterwards we'll have a little party on the balcony! Best wishes, Lina",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie viele Wohnungen hat Lina besichtigt?",
+          "options": [
+            "zwei",
+            "vier",
+            "drei",
+            "fünf"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Ich habe drei Wohnungen besichtigt.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die erste Wohnung war sehr hell.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "The first one was \"sehr dunkel und weit weg vom Zentrum\"."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Warum hat Lina die zweite Wohnung nicht genommen?",
+          "options": [
+            "Sie war zu klein.",
+            "Sie war zu dunkel.",
+            "Die Miete war zu hoch.",
+            "Sie war zu weit weg."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... die Miete war mit 1.200 Euro zu hoch für mich.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was hat die neue Wohnung?",
+          "options": [
+            "einen Garten",
+            "zwei Bäder",
+            "einen Aufzug",
+            "einen kleinen Balkon"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... und sie hat einen kleinen Balkon.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Lina zieht am 1. März um.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am 1. März ziehe ich um.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wer bringt einen Transporter mit?",
+          "options": [
+            "Linas Bruder",
+            "Tara",
+            "die Nachbarn",
+            "Linas Vater"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Mein Bruder bringt seinen Transporter mit.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-18",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Der WG-Putzplan",
+    "topic": "chores",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-045",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-062",
+      "w-easy-080",
+      "w-easy-090",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-024",
+      "w-medium-056",
+      "w-medium-118",
+      "w-medium-126",
+      "w-medium-127",
+      "w-medium-128",
+      "w-medium-130"
+    ],
+    "reading": {
+      "passageDe": "In unserer WG wohnen vier Personen: Marie, Yusuf, Chen und ich, Paul. Wir haben einen Putzplan, denn wir wollen keinen Streit. Jede Woche hat jeder eine andere Aufgabe. Diese Woche putzt Marie das Bad, Yusuf räumt die Küche auf, Chen bringt den Müll raus, und ich putze den Flur. Am Sonntagabend kontrollieren wir zusammen, ob alles sauber ist. Wer seine Aufgabe nicht macht, muss am Wochenende für alle kochen. Seine Wäsche wäscht jeder selbst. Die Waschmaschine darf man aber nur bis 22 Uhr benutzen, denn sie ist sehr laut. Unser Plan funktioniert meistens sehr gut, und wir streiten selten. Nur Yusuf vergisst manchmal das Geschirr. Aber das ist kein Problem: Er kocht sehr gut!",
+      "passageEn": "Four people live in our shared flat: Marie, Yusuf, Chen and me, Paul. We have a cleaning plan, because we don't want arguments. Every week everyone has a different task. This week Marie cleans the bathroom, Yusuf tidies the kitchen, Chen takes out the rubbish and I clean the hallway. On Sunday evening we check together whether everything is clean. Anyone who doesn't do their task has to cook for everyone at the weekend. Everyone washes their own laundry. But you may only use the washing machine until 10 p.m., because it is very loud. Our plan usually works very well, and we rarely argue. Only Yusuf sometimes forgets the dishes. But that's not a problem: he cooks very well!",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie viele Personen wohnen in der WG?",
+          "options": [
+            "drei",
+            "vier",
+            "fünf",
+            "zwei"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"In unserer WG wohnen vier Personen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Was macht Chen diese Woche?",
+          "options": [
+            "Er bringt den Müll raus.",
+            "Er putzt das Bad.",
+            "Er räumt die Küche auf.",
+            "Er putzt den Flur."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... Chen bringt den Müll raus.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Am Sonntagabend kontrolliert die WG zusammen die Wohnung.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Sonntagabend kontrollieren wir zusammen, ob alles sauber ist.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was passiert, wenn jemand seine Aufgabe nicht macht?",
+          "options": [
+            "Er muss mehr Miete bezahlen.",
+            "Er muss ausziehen.",
+            "Er muss die Wäsche für alle waschen.",
+            "Er muss für alle kochen."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Wer seine Aufgabe nicht macht, muss am Wochenende für alle kochen.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Paul wäscht die Wäsche für alle.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Seine Wäsche wäscht jeder selbst.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Warum darf man nach 22 Uhr nicht waschen?",
+          "options": [
+            "Der Strom ist dann teurer.",
+            "Die Waschmaschine ist sehr laut.",
+            "Die Waschmaschine ist dann kaputt.",
+            "Dann putzt Marie das Bad."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... nur bis 22 Uhr benutzen, denn sie ist sehr laut.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-19",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Wo ist der Schlüssel?",
+    "topic": "at home",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-056",
+      "w-easy-058",
+      "w-easy-060",
+      "w-easy-098",
+      "w-medium-022",
+      "w-medium-039",
+      "w-medium-040",
+      "w-medium-058",
+      "w-medium-071",
+      "w-medium-074",
+      "w-medium-136",
+      "w-medium-137",
+      "w-medium-138",
+      "w-medium-139"
+    ],
+    "reading": {
+      "passageDe": "Es ist Montagmorgen, 7:40 Uhr. Herr Yamamoto muss um acht Uhr im Büro sein, aber er findet seinen Autoschlüssel nicht. Normalerweise liegt der Schlüssel in einer Schale neben der Wohnungstür. Aber heute ist die Schale leer. Er sucht auf dem Küchentisch: Dort liegen nur die Zeitung und sein Handy. Er sucht im Wohnzimmer zwischen den Kissen auf dem Sofa und unter dem Sofa, aber dort ist nichts. Dann ruft er seine Frau an. Sie ist schon bei der Arbeit. „Hast du gestern Abend nicht die graue Jacke getragen? Schau mal in die Jackentasche!“ Die Jacke hängt hinter der Tür im Schlafzimmer. Und wirklich: Der Schlüssel ist in der Tasche! Um 7:55 Uhr sitzt Herr Yamamoto im Auto. Er kommt zehn Minuten zu spät, aber er ist froh.",
+      "passageEn": "It is Monday morning, 7:40. Mr Yamamoto has to be in the office at eight o'clock, but he can't find his car key. Usually the key is in a bowl next to the front door. But today the bowl is empty. He looks on the kitchen table: there are only the newspaper and his mobile there. He looks in the living room between the cushions on the sofa and under the sofa, but there is nothing there. Then he calls his wife. She is already at work. \"Didn't you wear the grey jacket last night? Have a look in the jacket pocket!\" The jacket is hanging behind the door in the bedroom. And really: the key is in the pocket! At 7:55 Mr Yamamoto is sitting in his car. He arrives ten minutes late, but he is happy.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wann muss Herr Yamamoto im Büro sein?",
+          "options": [
+            "um 7:40 Uhr",
+            "um 7:55 Uhr",
+            "um acht Uhr",
+            "um zehn Uhr"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Herr Yamamoto muss um acht Uhr im Büro sein.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wo liegt der Schlüssel normalerweise?",
+          "options": [
+            "in einer Schale neben der Wohnungstür",
+            "auf dem Küchentisch",
+            "unter dem Sofa",
+            "in der Jackentasche"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Normalerweise liegt der Schlüssel in einer Schale neben der Wohnungstür.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Auf dem Küchentisch liegen die Zeitung und das Handy.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Dort liegen nur die Zeitung und sein Handy.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Seine Frau ist zu Hause.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Sie ist schon bei der Arbeit.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wo hängt die Jacke?",
+          "options": [
+            "neben der Wohnungstür",
+            "hinter der Tür im Schlafzimmer",
+            "im Wohnzimmer",
+            "in der Küche"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Jacke hängt hinter der Tür im Schlafzimmer.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Mit wie viel Verspätung kommt er ins Büro?",
+          "options": [
+            "pünktlich",
+            "fünf Minuten zu spät",
+            "eine Stunde zu spät",
+            "zehn Minuten zu spät"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Er kommt zehn Minuten zu spät.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-medium-20",
+    "type": "READING",
+    "level": "MEDIUM",
+    "title": "Omas 80. Geburtstag",
+    "topic": "celebrations",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-055",
+      "w-easy-060",
+      "w-easy-085",
+      "w-medium-057",
+      "w-medium-095",
+      "w-medium-122",
+      "w-medium-141",
+      "w-medium-143",
+      "w-medium-144",
+      "w-medium-145"
+    ],
+    "reading": {
+      "passageDe": "Am Samstag hat Oma Gerda ihren 80. Geburtstag gefeiert. Die ganze Familie ist gekommen: ihre drei Kinder, sieben Enkel und sogar zwei Urenkel. Insgesamt waren 25 Gäste da. Die Party war im Garten von Gerdas Tochter Susanne. Susanne hat einen riesigen Schokoladenkuchen gebacken, und Gerdas Sohn hat gegrillt. Die Enkel haben Oma ein Fotoalbum geschenkt: Darin sind Fotos aus 80 Jahren, von ihrer Kindheit bis heute. Gerda hat beim Anschauen ein bisschen geweint, aber vor Freude. Ihr Nachbar Herr Okoye hat ihr Blumen gebracht und ein Lied auf der Gitarre gespielt. Am Abend haben alle zusammen im Garten getanzt und gesungen. „Das war mein schönster Geburtstag“, hat Oma Gerda am Ende gesagt.",
+      "passageEn": "On Saturday Grandma Gerda celebrated her 80th birthday. The whole family came: her three children, seven grandchildren and even two great-grandchildren. There were 25 guests in total. The party was in the garden of Gerda's daughter Susanne. Susanne baked a huge chocolate cake, and Gerda's son did the barbecue. The grandchildren gave Grandma a photo album: it contains photos from 80 years, from her childhood until today. Gerda cried a little while looking at it, but for joy. Her neighbour Mr Okoye brought her flowers and played a song on the guitar. In the evening everyone danced and sang together in the garden. \"That was my best birthday,\" Grandma Gerda said at the end.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie alt ist Oma Gerda geworden?",
+          "options": [
+            "70",
+            "85",
+            "80",
+            "75"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Am Samstag hat Oma Gerda ihren 80. Geburtstag gefeiert.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wie viele Gäste waren da?",
+          "options": [
+            "25",
+            "7",
+            "12",
+            "52"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Insgesamt waren 25 Gäste da.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Party war in einem Restaurant.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Party war im Garten von Gerdas Tochter Susanne.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was haben die Enkel Oma geschenkt?",
+          "options": [
+            "Blumen",
+            "ein Fotoalbum",
+            "einen Kuchen",
+            "eine Gitarre"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Enkel haben Oma ein Fotoalbum geschenkt.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Gerda hat vor Freude geweint.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Gerda hat beim Anschauen ein bisschen geweint, aber vor Freude.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was hat Herr Okoye gemacht?",
+          "options": [
+            "Er hat gegrillt.",
+            "Er hat einen Kuchen gebacken.",
+            "Er hat Fotos gemacht.",
+            "Er hat Gitarre gespielt."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Ihr Nachbar Herr Okoye hat ihr Blumen gebracht und ein Lied auf der Gitarre gespielt.\""
+        }
+      ]
+    }
+  }
+]

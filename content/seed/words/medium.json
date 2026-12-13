@@ -1,0 +1,3490 @@
+[
+  {
+    "id": "w-medium-001",
+    "level": "MEDIUM",
+    "theme": "city",
+    "lemma": "Bahnhof",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Bahnhöfe",
+    "forms": [
+      "Bahnhof",
+      "Bahnhöfe",
+      "Bahnhöfen"
+    ],
+    "translation": "train station",
+    "altTranslations": [
+      "station"
+    ],
+    "ipa": "/ˈbaːnˌhoːf/",
+    "pronunciationHint": "BAHN-hohf; both vowels are long, the 'h' after them is silent",
+    "exampleDe": "Der Bahnhof ist nicht weit von hier.",
+    "exampleEn": "The station is not far from here.",
+    "introducedOnDay": 31
+  },
+  {
+    "id": "w-medium-002",
+    "level": "MEDIUM",
+    "theme": "city",
+    "lemma": "Straße",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Straßen",
+    "forms": [
+      "Straße",
+      "Straßen"
+    ],
+    "translation": "street, road",
+    "altTranslations": [
+      "road"
+    ],
+    "ipa": "/ˈʃtraːsə/",
+    "pronunciationHint": "SHTRAH-suh; 'st' at the start is 'sht', and ß is a sharp 's'",
+    "exampleDe": "Gehen Sie die Straße geradeaus.",
+    "exampleEn": "Go straight along the street.",
+    "introducedOnDay": 31
+  },
+  {
+    "id": "w-medium-003",
+    "level": "MEDIUM",
+    "theme": "city",
+    "lemma": "Supermarkt",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Supermärkte",
+    "forms": [
+      "Supermarkt",
+      "Supermärkte",
+      "Supermärkten"
+    ],
+    "translation": "supermarket",
+    "altTranslations": [],
+    "ipa": "/ˈzuːpɐˌmarkt/",
+    "pronunciationHint": "ZOO-puh-markt; an 's' at the start is a 'z' sound",
+    "exampleDe": "Der Supermarkt ist bis 22 Uhr geöffnet.",
+    "exampleEn": "The supermarket is open until 10 p.m.",
+    "introducedOnDay": 31
+  },
+  {
+    "id": "w-medium-004",
+    "level": "MEDIUM",
+    "theme": "city",
+    "lemma": "links",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "links"
+    ],
+    "translation": "left, on the left",
+    "altTranslations": [
+      "to the left"
+    ],
+    "ipa": "/lɪŋks/",
+    "pronunciationHint": "just like English 'links'",
+    "exampleDe": "Die Apotheke ist links neben der Bank.",
+    "exampleEn": "The pharmacy is on the left, next to the bank.",
+    "introducedOnDay": 31
+  },
+  {
+    "id": "w-medium-005",
+    "level": "MEDIUM",
+    "theme": "city",
+    "lemma": "rechts",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "rechts"
+    ],
+    "translation": "right, on the right",
+    "altTranslations": [
+      "to the right"
+    ],
+    "ipa": "/rɛçts/",
+    "pronunciationHint": "'rechts': the 'ch' is the soft hiss from 'huge', then 'ts'",
+    "exampleDe": "Biegen Sie an der Ampel rechts ab.",
+    "exampleEn": "Turn right at the traffic lights.",
+    "introducedOnDay": 31
+  },
+  {
+    "id": "w-medium-006",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "Bus",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Busse",
+    "forms": [
+      "Bus",
+      "Busse",
+      "Bussen"
+    ],
+    "translation": "bus",
+    "altTranslations": [],
+    "ipa": "/bʊs/",
+    "pronunciationHint": "like 'buss' with the short 'u' of 'put'",
+    "exampleDe": "Der Bus kommt alle zehn Minuten.",
+    "exampleEn": "The bus comes every ten minutes.",
+    "introducedOnDay": 32
+  },
+  {
+    "id": "w-medium-007",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "Zug",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Züge",
+    "forms": [
+      "Zug",
+      "Züge",
+      "Zügen"
+    ],
+    "translation": "train",
+    "altTranslations": [],
+    "ipa": "/tsuːk/",
+    "pronunciationHint": "'tsook': 'z' = 'ts', and a final 'g' sounds like 'k'",
+    "exampleDe": "Der Zug nach Hamburg fährt um acht Uhr.",
+    "exampleEn": "The train to Hamburg leaves at eight o'clock.",
+    "introducedOnDay": 32
+  },
+  {
+    "id": "w-medium-008",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "Fahrrad",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Fahrräder",
+    "forms": [
+      "Fahrrad",
+      "Fahrräder",
+      "Fahrrädern"
+    ],
+    "translation": "bicycle",
+    "altTranslations": [
+      "bike"
+    ],
+    "ipa": "/ˈfaːɐ̯ˌraːt/",
+    "pronunciationHint": "FAHR-raht; the final 'd' is a 't'",
+    "exampleDe": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit.",
+    "exampleEn": "I cycle to work every day.",
+    "introducedOnDay": 32
+  },
+  {
+    "id": "w-medium-009",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "Haltestelle",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Haltestellen",
+    "forms": [
+      "Haltestelle",
+      "Haltestellen"
+    ],
+    "translation": "stop (bus, tram)",
+    "altTranslations": [
+      "bus stop"
+    ],
+    "ipa": "/ˈhaltəˌʃtɛlə/",
+    "pronunciationHint": "HAL-tuh-shtel-luh; stress on the first syllable",
+    "exampleDe": "Die Haltestelle ist direkt vor dem Haus.",
+    "exampleEn": "The stop is right in front of the building.",
+    "introducedOnDay": 32
+  },
+  {
+    "id": "w-medium-010",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "Fahrkarte",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Fahrkarten",
+    "forms": [
+      "Fahrkarte",
+      "Fahrkarten"
+    ],
+    "translation": "ticket (for travel)",
+    "altTranslations": [
+      "ticket"
+    ],
+    "ipa": "/ˈfaːɐ̯ˌkartə/",
+    "pronunciationHint": "FAHR-kar-tuh; stress on the first syllable",
+    "exampleDe": "Wo kann ich eine Fahrkarte kaufen?",
+    "exampleEn": "Where can I buy a ticket?",
+    "introducedOnDay": 32
+  },
+  {
+    "id": "w-medium-011",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "Verspätung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Verspätungen",
+    "forms": [
+      "Verspätung",
+      "Verspätungen"
+    ],
+    "translation": "delay",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈʃpɛːtʊŋ/",
+    "pronunciationHint": "fair-SHPAY-toong; 'v' sounds like 'f'",
+    "exampleDe": "Der Zug hat zwanzig Minuten Verspätung.",
+    "exampleEn": "The train is twenty minutes late.",
+    "introducedOnDay": 33
+  },
+  {
+    "id": "w-medium-012",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "abfahren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "abfahren",
+      "fährt ab",
+      "fahre ab",
+      "fährst ab",
+      "fahren ab",
+      "abgefahren",
+      "fuhr ab",
+      "abzufahren",
+      "fährt",
+      "fahre",
+      "fährst"
+    ],
+    "translation": "to depart, to leave",
+    "altTranslations": [
+      "to leave"
+    ],
+    "ipa": "/ˈapˌfaːrən/",
+    "pronunciationHint": "AP-fah-ren; stress on the prefix 'ab'",
+    "exampleDe": "Wann fährt der Bus ab?",
+    "exampleEn": "When does the bus leave?",
+    "introducedOnDay": 33
+  },
+  {
+    "id": "w-medium-013",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "ankommen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "ankommen",
+      "kommt an",
+      "komme an",
+      "kommst an",
+      "kommen an",
+      "angekommen",
+      "kam an",
+      "anzukommen",
+      "kommt",
+      "komme",
+      "kommst"
+    ],
+    "translation": "to arrive",
+    "altTranslations": [],
+    "ipa": "/ˈanˌkɔmən/",
+    "pronunciationHint": "AN-kom-men; stress on 'an'",
+    "exampleDe": "Wann kommt der Zug in Köln an?",
+    "exampleEn": "When does the train arrive in Cologne?",
+    "introducedOnDay": 33
+  },
+  {
+    "id": "w-medium-014",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "umsteigen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "umsteigen",
+      "steigt um",
+      "steige um",
+      "steigst um",
+      "steigen um",
+      "umgestiegen",
+      "stieg um",
+      "umzusteigen",
+      "steige",
+      "steigst",
+      "steigt"
+    ],
+    "translation": "to change (trains, buses)",
+    "altTranslations": [
+      "to transfer"
+    ],
+    "ipa": "/ˈʊmˌʃtaɪ̯ɡn̩/",
+    "pronunciationHint": "OOM-shtye-gen; stress on 'um'",
+    "exampleDe": "In Frankfurt müssen Sie umsteigen.",
+    "exampleEn": "You have to change in Frankfurt.",
+    "introducedOnDay": 33
+  },
+  {
+    "id": "w-medium-015",
+    "level": "MEDIUM",
+    "theme": "transport",
+    "lemma": "pünktlich",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "pünktlich",
+      "pünktliche",
+      "pünktlichen",
+      "pünktlicher",
+      "pünktliches",
+      "pünktlichem"
+    ],
+    "translation": "punctual, on time",
+    "altTranslations": [
+      "on time"
+    ],
+    "ipa": "/ˈpʏŋktlɪç/",
+    "pronunciationHint": "PÜNKT-lish, ending with the soft 'ch' of 'huge'",
+    "exampleDe": "Der Zug ist heute pünktlich.",
+    "exampleEn": "The train is on time today.",
+    "introducedOnDay": 33
+  },
+  {
+    "id": "w-medium-016",
+    "level": "MEDIUM",
+    "theme": "daily routine",
+    "lemma": "aufstehen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "aufstehen",
+      "steht auf",
+      "stehe auf",
+      "stehst auf",
+      "stehen auf",
+      "aufgestanden",
+      "stand auf",
+      "aufzustehen",
+      "stehe",
+      "stehst"
+    ],
+    "translation": "to get up",
+    "altTranslations": [
+      "to stand up"
+    ],
+    "ipa": "/ˈaʊ̯fˌʃteːən/",
+    "pronunciationHint": "OWF-shtay-en; stress on 'auf'",
+    "exampleDe": "Ich stehe jeden Tag um sechs Uhr auf.",
+    "exampleEn": "I get up at six o'clock every day.",
+    "introducedOnDay": 34
+  },
+  {
+    "id": "w-medium-017",
+    "level": "MEDIUM",
+    "theme": "daily routine",
+    "lemma": "anrufen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "anrufen",
+      "ruft an",
+      "rufe an",
+      "rufst an",
+      "rufen an",
+      "angerufen",
+      "rief an",
+      "anzurufen",
+      "rufe",
+      "rufst",
+      "ruft"
+    ],
+    "translation": "to call (on the phone)",
+    "altTranslations": [
+      "to phone",
+      "to ring"
+    ],
+    "ipa": "/ˈanˌruːfn̩/",
+    "pronunciationHint": "AN-roo-fen; stress on 'an'",
+    "exampleDe": "Ich rufe dich heute Abend an.",
+    "exampleEn": "I'll call you this evening.",
+    "introducedOnDay": 34
+  },
+  {
+    "id": "w-medium-018",
+    "level": "MEDIUM",
+    "theme": "daily routine",
+    "lemma": "einkaufen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "einkaufen",
+      "kauft ein",
+      "kaufe ein",
+      "kaufst ein",
+      "kaufen ein",
+      "eingekauft",
+      "kaufte ein",
+      "einzukaufen"
+    ],
+    "translation": "to go shopping, to shop",
+    "altTranslations": [
+      "to shop",
+      "to buy groceries"
+    ],
+    "ipa": "/ˈaɪ̯nˌkaʊ̯fn̩/",
+    "pronunciationHint": "INE-kow-fen; stress on 'ein'",
+    "exampleDe": "Am Samstag kaufen wir im Supermarkt ein.",
+    "exampleEn": "On Saturday we shop at the supermarket.",
+    "introducedOnDay": 34
+  },
+  {
+    "id": "w-medium-019",
+    "level": "MEDIUM",
+    "theme": "daily routine",
+    "lemma": "fernsehen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "fernsehen",
+      "sieht fern",
+      "sehe fern",
+      "siehst fern",
+      "sehen fern",
+      "ferngesehen",
+      "sah fern",
+      "fernzusehen",
+      "sehe",
+      "siehst",
+      "sieht"
+    ],
+    "translation": "to watch TV",
+    "altTranslations": [],
+    "ipa": "/ˈfɛrnˌzeːən/",
+    "pronunciationHint": "FAIRN-zay-en; stress on 'fern'",
+    "exampleDe": "Am Abend sehe ich oft fern.",
+    "exampleEn": "In the evening I often watch TV.",
+    "introducedOnDay": 34
+  },
+  {
+    "id": "w-medium-020",
+    "level": "MEDIUM",
+    "theme": "daily routine",
+    "lemma": "früh",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "früh",
+      "frühe",
+      "frühen",
+      "früher",
+      "frühes",
+      "frühem"
+    ],
+    "translation": "early",
+    "altTranslations": [],
+    "ipa": "/fryː/",
+    "pronunciationHint": "'frü': say 'ee' with rounded lips",
+    "exampleDe": "Morgen muss ich sehr früh aufstehen.",
+    "exampleEn": "Tomorrow I have to get up very early.",
+    "introducedOnDay": 34
+  },
+  {
+    "id": "w-medium-021",
+    "level": "MEDIUM",
+    "theme": "rules & abilities",
+    "lemma": "können",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "können",
+      "kann",
+      "kannst",
+      "könnt",
+      "konnte",
+      "konnten",
+      "gekonnt",
+      "könnte"
+    ],
+    "translation": "can, to be able to",
+    "altTranslations": [
+      "to be able to"
+    ],
+    "ipa": "/ˈkœnən/",
+    "pronunciationHint": "KÖN-nen; short 'ö', like the 'u' in 'hurt' with rounded lips",
+    "exampleDe": "Kannst du schwimmen?",
+    "exampleEn": "Can you swim?",
+    "introducedOnDay": 35
+  },
+  {
+    "id": "w-medium-022",
+    "level": "MEDIUM",
+    "theme": "rules & abilities",
+    "lemma": "müssen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "müssen",
+      "muss",
+      "musst",
+      "müsst",
+      "musste",
+      "mussten",
+      "gemusst"
+    ],
+    "translation": "must, to have to",
+    "altTranslations": [
+      "to have to"
+    ],
+    "ipa": "/ˈmʏsn̩/",
+    "pronunciationHint": "MÜS-sen; short 'ü'",
+    "exampleDe": "Ich muss heute lange arbeiten.",
+    "exampleEn": "I have to work late today.",
+    "introducedOnDay": 35
+  },
+  {
+    "id": "w-medium-023",
+    "level": "MEDIUM",
+    "theme": "rules & abilities",
+    "lemma": "wollen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "wollen",
+      "will",
+      "willst",
+      "wollt",
+      "wollte",
+      "wollten",
+      "gewollt"
+    ],
+    "translation": "to want (to)",
+    "altTranslations": [],
+    "ipa": "/ˈvɔlən/",
+    "pronunciationHint": "VOL-len; 'w' = 'v'",
+    "exampleDe": "Wir wollen im Sommer nach Spanien fahren.",
+    "exampleEn": "We want to go to Spain in summer.",
+    "introducedOnDay": 35
+  },
+  {
+    "id": "w-medium-024",
+    "level": "MEDIUM",
+    "theme": "rules & abilities",
+    "lemma": "dürfen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "dürfen",
+      "darf",
+      "darfst",
+      "dürft",
+      "durfte",
+      "durften",
+      "gedurft"
+    ],
+    "translation": "may, to be allowed to",
+    "altTranslations": [
+      "to be allowed to"
+    ],
+    "ipa": "/ˈdʏrfn̩/",
+    "pronunciationHint": "DÜR-fen; short 'ü'",
+    "exampleDe": "Hier darf man nicht rauchen.",
+    "exampleEn": "You are not allowed to smoke here.",
+    "introducedOnDay": 35
+  },
+  {
+    "id": "w-medium-025",
+    "level": "MEDIUM",
+    "theme": "rules & abilities",
+    "lemma": "sollen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "sollen",
+      "soll",
+      "sollst",
+      "sollt",
+      "sollte",
+      "sollten",
+      "gesollt"
+    ],
+    "translation": "should, to be supposed to",
+    "altTranslations": [
+      "ought to"
+    ],
+    "ipa": "/ˈzɔlən/",
+    "pronunciationHint": "ZOL-len; an 's' at the start is a 'z' sound",
+    "exampleDe": "Der Arzt sagt, ich soll viel trinken.",
+    "exampleEn": "The doctor says I should drink a lot.",
+    "introducedOnDay": 35
+  },
+  {
+    "id": "w-medium-026",
+    "level": "MEDIUM",
+    "theme": "shopping",
+    "lemma": "Geschäft",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Geschäfte",
+    "forms": [
+      "Geschäft",
+      "Geschäfte",
+      "Geschäften"
+    ],
+    "translation": "shop, store; business",
+    "altTranslations": [
+      "store",
+      "business"
+    ],
+    "ipa": "/ɡəˈʃɛft/",
+    "pronunciationHint": "guh-SHEFT; stress on the second syllable",
+    "exampleDe": "Das Geschäft öffnet um neun Uhr.",
+    "exampleEn": "The shop opens at nine o'clock.",
+    "introducedOnDay": 36
+  },
+  {
+    "id": "w-medium-027",
+    "level": "MEDIUM",
+    "theme": "shopping",
+    "lemma": "Preis",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Preise",
+    "forms": [
+      "Preis",
+      "Preise",
+      "Preisen"
+    ],
+    "translation": "price; prize",
+    "altTranslations": [
+      "prize"
+    ],
+    "ipa": "/praɪ̯s/",
+    "pronunciationHint": "like English 'price'",
+    "exampleDe": "Die Preise sind hier sehr gut.",
+    "exampleEn": "The prices are very good here.",
+    "introducedOnDay": 36
+  },
+  {
+    "id": "w-medium-028",
+    "level": "MEDIUM",
+    "theme": "shopping",
+    "lemma": "Geld",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Geld"
+    ],
+    "translation": "money",
+    "altTranslations": [],
+    "ipa": "/ɡɛlt/",
+    "pronunciationHint": "'gelt'; the final 'd' is a 't'",
+    "exampleDe": "Ich habe kein Geld dabei.",
+    "exampleEn": "I don't have any money on me.",
+    "introducedOnDay": 36
+  },
+  {
+    "id": "w-medium-029",
+    "level": "MEDIUM",
+    "theme": "shopping",
+    "lemma": "kosten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "kosten",
+      "kostet",
+      "kostete",
+      "kosteten",
+      "gekostet"
+    ],
+    "translation": "to cost",
+    "altTranslations": [],
+    "ipa": "/ˈkɔstn̩/",
+    "pronunciationHint": "KOS-ten; short 'o'",
+    "exampleDe": "Wie viel kostet das?",
+    "exampleEn": "How much does that cost?",
+    "introducedOnDay": 36
+  },
+  {
+    "id": "w-medium-030",
+    "level": "MEDIUM",
+    "theme": "shopping",
+    "lemma": "billig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "billig",
+      "billige",
+      "billigen",
+      "billiger",
+      "billiges",
+      "billigem",
+      "billigste"
+    ],
+    "translation": "cheap",
+    "altTranslations": [
+      "inexpensive"
+    ],
+    "ipa": "/ˈbɪlɪç/",
+    "pronunciationHint": "BIL-lish, ending with the soft 'ch' of 'huge'",
+    "exampleDe": "Auf dem Markt ist das Obst billiger.",
+    "exampleEn": "Fruit is cheaper at the market.",
+    "introducedOnDay": 36
+  },
+  {
+    "id": "w-medium-031",
+    "level": "MEDIUM",
+    "theme": "groceries",
+    "lemma": "Gemüse",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Gemüse"
+    ],
+    "translation": "vegetables",
+    "altTranslations": [
+      "vegetable"
+    ],
+    "ipa": "/ɡəˈmyːzə/",
+    "pronunciationHint": "guh-MÜ-zuh; stress on 'mü'",
+    "exampleDe": "Ich kaufe frisches Gemüse auf dem Markt.",
+    "exampleEn": "I buy fresh vegetables at the market.",
+    "introducedOnDay": 37
+  },
+  {
+    "id": "w-medium-032",
+    "level": "MEDIUM",
+    "theme": "groceries",
+    "lemma": "Obst",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Obst"
+    ],
+    "translation": "fruit",
+    "altTranslations": [],
+    "ipa": "/oːpst/",
+    "pronunciationHint": "'ohpst' with a long 'o'",
+    "exampleDe": "Obst ist gesund.",
+    "exampleEn": "Fruit is healthy.",
+    "introducedOnDay": 37
+  },
+  {
+    "id": "w-medium-033",
+    "level": "MEDIUM",
+    "theme": "groceries",
+    "lemma": "Fleisch",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Fleisch"
+    ],
+    "translation": "meat",
+    "altTranslations": [],
+    "ipa": "/flaɪ̯ʃ/",
+    "pronunciationHint": "'flysh': 'ei' = 'eye', 'sch' = 'sh'",
+    "exampleDe": "Ich esse kein Fleisch.",
+    "exampleEn": "I don't eat meat.",
+    "introducedOnDay": 37
+  },
+  {
+    "id": "w-medium-034",
+    "level": "MEDIUM",
+    "theme": "groceries",
+    "lemma": "Flasche",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Flaschen",
+    "forms": [
+      "Flasche",
+      "Flaschen"
+    ],
+    "translation": "bottle",
+    "altTranslations": [],
+    "ipa": "/ˈflaʃə/",
+    "pronunciationHint": "FLASH-uh",
+    "exampleDe": "Kaufst du bitte eine Flasche Wasser?",
+    "exampleEn": "Could you buy a bottle of water, please?",
+    "introducedOnDay": 37
+  },
+  {
+    "id": "w-medium-035",
+    "level": "MEDIUM",
+    "theme": "groceries",
+    "lemma": "brauchen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "brauchen",
+      "brauche",
+      "brauchst",
+      "braucht",
+      "brauchte",
+      "gebraucht"
+    ],
+    "translation": "to need",
+    "altTranslations": [],
+    "ipa": "/ˈbraʊ̯xn̩/",
+    "pronunciationHint": "BROW-khen; 'ch' after 'au' is the throaty sound of 'loch'",
+    "exampleDe": "Wir brauchen noch Milch und Eier.",
+    "exampleEn": "We still need milk and eggs.",
+    "introducedOnDay": 37
+  },
+  {
+    "id": "w-medium-036",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "Kleidung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Kleidung"
+    ],
+    "translation": "clothes, clothing",
+    "altTranslations": [
+      "clothes"
+    ],
+    "ipa": "/ˈklaɪ̯dʊŋ/",
+    "pronunciationHint": "KLY-doong; 'ng' as in 'sing'",
+    "exampleDe": "Im Winter braucht man warme Kleidung.",
+    "exampleEn": "In winter you need warm clothes.",
+    "introducedOnDay": 38
+  },
+  {
+    "id": "w-medium-037",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "Hose",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Hosen",
+    "forms": [
+      "Hose",
+      "Hosen"
+    ],
+    "translation": "trousers, pants",
+    "altTranslations": [
+      "pants",
+      "trousers"
+    ],
+    "ipa": "/ˈhoːzə/",
+    "pronunciationHint": "HOH-zuh; the 's' between vowels is a 'z'",
+    "exampleDe": "Die Hose ist zu lang.",
+    "exampleEn": "The trousers are too long.",
+    "introducedOnDay": 38
+  },
+  {
+    "id": "w-medium-038",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "Hemd",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Hemden",
+    "forms": [
+      "Hemd",
+      "Hemden"
+    ],
+    "translation": "shirt",
+    "altTranslations": [],
+    "ipa": "/hɛmt/",
+    "pronunciationHint": "'hemt'; the final 'd' is a 't'",
+    "exampleDe": "Er trägt ein weißes Hemd.",
+    "exampleEn": "He is wearing a white shirt.",
+    "introducedOnDay": 38
+  },
+  {
+    "id": "w-medium-039",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "Jacke",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Jacken",
+    "forms": [
+      "Jacke",
+      "Jacken"
+    ],
+    "translation": "jacket",
+    "altTranslations": [
+      "coat"
+    ],
+    "ipa": "/ˈjakə/",
+    "pronunciationHint": "YAK-kuh; German 'j' is an English 'y'",
+    "exampleDe": "Nimm eine Jacke mit, es ist kalt.",
+    "exampleEn": "Take a jacket, it's cold.",
+    "introducedOnDay": 38
+  },
+  {
+    "id": "w-medium-040",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "tragen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "tragen",
+      "trage",
+      "trägst",
+      "trägt",
+      "tragt",
+      "trug",
+      "getragen"
+    ],
+    "translation": "to wear; to carry",
+    "altTranslations": [
+      "to carry"
+    ],
+    "ipa": "/ˈtraːɡn̩/",
+    "pronunciationHint": "TRAH-gen; in 'trägt' the 'ä' sounds like 'ay'",
+    "exampleDe": "Heute trage ich eine blaue Jacke.",
+    "exampleEn": "Today I'm wearing a blue jacket.",
+    "introducedOnDay": 38
+  },
+  {
+    "id": "w-medium-041",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "Schuh",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Schuhe",
+    "forms": [
+      "Schuh",
+      "Schuhe",
+      "Schuhen"
+    ],
+    "translation": "shoe",
+    "altTranslations": [],
+    "ipa": "/ʃuː/",
+    "pronunciationHint": "'shoo'; the 'h' is silent",
+    "exampleDe": "Diese Schuhe sind sehr bequem.",
+    "exampleEn": "These shoes are very comfortable.",
+    "introducedOnDay": 39
+  },
+  {
+    "id": "w-medium-042",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "Größe",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Größen",
+    "forms": [
+      "Größe",
+      "Größen"
+    ],
+    "translation": "size",
+    "altTranslations": [
+      "height"
+    ],
+    "ipa": "/ˈɡrøːsə/",
+    "pronunciationHint": "GRÖ-suh; long 'ö' with rounded lips",
+    "exampleDe": "Haben Sie die Hose in Größe 38?",
+    "exampleEn": "Do you have the trousers in size 38?",
+    "introducedOnDay": 39
+  },
+  {
+    "id": "w-medium-043",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "anprobieren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "anprobieren",
+      "probiert an",
+      "probiere an",
+      "probierst an",
+      "probieren an",
+      "anprobiert",
+      "probierte an",
+      "anzuprobieren",
+      "probiere",
+      "probierst",
+      "probiert"
+    ],
+    "translation": "to try on",
+    "altTranslations": [],
+    "ipa": "/ˈanproˌbiːrən/",
+    "pronunciationHint": "AN-pro-bee-ren; main stress on 'an'",
+    "exampleDe": "Kann ich die Jacke anprobieren?",
+    "exampleEn": "Can I try the jacket on?",
+    "introducedOnDay": 39
+  },
+  {
+    "id": "w-medium-044",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "passen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "passen",
+      "passt",
+      "passe",
+      "passte",
+      "gepasst"
+    ],
+    "translation": "to fit; to suit",
+    "altTranslations": [
+      "to suit"
+    ],
+    "ipa": "/ˈpasn̩/",
+    "pronunciationHint": "PAS-sen",
+    "exampleDe": "Die Schuhe passen mir nicht.",
+    "exampleEn": "The shoes don't fit me.",
+    "introducedOnDay": 39
+  },
+  {
+    "id": "w-medium-045",
+    "level": "MEDIUM",
+    "theme": "clothing",
+    "lemma": "gefallen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "gefallen",
+      "gefällt",
+      "gefalle",
+      "gefällst",
+      "gefiel"
+    ],
+    "translation": "to please (to be liked by)",
+    "altTranslations": [
+      "to like"
+    ],
+    "ipa": "/ɡəˈfalən/",
+    "pronunciationHint": "guh-FAL-len; stress on 'fal'",
+    "exampleDe": "Das Kleid gefällt mir sehr.",
+    "exampleEn": "I really like the dress.",
+    "introducedOnDay": 39
+  },
+  {
+    "id": "w-medium-046",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "Arzt",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ärzte",
+    "forms": [
+      "Arzt",
+      "Ärzte",
+      "Ärzten",
+      "Ärztin",
+      "Ärztinnen"
+    ],
+    "translation": "doctor",
+    "altTranslations": [
+      "physician"
+    ],
+    "ipa": "/aːɐ̯tst/",
+    "pronunciationHint": "'ahrtst': a long 'a', then 'tst'",
+    "exampleDe": "Ich muss heute zum Arzt gehen.",
+    "exampleEn": "I have to go to the doctor today.",
+    "introducedOnDay": 40
+  },
+  {
+    "id": "w-medium-047",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "Schmerz",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Schmerzen",
+    "forms": [
+      "Schmerz",
+      "Schmerzen"
+    ],
+    "translation": "pain",
+    "altTranslations": [
+      "ache"
+    ],
+    "ipa": "/ʃmɛrts/",
+    "pronunciationHint": "'shmairts': 'sch' = 'sh', and 'z' = 'ts'",
+    "exampleDe": "Ich habe starke Schmerzen im Knie.",
+    "exampleEn": "I have bad pain in my knee.",
+    "introducedOnDay": 40
+  },
+  {
+    "id": "w-medium-048",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "Fieber",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Fieber"
+    ],
+    "translation": "fever, temperature",
+    "altTranslations": [
+      "temperature"
+    ],
+    "ipa": "/ˈfiːbɐ/",
+    "pronunciationHint": "FEE-buh; the final '-er' is a light 'uh'",
+    "exampleDe": "Das Kind hat hohes Fieber.",
+    "exampleEn": "The child has a high temperature.",
+    "introducedOnDay": 40
+  },
+  {
+    "id": "w-medium-049",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "krank",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "krank",
+      "kranke",
+      "kranken",
+      "kranker",
+      "krankes",
+      "krankem"
+    ],
+    "translation": "ill, sick",
+    "altTranslations": [
+      "sick"
+    ],
+    "ipa": "/kraŋk/",
+    "pronunciationHint": "'krunk', with a short 'a' as in 'father'",
+    "exampleDe": "Ich bin krank und bleibe heute zu Hause.",
+    "exampleEn": "I'm ill and am staying at home today.",
+    "introducedOnDay": 40
+  },
+  {
+    "id": "w-medium-050",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "gesund",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "gesund",
+      "gesunde",
+      "gesunden",
+      "gesunder",
+      "gesundes",
+      "gesundem",
+      "gesünder"
+    ],
+    "translation": "healthy",
+    "altTranslations": [
+      "well"
+    ],
+    "ipa": "/ɡəˈzʊnt/",
+    "pronunciationHint": "guh-ZOONT; the final 'd' is a 't'",
+    "exampleDe": "Obst und Gemüse sind gesund.",
+    "exampleEn": "Fruit and vegetables are healthy.",
+    "introducedOnDay": 40
+  },
+  {
+    "id": "w-medium-051",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "Medikament",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Medikamente",
+    "forms": [
+      "Medikament",
+      "Medikamente",
+      "Medikamenten"
+    ],
+    "translation": "medicine, medication",
+    "altTranslations": [
+      "drug",
+      "medicine"
+    ],
+    "ipa": "/medikaˈmɛnt/",
+    "pronunciationHint": "meh-dee-ka-MENT; stress on the last syllable",
+    "exampleDe": "Nehmen Sie das Medikament dreimal am Tag.",
+    "exampleEn": "Take the medicine three times a day.",
+    "introducedOnDay": 41
+  },
+  {
+    "id": "w-medium-052",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "Rücken",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Rücken",
+    "forms": [
+      "Rücken"
+    ],
+    "translation": "back (of the body)",
+    "altTranslations": [],
+    "ipa": "/ˈrʏkn̩/",
+    "pronunciationHint": "RÜK-ken; a short 'ü'",
+    "exampleDe": "Mein Rücken tut weh.",
+    "exampleEn": "My back hurts.",
+    "introducedOnDay": 41
+  },
+  {
+    "id": "w-medium-053",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "Bauch",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Bäuche",
+    "forms": [
+      "Bauch",
+      "Bäuche",
+      "Bäuchen"
+    ],
+    "translation": "stomach, belly",
+    "altTranslations": [
+      "belly",
+      "tummy"
+    ],
+    "ipa": "/baʊ̯x/",
+    "pronunciationHint": "'bowkh': 'au' as in 'cow', then the throaty 'ch' of 'loch'",
+    "exampleDe": "Mir tut der Bauch weh.",
+    "exampleEn": "My stomach hurts.",
+    "introducedOnDay": 41
+  },
+  {
+    "id": "w-medium-054",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "Zahn",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Zähne",
+    "forms": [
+      "Zahn",
+      "Zähne",
+      "Zähnen"
+    ],
+    "translation": "tooth",
+    "altTranslations": [],
+    "ipa": "/tsaːn/",
+    "pronunciationHint": "'tsahn': 'z' = 'ts', long 'a'",
+    "exampleDe": "Ich putze zweimal am Tag die Zähne.",
+    "exampleEn": "I brush my teeth twice a day.",
+    "introducedOnDay": 41
+  },
+  {
+    "id": "w-medium-055",
+    "level": "MEDIUM",
+    "theme": "health",
+    "lemma": "wehtun",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "wehtun",
+      "tut weh",
+      "tun weh",
+      "tat weh",
+      "taten weh",
+      "wehgetan",
+      "tut",
+      "tun"
+    ],
+    "translation": "to hurt",
+    "altTranslations": [
+      "to ache"
+    ],
+    "ipa": "/ˈveːˌtuːn/",
+    "pronunciationHint": "VAY-toon; stress on 'weh'",
+    "exampleDe": "Mein Kopf tut weh.",
+    "exampleEn": "My head hurts.",
+    "introducedOnDay": 41
+  },
+  {
+    "id": "w-medium-056",
+    "level": "MEDIUM",
+    "theme": "weekend",
+    "lemma": "Wochenende",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Wochenenden",
+    "forms": [
+      "Wochenende",
+      "Wochenenden"
+    ],
+    "translation": "weekend",
+    "altTranslations": [],
+    "ipa": "/ˈvɔxn̩ˌʔɛndə/",
+    "pronunciationHint": "VOKH-en-en-duh; stress on the first syllable",
+    "exampleDe": "Was machst du am Wochenende?",
+    "exampleEn": "What are you doing at the weekend?",
+    "introducedOnDay": 42
+  },
+  {
+    "id": "w-medium-057",
+    "level": "MEDIUM",
+    "theme": "weekend",
+    "lemma": "Party",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Partys",
+    "forms": [
+      "Party",
+      "Partys"
+    ],
+    "translation": "party",
+    "altTranslations": [],
+    "ipa": "/ˈpaːɐ̯ti/",
+    "pronunciationHint": "PAR-tee, as in English",
+    "exampleDe": "Am Samstag gibt es eine Party bei Jonas.",
+    "exampleEn": "There's a party at Jonas's on Saturday.",
+    "introducedOnDay": 42
+  },
+  {
+    "id": "w-medium-058",
+    "level": "MEDIUM",
+    "theme": "weekend",
+    "lemma": "gestern",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "gestern"
+    ],
+    "translation": "yesterday",
+    "altTranslations": [],
+    "ipa": "/ˈɡɛstɐn/",
+    "pronunciationHint": "GES-tern; hard 'g' as in 'get'",
+    "exampleDe": "Gestern habe ich lange gearbeitet.",
+    "exampleEn": "Yesterday I worked late.",
+    "introducedOnDay": 42
+  },
+  {
+    "id": "w-medium-059",
+    "level": "MEDIUM",
+    "theme": "weekend",
+    "lemma": "besuchen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "besuchen",
+      "besuche",
+      "besuchst",
+      "besucht",
+      "besuchte",
+      "besuchten"
+    ],
+    "translation": "to visit",
+    "altTranslations": [],
+    "ipa": "/bəˈzuːxn̩/",
+    "pronunciationHint": "buh-ZOO-khen; stress on 'su'",
+    "exampleDe": "Am Sonntag besuche ich meine Oma.",
+    "exampleEn": "On Sunday I am visiting my grandma.",
+    "introducedOnDay": 42
+  },
+  {
+    "id": "w-medium-060",
+    "level": "MEDIUM",
+    "theme": "weekend",
+    "lemma": "treffen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "treffen",
+      "treffe",
+      "triffst",
+      "trifft",
+      "trefft",
+      "traf",
+      "trafen",
+      "getroffen"
+    ],
+    "translation": "to meet",
+    "altTranslations": [],
+    "ipa": "/ˈtrɛfn̩/",
+    "pronunciationHint": "TREF-fen; 'trifft' has a short 'i'",
+    "exampleDe": "Ich treffe meine Freunde im Café.",
+    "exampleEn": "I am meeting my friends in the café.",
+    "introducedOnDay": 42
+  },
+  {
+    "id": "w-medium-061",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "Reise",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Reisen",
+    "forms": [
+      "Reise",
+      "Reisen"
+    ],
+    "translation": "trip, journey",
+    "altTranslations": [
+      "journey",
+      "travel"
+    ],
+    "ipa": "/ˈraɪ̯zə/",
+    "pronunciationHint": "RYE-zuh; an 's' between vowels is a 'z'",
+    "exampleDe": "Die Reise nach Rom war wunderbar.",
+    "exampleEn": "The trip to Rome was wonderful.",
+    "introducedOnDay": 43
+  },
+  {
+    "id": "w-medium-062",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "Urlaub",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Urlaube",
+    "forms": [
+      "Urlaub",
+      "Urlaube",
+      "Urlauben"
+    ],
+    "translation": "holiday, vacation",
+    "altTranslations": [
+      "vacation",
+      "leave"
+    ],
+    "ipa": "/ˈuːɐ̯ˌlaʊ̯p/",
+    "pronunciationHint": "OOR-lowp; the final 'b' is a 'p'",
+    "exampleDe": "Im August mache ich zwei Wochen Urlaub.",
+    "exampleEn": "In August I am taking two weeks off.",
+    "introducedOnDay": 43
+  },
+  {
+    "id": "w-medium-063",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "Meer",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Meere",
+    "forms": [
+      "Meer",
+      "Meere",
+      "Meeren"
+    ],
+    "translation": "sea",
+    "altTranslations": [
+      "ocean"
+    ],
+    "ipa": "/meːɐ̯/",
+    "pronunciationHint": "like 'mare' with a long 'e'",
+    "exampleDe": "Wir fahren im Sommer ans Meer.",
+    "exampleEn": "We are going to the seaside in summer.",
+    "introducedOnDay": 43
+  },
+  {
+    "id": "w-medium-064",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "reisen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "reisen",
+      "reise",
+      "reist",
+      "reiste",
+      "reisten",
+      "gereist"
+    ],
+    "translation": "to travel",
+    "altTranslations": [],
+    "ipa": "/ˈraɪ̯zn̩/",
+    "pronunciationHint": "RYE-zen; the 's' is a 'z' sound",
+    "exampleDe": "Ich reise gern mit dem Zug.",
+    "exampleEn": "I like travelling by train.",
+    "introducedOnDay": 43
+  },
+  {
+    "id": "w-medium-065",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "fliegen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "fliegen",
+      "fliege",
+      "fliegst",
+      "fliegt",
+      "flog",
+      "flogen",
+      "geflogen"
+    ],
+    "translation": "to fly",
+    "altTranslations": [],
+    "ipa": "/ˈfliːɡn̩/",
+    "pronunciationHint": "FLEE-gen; long 'ie'",
+    "exampleDe": "Im Juli fliegen wir nach Indien.",
+    "exampleEn": "In July we are flying to India.",
+    "introducedOnDay": 43
+  },
+  {
+    "id": "w-medium-066",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "Hotel",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Hotels",
+    "forms": [
+      "Hotel",
+      "Hotels"
+    ],
+    "translation": "hotel",
+    "altTranslations": [],
+    "ipa": "/hoˈtɛl/",
+    "pronunciationHint": "ho-TEL; stress on the second syllable",
+    "exampleDe": "Das Hotel liegt direkt am Strand.",
+    "exampleEn": "The hotel is right on the beach.",
+    "introducedOnDay": 44
+  },
+  {
+    "id": "w-medium-067",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "Koffer",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Koffer",
+    "forms": [
+      "Koffer",
+      "Koffern"
+    ],
+    "translation": "suitcase",
+    "altTranslations": [],
+    "ipa": "/ˈkɔfɐ/",
+    "pronunciationHint": "KOF-fuh",
+    "exampleDe": "Mein Koffer ist zu schwer.",
+    "exampleEn": "My suitcase is too heavy.",
+    "introducedOnDay": 44
+  },
+  {
+    "id": "w-medium-068",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "Strand",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Strände",
+    "forms": [
+      "Strand",
+      "Strände",
+      "Stränden"
+    ],
+    "translation": "beach",
+    "altTranslations": [],
+    "ipa": "/ʃtrant/",
+    "pronunciationHint": "'shtrunt': 'st' = 'sht', and the final 'd' is a 't'",
+    "exampleDe": "Am Strand ist es heute sehr voll.",
+    "exampleEn": "The beach is very crowded today.",
+    "introducedOnDay": 44
+  },
+  {
+    "id": "w-medium-069",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "buchen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "buchen",
+      "buche",
+      "buchst",
+      "bucht",
+      "buchte",
+      "buchten",
+      "gebucht"
+    ],
+    "translation": "to book",
+    "altTranslations": [],
+    "ipa": "/ˈbuːxn̩/",
+    "pronunciationHint": "BOO-khen, with the throaty 'ch' of 'loch'",
+    "exampleDe": "Ich habe ein Zimmer im Hotel gebucht.",
+    "exampleEn": "I have booked a room in the hotel.",
+    "introducedOnDay": 44
+  },
+  {
+    "id": "w-medium-070",
+    "level": "MEDIUM",
+    "theme": "travel",
+    "lemma": "packen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "packen",
+      "packe",
+      "packst",
+      "packt",
+      "packte",
+      "packten",
+      "gepackt"
+    ],
+    "translation": "to pack",
+    "altTranslations": [],
+    "ipa": "/ˈpakn̩/",
+    "pronunciationHint": "PAK-ken",
+    "exampleDe": "Hast du schon deinen Koffer gepackt?",
+    "exampleEn": "Have you packed your suitcase yet?",
+    "introducedOnDay": 44
+  },
+  {
+    "id": "w-medium-071",
+    "level": "MEDIUM",
+    "theme": "work",
+    "lemma": "Arbeit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Arbeiten",
+    "forms": [
+      "Arbeit",
+      "Arbeiten"
+    ],
+    "translation": "work, job",
+    "altTranslations": [
+      "job"
+    ],
+    "ipa": "/ˈarbaɪ̯t/",
+    "pronunciationHint": "AR-bite; stress on the first syllable",
+    "exampleDe": "Nach der Arbeit gehe ich einkaufen.",
+    "exampleEn": "After work I go shopping.",
+    "introducedOnDay": 45
+  },
+  {
+    "id": "w-medium-072",
+    "level": "MEDIUM",
+    "theme": "work",
+    "lemma": "Beruf",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Berufe",
+    "forms": [
+      "Beruf",
+      "Berufe",
+      "Berufen"
+    ],
+    "translation": "profession, job",
+    "altTranslations": [
+      "occupation",
+      "job"
+    ],
+    "ipa": "/bəˈruːf/",
+    "pronunciationHint": "buh-ROOF; stress on 'ruf'",
+    "exampleDe": "Was sind Sie von Beruf?",
+    "exampleEn": "What do you do for a living?",
+    "introducedOnDay": 45
+  },
+  {
+    "id": "w-medium-073",
+    "level": "MEDIUM",
+    "theme": "work",
+    "lemma": "Kollege",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kollegen",
+    "forms": [
+      "Kollege",
+      "Kollegen",
+      "Kollegin",
+      "Kolleginnen"
+    ],
+    "translation": "colleague (male)",
+    "altTranslations": [
+      "co-worker"
+    ],
+    "ipa": "/kɔˈleːɡə/",
+    "pronunciationHint": "ko-LAY-guh; stress on 'le'",
+    "exampleDe": "Mein Kollege hilft mir oft.",
+    "exampleEn": "My colleague often helps me.",
+    "introducedOnDay": 45
+  },
+  {
+    "id": "w-medium-074",
+    "level": "MEDIUM",
+    "theme": "work",
+    "lemma": "Büro",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Büros",
+    "forms": [
+      "Büro",
+      "Büros"
+    ],
+    "translation": "office",
+    "altTranslations": [],
+    "ipa": "/byˈroː/",
+    "pronunciationHint": "bü-ROH; stress on the second syllable",
+    "exampleDe": "Ich arbeite heute im Büro.",
+    "exampleEn": "I am working in the office today.",
+    "introducedOnDay": 45
+  },
+  {
+    "id": "w-medium-075",
+    "level": "MEDIUM",
+    "theme": "work",
+    "lemma": "Firma",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Firmen",
+    "forms": [
+      "Firma",
+      "Firmen"
+    ],
+    "translation": "company, firm",
+    "altTranslations": [
+      "business"
+    ],
+    "ipa": "/ˈfɪrma/",
+    "pronunciationHint": "FEER-ma; stress on the first syllable",
+    "exampleDe": "Sie arbeitet seit drei Jahren in einer großen Firma.",
+    "exampleEn": "She has been working at a big company for three years.",
+    "introducedOnDay": 45
+  },
+  {
+    "id": "w-medium-076",
+    "level": "MEDIUM",
+    "theme": "office",
+    "lemma": "Besprechung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Besprechungen",
+    "forms": [
+      "Besprechung",
+      "Besprechungen"
+    ],
+    "translation": "meeting",
+    "altTranslations": [],
+    "ipa": "/bəˈʃprɛçʊŋ/",
+    "pronunciationHint": "buh-SHPREH-khoong; stress on 'spre'",
+    "exampleDe": "Die Besprechung beginnt um zehn Uhr.",
+    "exampleEn": "The meeting starts at ten o'clock.",
+    "introducedOnDay": 46
+  },
+  {
+    "id": "w-medium-077",
+    "level": "MEDIUM",
+    "theme": "office",
+    "lemma": "E-Mail",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die E-Mails",
+    "forms": [
+      "E-Mail",
+      "E-Mails"
+    ],
+    "translation": "email",
+    "altTranslations": [],
+    "ipa": "/ˈiːmeɪ̯l/",
+    "pronunciationHint": "EE-mail, as in English",
+    "exampleDe": "Ich schreibe dir später eine E-Mail.",
+    "exampleEn": "I'll write you an email later.",
+    "introducedOnDay": 46
+  },
+  {
+    "id": "w-medium-078",
+    "level": "MEDIUM",
+    "theme": "office",
+    "lemma": "Computer",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Computer",
+    "forms": [
+      "Computer",
+      "Computern"
+    ],
+    "translation": "computer",
+    "altTranslations": [],
+    "ipa": "/kɔmˈpjuːtɐ/",
+    "pronunciationHint": "kom-PYOO-tuh, as in English",
+    "exampleDe": "Mein Computer ist sehr langsam.",
+    "exampleEn": "My computer is very slow.",
+    "introducedOnDay": 46
+  },
+  {
+    "id": "w-medium-079",
+    "level": "MEDIUM",
+    "theme": "office",
+    "lemma": "Pause",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Pausen",
+    "forms": [
+      "Pause",
+      "Pausen"
+    ],
+    "translation": "break",
+    "altTranslations": [
+      "pause"
+    ],
+    "ipa": "/ˈpaʊ̯zə/",
+    "pronunciationHint": "POW-zuh; an 's' between vowels is a 'z'",
+    "exampleDe": "Um zwölf Uhr machen wir eine Pause.",
+    "exampleEn": "At twelve o'clock we take a break.",
+    "introducedOnDay": 46
+  },
+  {
+    "id": "w-medium-080",
+    "level": "MEDIUM",
+    "theme": "office",
+    "lemma": "schreiben",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "schreiben",
+      "schreibe",
+      "schreibst",
+      "schreibt",
+      "schrieb",
+      "schrieben",
+      "geschrieben"
+    ],
+    "translation": "to write",
+    "altTranslations": [],
+    "ipa": "/ˈʃraɪ̯bn̩/",
+    "pronunciationHint": "SHRY-ben; 'schr' = 'shr'",
+    "exampleDe": "Ich schreibe meiner Mutter eine Nachricht.",
+    "exampleEn": "I am writing my mother a message.",
+    "introducedOnDay": 46
+  },
+  {
+    "id": "w-medium-081",
+    "level": "MEDIUM",
+    "theme": "school",
+    "lemma": "Prüfung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Prüfungen",
+    "forms": [
+      "Prüfung",
+      "Prüfungen"
+    ],
+    "translation": "exam, test",
+    "altTranslations": [
+      "test"
+    ],
+    "ipa": "/ˈpryːfʊŋ/",
+    "pronunciationHint": "PRÜ-foong; long 'ü'",
+    "exampleDe": "Morgen habe ich eine Prüfung.",
+    "exampleEn": "Tomorrow I have an exam.",
+    "introducedOnDay": 47
+  },
+  {
+    "id": "w-medium-082",
+    "level": "MEDIUM",
+    "theme": "school",
+    "lemma": "Lehrer",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Lehrer",
+    "forms": [
+      "Lehrer",
+      "Lehrern",
+      "Lehrerin",
+      "Lehrerinnen"
+    ],
+    "translation": "teacher (male)",
+    "altTranslations": [],
+    "ipa": "/ˈleːrɐ/",
+    "pronunciationHint": "LAY-ruh; the 'h' is silent",
+    "exampleDe": "Unser Lehrer erklärt alles sehr gut.",
+    "exampleEn": "Our teacher explains everything very well.",
+    "introducedOnDay": 47
+  },
+  {
+    "id": "w-medium-083",
+    "level": "MEDIUM",
+    "theme": "school",
+    "lemma": "Kurs",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kurse",
+    "forms": [
+      "Kurs",
+      "Kurse",
+      "Kursen"
+    ],
+    "translation": "course, class",
+    "altTranslations": [
+      "class"
+    ],
+    "ipa": "/kʊrs/",
+    "pronunciationHint": "'koors' with a short 'u'",
+    "exampleDe": "Der Kurs beginnt im September.",
+    "exampleEn": "The course starts in September.",
+    "introducedOnDay": 47
+  },
+  {
+    "id": "w-medium-084",
+    "level": "MEDIUM",
+    "theme": "school",
+    "lemma": "Hausaufgabe",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Hausaufgaben",
+    "forms": [
+      "Hausaufgabe",
+      "Hausaufgaben"
+    ],
+    "translation": "homework (task)",
+    "altTranslations": [
+      "assignment"
+    ],
+    "ipa": "/ˈhaʊ̯sʔaʊ̯fˌɡaːbə/",
+    "pronunciationHint": "HOWS-owf-gah-buh; stress on 'Haus'",
+    "exampleDe": "Hast du die Hausaufgaben schon gemacht?",
+    "exampleEn": "Have you done the homework yet?",
+    "introducedOnDay": 47
+  },
+  {
+    "id": "w-medium-085",
+    "level": "MEDIUM",
+    "theme": "school",
+    "lemma": "schwierig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "schwierig",
+      "schwierige",
+      "schwierigen",
+      "schwieriger",
+      "schwieriges",
+      "schwierigem"
+    ],
+    "translation": "difficult",
+    "altTranslations": [
+      "hard"
+    ],
+    "ipa": "/ˈʃviːrɪç/",
+    "pronunciationHint": "SHVEE-rish, ending in the soft 'ch' of 'huge'",
+    "exampleDe": "Die Prüfung war sehr schwierig.",
+    "exampleEn": "The exam was very difficult.",
+    "introducedOnDay": 47
+  },
+  {
+    "id": "w-medium-086",
+    "level": "MEDIUM",
+    "theme": "reasons",
+    "lemma": "weil",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "weil"
+    ],
+    "translation": "because",
+    "altTranslations": [],
+    "ipa": "/vaɪ̯l/",
+    "pronunciationHint": "like 'vile'",
+    "exampleDe": "Ich bleibe zu Hause, weil ich krank bin.",
+    "exampleEn": "I'm staying at home because I'm ill.",
+    "introducedOnDay": 48
+  },
+  {
+    "id": "w-medium-087",
+    "level": "MEDIUM",
+    "theme": "reasons",
+    "lemma": "denn",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "denn"
+    ],
+    "translation": "because, for",
+    "altTranslations": [
+      "since"
+    ],
+    "ipa": "/dɛn/",
+    "pronunciationHint": "like English 'den'",
+    "exampleDe": "Ich lerne Deutsch, denn ich arbeite in Berlin.",
+    "exampleEn": "I am learning German, because I work in Berlin.",
+    "introducedOnDay": 48
+  },
+  {
+    "id": "w-medium-088",
+    "level": "MEDIUM",
+    "theme": "reasons",
+    "lemma": "deshalb",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "deshalb"
+    ],
+    "translation": "therefore, that's why",
+    "altTranslations": [
+      "so",
+      "that is why"
+    ],
+    "ipa": "/ˈdɛsˌhalp/",
+    "pronunciationHint": "DES-halp; the final 'b' is a 'p'",
+    "exampleDe": "Ich war krank, deshalb bin ich nicht gekommen.",
+    "exampleEn": "I was ill, that's why I didn't come.",
+    "introducedOnDay": 48
+  },
+  {
+    "id": "w-medium-089",
+    "level": "MEDIUM",
+    "theme": "reasons",
+    "lemma": "wichtig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "wichtig",
+      "wichtige",
+      "wichtigen",
+      "wichtiger",
+      "wichtiges",
+      "wichtigem"
+    ],
+    "translation": "important",
+    "altTranslations": [],
+    "ipa": "/ˈvɪçtɪç/",
+    "pronunciationHint": "VISH-tish; both 'ch' sounds are the soft hiss from 'huge'",
+    "exampleDe": "Diese Prüfung ist sehr wichtig für mich.",
+    "exampleEn": "This exam is very important for me.",
+    "introducedOnDay": 48
+  },
+  {
+    "id": "w-medium-090",
+    "level": "MEDIUM",
+    "theme": "reasons",
+    "lemma": "einfach",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "einfach",
+      "einfache",
+      "einfachen",
+      "einfacher",
+      "einfaches",
+      "einfachem"
+    ],
+    "translation": "easy, simple; simply",
+    "altTranslations": [
+      "simple",
+      "simply"
+    ],
+    "ipa": "/ˈaɪ̯nfax/",
+    "pronunciationHint": "INE-fakh; the 'ch' is throaty, as in 'loch'",
+    "exampleDe": "Die Aufgabe ist ganz einfach.",
+    "exampleEn": "The task is quite easy.",
+    "introducedOnDay": 48
+  },
+  {
+    "id": "w-medium-091",
+    "level": "MEDIUM",
+    "theme": "hobbies",
+    "lemma": "Hobby",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Hobbys",
+    "forms": [
+      "Hobby",
+      "Hobbys"
+    ],
+    "translation": "hobby",
+    "altTranslations": [],
+    "ipa": "/ˈhɔbi/",
+    "pronunciationHint": "HOB-bee",
+    "exampleDe": "Mein Hobby ist Fotografieren.",
+    "exampleEn": "My hobby is photography.",
+    "introducedOnDay": 49
+  },
+  {
+    "id": "w-medium-092",
+    "level": "MEDIUM",
+    "theme": "hobbies",
+    "lemma": "Sport",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Sport"
+    ],
+    "translation": "sport, exercise",
+    "altTranslations": [
+      "sports"
+    ],
+    "ipa": "/ʃpɔrt/",
+    "pronunciationHint": "'shport': 'sp' at the start of a word is 'shp'",
+    "exampleDe": "Ich mache dreimal pro Woche Sport.",
+    "exampleEn": "I do sport three times a week.",
+    "introducedOnDay": 49
+  },
+  {
+    "id": "w-medium-093",
+    "level": "MEDIUM",
+    "theme": "hobbies",
+    "lemma": "Fußball",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Fußbälle",
+    "forms": [
+      "Fußball",
+      "Fußbälle",
+      "Fußbällen"
+    ],
+    "translation": "football, soccer",
+    "altTranslations": [
+      "soccer"
+    ],
+    "ipa": "/ˈfuːsˌbal/",
+    "pronunciationHint": "FOOS-bal; long 'u'",
+    "exampleDe": "Am Samstag spielen wir Fußball im Park.",
+    "exampleEn": "On Saturday we play football in the park.",
+    "introducedOnDay": 49
+  },
+  {
+    "id": "w-medium-094",
+    "level": "MEDIUM",
+    "theme": "hobbies",
+    "lemma": "schwimmen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "schwimmen",
+      "schwimme",
+      "schwimmst",
+      "schwimmt",
+      "schwamm",
+      "geschwommen"
+    ],
+    "translation": "to swim",
+    "altTranslations": [],
+    "ipa": "/ˈʃvɪmən/",
+    "pronunciationHint": "SHVIM-men; 'schw' = 'shv'",
+    "exampleDe": "Im Sommer schwimme ich gern im See.",
+    "exampleEn": "In summer I like swimming in the lake.",
+    "introducedOnDay": 49
+  },
+  {
+    "id": "w-medium-095",
+    "level": "MEDIUM",
+    "theme": "hobbies",
+    "lemma": "tanzen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "tanzen",
+      "tanze",
+      "tanzt",
+      "tanzte",
+      "tanzten",
+      "getanzt"
+    ],
+    "translation": "to dance",
+    "altTranslations": [],
+    "ipa": "/ˈtantsn̩/",
+    "pronunciationHint": "TAN-tsen; 'z' = 'ts'",
+    "exampleDe": "Auf der Party haben wir viel getanzt.",
+    "exampleEn": "We danced a lot at the party.",
+    "introducedOnDay": 49
+  },
+  {
+    "id": "w-medium-096",
+    "level": "MEDIUM",
+    "theme": "going out",
+    "lemma": "Kino",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kinos",
+    "forms": [
+      "Kino",
+      "Kinos"
+    ],
+    "translation": "cinema",
+    "altTranslations": [
+      "movie theater"
+    ],
+    "ipa": "/ˈkiːno/",
+    "pronunciationHint": "KEE-noh",
+    "exampleDe": "Gehen wir heute Abend ins Kino?",
+    "exampleEn": "Shall we go to the cinema tonight?",
+    "introducedOnDay": 50
+  },
+  {
+    "id": "w-medium-097",
+    "level": "MEDIUM",
+    "theme": "going out",
+    "lemma": "Film",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Filme",
+    "forms": [
+      "Film",
+      "Filme",
+      "Filmen"
+    ],
+    "translation": "film, movie",
+    "altTranslations": [
+      "movie"
+    ],
+    "ipa": "/fɪlm/",
+    "pronunciationHint": "just like English 'film'",
+    "exampleDe": "Der Film war sehr spannend.",
+    "exampleEn": "The film was very exciting.",
+    "introducedOnDay": 50
+  },
+  {
+    "id": "w-medium-098",
+    "level": "MEDIUM",
+    "theme": "going out",
+    "lemma": "Konzert",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Konzerte",
+    "forms": [
+      "Konzert",
+      "Konzerte",
+      "Konzerten"
+    ],
+    "translation": "concert",
+    "altTranslations": [],
+    "ipa": "/kɔnˈtsɛrt/",
+    "pronunciationHint": "kon-TSAIRT; stress on the second syllable",
+    "exampleDe": "Das Konzert beginnt um 20 Uhr.",
+    "exampleEn": "The concert starts at 8 p.m.",
+    "introducedOnDay": 50
+  },
+  {
+    "id": "w-medium-099",
+    "level": "MEDIUM",
+    "theme": "going out",
+    "lemma": "Lust",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Lust"
+    ],
+    "translation": "desire (Lust haben = to feel like)",
+    "altTranslations": [
+      "to feel like",
+      "wish"
+    ],
+    "ipa": "/lʊst/",
+    "pronunciationHint": "'loost' with a short 'u'; here it simply means wanting to do something",
+    "exampleDe": "Hast du Lust auf einen Kaffee?",
+    "exampleEn": "Do you feel like a coffee?",
+    "introducedOnDay": 50
+  },
+  {
+    "id": "w-medium-100",
+    "level": "MEDIUM",
+    "theme": "going out",
+    "lemma": "einladen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "einladen",
+      "lädt ein",
+      "lade ein",
+      "lädst ein",
+      "laden ein",
+      "eingeladen",
+      "lud ein",
+      "einzuladen",
+      "lade",
+      "lädst",
+      "lädt"
+    ],
+    "translation": "to invite",
+    "altTranslations": [],
+    "ipa": "/ˈaɪ̯nˌlaːdn̩/",
+    "pronunciationHint": "INE-lah-den; stress on 'ein'",
+    "exampleDe": "Ich lade dich zu meiner Party ein.",
+    "exampleEn": "I am inviting you to my party.",
+    "introducedOnDay": 50
+  },
+  {
+    "id": "w-medium-101",
+    "level": "MEDIUM",
+    "theme": "feelings",
+    "lemma": "Angst",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ängste",
+    "forms": [
+      "Angst",
+      "Ängste",
+      "Ängsten"
+    ],
+    "translation": "fear",
+    "altTranslations": [
+      "anxiety"
+    ],
+    "ipa": "/aŋst/",
+    "pronunciationHint": "'ungst': 'ng' as in 'sing'",
+    "exampleDe": "Hast du Angst vor Hunden?",
+    "exampleEn": "Are you afraid of dogs?",
+    "introducedOnDay": 51
+  },
+  {
+    "id": "w-medium-102",
+    "level": "MEDIUM",
+    "theme": "feelings",
+    "lemma": "glücklich",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "glücklich",
+      "glückliche",
+      "glücklichen",
+      "glücklicher",
+      "glückliches",
+      "glücklichem"
+    ],
+    "translation": "happy",
+    "altTranslations": [
+      "lucky"
+    ],
+    "ipa": "/ˈɡlʏklɪç/",
+    "pronunciationHint": "GLÜK-lish, with the soft 'ch' of 'huge' at the end",
+    "exampleDe": "Wir sind sehr glücklich in Berlin.",
+    "exampleEn": "We are very happy in Berlin.",
+    "introducedOnDay": 51
+  },
+  {
+    "id": "w-medium-103",
+    "level": "MEDIUM",
+    "theme": "feelings",
+    "lemma": "traurig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "traurig",
+      "traurige",
+      "traurigen",
+      "trauriger",
+      "trauriges",
+      "traurigem"
+    ],
+    "translation": "sad",
+    "altTranslations": [],
+    "ipa": "/ˈtraʊ̯rɪç/",
+    "pronunciationHint": "TROW-rish, soft 'ch' at the end",
+    "exampleDe": "Warum bist du so traurig?",
+    "exampleEn": "Why are you so sad?",
+    "introducedOnDay": 51
+  },
+  {
+    "id": "w-medium-104",
+    "level": "MEDIUM",
+    "theme": "feelings",
+    "lemma": "nervös",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "nervös",
+      "nervöse",
+      "nervösen",
+      "nervöser",
+      "nervöses",
+      "nervösem"
+    ],
+    "translation": "nervous",
+    "altTranslations": [],
+    "ipa": "/nɛrˈvøːs/",
+    "pronunciationHint": "nair-VÖS; here the 'v' is a real 'v', stress on 'vös'",
+    "exampleDe": "Vor der Prüfung bin ich immer nervös.",
+    "exampleEn": "I am always nervous before the exam.",
+    "introducedOnDay": 51
+  },
+  {
+    "id": "w-medium-105",
+    "level": "MEDIUM",
+    "theme": "feelings",
+    "lemma": "lachen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "lachen",
+      "lache",
+      "lachst",
+      "lacht",
+      "lachte",
+      "lachten",
+      "gelacht"
+    ],
+    "translation": "to laugh",
+    "altTranslations": [],
+    "ipa": "/ˈlaxn̩/",
+    "pronunciationHint": "LAKH-en, with the throaty 'ch' of 'loch'",
+    "exampleDe": "Die Kinder lachen viel.",
+    "exampleEn": "The children laugh a lot.",
+    "introducedOnDay": 51
+  },
+  {
+    "id": "w-medium-106",
+    "level": "MEDIUM",
+    "theme": "opinions",
+    "lemma": "dass",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "dass"
+    ],
+    "translation": "that (conjunction)",
+    "altTranslations": [],
+    "ipa": "/das/",
+    "pronunciationHint": "like 'das', with a short 'a'",
+    "exampleDe": "Ich weiß, dass du müde bist.",
+    "exampleEn": "I know that you are tired.",
+    "introducedOnDay": 52
+  },
+  {
+    "id": "w-medium-107",
+    "level": "MEDIUM",
+    "theme": "opinions",
+    "lemma": "glauben",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "glauben",
+      "glaube",
+      "glaubst",
+      "glaubt",
+      "glaubte",
+      "geglaubt"
+    ],
+    "translation": "to believe, to think",
+    "altTranslations": [
+      "to think"
+    ],
+    "ipa": "/ˈɡlaʊ̯bn̩/",
+    "pronunciationHint": "GLOW-ben",
+    "exampleDe": "Ich glaube, es regnet heute.",
+    "exampleEn": "I think it will rain today.",
+    "introducedOnDay": 52
+  },
+  {
+    "id": "w-medium-108",
+    "level": "MEDIUM",
+    "theme": "opinions",
+    "lemma": "hoffen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "hoffen",
+      "hoffe",
+      "hoffst",
+      "hofft",
+      "hoffte",
+      "gehofft"
+    ],
+    "translation": "to hope",
+    "altTranslations": [],
+    "ipa": "/ˈhɔfn̩/",
+    "pronunciationHint": "HOF-fen",
+    "exampleDe": "Ich hoffe, dass du bald kommst.",
+    "exampleEn": "I hope that you come soon.",
+    "introducedOnDay": 52
+  },
+  {
+    "id": "w-medium-109",
+    "level": "MEDIUM",
+    "theme": "opinions",
+    "lemma": "wissen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "wissen",
+      "weiß",
+      "weißt",
+      "wisst",
+      "wusste",
+      "wussten",
+      "gewusst"
+    ],
+    "translation": "to know (a fact)",
+    "altTranslations": [],
+    "ipa": "/ˈvɪsn̩/",
+    "pronunciationHint": "VIS-sen; 'ich weiß' rhymes with 'rice'",
+    "exampleDe": "Weißt du, wann der Zug kommt?",
+    "exampleEn": "Do you know when the train is coming?",
+    "introducedOnDay": 52
+  },
+  {
+    "id": "w-medium-110",
+    "level": "MEDIUM",
+    "theme": "opinions",
+    "lemma": "sicher",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "sicher",
+      "sichere",
+      "sicheren",
+      "sicherer",
+      "sicheres",
+      "sicherem"
+    ],
+    "translation": "sure, certain; safe",
+    "altTranslations": [
+      "safe",
+      "certainly"
+    ],
+    "ipa": "/ˈzɪçɐ/",
+    "pronunciationHint": "ZISH-uh, with the soft 'ch' of 'huge'",
+    "exampleDe": "Bist du sicher, dass der Laden offen ist?",
+    "exampleEn": "Are you sure that the shop is open?",
+    "introducedOnDay": 52
+  },
+  {
+    "id": "w-medium-111",
+    "level": "MEDIUM",
+    "theme": "nature",
+    "lemma": "Wald",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Wälder",
+    "forms": [
+      "Wald",
+      "Wälder",
+      "Wäldern"
+    ],
+    "translation": "forest, woods",
+    "altTranslations": [
+      "woods"
+    ],
+    "ipa": "/valt/",
+    "pronunciationHint": "'valt'; the final 'd' is a 't'",
+    "exampleDe": "Am Sonntag gehen wir im Wald spazieren.",
+    "exampleEn": "On Sunday we go for a walk in the forest.",
+    "introducedOnDay": 53
+  },
+  {
+    "id": "w-medium-112",
+    "level": "MEDIUM",
+    "theme": "nature",
+    "lemma": "Berg",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Berge",
+    "forms": [
+      "Berg",
+      "Berge",
+      "Bergen"
+    ],
+    "translation": "mountain",
+    "altTranslations": [],
+    "ipa": "/bɛrk/",
+    "pronunciationHint": "'bairk'; the final 'g' is a 'k'",
+    "exampleDe": "Die Berge in Österreich sind sehr schön.",
+    "exampleEn": "The mountains in Austria are very beautiful.",
+    "introducedOnDay": 53
+  },
+  {
+    "id": "w-medium-113",
+    "level": "MEDIUM",
+    "theme": "nature",
+    "lemma": "See",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Seen",
+    "forms": [
+      "See",
+      "Seen"
+    ],
+    "translation": "lake",
+    "altTranslations": [],
+    "ipa": "/zeː/",
+    "pronunciationHint": "'zay'; careful: der See = lake, die See = sea",
+    "exampleDe": "Im Sommer schwimmen wir im See.",
+    "exampleEn": "In summer we swim in the lake.",
+    "introducedOnDay": 53
+  },
+  {
+    "id": "w-medium-114",
+    "level": "MEDIUM",
+    "theme": "nature",
+    "lemma": "Natur",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Natur"
+    ],
+    "translation": "nature",
+    "altTranslations": [],
+    "ipa": "/naˈtuːɐ̯/",
+    "pronunciationHint": "na-TOOR; stress on the second syllable",
+    "exampleDe": "Ich bin gern in der Natur.",
+    "exampleEn": "I like being out in nature.",
+    "introducedOnDay": 53
+  },
+  {
+    "id": "w-medium-115",
+    "level": "MEDIUM",
+    "theme": "nature",
+    "lemma": "wandern",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "wandern",
+      "wandere",
+      "wanderst",
+      "wandert",
+      "wanderte",
+      "gewandert"
+    ],
+    "translation": "to hike",
+    "altTranslations": [
+      "to go walking"
+    ],
+    "ipa": "/ˈvandɐn/",
+    "pronunciationHint": "VAN-dern; 'w' = 'v'",
+    "exampleDe": "Am Wochenende wandern wir in den Bergen.",
+    "exampleEn": "At the weekend we go hiking in the mountains.",
+    "introducedOnDay": 53
+  },
+  {
+    "id": "w-medium-116",
+    "level": "MEDIUM",
+    "theme": "habits",
+    "lemma": "wenn",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "wenn"
+    ],
+    "translation": "if, when(ever)",
+    "altTranslations": [
+      "whenever"
+    ],
+    "ipa": "/vɛn/",
+    "pronunciationHint": "like 'ven'",
+    "exampleDe": "Wenn es regnet, bleibe ich zu Hause.",
+    "exampleEn": "If it rains, I stay at home.",
+    "introducedOnDay": 54
+  },
+  {
+    "id": "w-medium-117",
+    "level": "MEDIUM",
+    "theme": "habits",
+    "lemma": "bald",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "bald"
+    ],
+    "translation": "soon",
+    "altTranslations": [],
+    "ipa": "/balt/",
+    "pronunciationHint": "'balt'; the final 'd' is a 't'",
+    "exampleDe": "Wir sehen uns bald!",
+    "exampleEn": "See you soon!",
+    "introducedOnDay": 54
+  },
+  {
+    "id": "w-medium-118",
+    "level": "MEDIUM",
+    "theme": "habits",
+    "lemma": "manchmal",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "manchmal"
+    ],
+    "translation": "sometimes",
+    "altTranslations": [],
+    "ipa": "/ˈmançmaːl/",
+    "pronunciationHint": "MANSH-mahl, with the soft 'ch' of 'huge'",
+    "exampleDe": "Manchmal fahre ich mit dem Fahrrad zur Arbeit.",
+    "exampleEn": "Sometimes I cycle to work.",
+    "introducedOnDay": 54
+  },
+  {
+    "id": "w-medium-119",
+    "level": "MEDIUM",
+    "theme": "habits",
+    "lemma": "oft",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "oft",
+      "öfter"
+    ],
+    "translation": "often",
+    "altTranslations": [],
+    "ipa": "/ɔft/",
+    "pronunciationHint": "like the 'oft' in 'often'",
+    "exampleDe": "Wir gehen oft ins Kino.",
+    "exampleEn": "We often go to the cinema.",
+    "introducedOnDay": 54
+  },
+  {
+    "id": "w-medium-120",
+    "level": "MEDIUM",
+    "theme": "habits",
+    "lemma": "immer",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "immer"
+    ],
+    "translation": "always",
+    "altTranslations": [],
+    "ipa": "/ˈɪmɐ/",
+    "pronunciationHint": "IM-muh",
+    "exampleDe": "Er kommt immer zu spät.",
+    "exampleEn": "He always comes late.",
+    "introducedOnDay": 54
+  },
+  {
+    "id": "w-medium-121",
+    "level": "MEDIUM",
+    "theme": "moving house",
+    "lemma": "Miete",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Mieten",
+    "forms": [
+      "Miete",
+      "Mieten"
+    ],
+    "translation": "rent",
+    "altTranslations": [],
+    "ipa": "/ˈmiːtə/",
+    "pronunciationHint": "MEE-tuh",
+    "exampleDe": "Die Miete ist sehr hoch.",
+    "exampleEn": "The rent is very high.",
+    "introducedOnDay": 55
+  },
+  {
+    "id": "w-medium-122",
+    "level": "MEDIUM",
+    "theme": "moving house",
+    "lemma": "Nachbar",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Nachbarn",
+    "forms": [
+      "Nachbar",
+      "Nachbarn",
+      "Nachbarin",
+      "Nachbarinnen"
+    ],
+    "translation": "neighbour",
+    "altTranslations": [
+      "neighbor"
+    ],
+    "ipa": "/ˈnaxbaːɐ̯/",
+    "pronunciationHint": "NAKH-bar, with the throaty 'ch' of 'loch'",
+    "exampleDe": "Unsere Nachbarn sind sehr nett.",
+    "exampleEn": "Our neighbours are very nice.",
+    "introducedOnDay": 55
+  },
+  {
+    "id": "w-medium-123",
+    "level": "MEDIUM",
+    "theme": "moving house",
+    "lemma": "Balkon",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Balkone",
+    "forms": [
+      "Balkon",
+      "Balkone",
+      "Balkonen"
+    ],
+    "translation": "balcony",
+    "altTranslations": [],
+    "ipa": "/balˈkoːn/",
+    "pronunciationHint": "bal-KOHN; stress on the second syllable",
+    "exampleDe": "Im Sommer frühstücken wir auf dem Balkon.",
+    "exampleEn": "In summer we have breakfast on the balcony.",
+    "introducedOnDay": 55
+  },
+  {
+    "id": "w-medium-124",
+    "level": "MEDIUM",
+    "theme": "moving house",
+    "lemma": "umziehen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "umziehen",
+      "zieht um",
+      "ziehe um",
+      "ziehst um",
+      "ziehen um",
+      "umgezogen",
+      "zog um",
+      "umzuziehen",
+      "ziehe",
+      "ziehst",
+      "zieht"
+    ],
+    "translation": "to move (house)",
+    "altTranslations": [
+      "to relocate"
+    ],
+    "ipa": "/ˈʊmˌtsiːən/",
+    "pronunciationHint": "OOM-tsee-en; stress on 'um'",
+    "exampleDe": "Nächsten Monat ziehen wir nach Leipzig um.",
+    "exampleEn": "Next month we are moving to Leipzig.",
+    "introducedOnDay": 55
+  },
+  {
+    "id": "w-medium-125",
+    "level": "MEDIUM",
+    "theme": "moving house",
+    "lemma": "hell",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "hell",
+      "helle",
+      "hellen",
+      "heller",
+      "helles",
+      "hellem"
+    ],
+    "translation": "bright, light",
+    "altTranslations": [
+      "light"
+    ],
+    "ipa": "/hɛl/",
+    "pronunciationHint": "like English 'hell'",
+    "exampleDe": "Die Wohnung ist hell und ruhig.",
+    "exampleEn": "The flat is bright and quiet.",
+    "introducedOnDay": 55
+  },
+  {
+    "id": "w-medium-126",
+    "level": "MEDIUM",
+    "theme": "chores",
+    "lemma": "Müll",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Müll"
+    ],
+    "translation": "rubbish, garbage",
+    "altTranslations": [
+      "trash",
+      "garbage",
+      "waste"
+    ],
+    "ipa": "/mʏl/",
+    "pronunciationHint": "'mül' with a short 'ü'",
+    "exampleDe": "Kannst du bitte den Müll rausbringen?",
+    "exampleEn": "Can you take the rubbish out, please?",
+    "introducedOnDay": 56
+  },
+  {
+    "id": "w-medium-127",
+    "level": "MEDIUM",
+    "theme": "chores",
+    "lemma": "putzen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "putzen",
+      "putze",
+      "putzt",
+      "putzte",
+      "putzten",
+      "geputzt"
+    ],
+    "translation": "to clean",
+    "altTranslations": [],
+    "ipa": "/ˈpʊtsn̩/",
+    "pronunciationHint": "POOT-sen; 'tz' = 'ts'",
+    "exampleDe": "Am Samstag putzen wir die Wohnung.",
+    "exampleEn": "On Saturday we clean the flat.",
+    "introducedOnDay": 56
+  },
+  {
+    "id": "w-medium-128",
+    "level": "MEDIUM",
+    "theme": "chores",
+    "lemma": "waschen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "waschen",
+      "wasche",
+      "wäschst",
+      "wäscht",
+      "wascht",
+      "wusch",
+      "gewaschen"
+    ],
+    "translation": "to wash",
+    "altTranslations": [],
+    "ipa": "/ˈvaʃn̩/",
+    "pronunciationHint": "VASH-en; 'w' = 'v'",
+    "exampleDe": "Ich wasche heute die Wäsche.",
+    "exampleEn": "I am doing the laundry today.",
+    "introducedOnDay": 56
+  },
+  {
+    "id": "w-medium-129",
+    "level": "MEDIUM",
+    "theme": "chores",
+    "lemma": "aufräumen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "aufräumen",
+      "räumt auf",
+      "räume auf",
+      "räumst auf",
+      "räumen auf",
+      "aufgeräumt",
+      "räumte auf",
+      "aufzuräumen",
+      "räume",
+      "räumst",
+      "räumt"
+    ],
+    "translation": "to tidy up",
+    "altTranslations": [
+      "to clean up"
+    ],
+    "ipa": "/ˈaʊ̯fˌrɔʏ̯mən/",
+    "pronunciationHint": "OWF-roy-men; stress on 'auf'",
+    "exampleDe": "Räum bitte dein Zimmer auf!",
+    "exampleEn": "Please tidy your room!",
+    "introducedOnDay": 56
+  },
+  {
+    "id": "w-medium-130",
+    "level": "MEDIUM",
+    "theme": "chores",
+    "lemma": "sauber",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "sauber",
+      "saubere",
+      "sauberen",
+      "sauberer",
+      "sauberes",
+      "sauberem"
+    ],
+    "translation": "clean",
+    "altTranslations": [],
+    "ipa": "/ˈzaʊ̯bɐ/",
+    "pronunciationHint": "ZOW-buh; the 's' at the start is a 'z'",
+    "exampleDe": "Die Küche ist jetzt sauber.",
+    "exampleEn": "The kitchen is clean now.",
+    "introducedOnDay": 56
+  },
+  {
+    "id": "w-medium-131",
+    "level": "MEDIUM",
+    "theme": "errands",
+    "lemma": "bei",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "bei",
+      "beim"
+    ],
+    "translation": "at, near, with (at someone's place)",
+    "altTranslations": [
+      "at",
+      "near"
+    ],
+    "ipa": "/baɪ̯/",
+    "pronunciationHint": "like English 'buy'",
+    "exampleDe": "Ich wohne bei meinen Eltern.",
+    "exampleEn": "I live with my parents.",
+    "introducedOnDay": 57
+  },
+  {
+    "id": "w-medium-132",
+    "level": "MEDIUM",
+    "theme": "errands",
+    "lemma": "nach",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "nach"
+    ],
+    "translation": "to (cities, countries); after",
+    "altTranslations": [
+      "after",
+      "to"
+    ],
+    "ipa": "/naːx/",
+    "pronunciationHint": "'nahkh', with the throaty 'ch' of 'loch'",
+    "exampleDe": "Nach dem Essen fahren wir nach Hause.",
+    "exampleEn": "After the meal we go home.",
+    "introducedOnDay": 57
+  },
+  {
+    "id": "w-medium-133",
+    "level": "MEDIUM",
+    "theme": "errands",
+    "lemma": "seit",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "seit"
+    ],
+    "translation": "since, for (time)",
+    "altTranslations": [
+      "for"
+    ],
+    "ipa": "/zaɪ̯t/",
+    "pronunciationHint": "like 'zite'",
+    "exampleDe": "Ich wohne seit zwei Jahren in Wien.",
+    "exampleEn": "I have been living in Vienna for two years.",
+    "introducedOnDay": 57
+  },
+  {
+    "id": "w-medium-134",
+    "level": "MEDIUM",
+    "theme": "errands",
+    "lemma": "von",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "von",
+      "vom"
+    ],
+    "translation": "from, of",
+    "altTranslations": [
+      "of",
+      "by"
+    ],
+    "ipa": "/fɔn/",
+    "pronunciationHint": "'fon': 'v' = 'f'",
+    "exampleDe": "Das Geschenk ist von meiner Schwester.",
+    "exampleEn": "The present is from my sister.",
+    "introducedOnDay": 57
+  },
+  {
+    "id": "w-medium-135",
+    "level": "MEDIUM",
+    "theme": "errands",
+    "lemma": "zu",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "zu",
+      "zum",
+      "zur"
+    ],
+    "translation": "to (people, places)",
+    "altTranslations": [
+      "at"
+    ],
+    "ipa": "/tsuː/",
+    "pronunciationHint": "'tsoo'",
+    "exampleDe": "Ich gehe heute zum Arzt.",
+    "exampleEn": "I am going to the doctor today.",
+    "introducedOnDay": 57
+  },
+  {
+    "id": "w-medium-136",
+    "level": "MEDIUM",
+    "theme": "at home",
+    "lemma": "neben",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "neben"
+    ],
+    "translation": "next to, beside",
+    "altTranslations": [
+      "beside"
+    ],
+    "ipa": "/ˈneːbn̩/",
+    "pronunciationHint": "NAY-ben",
+    "exampleDe": "Die Bank ist neben dem Supermarkt.",
+    "exampleEn": "The bank is next to the supermarket.",
+    "introducedOnDay": 58
+  },
+  {
+    "id": "w-medium-137",
+    "level": "MEDIUM",
+    "theme": "at home",
+    "lemma": "hinter",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "hinter"
+    ],
+    "translation": "behind",
+    "altTranslations": [],
+    "ipa": "/ˈhɪntɐ/",
+    "pronunciationHint": "HIN-tuh",
+    "exampleDe": "Das Fahrrad steht hinter dem Haus.",
+    "exampleEn": "The bike is behind the house.",
+    "introducedOnDay": 58
+  },
+  {
+    "id": "w-medium-138",
+    "level": "MEDIUM",
+    "theme": "at home",
+    "lemma": "zwischen",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "zwischen"
+    ],
+    "translation": "between",
+    "altTranslations": [],
+    "ipa": "/ˈtsvɪʃn̩/",
+    "pronunciationHint": "TSVISH-en",
+    "exampleDe": "Die Lampe steht zwischen dem Bett und dem Schrank.",
+    "exampleEn": "The lamp is between the bed and the wardrobe.",
+    "introducedOnDay": 58
+  },
+  {
+    "id": "w-medium-139",
+    "level": "MEDIUM",
+    "theme": "at home",
+    "lemma": "liegen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "liegen",
+      "liege",
+      "liegst",
+      "liegt",
+      "lag",
+      "lagen",
+      "gelegen"
+    ],
+    "translation": "to lie, to be (lying flat)",
+    "altTranslations": [
+      "to be located"
+    ],
+    "ipa": "/ˈliːɡn̩/",
+    "pronunciationHint": "LEE-gen",
+    "exampleDe": "Das Buch liegt auf dem Tisch.",
+    "exampleEn": "The book is on the table.",
+    "introducedOnDay": 58
+  },
+  {
+    "id": "w-medium-140",
+    "level": "MEDIUM",
+    "theme": "at home",
+    "lemma": "stehen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "stehen",
+      "stehe",
+      "stehst",
+      "steht",
+      "stand",
+      "standen",
+      "gestanden"
+    ],
+    "translation": "to stand, to be (standing upright)",
+    "altTranslations": [],
+    "ipa": "/ˈʃteːən/",
+    "pronunciationHint": "SHTAY-en",
+    "exampleDe": "Die Flasche steht im Kühlschrank.",
+    "exampleEn": "The bottle is in the fridge.",
+    "introducedOnDay": 58
+  },
+  {
+    "id": "w-medium-141",
+    "level": "MEDIUM",
+    "theme": "celebrations",
+    "lemma": "Geburtstag",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Geburtstage",
+    "forms": [
+      "Geburtstag",
+      "Geburtstage",
+      "Geburtstagen"
+    ],
+    "translation": "birthday",
+    "altTranslations": [],
+    "ipa": "/ɡəˈbuːɐ̯tsˌtaːk/",
+    "pronunciationHint": "guh-BOORTS-tahk; stress on 'burts'",
+    "exampleDe": "Herzlichen Glückwunsch zum Geburtstag!",
+    "exampleEn": "Happy birthday!",
+    "introducedOnDay": 59
+  },
+  {
+    "id": "w-medium-142",
+    "level": "MEDIUM",
+    "theme": "celebrations",
+    "lemma": "Geschenk",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Geschenke",
+    "forms": [
+      "Geschenk",
+      "Geschenke",
+      "Geschenken"
+    ],
+    "translation": "present, gift",
+    "altTranslations": [
+      "gift"
+    ],
+    "ipa": "/ɡəˈʃɛŋk/",
+    "pronunciationHint": "guh-SHENK",
+    "exampleDe": "Das Geschenk ist für dich.",
+    "exampleEn": "The present is for you.",
+    "introducedOnDay": 59
+  },
+  {
+    "id": "w-medium-143",
+    "level": "MEDIUM",
+    "theme": "celebrations",
+    "lemma": "Gast",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Gäste",
+    "forms": [
+      "Gast",
+      "Gäste",
+      "Gästen"
+    ],
+    "translation": "guest",
+    "altTranslations": [],
+    "ipa": "/ɡast/",
+    "pronunciationHint": "'gust', with a short 'a'",
+    "exampleDe": "Wir haben heute Abend zehn Gäste.",
+    "exampleEn": "We have ten guests this evening.",
+    "introducedOnDay": 59
+  },
+  {
+    "id": "w-medium-144",
+    "level": "MEDIUM",
+    "theme": "celebrations",
+    "lemma": "feiern",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "feiern",
+      "feiere",
+      "feierst",
+      "feiert",
+      "feierte",
+      "gefeiert"
+    ],
+    "translation": "to celebrate; to party",
+    "altTranslations": [
+      "to party"
+    ],
+    "ipa": "/ˈfaɪ̯ɐn/",
+    "pronunciationHint": "FIE-ern",
+    "exampleDe": "Wir feiern am Samstag meinen Geburtstag.",
+    "exampleEn": "We are celebrating my birthday on Saturday.",
+    "introducedOnDay": 59
+  },
+  {
+    "id": "w-medium-145",
+    "level": "MEDIUM",
+    "theme": "celebrations",
+    "lemma": "schenken",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "schenken",
+      "schenke",
+      "schenkst",
+      "schenkt",
+      "schenkte",
+      "geschenkt"
+    ],
+    "translation": "to give (as a present)",
+    "altTranslations": [],
+    "ipa": "/ˈʃɛŋkn̩/",
+    "pronunciationHint": "SHENK-en",
+    "exampleDe": "Was schenkst du deiner Mutter?",
+    "exampleEn": "What are you giving your mother?",
+    "introducedOnDay": 59
+  },
+  {
+    "id": "w-medium-146",
+    "level": "MEDIUM",
+    "theme": "messages",
+    "lemma": "Handy",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Handys",
+    "forms": [
+      "Handy",
+      "Handys"
+    ],
+    "translation": "mobile phone",
+    "altTranslations": [
+      "cell phone"
+    ],
+    "ipa": "/ˈhɛndi/",
+    "pronunciationHint": "HEN-dee; it only looks English: in English it is a 'mobile'",
+    "exampleDe": "Mein Handy ist kaputt.",
+    "exampleEn": "My mobile is broken.",
+    "introducedOnDay": 60
+  },
+  {
+    "id": "w-medium-147",
+    "level": "MEDIUM",
+    "theme": "messages",
+    "lemma": "Nachricht",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Nachrichten",
+    "forms": [
+      "Nachricht",
+      "Nachrichten"
+    ],
+    "translation": "message; (plural) the news",
+    "altTranslations": [
+      "news"
+    ],
+    "ipa": "/ˈnaːxrɪçt/",
+    "pronunciationHint": "NAHKH-risht: a throaty 'ch' first, a soft 'ch' second",
+    "exampleDe": "Ich habe deine Nachricht bekommen.",
+    "exampleEn": "I got your message.",
+    "introducedOnDay": 60
+  },
+  {
+    "id": "w-medium-148",
+    "level": "MEDIUM",
+    "theme": "messages",
+    "lemma": "schicken",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "schicken",
+      "schicke",
+      "schickst",
+      "schickt",
+      "schickte",
+      "geschickt"
+    ],
+    "translation": "to send",
+    "altTranslations": [],
+    "ipa": "/ˈʃɪkn̩/",
+    "pronunciationHint": "SHIK-ken",
+    "exampleDe": "Kannst du mir die Adresse schicken?",
+    "exampleEn": "Can you send me the address?",
+    "introducedOnDay": 60
+  },
+  {
+    "id": "w-medium-149",
+    "level": "MEDIUM",
+    "theme": "messages",
+    "lemma": "antworten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "antworten",
+      "antworte",
+      "antwortest",
+      "antwortet",
+      "antwortete",
+      "geantwortet"
+    ],
+    "translation": "to answer, to reply",
+    "altTranslations": [
+      "to reply"
+    ],
+    "ipa": "/ˈantˌvɔrtn̩/",
+    "pronunciationHint": "ANT-vor-ten; stress on 'ant'",
+    "exampleDe": "Bitte antworte mir bald!",
+    "exampleEn": "Please reply to me soon!",
+    "introducedOnDay": 60
+  },
+  {
+    "id": "w-medium-150",
+    "level": "MEDIUM",
+    "theme": "messages",
+    "lemma": "leider",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "leider"
+    ],
+    "translation": "unfortunately",
+    "altTranslations": [],
+    "ipa": "/ˈlaɪ̯dɐ/",
+    "pronunciationHint": "LYE-duh",
+    "exampleDe": "Ich habe heute leider keine Zeit.",
+    "exampleEn": "Unfortunately I don't have time today.",
+    "introducedOnDay": 60
+  }
+]

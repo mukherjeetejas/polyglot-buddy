@@ -1,0 +1,216 @@
+[
+  {
+    "id": "day-091",
+    "day": 91,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Alltag und Menschen",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Revise everyday topics: family, food, home"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "Short, daily reviews work better than long sessions once a week. Ten focused minutes with your weak words is a great start.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-092",
+    "day": 92,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Arbeit und Termine",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Revise work, appointments and time expressions"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "Say your review words out loud. Speaking activates a different memory than reading, and it trains your pronunciation at the same time.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-093",
+    "day": 93,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Perfekt und Präteritum",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Tell a story in the past with Perfekt and Präteritum"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "Try to retell yesterday in German before you go to sleep: what you did, whom you met, what you ate. It is great practice for the Perfekt.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-094",
+    "day": 94,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Nebensätze",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Practise subordinate clauses with weil, dass, obwohl and wenn"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "When you read a German text, underline every verb at the end of a clause. You will quickly develop a feeling for German word order.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-095",
+    "day": 95,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Meinungen und Diskussionen",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Give your opinion and argue with außerdem and trotzdem"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "Listen to a German podcast or radio discussion for ten minutes and note every phrase people use to give an opinion.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-096",
+    "day": 96,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Ämter und Formulare",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Revise the passive and polite indirect questions"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "Official German letters often use the passive. If you meet a sentence with \"wird ... bearbeitet\", look for the participle at the end first.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-097",
+    "day": 97,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Wünsche und Ratschläge",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Use Konjunktiv II for wishes, advice and polite requests"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "In shops and cafés, try \"Ich hätte gern ...\" instead of \"Ich will ...\". It sounds friendlier and is exactly what native speakers say.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-098",
+    "day": 98,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Gesellschaft und Umwelt",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Revise environment, volunteering and culture topics"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "Many German cities have \"Sprachcafés\" or tandem meetings where you can practise German for free with native speakers who are learning your language.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-099",
+    "day": 99,
+    "level": "HARD",
+    "kind": "REVIEW",
+    "title": "Wiederholung: Bereit für die Prüfung",
+    "theme": "review",
+    "objectives": [
+      "Review your weakest words",
+      "Retake your two lowest-scoring exercises",
+      "Get ready for the final test tomorrow"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [],
+    "grammarNote": null,
+    "culturalTip": "Before an exam, sleep well and do not try to learn new words. Instead, look through the words you already know and trust your preparation.",
+    "review": {
+      "weakWords": 25,
+      "retakeLowestExercises": 2
+    }
+  },
+  {
+    "id": "day-100",
+    "day": 100,
+    "level": "HARD",
+    "kind": "FINAL",
+    "title": "Abschlusstest",
+    "theme": "final test",
+    "objectives": [
+      "Read two B1 texts and answer the questions",
+      "Listen to two B1 recordings",
+      "Write two B1 texts"
+    ],
+    "newWordIds": [],
+    "exerciseIds": [
+      "rd-hard-19",
+      "rd-hard-20",
+      "wr-hard-19",
+      "wr-hard-20",
+      "ls-hard-19",
+      "ls-hard-20"
+    ],
+    "grammarNote": null,
+    "culturalTip": "Congratulations on reaching day 100! To keep your German alive, read something in German every day, even if it is only a short news article.",
+    "review": null
+  }
+]

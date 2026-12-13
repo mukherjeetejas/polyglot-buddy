@@ -1,0 +1,2153 @@
+[
+  {
+    "id": "ls-hard-01",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Umfrage: Fahrrad oder Auto?",
+    "topic": "opinions",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-036",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-095",
+      "w-easy-098",
+      "w-easy-099",
+      "w-easy-100",
+      "w-hard-001",
+      "w-hard-004",
+      "w-hard-007",
+      "w-medium-006",
+      "w-medium-008",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-028",
+      "w-medium-035",
+      "w-medium-089",
+      "w-medium-090",
+      "w-medium-109"
+    ],
+    "listening": {
+      "audioText": "Hallo und willkommen zu unserer Straßenumfrage. Heute wollten wir wissen, ob man in der Stadt ein Auto braucht. Die erste Passantin, Frau Albrecht, sagt, dass sie seit zehn Jahren ohne Auto lebt. Meiner Meinung nach ist das Fahrrad in der Stadt einfach schneller, erklärt sie. Außerdem spart sie viel Geld. Der zweite Passant, Herr Yilmaz, sieht das anders. Er hat drei Kinder und muss jeden Morgen zwei davon zur Schule und eines zum Kindergarten bringen. Ohne Auto wäre das für ihn unmöglich. Eigentlich würde er gern weniger fahren, aber die Busse kommen in seinem Viertel nur alle dreißig Minuten. Ein wichtiges Argument haben beide genannt. Die Stadt braucht bessere Radwege und mehr Busse. Da stimmen alle zu.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wie lange lebt Frau Albrecht schon ohne Auto?",
+          "options": [
+            "seit drei Jahren",
+            "seit dreißig Jahren",
+            "seit einem Jahr",
+            "seit zehn Jahren"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Meiner Meinung nach ist das Fahrrad in der Stadt einfach schneller, erklärt sie.",
+          "acceptedAnswers": [
+            "Meiner Meinung nach ist das Fahrrad in der Stadt einfach schneller, erklärt sie."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Warum braucht Herr Yilmaz ein Auto?",
+          "options": [
+            "Er wohnt auf dem Land.",
+            "Er fährt beruflich viel.",
+            "Er bringt seine Kinder zur Schule und zum Kindergarten.",
+            "Er mag keine Fahrräder."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie oft kommt der Bus in seinem Viertel?",
+          "options": [
+            "alle dreißig Minuten",
+            "alle zehn Minuten",
+            "jede Stunde",
+            "nur morgens"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Ohne Auto wäre das für ihn unmöglich.",
+          "acceptedAnswers": [
+            "Ohne Auto wäre das für ihn unmöglich."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Worin sind sich beide einig?",
+          "options": [
+            "Autos sollen verboten werden.",
+            "Die Stadt braucht bessere Radwege und mehr Busse.",
+            "Fahrräder sind zu teuer.",
+            "Die Stadt braucht mehr Parkplätze."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-02",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Radionachrichten",
+    "topic": "media",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-039",
+      "w-easy-043",
+      "w-easy-055",
+      "w-easy-056",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-068",
+      "w-easy-072",
+      "w-easy-080",
+      "w-easy-084",
+      "w-easy-086",
+      "w-easy-097",
+      "w-hard-015",
+      "w-medium-006",
+      "w-medium-058",
+      "w-medium-059",
+      "w-medium-078",
+      "w-medium-144",
+      "w-medium-147"
+    ],
+    "listening": {
+      "audioText": "Hier sind die Nachrichten um zwölf Uhr. In Hamburg eröffnete heute Morgen die größte Stadtbibliothek Norddeutschlands. Mehr als dreitausend Menschen besuchten das neue Gebäude schon in den ersten zwei Stunden. Die Bibliothek bietet nicht nur Bücher, sondern auch Computer, einen Raum für Musik und ein Café. In München streikten heute die Mitarbeiter der Verkehrsbetriebe. Viele Busse und Straßenbahnen fuhren nicht. Der Streik dauert noch bis morgen Abend. Und zum Schluss eine gute Nachricht für alle Sportfans. Die deutsche Frauen-Fußballmannschaft gewann gestern gegen Spanien mit zwei zu eins. Die Zeitungen feiern die Spielerinnen heute auf der ersten Seite. Das Wetter: Im Norden bleibt es sonnig, im Süden regnet es am Nachmittag.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was eröffnete heute in Hamburg?",
+          "options": [
+            "ein Museum",
+            "ein Fußballstadion",
+            "eine Stadtbibliothek",
+            "ein Bahnhof"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie viele Menschen kamen in den ersten zwei Stunden?",
+          "options": [
+            "etwa dreihundert",
+            "genau zweitausend",
+            "mehr als dreißigtausend",
+            "mehr als dreitausend"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "In München streikten heute die Mitarbeiter der Verkehrsbetriebe.",
+          "acceptedAnswers": [
+            "In München streikten heute die Mitarbeiter der Verkehrsbetriebe."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie lange dauert der Streik?",
+          "options": [
+            "bis heute Abend",
+            "bis morgen Abend",
+            "eine ganze Woche",
+            "bis Montag"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Gegen wen gewann die Frauen-Fußballmannschaft?",
+          "options": [
+            "gegen Spanien",
+            "gegen Frankreich",
+            "gegen Italien",
+            "gegen England"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 11 exactly as you hear it.",
+          "segmentText": "Im Norden bleibt es sonnig, im Süden regnet es am Nachmittag.",
+          "acceptedAnswers": [
+            "Im Norden bleibt es sonnig, im Süden regnet es am Nachmittag."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-03",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Das vergessene Passwort",
+    "topic": "digital life",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-060",
+      "w-easy-080",
+      "w-easy-087",
+      "w-easy-097",
+      "w-hard-024",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-024",
+      "w-medium-025",
+      "w-medium-058",
+      "w-medium-073",
+      "w-medium-077",
+      "w-medium-110",
+      "w-medium-146",
+      "w-medium-148",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Gestern hatte ich einen richtig schlechten Tag. Morgens wollte ich meine E-Mails lesen, aber ich konnte mich nicht einloggen. Ich hatte mein Passwort vergessen! Also klickte ich auf „Passwort vergessen“. Das System schickte mir einen Code per SMS, aber mein Handy war leer. Ich musste es erst eine halbe Stunde laden. Dann bekam ich den Code und durfte ein neues Passwort wählen. Es sollte mindestens zwölf Zeichen haben, mit Zahlen und Sonderzeichen. Leider vergaß ich auch dieses neue Passwort fast sofort. Meine Kollegin gab mir dann einen guten Tipp. Sie benutzt einen Passwort-Manager, eine App, die alle Passwörter sicher speichert. Gestern Abend lud ich die App herunter. Jetzt muss ich mir nur noch ein einziges Passwort merken.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Warum konnte der Sprecher seine E-Mails nicht lesen?",
+          "options": [
+            "Das Internet war kaputt.",
+            "Sein Computer war alt.",
+            "Er hatte sein Passwort vergessen.",
+            "Er hatte keine E-Mail-Adresse."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Warum musste er eine halbe Stunde warten?",
+          "options": [
+            "Der Code kam sehr spät.",
+            "Sein Handy war leer.",
+            "Er war im Zug.",
+            "Das System war langsam."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Es sollte mindestens zwölf Zeichen haben, mit Zahlen und Sonderzeichen.",
+          "acceptedAnswers": [
+            "Es sollte mindestens zwölf Zeichen haben, mit Zahlen und Sonderzeichen."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wer gab ihm einen Tipp?",
+          "options": [
+            "sein Bruder",
+            "der Chef",
+            "ein Freund",
+            "seine Kollegin"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Was macht ein Passwort-Manager?",
+          "options": [
+            "Er speichert alle Passwörter sicher.",
+            "Er schickt Codes per SMS.",
+            "Er lädt das Handy.",
+            "Er schreibt E-Mails."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 13 exactly as you hear it.",
+          "segmentText": "Jetzt muss ich mir nur noch ein einziges Passwort merken.",
+          "acceptedAnswers": [
+            "Jetzt muss ich mir nur noch ein einziges Passwort merken."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-04",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Mülltrennung im Wohnheim",
+    "topic": "environment",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-009",
+      "w-easy-039",
+      "w-easy-041",
+      "w-easy-052",
+      "w-easy-093",
+      "w-hard-032",
+      "w-hard-038",
+      "w-hard-039",
+      "w-hard-040",
+      "w-medium-003",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-028",
+      "w-medium-029",
+      "w-medium-034",
+      "w-medium-088",
+      "w-medium-120",
+      "w-medium-126",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Liebe Bewohnerinnen und Bewohner des Studentenwohnheims, leider wird in unserem Haus der Müll immer noch nicht richtig getrennt. Deshalb hier noch einmal die wichtigsten Regeln. Papier und Karton werden in die blaue Tonne geworfen. Verpackungen aus Plastik und Metall kommen in die gelbe Tonne. Essensreste gehören in die braune Tonne. Glasflaschen werden nicht im Haus gesammelt. Bitte bringen Sie sie zu den Containern an der Bushaltestelle. Flaschen mit Pfand können Sie im Supermarkt zurückgeben, so sparen Sie sogar Geld. Wenn der Müll weiter falsch getrennt wird, muss das Wohnheim eine höhere Gebühr bezahlen. Diese Kosten werden dann auf alle Bewohner verteilt. Vielen Dank für Ihre Hilfe, Ihre Hausverwaltung.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Papier und Karton werden in die blaue Tonne geworfen.",
+          "acceptedAnswers": [
+            "Papier und Karton werden in die blaue Tonne geworfen."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was kommt in die gelbe Tonne?",
+          "options": [
+            "Verpackungen aus Plastik und Metall",
+            "Essensreste",
+            "Glasflaschen",
+            "Papier"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wohin soll man Glasflaschen bringen?",
+          "options": [
+            "in die braune Tonne",
+            "zu den Containern an der Bushaltestelle",
+            "in den Keller",
+            "zur Hausverwaltung"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was kann man im Supermarkt zurückgeben?",
+          "options": [
+            "alle Verpackungen",
+            "Karton",
+            "Flaschen mit Pfand",
+            "Essensreste"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 10 exactly as you hear it.",
+          "segmentText": "Diese Kosten werden dann auf alle Bewohner verteilt.",
+          "acceptedAnswers": [
+            "Diese Kosten werden dann auf alle Bewohner verteilt."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Was passiert, wenn der Müll weiter falsch getrennt wird?",
+          "options": [
+            "Die Tonnen werden abgeholt.",
+            "Die Bewohner müssen ausziehen.",
+            "Es gibt keine gelbe Tonne mehr.",
+            "Das Wohnheim muss eine höhere Gebühr bezahlen."
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-05",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Ein Wochenende zum Entspannen",
+    "topic": "wellbeing",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-087",
+      "w-easy-092",
+      "w-hard-019",
+      "w-hard-044",
+      "w-hard-045",
+      "w-hard-046",
+      "w-hard-048",
+      "w-hard-049",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-024",
+      "w-medium-056",
+      "w-medium-090",
+      "w-medium-109",
+      "w-medium-111",
+      "w-medium-112",
+      "w-medium-115",
+      "w-medium-117"
+    ],
+    "listening": {
+      "audioText": "Hallo Sven, hier ist Kerstin. Du, ich habe eine Idee. Du hast doch gesagt, dass du dich in letzter Zeit so gestresst fühlst. Ich auch! Wollen wir uns nicht für ein Wochenende in den Bergen verabreden? Meine Tante hat eine kleine Hütte im Allgäu, und wir dürfen sie kostenlos benutzen. Dort gibt es kein Internet, nur Wälder und Ruhe. Wir könnten wandern, lesen und uns einfach erholen. Ich würde am Freitag um drei Uhr losfahren. Wenn du mitkommst, musst du dich aber beeilen und mir bis Mittwoch Bescheid sagen. Meine Tante möchte es wissen. Ärgere dich bitte nicht, wenn ich dich wieder morgens um sieben anrufe. Ich freue mich, bis bald!",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Warum möchte Kerstin wegfahren?",
+          "options": [
+            "Beide fühlen sich gestresst.",
+            "Sie hat Geburtstag.",
+            "Sie möchte ihre Tante besuchen.",
+            "Sie hat neue Wanderschuhe."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Wollen wir uns nicht für ein Wochenende in den Bergen verabreden?",
+          "acceptedAnswers": [
+            "Wollen wir uns nicht für ein Wochenende in den Bergen verabreden?"
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wem gehört die Hütte?",
+          "options": [
+            "Sven",
+            "einem Hotel",
+            "Kerstins Eltern",
+            "Kerstins Tante"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was gibt es in der Hütte nicht?",
+          "options": [
+            "Betten",
+            "Internet",
+            "eine Küche",
+            "Bücher"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Wir könnten wandern, lesen und uns einfach erholen.",
+          "acceptedAnswers": [
+            "Wir könnten wandern, lesen und uns einfach erholen."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Bis wann soll Sven Bescheid sagen?",
+          "options": [
+            "bis Freitag",
+            "bis morgen früh",
+            "bis Mittwoch",
+            "bis Sonntag"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-06",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Anruf wegen einer Bewerbung",
+    "topic": "job search",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-041",
+      "w-easy-053",
+      "w-easy-056",
+      "w-easy-080",
+      "w-hard-057",
+      "w-hard-058",
+      "w-hard-059",
+      "w-hard-060",
+      "w-hard-061",
+      "w-hard-062",
+      "w-medium-021",
+      "w-medium-044",
+      "w-medium-045",
+      "w-medium-074",
+      "w-medium-075",
+      "w-medium-100",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Guten Tag, Frau Petrović, hier spricht Herr Lange von der Firma Grünwald Logistik. Vielen Dank für Ihre Bewerbung um die Stelle als Bürokauffrau. Ihr Lebenslauf hat uns sehr gut gefallen, besonders Ihre Erfahrung im Kundenservice. Wir würden Sie gern zu einem Vorstellungsgespräch einladen. Wir hätten am Dienstag, dem vierzehnten, um zehn Uhr einen Termin frei. Das Gespräch dauert ungefähr eine Stunde. Bitte bringen Sie Ihre Zeugnisse im Original mit. Wir können dann auch über das Gehalt sprechen. Unser Büro ist in der Hafenstraße zwölf, im dritten Stock. Parkplätze gibt es leider nicht, aber die Straßenbahn hält direkt vor dem Haus. Bitte rufen Sie mich zurück und sagen Sie mir, ob der Termin für Sie passt. Auf Wiederhören!",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Um welche Stelle hat sich Frau Petrović beworben?",
+          "options": [
+            "Lagerarbeiterin",
+            "Fahrerin",
+            "Bürokauffrau",
+            "Verkäuferin"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Ihr Lebenslauf hat uns sehr gut gefallen, besonders Ihre Erfahrung im Kundenservice.",
+          "acceptedAnswers": [
+            "Ihr Lebenslauf hat uns sehr gut gefallen, besonders Ihre Erfahrung im Kundenservice."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wann ist der Termin für das Vorstellungsgespräch?",
+          "options": [
+            "am Dienstag um zehn Uhr",
+            "am Donnerstag um zehn Uhr",
+            "am Dienstag um vierzehn Uhr",
+            "am Montag um zwölf Uhr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was soll sie mitbringen?",
+          "options": [
+            "ein Foto",
+            "ihre Zeugnisse im Original",
+            "ihren Ausweis",
+            "eine Kopie des Vertrags"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 10 exactly as you hear it.",
+          "segmentText": "Parkplätze gibt es leider nicht, aber die Straßenbahn hält direkt vor dem Haus.",
+          "acceptedAnswers": [
+            "Parkplätze gibt es leider nicht, aber die Straßenbahn hält direkt vor dem Haus."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Was soll Frau Petrović jetzt tun?",
+          "options": [
+            "eine E-Mail schreiben",
+            "sofort ins Büro kommen",
+            "ihren Lebenslauf noch einmal schicken",
+            "Herrn Lange zurückrufen"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-07",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Die Teambesprechung",
+    "topic": "workplace",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-054",
+      "w-easy-055",
+      "w-easy-057",
+      "w-easy-059",
+      "w-easy-080",
+      "w-easy-092",
+      "w-easy-093",
+      "w-easy-097",
+      "w-hard-064",
+      "w-hard-065",
+      "w-hard-066",
+      "w-hard-067",
+      "w-hard-068",
+      "w-medium-021",
+      "w-medium-062",
+      "w-medium-071",
+      "w-medium-076",
+      "w-medium-088",
+      "w-medium-089",
+      "w-medium-147"
+    ],
+    "listening": {
+      "audioText": "Guten Morgen zusammen, wir fangen gleich mit der Besprechung an. Zuerst eine gute Nachricht. Wir haben den Vertrag mit dem neuen Kunden aus Dänemark unterschrieben. Das bedeutet viel Arbeit für das ganze Team in den nächsten Monaten. Ich möchte die Aufgaben deshalb heute neu verteilen. Jana übernimmt die Verantwortung für die Kommunikation mit dem Kunden, weil sie Dänisch spricht. Tobias und Aische kümmern sich um die Planung. Ich selbst bin nächste Woche im Urlaub. In dieser Zeit ist Jana meine Vertretung. Noch etwas Wichtiges. Die Rechnung des letzten Projekts wurde noch nicht bezahlt. Tobias, kannst du bitte mit der Buchhaltung sprechen? Die nächste Besprechung ist am Montag um halb neun.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was ist die gute Nachricht?",
+          "options": [
+            "Das Team bekommt mehr Geld.",
+            "Ein neuer Kollege fängt an.",
+            "Das Projekt ist fertig.",
+            "Ein Vertrag mit einem neuen Kunden wurde unterschrieben."
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Woher kommt der neue Kunde?",
+          "options": [
+            "aus Schweden",
+            "aus Dänemark",
+            "aus Norwegen",
+            "aus den Niederlanden"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Ich möchte die Aufgaben deshalb heute neu verteilen.",
+          "acceptedAnswers": [
+            "Ich möchte die Aufgaben deshalb heute neu verteilen."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Warum ist Jana für die Kommunikation mit dem Kunden verantwortlich?",
+          "options": [
+            "Sie spricht Dänisch.",
+            "Sie ist die Chefin.",
+            "Sie hat am meisten Zeit.",
+            "Sie kennt den Kunden privat."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 11 exactly as you hear it.",
+          "segmentText": "Die Rechnung des letzten Projekts wurde noch nicht bezahlt.",
+          "acceptedAnswers": [
+            "Die Rechnung des letzten Projekts wurde noch nicht bezahlt."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Wann ist die nächste Besprechung?",
+          "options": [
+            "am Montag um neun",
+            "nächste Woche nach dem Urlaub",
+            "am Montag um halb neun",
+            "am Freitag um halb neun"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-08",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Opa erzählt",
+    "topic": "life story",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-021",
+      "w-easy-022",
+      "w-easy-023",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-055",
+      "w-easy-057",
+      "w-easy-064",
+      "w-easy-081",
+      "w-easy-085",
+      "w-easy-095",
+      "w-easy-099",
+      "w-hard-079",
+      "w-hard-081",
+      "w-hard-083",
+      "w-hard-084",
+      "w-medium-022",
+      "w-medium-024"
+    ],
+    "listening": {
+      "audioText": "Als ich ein Kind war, wohnten wir in einem kleinen Dorf in der Nähe von Dresden. Wir hatten keinen Fernseher und kein Telefon. Mein Vater arbeitete als Schmied, und meine Mutter kümmerte sich um uns fünf Kinder und um den Garten. Wenn wir aus der Schule kamen, mussten wir zuerst im Garten helfen. Erst danach durften wir spielen. Damals fanden wir das ungerecht, aber heute habe ich schöne Erinnerungen an diese Zeit. Als ich sechzehn war, begann ich eine Ausbildung in Dresden. Das war ein großes Abenteuer für mich, denn ich war vorher nie allein in einer Stadt gewesen. Ich vermisste meine Familie sehr. Mein Dorf ist für mich bis heute meine Heimat.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wo wuchs der Großvater auf?",
+          "options": [
+            "in einem Dorf bei Dresden",
+            "in Dresden",
+            "in Berlin",
+            "in einem Dorf an der Ostsee"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was war der Vater von Beruf?",
+          "options": [
+            "Bauer",
+            "Lehrer",
+            "Schmied",
+            "Bäcker"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Wenn wir aus der Schule kamen, mussten wir zuerst im Garten helfen.",
+          "acceptedAnswers": [
+            "Wenn wir aus der Schule kamen, mussten wir zuerst im Garten helfen."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie findet der Großvater die Gartenarbeit heute?",
+          "options": [
+            "Er findet sie immer noch ungerecht.",
+            "Er hat sie vergessen.",
+            "Er macht sie jeden Tag.",
+            "Er hat schöne Erinnerungen daran."
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Was passierte, als er sechzehn war?",
+          "options": [
+            "Er kaufte einen Fernseher.",
+            "Er begann eine Ausbildung in Dresden.",
+            "Er heiratete.",
+            "Seine Familie zog in die Stadt."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 10 exactly as you hear it.",
+          "segmentText": "Mein Dorf ist für mich bis heute meine Heimat.",
+          "acceptedAnswers": [
+            "Mein Dorf ist für mich bis heute meine Heimat."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-09",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Eine Hochzeit mit Hindernissen",
+    "topic": "relationships",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-020",
+      "w-easy-023",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-029",
+      "w-easy-043",
+      "w-easy-053",
+      "w-easy-056",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-072",
+      "w-easy-100",
+      "w-hard-007",
+      "w-hard-014",
+      "w-hard-085",
+      "w-hard-086",
+      "w-hard-087",
+      "w-hard-088",
+      "w-medium-021",
+      "w-medium-025",
+      "w-medium-095",
+      "w-medium-144"
+    ],
+    "listening": {
+      "audioText": "Am Samstag waren wir auf der Hochzeit meiner Cousine Laila und ihrem Partner Finn. Die beiden hatten sich vor sechs Jahren an der Uni kennengelernt. Eigentlich sollte die Feier draußen in einem Garten stattfinden. Aber am Morgen hatte es so stark geregnet, dass alles nass war. Zum Glück hatte Finns Bruder schon am Abend vorher ein großes Zelt aufgebaut. So konnten alle trotzdem draußen feiern. Das nächste Problem kam beim Essen. Der Koch hatte die Torte im Restaurant vergessen! Finns Vater fuhr schnell los und holte sie. Am Ende war es ein wunderschöner Tag. Laila sagte in ihrer Rede, dass Vertrauen das Wichtigste in einer Beziehung ist. Wir haben bis drei Uhr morgens getanzt.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wo hatten sich Laila und Finn kennengelernt?",
+          "options": [
+            "an der Uni",
+            "bei der Arbeit",
+            "im Urlaub",
+            "in einem Garten"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Eigentlich sollte die Feier draußen in einem Garten stattfinden.",
+          "acceptedAnswers": [
+            "Eigentlich sollte die Feier draußen in einem Garten stattfinden."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wer hatte das Zelt aufgebaut?",
+          "options": [
+            "Finns Vater",
+            "Finns Bruder",
+            "der Koch",
+            "Laila"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was hatte der Koch vergessen?",
+          "options": [
+            "den Wein",
+            "das Zelt",
+            "die Torte",
+            "die Teller"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 11 exactly as you hear it.",
+          "segmentText": "Laila sagte in ihrer Rede, dass Vertrauen das Wichtigste in einer Beziehung ist.",
+          "acceptedAnswers": [
+            "Laila sagte in ihrer Rede, dass Vertrauen das Wichtigste in einer Beziehung ist."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Bis wann haben die Gäste getanzt?",
+          "options": [
+            "bis Mitternacht",
+            "bis zum Sonnenaufgang",
+            "bis elf Uhr abends",
+            "bis drei Uhr morgens"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-10",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Beim Bürgeramt",
+    "topic": "bureaucracy",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-042",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-062",
+      "w-easy-092",
+      "w-easy-097",
+      "w-hard-013",
+      "w-hard-014",
+      "w-hard-027",
+      "w-hard-056",
+      "w-hard-099",
+      "w-hard-100",
+      "w-hard-101",
+      "w-hard-102",
+      "w-hard-104",
+      "w-hard-105",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Sie haben die Nummer des Bürgeramts Nord gewählt. Leider sind zurzeit alle Mitarbeiter im Gespräch. Bitte beachten Sie folgende Informationen. Termine können nur noch online vereinbart werden. Für die Anmeldung einer neuen Wohnung muss das Formular vollständig ausgefüllt werden. Außerdem muss eine Bescheinigung des Vermieters mitgebracht werden. Ohne diese Unterschrift kann der Antrag nicht bearbeitet werden. Die Anmeldung muss innerhalb von zwei Wochen nach dem Umzug gemacht werden. Unsere Öffnungszeiten sind montags bis freitags von acht bis vierzehn Uhr, donnerstags bis achtzehn Uhr. Die Formulare finden Sie auf unserer Internetseite. Wenn Sie trotzdem mit einem Mitarbeiter sprechen möchten, bleiben Sie bitte in der Leitung. Vielen Dank für Ihre Geduld.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wie kann man einen Termin vereinbaren?",
+          "options": [
+            "nur telefonisch",
+            "persönlich im Amt",
+            "nur online",
+            "per Brief"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Für die Anmeldung einer neuen Wohnung muss das Formular vollständig ausgefüllt werden.",
+          "acceptedAnswers": [
+            "Für die Anmeldung einer neuen Wohnung muss das Formular vollständig ausgefüllt werden."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was muss man außerdem mitbringen?",
+          "options": [
+            "einen Mietvertrag",
+            "eine Bescheinigung des Vermieters",
+            "zwei Fotos",
+            "eine Rechnung"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Bis wann muss man sich nach dem Umzug anmelden?",
+          "options": [
+            "innerhalb von zwei Wochen",
+            "innerhalb von zwei Tagen",
+            "innerhalb von drei Monaten",
+            "innerhalb eines Jahres"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "An welchem Tag ist das Amt länger geöffnet?",
+          "options": [
+            "am Montag",
+            "am Freitag",
+            "am Samstag",
+            "am Donnerstag"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 10 exactly as you hear it.",
+          "segmentText": "Die Formulare finden Sie auf unserer Internetseite.",
+          "acceptedAnswers": [
+            "Die Formulare finden Sie auf unserer Internetseite."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-11",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Am Infoschalter",
+    "topic": "bureaucracy",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-012",
+      "w-easy-014",
+      "w-easy-039",
+      "w-easy-044",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-080",
+      "w-easy-092",
+      "w-easy-094",
+      "w-easy-097",
+      "w-hard-107",
+      "w-hard-110",
+      "w-hard-111",
+      "w-hard-112",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-024",
+      "w-medium-035",
+      "w-medium-065",
+      "w-medium-109",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Entschuldigung, können Sie mir sagen, wo ich meinen Reisepass verlängern kann? Ach so, einen Reisepass kann man gar nicht verlängern, man muss einen neuen beantragen. Gut, dann möchte ich wissen, wer dafür zuständig ist. Zimmer zwölf im ersten Stock, verstehe. Wissen Sie auch, wie lange das dauert? Normalerweise sechs Wochen, sagen Sie. Das ist leider zu lang, denn ich fliege in drei Wochen nach Indien. Gibt es eine schnellere Möglichkeit? Ein Express-Pass ist in wenigen Tagen fertig, aber die Gebühr ist höher, also etwa hundertzwanzig Euro. Das ist teuer, aber in Ordnung. Können Sie mir noch sagen, ob ich ein neues Foto brauche? Ja, das Foto darf nicht älter als sechs Monate sein. Vielen Dank für Ihre Hilfe!",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 1 exactly as you hear it.",
+          "segmentText": "Entschuldigung, können Sie mir sagen, wo ich meinen Reisepass verlängern kann?",
+          "acceptedAnswers": [
+            "Entschuldigung, können Sie mir sagen, wo ich meinen Reisepass verlängern kann?"
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wo ist das zuständige Büro?",
+          "options": [
+            "in Zimmer zwei im Erdgeschoss",
+            "in Zimmer zwölf im zweiten Stock",
+            "in einem anderen Gebäude",
+            "in Zimmer zwölf im ersten Stock"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wie lange dauert ein normaler Pass?",
+          "options": [
+            "sechs Wochen",
+            "drei Wochen",
+            "wenige Tage",
+            "sechs Monate"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Warum braucht der Mann den Pass schnell?",
+          "options": [
+            "Sein Ausweis ist verloren.",
+            "Er fliegt in drei Wochen nach Indien.",
+            "Er zieht um.",
+            "Er beginnt eine neue Stelle."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet der Express-Pass ungefähr?",
+          "options": [
+            "zwanzig Euro",
+            "sechzig Euro",
+            "hundertzwanzig Euro",
+            "zweihundert Euro"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 11 exactly as you hear it.",
+          "segmentText": "Können Sie mir noch sagen, ob ich ein neues Foto brauche?",
+          "acceptedAnswers": [
+            "Können Sie mir noch sagen, ob ich ein neues Foto brauche?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-12",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Ein Rat von der Schwester",
+    "topic": "advice",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-014",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-083",
+      "w-easy-088",
+      "w-easy-094",
+      "w-easy-099",
+      "w-easy-100",
+      "w-hard-002",
+      "w-hard-003",
+      "w-hard-058",
+      "w-hard-061",
+      "w-hard-097",
+      "w-hard-116",
+      "w-hard-121",
+      "w-hard-122",
+      "w-hard-125",
+      "w-hard-126",
+      "w-medium-021",
+      "w-medium-025",
+      "w-medium-056",
+      "w-medium-060",
+      "w-medium-073",
+      "w-medium-089",
+      "w-medium-107",
+      "w-medium-110",
+      "w-medium-147"
+    ],
+    "listening": {
+      "audioText": "Hey Malik, ich habe deine Nachricht gehört. Du kannst dich also nicht entscheiden, ob du das Jobangebot in Zürich annehmen sollst. Ich verstehe dich gut. Das Gehalt ist viel höher, aber du müsstest deine Freunde und deine Band in Köln verlassen. Hier ist mein Vorschlag. Du solltest zuerst eine Liste mit allen Vorteilen und Nachteilen machen. Dann könntest du einen Kollegen fragen, der schon in der Schweiz arbeitet. Er kann dir sicher sagen, wie teuer das Leben dort wirklich ist. An deiner Stelle würde ich auch ein Wochenende nach Zürich fahren und mir die Stadt ansehen. Eine so wichtige Entscheidung sollte man nicht zu schnell treffen. Aber ehrlich gesagt glaube ich, dass du es nicht bereuen würdest. Ruf mich heute Abend an!",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wo ist das Jobangebot?",
+          "options": [
+            "in Köln",
+            "in Wien",
+            "in Basel",
+            "in Zürich"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was spricht gegen den Umzug?",
+          "options": [
+            "Das Gehalt ist zu niedrig.",
+            "Malik müsste seine Freunde und seine Band verlassen.",
+            "Malik spricht kein Deutsch.",
+            "Die Stelle ist nur für ein Jahr."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Du solltest zuerst eine Liste mit allen Vorteilen und Nachteilen machen.",
+          "acceptedAnswers": [
+            "Du solltest zuerst eine Liste mit allen Vorteilen und Nachteilen machen."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wen könnte Malik nach den Kosten in der Schweiz fragen?",
+          "options": [
+            "einen Kollegen, der dort arbeitet",
+            "seine Schwester",
+            "seine Band",
+            "den neuen Chef"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 9 exactly as you hear it.",
+          "segmentText": "An deiner Stelle würde ich auch ein Wochenende nach Zürich fahren und mir die Stadt ansehen.",
+          "acceptedAnswers": [
+            "An deiner Stelle würde ich auch ein Wochenende nach Zürich fahren und mir die Stadt ansehen."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Was denkt die Schwester am Ende?",
+          "options": [
+            "Malik sollte in Köln bleiben.",
+            "Das Angebot ist zu riskant.",
+            "Malik würde die Entscheidung nicht bereuen.",
+            "Malik sollte sofort zusagen."
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-13",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Die neue Kollegin",
+    "topic": "personality",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-058",
+      "w-easy-063",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-096",
+      "w-easy-097",
+      "w-hard-013",
+      "w-hard-068",
+      "w-hard-097",
+      "w-hard-127",
+      "w-hard-130",
+      "w-hard-131",
+      "w-hard-133",
+      "w-medium-044",
+      "w-medium-058",
+      "w-medium-073",
+      "w-medium-076",
+      "w-medium-078",
+      "w-medium-107",
+      "w-medium-109"
+    ],
+    "listening": {
+      "audioText": "Weißt du schon, wer die neue Kollegin ist, die am Montag angefangen hat? Sie heißt Ewa und kommt aus Krakau. Ich habe in der Mittagspause mit ihr gesprochen. Sie ist eine Person, die sehr neugierig ist und viele Fragen stellt. Das finde ich gut, denn so lernt sie schnell. Außerdem ist sie sehr höflich und hilfsbereit. Gestern hat sie mir bei einem Problem mit dem Computer geholfen, obwohl sie selbst viel zu tun hatte. Der Chef sagt, dass sie zuverlässig ist und nie zu spät kommt. Nur eine Eigenschaft hat mich überrascht. Sie ist ziemlich ungeduldig, wenn eine Besprechung zu lange dauert. Aber ehrlich gesagt geht es mir genauso! Ich glaube, sie passt sehr gut in unser Team.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Woher kommt Ewa?",
+          "options": [
+            "aus Krakau",
+            "aus Warschau",
+            "aus Prag",
+            "aus Kiew"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Sie ist eine Person, die sehr neugierig ist und viele Fragen stellt.",
+          "acceptedAnswers": [
+            "Sie ist eine Person, die sehr neugierig ist und viele Fragen stellt."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wobei hat Ewa gestern geholfen?",
+          "options": [
+            "bei einer Besprechung",
+            "beim Mittagessen",
+            "bei einem Problem mit dem Computer",
+            "bei einem Bericht"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was sagt der Chef über Ewa?",
+          "options": [
+            "Sie stellt zu viele Fragen.",
+            "Sie arbeitet zu langsam.",
+            "Sie spricht wenig.",
+            "Sie ist zuverlässig und nie zu spät."
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wann ist Ewa ungeduldig?",
+          "options": [
+            "wenn der Computer langsam ist",
+            "wenn eine Besprechung zu lange dauert",
+            "wenn Kollegen zu spät kommen",
+            "in der Mittagspause"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 12 exactly as you hear it.",
+          "segmentText": "Ich glaube, sie passt sehr gut in unser Team.",
+          "acceptedAnswers": [
+            "Ich glaube, sie passt sehr gut in unser Team."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-14",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Wohnungsbesichtigung",
+    "topic": "flat hunting",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-044",
+      "w-easy-045",
+      "w-easy-046",
+      "w-easy-055",
+      "w-easy-071",
+      "w-easy-092",
+      "w-easy-097",
+      "w-hard-003",
+      "w-hard-142",
+      "w-hard-143",
+      "w-hard-144",
+      "w-hard-146",
+      "w-medium-001",
+      "w-medium-077",
+      "w-medium-121",
+      "w-medium-140",
+      "w-medium-148",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Herzlich willkommen, kommen Sie bitte herein. Das ist also die Wohnung, die Sie in der Anzeige gesehen haben. Sie hat drei Zimmer und ist siebzig Quadratmeter groß. Die Küche ist neu, und das Wohnzimmer ist das hellste Zimmer der Wohnung. Die Wohnung ist teilweise möbliert, im Schlafzimmer steht schon ein großer Schrank. Die Miete beträgt neunhundert Euro warm. Als Kaution verlange ich zwei Monatsmieten. Die Lage ist wirklich ideal, denn der Bahnhof ist nur fünf Minuten zu Fuß entfernt. Ein kleiner Nachteil ist, dass es keinen Aufzug gibt. Haustiere sind leider nicht erlaubt. Heute kommen noch vier andere Interessenten. Wenn Sie die Wohnung möchten, schicken Sie mir bitte bis Freitag eine E-Mail mit Ihren Unterlagen.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wie groß ist die Wohnung?",
+          "options": [
+            "siebzehn Quadratmeter",
+            "fünfzig Quadratmeter",
+            "neunzig Quadratmeter",
+            "siebzig Quadratmeter"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Die Küche ist neu, und das Wohnzimmer ist das hellste Zimmer der Wohnung.",
+          "acceptedAnswers": [
+            "Die Küche ist neu, und das Wohnzimmer ist das hellste Zimmer der Wohnung."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was steht schon im Schlafzimmer?",
+          "options": [
+            "ein Bett",
+            "ein großer Schrank",
+            "ein Schreibtisch",
+            "nichts"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie hoch ist die Kaution?",
+          "options": [
+            "eine Monatsmiete",
+            "neunhundert Euro",
+            "zwei Monatsmieten",
+            "drei Monatsmieten"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Die Lage ist wirklich ideal, denn der Bahnhof ist nur fünf Minuten zu Fuß entfernt.",
+          "acceptedAnswers": [
+            "Die Lage ist wirklich ideal, denn der Bahnhof ist nur fünf Minuten zu Fuß entfernt."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Bis wann soll man eine E-Mail schicken?",
+          "options": [
+            "bis Freitag",
+            "bis heute Abend",
+            "bis Montag",
+            "bis zum Monatsende"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-15",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Gesund durch den Winter",
+    "topic": "healthy living",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-030",
+      "w-easy-031",
+      "w-easy-034",
+      "w-easy-037",
+      "w-easy-039",
+      "w-easy-043",
+      "w-easy-048",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-057",
+      "w-easy-060",
+      "w-easy-063",
+      "w-easy-070",
+      "w-easy-080",
+      "w-easy-085",
+      "w-easy-092",
+      "w-hard-014",
+      "w-hard-031",
+      "w-hard-148",
+      "w-hard-149",
+      "w-hard-150",
+      "w-hard-151",
+      "w-hard-152",
+      "w-medium-022",
+      "w-medium-031",
+      "w-medium-032",
+      "w-medium-089",
+      "w-medium-125"
+    ],
+    "listening": {
+      "audioText": "Und nun unser Gesundheitstipp der Woche. Im Winter haben viele Menschen weniger Energie. Es ist dunkel und kalt, und man möchte am liebsten auf dem Sofa bleiben. Trotzdem ist es wichtig, sich regelmäßig zu bewegen. Versuchen Sie, jeden Tag mindestens dreißig Minuten draußen spazieren zu gehen, am besten in der Mittagszeit, wenn es hell ist. Auch die Ernährung spielt eine große Rolle. Essen Sie viel Obst und Gemüse, zum Beispiel Äpfel, Kohl und Karotten. Sie müssen nicht auf Schokolade verzichten, aber essen Sie sie nicht jeden Tag. Und vergessen Sie nicht, genug Wasser oder Tee zu trinken. Eine gute Gewohnheit ist auch, jeden Abend zur gleichen Zeit ins Bett zu gehen. So bleiben Sie fit bis zum Frühling.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Warum möchten viele Menschen im Winter auf dem Sofa bleiben?",
+          "options": [
+            "Es ist dunkel und kalt.",
+            "Sie sind krank.",
+            "Sie haben Urlaub.",
+            "Es gibt nichts im Fernsehen."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Trotzdem ist es wichtig, sich regelmäßig zu bewegen.",
+          "acceptedAnswers": [
+            "Trotzdem ist es wichtig, sich regelmäßig zu bewegen."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wann soll man am besten spazieren gehen?",
+          "options": [
+            "früh am Morgen",
+            "spät am Abend",
+            "nur am Wochenende",
+            "in der Mittagszeit"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was sagt der Sprecher über Schokolade?",
+          "options": [
+            "Man soll ganz darauf verzichten.",
+            "Man soll jeden Tag etwas essen.",
+            "Man muss nicht darauf verzichten, aber nicht jeden Tag essen.",
+            "Sie ist gesünder als Obst."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 10 exactly as you hear it.",
+          "segmentText": "Eine gute Gewohnheit ist auch, jeden Abend zur gleichen Zeit ins Bett zu gehen.",
+          "acceptedAnswers": [
+            "Eine gute Gewohnheit ist auch, jeden Abend zur gleichen Zeit ins Bett zu gehen."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Wie lange soll man jeden Tag spazieren gehen?",
+          "options": [
+            "zehn Minuten",
+            "mindestens dreißig Minuten",
+            "zwei Stunden",
+            "eine Stunde"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-16",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Eine Beschwerde am Telefon",
+    "topic": "complaints",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-008",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-047",
+      "w-easy-049",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-062",
+      "w-easy-080",
+      "w-easy-092",
+      "w-easy-097",
+      "w-hard-050",
+      "w-hard-116",
+      "w-hard-119",
+      "w-hard-160",
+      "w-hard-161",
+      "w-hard-162",
+      "w-hard-163",
+      "w-hard-164",
+      "w-medium-017",
+      "w-medium-021",
+      "w-medium-035",
+      "w-medium-058",
+      "w-medium-077",
+      "w-medium-143",
+      "w-medium-148",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Guten Tag, mein Name ist Rosa Hernández, Kundennummer vier-acht-null-zwei. Ich rufe an, weil ich mich über eine Lieferung beschweren möchte. Vor zwei Wochen habe ich bei Ihnen einen Tisch und vier Stühle bestellt. Die Lieferung ist gestern endlich gekommen, aber leider mit einem Schaden. Die Tischplatte hat einen langen Kratzer, und ein Stuhl ist kaputt. Ich möchte die Möbel reklamieren. Könnten Sie mir bitte so schnell wie möglich Ersatz schicken? Am Samstag habe ich Gäste und brauche den Tisch unbedingt. Wäre es möglich, die kaputten Sachen bei der neuen Lieferung gleich wieder mitzunehmen? Fotos von dem Schaden habe ich schon gemacht und kann sie Ihnen per E-Mail schicken. Ich würde mich über einen schnellen Rückruf freuen.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Warum ruft Frau Hernández an?",
+          "options": [
+            "Sie möchte sich über eine Lieferung beschweren.",
+            "Sie möchte neue Möbel bestellen.",
+            "Sie möchte ihre Adresse ändern.",
+            "Sie hat eine Frage zur Rechnung."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was hat sie bestellt?",
+          "options": [
+            "einen Schrank und ein Bett",
+            "vier Tische",
+            "einen Tisch und vier Stühle",
+            "ein Sofa"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Die Lieferung ist gestern endlich gekommen, aber leider mit einem Schaden.",
+          "acceptedAnswers": [
+            "Die Lieferung ist gestern endlich gekommen, aber leider mit einem Schaden."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was ist kaputt?",
+          "options": [
+            "zwei Stühle",
+            "ein Stuhl",
+            "alle Stühle",
+            "nichts, nur der Tisch hat einen Kratzer"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 7 exactly as you hear it.",
+          "segmentText": "Könnten Sie mir bitte so schnell wie möglich Ersatz schicken?",
+          "acceptedAnswers": [
+            "Könnten Sie mir bitte so schnell wie möglich Ersatz schicken?"
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Warum braucht sie den Tisch schnell?",
+          "options": [
+            "Sie zieht am Samstag um.",
+            "Sie hat Geburtstag.",
+            "Sie arbeitet zu Hause.",
+            "Sie hat am Samstag Gäste."
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-17",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Im Technikmuseum",
+    "topic": "technology",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-055",
+      "w-easy-058",
+      "w-easy-098",
+      "w-hard-052",
+      "w-hard-083",
+      "w-hard-116",
+      "w-hard-168",
+      "w-hard-169",
+      "w-medium-004",
+      "w-medium-005",
+      "w-medium-020",
+      "w-medium-021",
+      "w-medium-029",
+      "w-medium-040",
+      "w-medium-078",
+      "w-medium-146"
+    ],
+    "listening": {
+      "audioText": "Liebe Besucherinnen und Besucher, willkommen in der Abteilung Kommunikation. Hier sehen Sie, wie sich das Telefon entwickelt hat. Das erste Telefon wurde 1861 von Philipp Reis in Deutschland vorgestellt. Damals interessierte sich aber kaum jemand dafür. Erst fünfzehn Jahre später wurde das Telefon in Amerika ein großer Erfolg. In der Vitrine links sehen Sie ein Telefon aus dem Jahr 1950. Es wurde in fast jedem deutschen Haushalt benutzt. Rechts sehen Sie eines der ersten Handys. Es wog fast ein Kilo und kostete so viel wie ein kleines Auto. Heute tragen wir Computer in der Hosentasche. Der Fortschritt war unglaublich schnell. Im nächsten Raum können Sie selbst ausprobieren, wie man früher eine Nummer gewählt hat.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "In welcher Abteilung ist die Führung?",
+          "options": [
+            "Verkehr",
+            "Energie",
+            "Kommunikation",
+            "Musik"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Das erste Telefon wurde 1861 von Philipp Reis in Deutschland vorgestellt.",
+          "acceptedAnswers": [
+            "Das erste Telefon wurde 1861 von Philipp Reis in Deutschland vorgestellt.",
+            "Das erste Telefon wurde achtzehnhunderteinundsechzig von Philipp Reis in Deutschland vorgestellt."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wo wurde das Telefon zuerst ein großer Erfolg?",
+          "options": [
+            "in Deutschland",
+            "in Amerika",
+            "in England",
+            "in Frankreich"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was steht in der Vitrine links?",
+          "options": [
+            "eines der ersten Handys",
+            "das Telefon von Philipp Reis",
+            "ein moderner Computer",
+            "ein Telefon aus dem Jahr 1950"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostete eines der ersten Handys?",
+          "options": [
+            "so viel wie ein kleines Auto",
+            "fast nichts",
+            "so viel wie ein Fahrrad",
+            "ein Kilo Gold"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 11 exactly as you hear it.",
+          "segmentText": "Der Fortschritt war unglaublich schnell.",
+          "acceptedAnswers": [
+            "Der Fortschritt war unglaublich schnell."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-18",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Beratung bei der Bank",
+    "topic": "money",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-042",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-080",
+      "w-easy-092",
+      "w-easy-097",
+      "w-hard-027",
+      "w-hard-102",
+      "w-hard-177",
+      "w-hard-179",
+      "w-hard-180",
+      "w-hard-181",
+      "w-hard-182",
+      "w-medium-021",
+      "w-medium-028",
+      "w-medium-029",
+      "w-medium-035",
+      "w-medium-044",
+      "w-medium-110"
+    ],
+    "listening": {
+      "audioText": "Guten Tag, Herr Nguyen, Sie möchten also ein Konto bei uns eröffnen. Wir haben zwei Angebote für Sie. Das Basiskonto kostet monatlich fünf Euro. Dafür bekommen Sie eine Karte und können online Geld überweisen. Das Studentenkonto ist kostenlos, aber nur bis zum Alter von siebenundzwanzig Jahren. Sie sind fünfundzwanzig, also passt das Studentenkonto für Sie. Wegen der neuen Regeln brauche ich Ihren Pass und Ihre Meldebescheinigung. Trotz der vielen Formulare dauert die Eröffnung nur etwa zwanzig Minuten. Die Karte kommt dann in einer Woche per Post. Übrigens bieten wir auch eine Versicherung für Ihre Wohnung an. Die kostet nur drei Euro im Monat. Das können Sie sich sicher leisten. Möchten Sie darüber nachdenken?",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was möchte Herr Nguyen?",
+          "options": [
+            "einen Kredit bekommen",
+            "eine Wohnung kaufen",
+            "Geld abheben",
+            "ein Konto eröffnen"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet das Basiskonto?",
+          "options": [
+            "fünf Euro im Monat",
+            "drei Euro im Monat",
+            "nichts",
+            "zwanzig Euro im Jahr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Das Studentenkonto ist kostenlos, aber nur bis zum Alter von siebenundzwanzig Jahren.",
+          "acceptedAnswers": [
+            "Das Studentenkonto ist kostenlos, aber nur bis zum Alter von siebenundzwanzig Jahren.",
+            "Das Studentenkonto ist kostenlos, aber nur bis zum Alter von 27 Jahren."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Welche Dokumente braucht die Bank?",
+          "options": [
+            "nur den Pass",
+            "den Pass und die Meldebescheinigung",
+            "den Mietvertrag und ein Foto",
+            "eine Bescheinigung der Universität"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 9 exactly as you hear it.",
+          "segmentText": "Die Karte kommt dann in einer Woche per Post.",
+          "acceptedAnswers": [
+            "Die Karte kommt dann in einer Woche per Post."
+          ]
+        },
+        {
+          "id": "i6",
+          "kind": "MCQ",
+          "prompt": "Was bietet die Bank außerdem an?",
+          "options": [
+            "ein Auto",
+            "eine Kreditkarte für Reisen",
+            "eine Versicherung für die Wohnung",
+            "einen Sprachkurs"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-19",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Die Lösung im Sportverein",
+    "topic": "problem solving",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-043",
+      "w-easy-056",
+      "w-easy-058",
+      "w-easy-062",
+      "w-easy-073",
+      "w-easy-095",
+      "w-hard-013",
+      "w-hard-156",
+      "w-hard-183",
+      "w-hard-184",
+      "w-hard-185",
+      "w-hard-186",
+      "w-hard-187",
+      "w-hard-188",
+      "w-medium-020",
+      "w-medium-021",
+      "w-medium-023",
+      "w-medium-071",
+      "w-medium-088",
+      "w-medium-090",
+      "w-medium-110",
+      "w-medium-120"
+    ],
+    "listening": {
+      "audioText": "Liebe Mitglieder, in den letzten Monaten hatte unser Sportverein ein großes Problem. Immer weniger junge Leute kamen zum Training. Wir wollten die Ursache finden und haben deshalb eine Umfrage gemacht. Das Ergebnis war klar. Die Trainingszeiten waren für viele zu früh, weil sie nach der Schule oder Arbeit nicht rechtzeitig kommen konnten. Die Folge war, dass viele aufgehört haben. Unsere Lösung ist einfach. Ab nächstem Monat beginnt das Training eine Stunde später, also um neunzehn Uhr. Außerdem bieten wir am Samstagvormittag ein zusätzliches Training an. Unser Ziel ist es, bis zum Sommer wieder fünfzig aktive Jugendliche zu haben. Ich bin sicher, dass wir dieses Ziel gemeinsam erreichen. Vielen Dank an alle, die bei der Umfrage mitgemacht haben.",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was war das Problem des Sportvereins?",
+          "options": [
+            "Der Verein hatte kein Geld.",
+            "Die Trainer haben aufgehört.",
+            "Die Halle war kaputt.",
+            "Immer weniger junge Leute kamen zum Training."
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie hat der Verein die Ursache gesucht?",
+          "options": [
+            "mit einer Versammlung",
+            "mit einer Umfrage",
+            "mit einem Brief an die Eltern",
+            "mit einem Test"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Die Folge war, dass viele aufgehört haben.",
+          "acceptedAnswers": [
+            "Die Folge war, dass viele aufgehört haben."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Um wie viel Uhr beginnt das Training ab nächstem Monat?",
+          "options": [
+            "um neunzehn Uhr",
+            "um achtzehn Uhr",
+            "um neun Uhr",
+            "um zwanzig Uhr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wann gibt es ein zusätzliches Training?",
+          "options": [
+            "am Sonntagabend",
+            "am Freitagnachmittag",
+            "am Samstagvormittag",
+            "jeden Morgen"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 11 exactly as you hear it.",
+          "segmentText": "Ich bin sicher, dass wir dieses Ziel gemeinsam erreichen.",
+          "acceptedAnswers": [
+            "Ich bin sicher, dass wir dieses Ziel gemeinsam erreichen."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-hard-20",
+    "type": "LISTENING",
+    "level": "HARD",
+    "title": "Pläne für die Zukunft",
+    "topic": "future",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 9,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-015",
+      "w-easy-020",
+      "w-easy-027",
+      "w-easy-039",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-053",
+      "w-easy-055",
+      "w-easy-062",
+      "w-easy-073",
+      "w-easy-092",
+      "w-hard-063",
+      "w-hard-116",
+      "w-hard-196",
+      "w-hard-197",
+      "w-hard-198",
+      "w-hard-199",
+      "w-hard-200",
+      "w-medium-021",
+      "w-medium-081",
+      "w-medium-085",
+      "w-medium-090",
+      "w-medium-107",
+      "w-medium-109"
+    ],
+    "listening": {
+      "audioText": "Heute ist mein letzter Tag im Deutschkurs, und ich möchte euch von meinen Plänen erzählen. Vor einem Jahr konnte ich kaum ein Wort Deutsch. Heute halte ich diese kleine Rede, und ich bin ziemlich stolz darauf. Im nächsten Monat werde ich die B1-Prüfung machen. Danach werde ich mich bei Krankenhäusern in Stuttgart bewerben, denn ich bin Krankenschwester. Das wird eine große Herausforderung, weil die Fachsprache schwierig ist. Aber ich bin optimistisch. Auch privat wird es eine Veränderung geben. Mein Mann und meine Kinder werden im Sommer nach Deutschland kommen. Wir planen, eine Wohnung mit Garten zu suchen. Ich weiß, dass nicht alles einfach sein wird. Aber ich glaube fest daran, dass wir es schaffen werden. Vielen Dank für alles!",
+      "speechRate": 1,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wie gut sprach die Sprecherin vor einem Jahr Deutsch?",
+          "options": [
+            "Sie sprach schon fließend.",
+            "Sie hatte das B1-Zertifikat.",
+            "Sie konnte kaum ein Wort.",
+            "Sie konnte nur lesen."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Im nächsten Monat werde ich die B1-Prüfung machen.",
+          "acceptedAnswers": [
+            "Im nächsten Monat werde ich die B1-Prüfung machen."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was ist die Sprecherin von Beruf?",
+          "options": [
+            "Krankenschwester",
+            "Lehrerin",
+            "Ärztin",
+            "Köchin"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Warum wird die Arbeit eine Herausforderung?",
+          "options": [
+            "Die Arbeitszeiten sind lang.",
+            "Die Fachsprache ist schwierig.",
+            "Stuttgart ist sehr teuer.",
+            "Sie hat keine Erfahrung."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wann kommt ihre Familie nach Deutschland?",
+          "options": [
+            "nächsten Monat",
+            "im Winter",
+            "in einem Jahr",
+            "im Sommer"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i6",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 12 exactly as you hear it.",
+          "segmentText": "Aber ich glaube fest daran, dass wir es schaffen werden.",
+          "acceptedAnswers": [
+            "Aber ich glaube fest daran, dass wir es schaffen werden."
+          ]
+        }
+      ]
+    }
+  }
+]

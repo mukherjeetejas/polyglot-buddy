@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "language": "de",
+  "generatedAt": "2026-12-13",
+  "files": [
+    "words/easy.json",
+    "words/medium.json",
+    "words/hard.json",
+    "exercises/reading-easy.json",
+    "exercises/reading-medium.json",
+    "exercises/reading-hard.json",
+    "exercises/writing-easy.json",
+    "exercises/writing-medium.json",
+    "exercises/writing-hard.json",
+    "exercises/listening-easy.json",
+    "exercises/listening-medium.json",
+    "exercises/listening-hard.json",
+    "lessons/lessons-001-030.json",
+    "lessons/lessons-031-060.json",
+    "lessons/lessons-061-090.json",
+    "lessons/lessons-091-100.json"
+  ],
+  "counts": { "words": 450, "exercises": 180, "lessons": 100 }
+}

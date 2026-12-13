@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "ls-easy-01",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Hallo, wie heißt du?",
+    "topic": "greetings",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-002",
+      "w-easy-003",
+      "w-easy-004"
+    ],
+    "listening": {
+      "audioText": "Im Kurs sagt eine Frau: Hallo! Ich heiße Anna. Wie heißt du? Ein Mann antwortet: Hallo, Anna. Ich heiße Ravi. Anna fragt: Wie bitte? Ravi sagt langsam: Ich heiße Ravi. Anna lacht: Ah, Ravi! Am Abend sagt Ravi: Tschüss, Anna! Bis morgen!",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Ich heiße Anna.",
+          "acceptedAnswers": [
+            "Ich heiße Anna."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie heißt der Mann?",
+          "options": [
+            "Ravi",
+            "Anna",
+            "Rafi",
+            "Robert"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Wie heißt du?",
+          "acceptedAnswers": [
+            "Wie heißt du?"
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was sagt Ravi am Abend?",
+          "options": [
+            "Hallo, Anna!",
+            "Tschüss, Anna! Bis morgen!",
+            "Wie bitte?",
+            "Guten Morgen!"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-02",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Mehmet stellt sich vor",
+    "topic": "origin",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-011",
+      "w-easy-012"
+    ],
+    "listening": {
+      "audioText": "Mehmet stellt sich vor. Er sagt: Ich heiße Mehmet. Ich komme aus der Türkei, aus Izmir. Jetzt wohne ich in Berlin. Meine Freundin Julia kommt aus Österreich. Sie wohnt auch in Berlin. Und du? Wo wohnst du? Woher kommst du?",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Ich komme aus der Türkei, aus Izmir.",
+          "acceptedAnswers": [
+            "Ich komme aus der Türkei, aus Izmir."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Jetzt wohne ich in Berlin.",
+          "acceptedAnswers": [
+            "Jetzt wohne ich in Berlin."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Woher kommt Julia?",
+          "options": [
+            "aus der Türkei",
+            "aus Berlin",
+            "aus Österreich",
+            "aus der Schweiz"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wo wohnt Mehmet jetzt?",
+          "options": [
+            "in Izmir",
+            "in Wien",
+            "in Hamburg",
+            "in Berlin"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-03",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Bitte langsam!",
+    "topic": "languages",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-014",
+      "w-easy-015"
+    ],
+    "listening": {
+      "audioText": "Priya ist im Café. Ein Mann fragt sie: Sprechen Sie Englisch? Priya sagt: Ja, und ich spreche auch Hindi und ein bisschen Deutsch. Der Mann spricht sehr schnell. Priya sagt: Entschuldigung, ich verstehe das nicht. Sprechen Sie bitte langsam. Der Mann lacht und spricht langsam.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Sprechen Sie Englisch?",
+          "acceptedAnswers": [
+            "Sprechen Sie Englisch?"
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Welche Sprachen spricht Priya?",
+          "options": [
+            "Englisch, Hindi und ein bisschen Deutsch",
+            "nur Englisch",
+            "Hindi und Spanisch",
+            "sehr gut Deutsch"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Entschuldigung, ich verstehe das nicht.",
+          "acceptedAnswers": [
+            "Entschuldigung, ich verstehe das nicht."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was macht der Mann am Ende?",
+          "options": [
+            "Er geht nach Hause.",
+            "Er spricht Hindi.",
+            "Er spricht schnell.",
+            "Er spricht langsam."
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-04",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Familie Weber",
+    "topic": "family",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-022",
+      "w-easy-023",
+      "w-easy-024"
+    ],
+    "listening": {
+      "audioText": "Das ist Familie Weber. Der Vater heißt Martin, die Mutter heißt Kemi. Sie haben zwei Kinder. Die Tochter heißt Ella, sie ist acht. Der Sohn heißt Noah, er ist drei Jahre alt. Die Familie hat auch eine Katze. Die Katze heißt Mausi.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Sie haben zwei Kinder.",
+          "acceptedAnswers": [
+            "Sie haben zwei Kinder.",
+            "Sie haben 2 Kinder."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie heißt die Mutter?",
+          "options": [
+            "Ella",
+            "Kemi",
+            "Mausi",
+            "Martina"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wie alt ist Noah?",
+          "options": [
+            "acht Jahre",
+            "zwei Jahre",
+            "drei Jahre",
+            "dreizehn Jahre"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Die Familie hat auch eine Katze.",
+          "acceptedAnswers": [
+            "Die Familie hat auch eine Katze."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-05",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Ein Familienfoto",
+    "topic": "family",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-021",
+      "w-easy-025",
+      "w-easy-026",
+      "w-easy-027",
+      "w-easy-028"
+    ],
+    "listening": {
+      "audioText": "Jonas zeigt ein Foto. Er sagt: Das ist meine Familie. Das ist mein Bruder Paul. Er ist sechzehn. Und das ist meine Schwester Marie. Sie ist schon zwanzig und wohnt in München. Und das kleine Kind? Das ist mein Cousin Leo. Er ist zwei.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Das ist mein Bruder Paul.",
+          "acceptedAnswers": [
+            "Das ist mein Bruder Paul."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie alt ist Paul?",
+          "options": [
+            "sechs",
+            "zwanzig",
+            "sechzehn",
+            "zwei"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Sie ist schon zwanzig und wohnt in München.",
+          "acceptedAnswers": [
+            "Sie ist schon zwanzig und wohnt in München.",
+            "Sie ist schon 20 und wohnt in München."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wer ist Leo?",
+          "options": [
+            "der Cousin von Jonas",
+            "der Bruder von Jonas",
+            "der Sohn von Marie",
+            "der Vater von Jonas"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-06",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Tee oder Kaffee?",
+    "topic": "cafe",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-030",
+      "w-easy-033",
+      "w-easy-034",
+      "w-easy-035",
+      "w-easy-036"
+    ],
+    "listening": {
+      "audioText": "Im Café fragt die Kellnerin: Was möchten Sie trinken? Fatima sagt: Einen Tee, bitte. Mit Milch. Ihr Freund Ben sagt: Ich trinke gern Kaffee. Einen Kaffee, bitte. Die Kellnerin fragt: Mit Milch? Ben sagt: Nein, ohne Milch, danke. Das kostet zusammen sechs Euro.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was trinkt Fatima?",
+          "options": [
+            "Kaffee mit Milch",
+            "Tee mit Milch",
+            "Kaffee ohne Milch",
+            "Wasser"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Ich trinke gern Kaffee.",
+          "acceptedAnswers": [
+            "Ich trinke gern Kaffee."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 7 exactly as you hear it.",
+          "segmentText": "Nein, ohne Milch, danke.",
+          "acceptedAnswers": [
+            "Nein, ohne Milch, danke."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet alles zusammen?",
+          "options": [
+            "sieben Euro",
+            "sechzehn Euro",
+            "zwei Euro",
+            "sechs Euro"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-07",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Lukas im Supermarkt",
+    "topic": "shopping",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-032",
+      "w-easy-035",
+      "w-easy-037",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-040"
+    ],
+    "listening": {
+      "audioText": "Lukas ist im Supermarkt und ruft seine Freundin an. Er sagt: Es gibt kein Brot mehr. Und die Äpfel sind nicht frisch. Ich kaufe keine Äpfel. Ich kaufe Bananen und Käse. Seine Freundin sagt: Gut. Und bitte kauf auch Milch! Lukas sagt: Okay, kein Problem.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Es gibt kein Brot mehr.",
+          "acceptedAnswers": [
+            "Es gibt kein Brot mehr."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Warum kauft Lukas keine Äpfel?",
+          "options": [
+            "Sie sind nicht frisch.",
+            "Sie sind zu teuer.",
+            "Es gibt keine Äpfel.",
+            "Er isst keine Äpfel."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Und die Äpfel sind nicht frisch.",
+          "acceptedAnswers": [
+            "Und die Äpfel sind nicht frisch."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was soll Lukas noch kaufen?",
+          "options": [
+            "Brot",
+            "Tee",
+            "Wasser",
+            "Milch"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-08",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Sophies Wohnung",
+    "topic": "home",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-044",
+      "w-easy-045",
+      "w-easy-046"
+    ],
+    "listening": {
+      "audioText": "Sophie zeigt ihre Wohnung. Sie sagt: Meine Wohnung hat zwei Zimmer. Das Wohnzimmer ist groß und hell. Das Schlafzimmer ist klein. Die Küche ist auch klein, aber sie ist neu. Das Bad hat leider kein Fenster. Die Wohnung kostet 650 Euro im Monat.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Meine Wohnung hat zwei Zimmer.",
+          "acceptedAnswers": [
+            "Meine Wohnung hat zwei Zimmer.",
+            "Meine Wohnung hat 2 Zimmer."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Das Schlafzimmer ist klein.",
+          "acceptedAnswers": [
+            "Das Schlafzimmer ist klein."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wie ist die Küche?",
+          "options": [
+            "groß und hell",
+            "klein, aber neu",
+            "alt und klein",
+            "groß, aber alt"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet die Wohnung im Monat?",
+          "options": [
+            "560 Euro",
+            "600 Euro",
+            "650 Euro",
+            "500 Euro"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-09",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Im Möbelhaus",
+    "topic": "furniture",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-045",
+      "w-easy-046",
+      "w-easy-047",
+      "w-easy-049"
+    ],
+    "listening": {
+      "audioText": "Herr Klein ist im Möbelhaus. Der Verkäufer fragt: Was suchen Sie? Herr Klein sagt: Ich suche einen Tisch und vier Stühle. Der Tisch ist für die Küche. Der Verkäufer zeigt einen Tisch aus Holz. Er kostet 300 Euro. Herr Klein sagt: Der Tisch ist schön. Ich nehme den Tisch.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Ich suche einen Tisch und vier Stühle.",
+          "acceptedAnswers": [
+            "Ich suche einen Tisch und vier Stühle.",
+            "Ich suche einen Tisch und 4 Stühle."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Für welches Zimmer ist der Tisch?",
+          "options": [
+            "für das Büro",
+            "für das Schlafzimmer",
+            "für die Küche",
+            "für das Bad"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet der Tisch?",
+          "options": [
+            "300 Euro",
+            "30 Euro",
+            "400 Euro",
+            "130 Euro"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Ich nehme den Tisch.",
+          "acceptedAnswers": [
+            "Ich nehme den Tisch."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-10",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Eine Nachricht von Lara",
+    "topic": "week",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-054",
+      "w-easy-055"
+    ],
+    "listening": {
+      "audioText": "Hallo Tim, hier ist Lara. Hast du diese Woche Zeit? Am Montag arbeite ich bis sieben. Am Dienstag habe ich Deutschkurs. Aber am Mittwoch habe ich frei. Heute ist Freitag, und heute Abend gehe ich ins Kino. Kommst du mit? Ruf mich bitte an!",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Aber am Mittwoch habe ich frei.",
+          "acceptedAnswers": [
+            "Aber am Mittwoch habe ich frei."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Welcher Tag ist heute?",
+          "options": [
+            "Montag",
+            "Mittwoch",
+            "Dienstag",
+            "Freitag"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Am Dienstag habe ich Deutschkurs.",
+          "acceptedAnswers": [
+            "Am Dienstag habe ich Deutschkurs."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was macht Lara heute Abend?",
+          "options": [
+            "Sie arbeitet.",
+            "Sie geht ins Kino.",
+            "Sie hat Deutschkurs.",
+            "Sie ruft ihre Mutter an."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-11",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Wie spät ist es?",
+    "topic": "time",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-057",
+      "w-easy-058"
+    ],
+    "listening": {
+      "audioText": "Auf der Straße fragt ein Mann eine Frau: Entschuldigung, wie spät ist es? Die Frau sagt: Es ist zehn nach drei. Der Mann sagt: Oh nein! Mein Bus fährt um Viertel nach drei. Ich habe keine Zeit mehr. Die Frau lacht: Der Bus kommt oft zu spät. Sie haben noch Zeit.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 1 exactly as you hear it.",
+          "segmentText": "Entschuldigung, wie spät ist es?",
+          "acceptedAnswers": [
+            "Entschuldigung, wie spät ist es?"
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie spät ist es?",
+          "options": [
+            "Viertel nach drei",
+            "zehn nach drei",
+            "halb drei",
+            "zehn vor drei"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wann fährt der Bus?",
+          "options": [
+            "um zehn nach drei",
+            "um drei Uhr",
+            "um halb vier",
+            "um Viertel nach drei"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Ich habe keine Zeit mehr.",
+          "acceptedAnswers": [
+            "Ich habe keine Zeit mehr."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-12",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Was machst du heute?",
+    "topic": "activities",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-056",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-064"
+    ],
+    "listening": {
+      "audioText": "Elif fragt ihren Mann Can: Was machst du heute? Can sagt: Ich arbeite bis vier Uhr. Dann gehe ich mit dem Hund in den Park. Und du? Elif sagt: Ich arbeite heute nicht. Ich mache Sport, und am Abend gehe ich mit Nora ins Kino.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Ich arbeite bis vier Uhr.",
+          "acceptedAnswers": [
+            "Ich arbeite bis vier Uhr.",
+            "Ich arbeite bis 4 Uhr."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was macht Can nach der Arbeit?",
+          "options": [
+            "Er geht mit dem Hund in den Park.",
+            "Er geht ins Kino.",
+            "Er macht Sport.",
+            "Er kocht."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Ich arbeite heute nicht.",
+          "acceptedAnswers": [
+            "Ich arbeite heute nicht."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Mit wem geht Elif ins Kino?",
+          "options": [
+            "mit Can",
+            "mit ihrer Mutter",
+            "mit Nora",
+            "allein"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-13",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Ein Spiel im Kindergarten",
+    "topic": "body",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-027",
+      "w-easy-039",
+      "w-easy-062",
+      "w-easy-065",
+      "w-easy-066",
+      "w-easy-067"
+    ],
+    "listening": {
+      "audioText": "Im Kindergarten spielen die Kinder ein Spiel. Die Erzieherin sagt: Alle Hände nach oben! Jetzt die Hände auf den Kopf! Und jetzt macht die Augen zu! Ein Junge lacht und macht die Augen nicht zu. Die Erzieherin sagt: Ben, deine Augen! Dann sagt sie: Super, das Spiel ist zu Ende.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wo spielen die Kinder?",
+          "options": [
+            "im Kindergarten",
+            "in der Schule",
+            "im Park",
+            "zu Hause"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Jetzt die Hände auf den Kopf!",
+          "acceptedAnswers": [
+            "Jetzt die Hände auf den Kopf!"
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Und jetzt macht die Augen zu!",
+          "acceptedAnswers": [
+            "Und jetzt macht die Augen zu!"
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was macht Ben?",
+          "options": [
+            "Er weint.",
+            "Er schläft.",
+            "Er macht die Augen nicht zu.",
+            "Er geht nach Hause."
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-14",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Das Wetter für morgen",
+    "topic": "seasons",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-053",
+      "w-easy-068",
+      "w-easy-069",
+      "w-easy-071",
+      "w-easy-072",
+      "w-easy-073"
+    ],
+    "listening": {
+      "audioText": "Und jetzt das Wetter für morgen. Im Norden regnet es den ganzen Tag. Es ist kühl, nur vierzehn Grad. Im Süden scheint die Sonne. Dort ist es warm, bis zu fünfundzwanzig Grad. Am Wochenende kommt der Sommer: Es wird überall warm und sonnig.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Im Norden regnet es den ganzen Tag.",
+          "acceptedAnswers": [
+            "Im Norden regnet es den ganzen Tag."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie viel Grad sind es morgen im Norden?",
+          "options": [
+            "vierundzwanzig",
+            "vierzehn",
+            "fünfundzwanzig",
+            "vier"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Im Süden scheint die Sonne.",
+          "acceptedAnswers": [
+            "Im Süden scheint die Sonne."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie ist das Wetter am Wochenende?",
+          "options": [
+            "kalt und nass",
+            "Es regnet.",
+            "Es schneit.",
+            "warm und sonnig"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-15",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Wer ist da?",
+    "topic": "questions",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-012",
+      "w-easy-027",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-074",
+      "w-easy-075",
+      "w-easy-076"
+    ],
+    "listening": {
+      "audioText": "Das Telefon klingelt. Ein Kind fragt: Wer ist da? Eine Stimme sagt: Hier ist Oma! Was machst du gerade? Das Kind sagt: Ich spiele mit Papa. Oma fragt: Und wo ist Mama? Das Kind sagt: Mama ist im Supermarkt. Oma sagt: Gut, ich rufe am Abend noch einmal an.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Wer ist da?",
+          "acceptedAnswers": [
+            "Wer ist da?"
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Was machst du gerade?",
+          "acceptedAnswers": [
+            "Was machst du gerade?"
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was macht das Kind?",
+          "options": [
+            "Es schläft.",
+            "Es spielt mit Papa.",
+            "Es ist im Supermarkt.",
+            "Es isst."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wo ist Mama?",
+          "options": [
+            "zu Hause",
+            "bei Oma",
+            "im Büro",
+            "im Supermarkt"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-16",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Wie geht es dir?",
+    "topic": "describing",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-061",
+      "w-easy-063",
+      "w-easy-068",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-081",
+      "w-easy-082"
+    ],
+    "listening": {
+      "audioText": "Zwei Kolleginnen treffen sich am Morgen. Sara fragt: Guten Morgen, Ines! Wie geht es dir? Ines sagt: Ach, nicht so gut. Ich bin sehr müde. Das Baby schläft nicht gut. Und dir? Sara sagt: Mir geht es gut, danke. Das Wetter ist so schön heute!",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Wie geht es dir?",
+          "acceptedAnswers": [
+            "Wie geht es dir?"
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie geht es Ines?",
+          "options": [
+            "sehr gut",
+            "gut",
+            "nicht so gut",
+            "super"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Warum ist Ines müde?",
+          "options": [
+            "Das Baby schläft nicht gut.",
+            "Sie arbeitet viel.",
+            "Das Wetter ist schlecht.",
+            "Sie hat Sport gemacht."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Mir geht es gut, danke.",
+          "acceptedAnswers": [
+            "Mir geht es gut, danke."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-17",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Tennis mit Kai",
+    "topic": "friends",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-030",
+      "w-easy-033",
+      "w-easy-036",
+      "w-easy-080",
+      "w-easy-083",
+      "w-easy-084",
+      "w-easy-085"
+    ],
+    "listening": {
+      "audioText": "Hallo, ich bin Tobias. Mein Freund Kai und ich spielen jeden Samstag Tennis. Kai ist sehr gut. Ich verliere fast immer! Nach dem Tennis trinken wir zusammen Kaffee. Kai liest gern. Er gibt mir oft ein Buch. Im Moment lese ich ein Buch über Japan.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Mein Freund Kai und ich spielen jeden Samstag Tennis.",
+          "acceptedAnswers": [
+            "Mein Freund Kai und ich spielen jeden Samstag Tennis."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wer spielt besser Tennis?",
+          "options": [
+            "Kai",
+            "Tobias",
+            "Beide spielen gleich gut.",
+            "Kais Bruder"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was machen sie nach dem Tennis?",
+          "options": [
+            "Sie lesen.",
+            "Sie trinken Kaffee.",
+            "Sie essen Pizza.",
+            "Sie spielen Fußball."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Im Moment lese ich ein Buch über Japan.",
+          "acceptedAnswers": [
+            "Im Moment lese ich ein Buch über Japan."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-18",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Frühstück am Sonntag",
+    "topic": "breakfast",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-021",
+      "w-easy-022",
+      "w-easy-023",
+      "w-easy-027",
+      "w-easy-032",
+      "w-easy-034",
+      "w-easy-043",
+      "w-easy-062",
+      "w-easy-089",
+      "w-easy-090",
+      "w-easy-091"
+    ],
+    "listening": {
+      "audioText": "Am Sonntag macht Familie Ahmadi ein großes Frühstück. Der Vater kocht Eier und Tee. Die Mutter macht einen Obstsalat. Die Kinder holen frische Brötchen vom Bäcker. Zum Frühstück gibt es auch Käse, Honig und Joghurt. Alles ist sehr lecker. Das Frühstück dauert zwei Stunden!",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Der Vater kocht Eier und Tee.",
+          "acceptedAnswers": [
+            "Der Vater kocht Eier und Tee."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was macht die Mutter?",
+          "options": [
+            "Eier",
+            "Tee",
+            "einen Obstsalat",
+            "Brötchen"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Alles ist sehr lecker.",
+          "acceptedAnswers": [
+            "Alles ist sehr lecker."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie lange dauert das Frühstück?",
+          "options": [
+            "eine Stunde",
+            "zwanzig Minuten",
+            "drei Stunden",
+            "zwei Stunden"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-19",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Die Rechnung, bitte",
+    "topic": "restaurant",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-029",
+      "w-easy-031",
+      "w-easy-058",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-080",
+      "w-easy-092",
+      "w-easy-093"
+    ],
+    "listening": {
+      "audioText": "Im Restaurant sagt der Kellner: Guten Abend! Was möchten Sie essen? Lisa sagt: Ich möchte die Tomatensuppe, bitte. Und ein Wasser. Später sagt Lisa: Ich möchte bitte bezahlen. Der Kellner sagt: Das macht neun Euro fünfzig. Lisa sagt: Zehn Euro, bitte. Stimmt so.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Ich möchte die Tomatensuppe, bitte.",
+          "acceptedAnswers": [
+            "Ich möchte die Tomatensuppe, bitte."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was trinkt Lisa?",
+          "options": [
+            "einen Saft",
+            "einen Tee",
+            "ein Wasser",
+            "einen Kaffee"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Ich möchte bitte bezahlen.",
+          "acceptedAnswers": [
+            "Ich möchte bitte bezahlen."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet das Essen?",
+          "options": [
+            "9,50 Euro",
+            "10 Euro",
+            "5,90 Euro",
+            "19,50 Euro"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-easy-20",
+    "type": "LISTENING",
+    "level": "EASY",
+    "title": "Mit dem Auto oder mit dem Fahrrad?",
+    "topic": "town",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 5,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-064",
+      "w-easy-080",
+      "w-easy-098",
+      "w-easy-099",
+      "w-easy-100"
+    ],
+    "listening": {
+      "audioText": "Anna wohnt in einem Dorf. Jeden Tag fährt sie mit dem Auto in die Stadt. Die Fahrt dauert zwanzig Minuten. In der Stadt arbeitet sie in einer Apotheke. Am Freitag fährt sie nicht mit dem Auto. Dann fährt sie mit dem Fahrrad. Das ist gut für die Umwelt.",
+      "speechRate": 0.85,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Jeden Tag fährt sie mit dem Auto in die Stadt.",
+          "acceptedAnswers": [
+            "Jeden Tag fährt sie mit dem Auto in die Stadt."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wo arbeitet Anna?",
+          "options": [
+            "in einem Café",
+            "in einer Schule",
+            "in einem Supermarkt",
+            "in einer Apotheke"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wie lange dauert die Fahrt mit dem Auto?",
+          "options": [
+            "zwei Minuten",
+            "zwanzig Minuten",
+            "zwölf Minuten",
+            "zwei Stunden"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Dann fährt sie mit dem Fahrrad.",
+          "acceptedAnswers": [
+            "Dann fährt sie mit dem Fahrrad."
+          ]
+        }
+      ]
+    }
+  }
+]

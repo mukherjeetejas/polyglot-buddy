@@ -1,0 +1,1724 @@
+[
+  {
+    "id": "ls-medium-01",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Der Weg zum Bahnhof",
+    "topic": "city",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-036",
+      "w-easy-063",
+      "w-easy-076",
+      "w-easy-080",
+      "w-medium-001",
+      "w-medium-002",
+      "w-medium-003",
+      "w-medium-004",
+      "w-medium-005"
+    ],
+    "listening": {
+      "audioText": "Eine Touristin fragt einen Mann auf der Straße: Entschuldigung, wie komme ich zum Bahnhof? Der Mann antwortet: Das ist ganz einfach. Gehen Sie hier geradeaus bis zur Ampel. An der Ampel gehen Sie links. Dann sehen Sie einen Supermarkt. Gehen Sie am Supermarkt vorbei und dann die zweite Straße rechts. Der Bahnhof ist am Ende der Straße. Zu Fuß sind es ungefähr fünfzehn Minuten. Die Touristin sagt: Vielen Dank! Der Mann sagt: Gern geschehen. Gute Reise!",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wohin möchte die Frau?",
+          "options": [
+            "zum Bahnhof",
+            "zum Supermarkt",
+            "zur Ampel",
+            "zum Hotel"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "An der Ampel gehen Sie links.",
+          "acceptedAnswers": [
+            "An der Ampel gehen Sie links."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Welche Straße nimmt sie nach dem Supermarkt?",
+          "options": [
+            "die erste Straße rechts",
+            "die zweite Straße rechts",
+            "die zweite Straße links",
+            "die erste Straße links"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Zu Fuß sind es ungefähr fünfzehn Minuten.",
+          "acceptedAnswers": [
+            "Zu Fuß sind es ungefähr fünfzehn Minuten.",
+            "Zu Fuß sind es ungefähr 15 Minuten."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Was sagt der Mann am Ende?",
+          "options": [
+            "Bis morgen!",
+            "Viel Glück!",
+            "Gute Reise!",
+            "Guten Appetit!"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-02",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Eine Durchsage am Bahnhof",
+    "topic": "transport",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-056",
+      "w-easy-080",
+      "w-easy-100",
+      "w-medium-007",
+      "w-medium-011"
+    ],
+    "listening": {
+      "audioText": "Meine Damen und Herren, eine Information zum ICE 578 nach Hamburg. Der Zug hat heute etwa zwanzig Minuten Verspätung. Er fährt nicht um 14:10 Uhr ab, sondern um 14:30 Uhr. Bitte beachten Sie, der Zug fährt heute von Gleis 9, nicht von Gleis 7. Reisende nach Bremen steigen bitte in Hannover um. Der Anschlusszug in Hannover wartet. Wir bitten um Entschuldigung und wünschen Ihnen trotzdem eine gute Reise.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wohin fährt der ICE?",
+          "options": [
+            "nach Bremen",
+            "nach Hannover",
+            "nach Berlin",
+            "nach Hamburg"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Der Zug hat heute etwa zwanzig Minuten Verspätung.",
+          "acceptedAnswers": [
+            "Der Zug hat heute etwa zwanzig Minuten Verspätung.",
+            "Der Zug hat heute etwa 20 Minuten Verspätung."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wann fährt der Zug heute ab?",
+          "options": [
+            "um 14:10 Uhr",
+            "um 14:30 Uhr",
+            "um 14:20 Uhr",
+            "um 14:40 Uhr"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Von welchem Gleis fährt der Zug heute?",
+          "options": [
+            "von Gleis 7",
+            "von Gleis 8",
+            "von Gleis 19",
+            "von Gleis 9"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Der Anschlusszug in Hannover wartet.",
+          "acceptedAnswers": [
+            "Der Anschlusszug in Hannover wartet."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-03",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Frühdienst",
+    "topic": "daily routine",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-033",
+      "w-easy-038",
+      "w-easy-048",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-063",
+      "w-easy-100",
+      "w-medium-008",
+      "w-medium-016",
+      "w-medium-020"
+    ],
+    "listening": {
+      "audioText": "Ich heiße Mateo und ich bin Krankenpfleger. Diese Woche habe ich Frühdienst. Das heißt, ich stehe um fünf Uhr auf. Ich trinke schnell einen Kaffee und fahre mit dem Fahrrad ins Krankenhaus. Mein Dienst beginnt um sechs Uhr und endet um 14 Uhr. Nach der Arbeit kaufe ich ein und rufe meine Eltern in Spanien an. Am Abend sehe ich ein bisschen fern. Um zehn Uhr gehe ich ins Bett, denn am nächsten Morgen muss ich wieder früh aufstehen.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was ist Mateo von Beruf?",
+          "options": [
+            "Krankenpfleger",
+            "Arzt",
+            "Bäcker",
+            "Lehrer"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Das heißt, ich stehe um fünf Uhr auf.",
+          "acceptedAnswers": [
+            "Das heißt, ich stehe um fünf Uhr auf.",
+            "Das heißt, ich stehe um 5 Uhr auf."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wie fährt Mateo zur Arbeit?",
+          "options": [
+            "mit dem Bus",
+            "mit dem Auto",
+            "mit dem Fahrrad",
+            "mit der U-Bahn"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wann endet sein Dienst?",
+          "options": [
+            "um sechs Uhr",
+            "um 16 Uhr",
+            "um zehn Uhr",
+            "um 14 Uhr"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Nach der Arbeit kaufe ich ein und rufe meine Eltern in Spanien an.",
+          "acceptedAnswers": [
+            "Nach der Arbeit kaufe ich ein und rufe meine Eltern in Spanien an."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-04",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Zu teuer!",
+    "topic": "shopping",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-093",
+      "w-easy-094",
+      "w-medium-021",
+      "w-medium-029",
+      "w-medium-030"
+    ],
+    "listening": {
+      "audioText": "Im Elektrogeschäft fragt ein Kunde: Entschuldigung, wie viel kostet dieser Kopfhörer? Die Verkäuferin sagt: Der kostet 89 Euro. Der Kunde sagt: Oh, das ist mir zu teuer. Haben Sie auch etwas Billigeres? Die Verkäuferin zeigt ihm ein anderes Modell. Dieser hier kostet nur 39 Euro. Er ist billiger, aber auch sehr gut. Der Kunde probiert den Kopfhörer und sagt: Gut, den nehme ich. Kann ich mit Karte bezahlen? Natürlich, sagt die Verkäuferin.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was möchte der Kunde kaufen?",
+          "options": [
+            "ein Handy",
+            "einen Kopfhörer",
+            "einen Computer",
+            "eine Kamera"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet das erste Modell?",
+          "options": [
+            "39 Euro",
+            "98 Euro",
+            "89 Euro",
+            "49 Euro"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Oh, das ist mir zu teuer.",
+          "acceptedAnswers": [
+            "Oh, das ist mir zu teuer."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 9 exactly as you hear it.",
+          "segmentText": "Kann ich mit Karte bezahlen?",
+          "acceptedAnswers": [
+            "Kann ich mit Karte bezahlen?"
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet der Kopfhörer, den er kauft?",
+          "options": [
+            "39 Euro",
+            "89 Euro",
+            "29 Euro",
+            "93 Euro"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-05",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Kannst du einkaufen?",
+    "topic": "groceries",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-033",
+      "w-easy-035",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-056",
+      "w-easy-058",
+      "w-easy-060",
+      "w-medium-018",
+      "w-medium-021",
+      "w-medium-031",
+      "w-medium-032",
+      "w-medium-033",
+      "w-medium-034",
+      "w-medium-035"
+    ],
+    "listening": {
+      "audioText": "Hallo Schatz, ich bin es. Kannst du bitte nach der Arbeit noch einkaufen? Wir brauchen für heute Abend Gemüse: zwei Paprika, eine Zucchini und ein Kilo Tomaten. Obst haben wir noch genug. Und bitte kauf zwei Flaschen Mineralwasser und eine Packung Reis. Fleisch brauchen wir nicht, Tante Nadia isst ja vegetarisch. Sie kommt um sieben Uhr. Ach ja, und vergiss die Milch für den Kaffee nicht! Danke, bis später!",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Kannst du bitte nach der Arbeit noch einkaufen?",
+          "acceptedAnswers": [
+            "Kannst du bitte nach der Arbeit noch einkaufen?"
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie viele Tomaten braucht die Familie?",
+          "options": [
+            "ein Kilo",
+            "zwei Kilo",
+            "drei Stück",
+            "ein halbes Kilo"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was muss man nicht kaufen?",
+          "options": [
+            "Wasser",
+            "Obst",
+            "Reis",
+            "Milch"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Fleisch brauchen wir nicht, Tante Nadia isst ja vegetarisch.",
+          "acceptedAnswers": [
+            "Fleisch brauchen wir nicht, Tante Nadia isst ja vegetarisch."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wann kommt Tante Nadia?",
+          "options": [
+            "um sechs Uhr",
+            "um acht Uhr",
+            "um sieben Uhr",
+            "um halb acht"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-06",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "In der Umkleidekabine",
+    "topic": "clothing",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-012",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-052",
+      "w-easy-076",
+      "w-easy-080",
+      "w-medium-004",
+      "w-medium-021",
+      "w-medium-037",
+      "w-medium-042",
+      "w-medium-043",
+      "w-medium-044",
+      "w-medium-045"
+    ],
+    "listening": {
+      "audioText": "Im Kaufhaus fragt Herr Akın: Entschuldigung, wo kann ich diese Hose anprobieren? Die Verkäuferin sagt: Die Umkleidekabinen sind dort hinten links. Nach fünf Minuten kommt Herr Akın zurück. Er sagt: Die Hose gefällt mir, aber sie passt mir nicht. Sie ist zu klein. Haben Sie sie in Größe 52? Die Verkäuferin sucht und sagt: Leider nicht in Blau, nur in Schwarz. Herr Akın sagt: Schwarz ist auch gut. Die nehme ich.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wo sind die Umkleidekabinen?",
+          "options": [
+            "hinten rechts",
+            "vorne links",
+            "im ersten Stock",
+            "hinten links"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Die Hose gefällt mir, aber sie passt mir nicht.",
+          "acceptedAnswers": [
+            "Die Hose gefällt mir, aber sie passt mir nicht."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Welche Größe möchte Herr Akın?",
+          "options": [
+            "52",
+            "50",
+            "25",
+            "42"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Welche Farbe kauft er?",
+          "options": [
+            "Blau",
+            "Grau",
+            "Schwarz",
+            "Braun"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 8 exactly as you hear it.",
+          "segmentText": "Schwarz ist auch gut.",
+          "acceptedAnswers": [
+            "Schwarz ist auch gut."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-07",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Anruf in der Praxis",
+    "topic": "health",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-076",
+      "w-easy-080",
+      "w-medium-021",
+      "w-medium-025",
+      "w-medium-048",
+      "w-medium-049"
+    ],
+    "listening": {
+      "audioText": "Eine Frau ruft in der Arztpraxis an. Sie sagt: Guten Morgen, hier ist Sara Rossi. Mein Sohn ist krank. Er hat seit gestern Fieber und Kopfschmerzen. Kann er heute noch kommen? Die Arzthelferin fragt: Wie alt ist Ihr Sohn? Frau Rossi sagt: Er ist acht. Die Arzthelferin sagt: Kommen Sie bitte um halb elf. Und bringen Sie die Versichertenkarte mit. Bis dahin soll er viel trinken.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wer ist krank?",
+          "options": [
+            "Frau Rossi",
+            "der Sohn von Frau Rossi",
+            "die Tochter von Frau Rossi",
+            "die Arzthelferin"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Er hat seit gestern Fieber und Kopfschmerzen.",
+          "acceptedAnswers": [
+            "Er hat seit gestern Fieber und Kopfschmerzen."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wie alt ist der Sohn?",
+          "options": [
+            "sechs Jahre",
+            "achtzehn Jahre",
+            "drei Jahre",
+            "acht Jahre"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wann soll Frau Rossi kommen?",
+          "options": [
+            "um elf Uhr",
+            "um halb elf",
+            "um halb zehn",
+            "morgen früh"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 9 exactly as you hear it.",
+          "segmentText": "Und bringen Sie die Versichertenkarte mit.",
+          "acceptedAnswers": [
+            "Und bringen Sie die Versichertenkarte mit."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-08",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Wie war dein Wochenende?",
+    "topic": "weekend",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-026",
+      "w-easy-055",
+      "w-easy-060",
+      "w-easy-061",
+      "w-easy-076",
+      "w-easy-081",
+      "w-easy-082",
+      "w-easy-083",
+      "w-easy-085",
+      "w-easy-090",
+      "w-medium-056",
+      "w-medium-057",
+      "w-medium-058",
+      "w-medium-059",
+      "w-medium-060"
+    ],
+    "listening": {
+      "audioText": "Am Montag im Büro fragt Kemal seine Kollegin: Na, Lisa, wie war dein Wochenende? Lisa sagt: Sehr schön! Am Samstag habe ich meine Schwester in Köln besucht. Wir haben zusammen gekocht und am Abend eine Party bei ihren Freunden gefeiert. Am Sonntag habe ich lange geschlafen. Und du? Kemal sagt: Ich habe gestern Fußball gespielt und danach Freunde getroffen. Aber heute bin ich sehr müde.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Am Samstag habe ich meine Schwester in Köln besucht.",
+          "acceptedAnswers": [
+            "Am Samstag habe ich meine Schwester in Köln besucht."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wo wohnt Lisas Schwester?",
+          "options": [
+            "in Köln",
+            "in Bonn",
+            "in Berlin",
+            "in Kiel"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was hat Lisa am Sonntag gemacht?",
+          "options": [
+            "Sie hat gekocht.",
+            "Sie hat Fußball gespielt.",
+            "Sie hat lange geschlafen.",
+            "Sie hat gearbeitet."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 7 exactly as you hear it.",
+          "segmentText": "Ich habe gestern Fußball gespielt und danach Freunde getroffen.",
+          "acceptedAnswers": [
+            "Ich habe gestern Fußball gespielt und danach Freunde getroffen."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie fühlt sich Kemal heute?",
+          "options": [
+            "Er ist krank.",
+            "Er ist sehr glücklich.",
+            "Er ist nervös.",
+            "Er ist sehr müde."
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-09",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Grüße aus Lissabon",
+    "topic": "travel",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-002",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-055",
+      "w-easy-056",
+      "w-easy-059",
+      "w-easy-063",
+      "w-easy-068",
+      "w-easy-080",
+      "w-easy-100",
+      "w-medium-007",
+      "w-medium-013",
+      "w-medium-056",
+      "w-medium-063",
+      "w-medium-065"
+    ],
+    "listening": {
+      "audioText": "Hallo Oma, hier ist Felix. Ich bin gut in Lissabon angekommen! Ich bin heute Morgen um sechs Uhr von Frankfurt geflogen. Der Flug hat drei Stunden gedauert. Dann bin ich mit der U-Bahn zum Hotel gefahren. Am Nachmittag bin ich durch die Altstadt gelaufen und ans Meer gegangen. Das Wetter ist super, fünfundzwanzig Grad! Morgen fahre ich mit dem Zug nach Porto. Ich rufe dich am Wochenende wieder an. Tschüss!",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Ich bin gut in Lissabon angekommen!",
+          "acceptedAnswers": [
+            "Ich bin gut in Lissabon angekommen!"
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Von wo ist Felix geflogen?",
+          "options": [
+            "von Lissabon",
+            "von Porto",
+            "von Frankfurt",
+            "von München"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Der Flug hat drei Stunden gedauert.",
+          "acceptedAnswers": [
+            "Der Flug hat drei Stunden gedauert.",
+            "Der Flug hat 3 Stunden gedauert."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wie ist Felix zum Hotel gekommen?",
+          "options": [
+            "mit dem Taxi",
+            "mit der U-Bahn",
+            "mit dem Bus",
+            "zu Fuß"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Was macht Felix morgen?",
+          "options": [
+            "Er fährt nach Porto.",
+            "Er fliegt nach Hause.",
+            "Er geht ans Meer.",
+            "Er besucht seine Oma."
+          ],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-10",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Früher und heute",
+    "topic": "work",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-046",
+      "w-easy-057",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-076",
+      "w-easy-081",
+      "w-medium-020",
+      "w-medium-072",
+      "w-medium-073",
+      "w-medium-074",
+      "w-medium-075"
+    ],
+    "listening": {
+      "audioText": "Eine Reporterin fragt Frau Haddad: Was sind Sie von Beruf? Frau Haddad antwortet: Ich bin Ingenieurin. Ich arbeite seit zwei Jahren bei einer Firma in Stuttgart. Die Reporterin fragt: Und was haben Sie früher gemacht? Frau Haddad sagt: Früher war ich Lehrerin in Beirut. Das war ein schöner Beruf, aber ich hatte wenig Zeit für meine Familie. Mein Büro hier ist klein, aber meine Kollegen sind sehr nett.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was ist Frau Haddad heute von Beruf?",
+          "options": [
+            "Lehrerin",
+            "Reporterin",
+            "Ärztin",
+            "Ingenieurin"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Ich arbeite seit zwei Jahren bei einer Firma in Stuttgart.",
+          "acceptedAnswers": [
+            "Ich arbeite seit zwei Jahren bei einer Firma in Stuttgart.",
+            "Ich arbeite seit 2 Jahren bei einer Firma in Stuttgart."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Früher war ich Lehrerin in Beirut.",
+          "acceptedAnswers": [
+            "Früher war ich Lehrerin in Beirut."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was war früher ein Problem?",
+          "options": [
+            "Sie hatte wenig Geld.",
+            "Ihre Kollegen waren nicht nett.",
+            "Ihr Büro war zu klein.",
+            "Sie hatte wenig Zeit für ihre Familie."
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie findet sie ihre Kollegen?",
+          "options": [
+            "unfreundlich",
+            "sehr nett",
+            "langweilig",
+            "streng"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-11",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Die Besprechung ist verschoben",
+    "topic": "office",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-055",
+      "w-easy-097",
+      "w-medium-022",
+      "w-medium-076",
+      "w-medium-077"
+    ],
+    "listening": {
+      "audioText": "Hallo Herr Nowak, hier ist Sandra Klein aus der Personalabteilung. Ich rufe wegen der Besprechung morgen an. Wir müssen sie leider verschieben. Sie ist nicht am Vormittag um zehn, sondern am Nachmittag um halb drei. Der Raum ist auch neu, wir sind im Raum 204 im zweiten Stock. Bitte bringen Sie die Zahlen für den Bericht mit. Ich schicke Ihnen heute noch eine E-Mail mit allen Informationen. Vielen Dank und bis morgen!",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Wir müssen sie leider verschieben.",
+          "acceptedAnswers": [
+            "Wir müssen sie leider verschieben."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wann ist die Besprechung jetzt?",
+          "options": [
+            "um halb drei",
+            "um zehn Uhr",
+            "um drei Uhr",
+            "um halb zehn"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "In welchem Raum ist die Besprechung?",
+          "options": [
+            "im Raum 402",
+            "im Raum 240",
+            "im Raum 204",
+            "im Raum 24"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Was soll Herr Nowak mitbringen?",
+          "options": [
+            "seinen Laptop",
+            "die Zahlen für den Bericht",
+            "Kaffee für alle",
+            "eine Liste mit Fragen"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 7 exactly as you hear it.",
+          "segmentText": "Ich schicke Ihnen heute noch eine E-Mail mit allen Informationen.",
+          "acceptedAnswers": [
+            "Ich schicke Ihnen heute noch eine E-Mail mit allen Informationen."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-12",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Warum lernen Sie Deutsch?",
+    "topic": "reasons",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-015",
+      "w-easy-024",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-076",
+      "w-easy-092",
+      "w-easy-096",
+      "w-medium-071",
+      "w-medium-085",
+      "w-medium-086",
+      "w-medium-087",
+      "w-medium-088",
+      "w-medium-089",
+      "w-medium-090"
+    ],
+    "listening": {
+      "audioText": "Wir haben drei Personen gefragt: Warum lernen Sie Deutsch? Ana aus Brasilien sagt: Ich lerne Deutsch, weil mein Mann aus Österreich kommt. Kenji aus Japan sagt: Ich möchte in Deutschland studieren, deshalb mache ich einen Sprachkurs. Und Fatou aus dem Senegal sagt: Ich lerne Deutsch, denn ich arbeite als Krankenschwester in Leipzig. Die Sprache ist für meine Arbeit sehr wichtig. Am Anfang war es schwierig, aber jetzt ist es einfacher.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Ich lerne Deutsch, weil mein Mann aus Österreich kommt.",
+          "acceptedAnswers": [
+            "Ich lerne Deutsch, weil mein Mann aus Österreich kommt."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Warum lernt Kenji Deutsch?",
+          "options": [
+            "Er möchte in Deutschland studieren.",
+            "Seine Frau kommt aus Österreich.",
+            "Er arbeitet in Leipzig.",
+            "Er reist gern."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was ist Fatou von Beruf?",
+          "options": [
+            "Ärztin",
+            "Lehrerin",
+            "Krankenschwester",
+            "Studentin"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Die Sprache ist für meine Arbeit sehr wichtig.",
+          "acceptedAnswers": [
+            "Die Sprache ist für meine Arbeit sehr wichtig."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie findet Fatou Deutsch jetzt?",
+          "options": [
+            "sehr schwierig",
+            "langweilig",
+            "nicht wichtig",
+            "einfacher als am Anfang"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-13",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Was machen Sie in Ihrer Freizeit?",
+    "topic": "hobbies",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-036",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-076",
+      "w-easy-085",
+      "w-easy-087",
+      "w-medium-091",
+      "w-medium-092",
+      "w-medium-093",
+      "w-medium-094",
+      "w-medium-095"
+    ],
+    "listening": {
+      "audioText": "Im Radio fragt eine Moderatorin: Was machen Sie in Ihrer Freizeit? Ein junger Mann antwortet: Ich mache viel Sport. Ich schwimme gern und spiele Fußball. Aber am liebsten tanze ich. Ich tanze Salsa, jeden Mittwoch in einer Tanzschule. Eine ältere Frau sagt: Ich lese gern, aber ich gehe lieber in die Natur. Am liebsten fotografiere ich Vögel. Das ist mein Hobby seit dreißig Jahren.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Aber am liebsten tanze ich.",
+          "acceptedAnswers": [
+            "Aber am liebsten tanze ich."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wann tanzt der junge Mann?",
+          "options": [
+            "jeden Montag",
+            "jeden Mittwoch",
+            "am Wochenende",
+            "jeden Tag"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was macht die Frau lieber als lesen?",
+          "options": [
+            "tanzen",
+            "schwimmen",
+            "Fußball spielen",
+            "in die Natur gehen"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 7 exactly as you hear it.",
+          "segmentText": "Am liebsten fotografiere ich Vögel.",
+          "acceptedAnswers": [
+            "Am liebsten fotografiere ich Vögel."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Seit wann hat die Frau ihr Hobby?",
+          "options": [
+            "seit dreißig Jahren",
+            "seit drei Jahren",
+            "seit dreizehn Jahren",
+            "seit einem Jahr"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-14",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Ich habe Angst",
+    "topic": "feelings",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-014",
+      "w-easy-024",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-076",
+      "w-easy-083",
+      "w-easy-090",
+      "w-medium-021",
+      "w-medium-025",
+      "w-medium-101",
+      "w-medium-102",
+      "w-medium-103",
+      "w-medium-104",
+      "w-medium-105"
+    ],
+    "listening": {
+      "audioText": "Zwei Freundinnen telefonieren. Nora fragt: Was ist los, Emma? Du klingst so traurig. Emma sagt: Ach, ich bin nervös. Morgen habe ich ein Vorstellungsgespräch, und ich habe Angst. Nora sagt: Das verstehe ich. Aber du bist super vorbereitet! Soll ich heute Abend vorbeikommen? Wir können zusammen kochen und lachen. Emma sagt: Ja, das ist eine tolle Idee. Danke, du machst mich glücklich!",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wie fühlt sich Emma?",
+          "options": [
+            "glücklich",
+            "müde",
+            "nervös",
+            "krank"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Morgen habe ich ein Vorstellungsgespräch, und ich habe Angst.",
+          "acceptedAnswers": [
+            "Morgen habe ich ein Vorstellungsgespräch, und ich habe Angst."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was hat Emma morgen?",
+          "options": [
+            "eine Prüfung",
+            "ein Vorstellungsgespräch",
+            "einen Arzttermin",
+            "eine Party"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 9 exactly as you hear it.",
+          "segmentText": "Wir können zusammen kochen und lachen.",
+          "acceptedAnswers": [
+            "Wir können zusammen kochen und lachen."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Was macht Nora heute Abend?",
+          "options": [
+            "Sie geht ins Kino.",
+            "Sie arbeitet.",
+            "Sie ruft Emma noch einmal an.",
+            "Sie kommt zu Emma."
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-15",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Das Café an der Ecke",
+    "topic": "opinions",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-033",
+      "w-easy-062",
+      "w-easy-088",
+      "w-medium-105",
+      "w-medium-106",
+      "w-medium-107",
+      "w-medium-108",
+      "w-medium-109",
+      "w-medium-110"
+    ],
+    "listening": {
+      "audioText": "Herr Wagner spricht mit seiner Nachbarin. Er sagt: Frau Ali, wissen Sie, dass das Café an der Ecke schließt? Frau Ali sagt: Nein! Wirklich? Das finde ich schade. Ich glaube, dass die Miete zu hoch ist. Herr Wagner sagt: Ja, das denke ich auch. Aber ich habe gehört, dass dort bald eine Bäckerei aufmacht. Frau Ali sagt: Ich hoffe, dass die Bäckerei auch Kaffee verkauft! Herr Wagner lacht: Ich bin sicher, dass sie das macht.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Was passiert mit dem Café?",
+          "options": [
+            "Es wird größer.",
+            "Es ist ganz neu.",
+            "Es schließt.",
+            "Es verkauft jetzt Brot."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Ich glaube, dass die Miete zu hoch ist.",
+          "acceptedAnswers": [
+            "Ich glaube, dass die Miete zu hoch ist."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was macht dort bald auf?",
+          "options": [
+            "eine Bäckerei",
+            "ein Supermarkt",
+            "ein Restaurant",
+            "eine Apotheke"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 9 exactly as you hear it.",
+          "segmentText": "Ich hoffe, dass die Bäckerei auch Kaffee verkauft!",
+          "acceptedAnswers": [
+            "Ich hoffe, dass die Bäckerei auch Kaffee verkauft!"
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie findet Frau Ali die Nachricht über das Café?",
+          "options": [
+            "super",
+            "egal",
+            "schade",
+            "lustig"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-16",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Tipps zum Deutschlernen",
+    "topic": "habits",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-015",
+      "w-easy-024",
+      "w-easy-053",
+      "w-easy-057",
+      "w-easy-062",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-088",
+      "w-easy-096",
+      "w-medium-006",
+      "w-medium-018",
+      "w-medium-025",
+      "w-medium-082",
+      "w-medium-116",
+      "w-medium-117",
+      "w-medium-118",
+      "w-medium-119",
+      "w-medium-120"
+    ],
+    "listening": {
+      "audioText": "Eine Lehrerin gibt Tipps im Radio. Viele fragen mich: Wie oft soll ich Deutsch lernen? Meine Antwort: Lieber oft und kurz als selten und lang. Wenn Sie wenig Zeit haben, lernen Sie jeden Tag fünfzehn Minuten. Wenn Sie im Bus sitzen, hören Sie deutsche Podcasts. Sprechen Sie immer Deutsch, wenn Sie einkaufen. Manchmal machen Sie Fehler, aber das ist normal. Wenn Sie jeden Tag ein bisschen üben, sprechen Sie bald viel besser.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 3 exactly as you hear it.",
+          "segmentText": "Lieber oft und kurz als selten und lang.",
+          "acceptedAnswers": [
+            "Lieber oft und kurz als selten und lang."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wie lange soll man lernen, wenn man wenig Zeit hat?",
+          "options": [
+            "jeden Tag fünfzehn Minuten",
+            "einmal pro Woche eine Stunde",
+            "jeden Tag zwei Stunden",
+            "nur am Wochenende"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Was soll man im Bus machen?",
+          "options": [
+            "Wörter schreiben",
+            "schlafen",
+            "Bücher lesen",
+            "deutsche Podcasts hören"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wann soll man immer Deutsch sprechen?",
+          "options": [
+            "im Bus",
+            "beim Einkaufen",
+            "zu Hause",
+            "im Kurs"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 7 exactly as you hear it.",
+          "segmentText": "Manchmal machen Sie Fehler, aber das ist normal.",
+          "acceptedAnswers": [
+            "Manchmal machen Sie Fehler, aber das ist normal."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-17",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Hilfe beim Umzug",
+    "topic": "moving house",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-056",
+      "w-easy-097",
+      "w-medium-002",
+      "w-medium-021",
+      "w-medium-035",
+      "w-medium-121",
+      "w-medium-123",
+      "w-medium-125"
+    ],
+    "listening": {
+      "audioText": "Hallo Jonas, hier ist Selin. Wir ziehen am Samstag um und brauchen noch Hilfe. Kannst du kommen? Wir fangen um neun Uhr an. Die neue Wohnung ist nur zwei Straßen weiter, aber sie ist im vierten Stock, und es gibt keinen Aufzug. Dafür ist sie viel heller als die alte und hat einen großen Balkon. Die Miete ist ein bisschen höher, aber das ist okay. Mittags gibt es Pizza für alle! Ruf mich bitte zurück.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Wir ziehen am Samstag um und brauchen noch Hilfe.",
+          "acceptedAnswers": [
+            "Wir ziehen am Samstag um und brauchen noch Hilfe."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wann beginnt der Umzug?",
+          "options": [
+            "um neun Uhr",
+            "um acht Uhr",
+            "um zehn Uhr",
+            "mittags"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "In welchem Stock ist die neue Wohnung?",
+          "options": [
+            "im ersten Stock",
+            "im zweiten Stock",
+            "im vierten Stock",
+            "im vierzehnten Stock"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Dafür ist sie viel heller als die alte und hat einen großen Balkon.",
+          "acceptedAnswers": [
+            "Dafür ist sie viel heller als die alte und hat einen großen Balkon."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Was gibt es mittags?",
+          "options": [
+            "Kuchen",
+            "Suppe",
+            "nichts",
+            "Pizza"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-18",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Pauls Samstag",
+    "topic": "errands",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-022",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-041",
+      "w-easy-059",
+      "w-easy-063",
+      "w-easy-083",
+      "w-easy-100",
+      "w-medium-006",
+      "w-medium-131",
+      "w-medium-132",
+      "w-medium-134",
+      "w-medium-135"
+    ],
+    "listening": {
+      "audioText": "Paul erzählt von seinem Samstag. Am Morgen bin ich zuerst zum Bäcker gegangen. Dann war ich beim Friseur. Meine Haare waren schon viel zu lang! Nach dem Friseur bin ich zur Post gegangen und habe ein Paket von meiner Mutter abgeholt. Mittags habe ich bei meinem Freund Ali gegessen. Am Nachmittag bin ich mit dem Bus nach Hause gefahren und habe das Paket aufgemacht.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Am Morgen bin ich zuerst zum Bäcker gegangen.",
+          "acceptedAnswers": [
+            "Am Morgen bin ich zuerst zum Bäcker gegangen."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Wo war Paul nach dem Bäcker?",
+          "options": [
+            "bei der Post",
+            "beim Friseur",
+            "bei Ali",
+            "beim Arzt"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Von wem war das Paket?",
+          "options": [
+            "von seiner Mutter",
+            "von Ali",
+            "von seinem Vater",
+            "von seiner Firma"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i4",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 6 exactly as you hear it.",
+          "segmentText": "Mittags habe ich bei meinem Freund Ali gegessen.",
+          "acceptedAnswers": [
+            "Mittags habe ich bei meinem Freund Ali gegessen."
+          ]
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wie ist Paul nach Hause gefahren?",
+          "options": [
+            "mit dem Fahrrad",
+            "mit dem Bus",
+            "mit dem Auto",
+            "mit dem Taxi"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-19",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Wo ist was?",
+    "topic": "at home",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-012",
+      "w-easy-029",
+      "w-easy-032",
+      "w-easy-047",
+      "w-easy-062",
+      "w-easy-071",
+      "w-easy-076",
+      "w-medium-004",
+      "w-medium-021",
+      "w-medium-074",
+      "w-medium-136",
+      "w-medium-137",
+      "w-medium-139",
+      "w-medium-140"
+    ],
+    "listening": {
+      "audioText": "Frau Petrova ruft ihren Sohn an. Max, ich bin noch im Büro. Kannst du bitte das Essen warm machen? Die Suppe steht im Kühlschrank, ganz oben. Das Brot liegt auf dem Tisch neben der Kaffeemaschine. Und die Teller stehen im Schrank links neben dem Fenster. Max fragt: Und wo ist der Schlüssel für den Keller? Frau Petrova sagt: Der hängt hinter der Tür im Flur.",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "MCQ",
+          "prompt": "Wo ist Frau Petrova?",
+          "options": [
+            "zu Hause",
+            "im Supermarkt",
+            "im Büro",
+            "im Keller"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i2",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 4 exactly as you hear it.",
+          "segmentText": "Die Suppe steht im Kühlschrank, ganz oben.",
+          "acceptedAnswers": [
+            "Die Suppe steht im Kühlschrank, ganz oben."
+          ]
+        },
+        {
+          "id": "i3",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 5 exactly as you hear it.",
+          "segmentText": "Das Brot liegt auf dem Tisch neben der Kaffeemaschine.",
+          "acceptedAnswers": [
+            "Das Brot liegt auf dem Tisch neben der Kaffeemaschine."
+          ]
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wo stehen die Teller?",
+          "options": [
+            "auf dem Tisch",
+            "im Kühlschrank",
+            "hinter der Tür",
+            "im Schrank links neben dem Fenster"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "i5",
+          "kind": "MCQ",
+          "prompt": "Wo hängt der Kellerschlüssel?",
+          "options": [
+            "neben dem Fenster",
+            "in der Küche",
+            "im Keller",
+            "hinter der Tür im Flur"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "ls-medium-20",
+    "type": "LISTENING",
+    "level": "MEDIUM",
+    "title": "Eine Nachricht von Marco",
+    "topic": "messages",
+    "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+    "estimatedMinutes": 7,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-026",
+      "w-easy-039",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-055",
+      "w-easy-076",
+      "w-medium-017",
+      "w-medium-021",
+      "w-medium-023",
+      "w-medium-057",
+      "w-medium-058",
+      "w-medium-117",
+      "w-medium-141",
+      "w-medium-146",
+      "w-medium-147",
+      "w-medium-148",
+      "w-medium-149",
+      "w-medium-150"
+    ],
+    "listening": {
+      "audioText": "Hallo Aylin, hier ist Marco. Ich habe dir gestern eine Nachricht geschickt, aber du hast nicht geantwortet. Ist dein Handy kaputt? Ich wollte fragen: Kommst du am Freitag zu meinem Geburtstag? Die Party ist nicht bei mir, sondern bei meinem Bruder, denn seine Wohnung ist größer. Du kannst allein kommen oder deine Schwester mitbringen. Leider kann ich dich heute nicht mehr anrufen, aber schreib mir bitte bald!",
+      "speechRate": 0.95,
+      "items": [
+        {
+          "id": "i1",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 2 exactly as you hear it.",
+          "segmentText": "Ich habe dir gestern eine Nachricht geschickt, aber du hast nicht geantwortet.",
+          "acceptedAnswers": [
+            "Ich habe dir gestern eine Nachricht geschickt, aber du hast nicht geantwortet."
+          ]
+        },
+        {
+          "id": "i2",
+          "kind": "MCQ",
+          "prompt": "Was feiert Marco am Freitag?",
+          "options": [
+            "seinen Geburtstag",
+            "eine Hochzeit",
+            "seinen neuen Job",
+            "Silvester"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "i3",
+          "kind": "MCQ",
+          "prompt": "Wo ist die Party?",
+          "options": [
+            "bei Marco",
+            "bei Aylin",
+            "bei Marcos Bruder",
+            "in einem Restaurant"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "i4",
+          "kind": "MCQ",
+          "prompt": "Wen kann Aylin mitbringen?",
+          "options": [
+            "ihren Bruder",
+            "ihre Schwester",
+            "ihre Kollegin",
+            "ihre Eltern"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "i5",
+          "kind": "DICTATION",
+          "prompt": "Write sentence 7 exactly as you hear it.",
+          "segmentText": "Leider kann ich dich heute nicht mehr anrufen, aber schreib mir bitte bald!",
+          "acceptedAnswers": [
+            "Leider kann ich dich heute nicht mehr anrufen, aber schreib mir bitte bald!"
+          ]
+        }
+      ]
+    }
+  }
+]

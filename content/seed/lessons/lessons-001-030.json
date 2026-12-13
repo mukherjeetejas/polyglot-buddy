@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "day-001",
+    "day": 1,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Hallo, Deutsch!",
+    "theme": "greetings",
+    "objectives": [
+      "Greet people and say goodbye",
+      "Ask for and say a name"
+    ],
+    "newWordIds": [
+      "w-easy-001",
+      "w-easy-002",
+      "w-easy-003",
+      "w-easy-004"
+    ],
+    "exerciseIds": [
+      "rd-easy-01",
+      "ls-easy-01"
+    ],
+    "grammarNote": {
+      "title": "Du vs. Sie",
+      "bodyMarkdown": "German has two words for \"you\".\n\n- **du** is informal: use it with friends, family, children and other students.\n- **Sie** (always with a capital S) is formal: use it with adults you don't know, in shops, at the office and with officials.\n\nThe verb changes too:\n\n| | heißen |\n|---|---|\n| ich | heiß**e** |\n| du | heiß**t** |\n| Sie | heiß**en** |\n\nTo ask for a name, say **Wie heißt du?** (informal) or **Wie heißen Sie?** (formal). The answer is **Ich heiße ...**. If you are not sure, start with *Sie*. The other person will offer *du* if they want to.",
+      "examples": [
+        {
+          "de": "Hallo! Wie heißt du?",
+          "en": "Hi! What's your name? (informal)"
+        },
+        {
+          "de": "Guten Tag! Wie heißen Sie?",
+          "en": "Good day! What's your name? (formal)"
+        },
+        {
+          "de": "Ich heiße Priya. Tschüss!",
+          "en": "I'm called Priya. Bye!"
+        }
+      ]
+    },
+    "culturalTip": "In Germany people often shake hands when they meet someone formally. \"Tschüss\" is informal; in shops and offices you will also hear \"Auf Wiedersehen\".",
+    "review": null
+  },
+  {
+    "id": "day-002",
+    "day": 2,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Ich bin ...",
+    "theme": "introductions",
+    "objectives": [
+      "Use ich bin / du bist",
+      "Introduce yourself with your name"
+    ],
+    "newWordIds": [
+      "w-easy-005",
+      "w-easy-006",
+      "w-easy-007",
+      "w-easy-008"
+    ],
+    "exerciseIds": [
+      "wr-easy-01",
+      "rd-easy-02"
+    ],
+    "grammarNote": {
+      "title": "The verb sein (to be)",
+      "bodyMarkdown": "**sein** is the most important verb in German, and it is irregular. Learn these forms by heart:\n\n| person | sein |\n|---|---|\n| ich | **bin** |\n| du | **bist** |\n| er / sie / es | **ist** |\n| wir | **sind** |\n| ihr | **seid** |\n| sie / Sie | **sind** |\n\nUse it to say who you are, where you are and how you are: *Ich bin Anna. Du bist Tom.*\n\nNote: **ich** is written with a small letter, unlike English \"I\". Only the formal **Sie** is always capitalised. Two ways to say your name: *Ich bin Anna.* or *Mein Name ist Anna.*",
+      "examples": [
+        {
+          "de": "Ich bin Mehmet.",
+          "en": "I am Mehmet."
+        },
+        {
+          "de": "Bist du Lena?",
+          "en": "Are you Lena?"
+        },
+        {
+          "de": "Mein Name ist Fatima.",
+          "en": "My name is Fatima."
+        }
+      ]
+    },
+    "culturalTip": "Germans usually introduce themselves with their first name in informal settings, but with their surname at work: \"Guten Tag, Schmidt\" is a common way to answer the phone.",
+    "review": null
+  },
+  {
+    "id": "day-003",
+    "day": 3,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Woher kommst du?",
+    "theme": "origin",
+    "objectives": [
+      "Say where you come from",
+      "Say where you live"
+    ],
+    "newWordIds": [
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-011",
+      "w-easy-012"
+    ],
+    "exerciseIds": [
+      "ls-easy-02",
+      "wr-easy-02"
+    ],
+    "grammarNote": {
+      "title": "Regular verbs in the present tense",
+      "bodyMarkdown": "Most German verbs follow one pattern. Take the infinitive (**wohnen**), remove **-en**, and add an ending:\n\n| person | ending | wohnen | kommen |\n|---|---|---|---|\n| ich | -e | wohn**e** | komm**e** |\n| du | -st | wohn**st** | komm**st** |\n| er / sie / es | -t | wohn**t** | komm**t** |\n| wir | -en | wohn**en** | komm**en** |\n| ihr | -t | wohn**t** | komm**t** |\n| sie / Sie | -en | wohn**en** | komm**en** |\n\n**W-questions** start with the question word, then the verb: *Wo wohnst du?* *Woher kommst du?*\nAnswer with **in** for places you live and **aus** for where you come from: *Ich wohne in Hamburg. Ich komme aus Indien.*",
+      "examples": [
+        {
+          "de": "Woher kommst du? – Ich komme aus Brasilien.",
+          "en": "Where do you come from? – I come from Brazil."
+        },
+        {
+          "de": "Wo wohnt Luca? – Er wohnt in München.",
+          "en": "Where does Luca live? – He lives in Munich."
+        }
+      ]
+    },
+    "culturalTip": "Many people in Germany have roots in other countries, so \"Woher kommst du?\" is a common small-talk question. A friendly answer with your city or country is all that is expected.",
+    "review": null
+  },
+  {
+    "id": "day-004",
+    "day": 4,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Sprichst du Deutsch?",
+    "theme": "languages",
+    "objectives": [
+      "Talk about languages",
+      "Ask yes/no questions"
+    ],
+    "newWordIds": [
+      "w-easy-013",
+      "w-easy-014",
+      "w-easy-015",
+      "w-easy-016"
+    ],
+    "exerciseIds": [
+      "rd-easy-03",
+      "ls-easy-03"
+    ],
+    "grammarNote": {
+      "title": "Yes/no questions: the verb comes first",
+      "bodyMarkdown": "In a statement, the verb is in **position 2**: *Du sprichst Deutsch.*\nIn a yes/no question, the verb moves to **position 1**: *Sprichst du Deutsch?*\n\nThe answer begins with **Ja** or **Nein**: *Ja, ich spreche Deutsch. Nein, ich spreche Englisch.*\n\n**sprechen** changes its vowel with *du* and *er/sie/es*:\n\n| ich | spreche |\n|---|---|\n| du | spr**i**chst |\n| er / sie / es | spr**i**cht |\n| wir / sie / Sie | sprechen |\n\nUseful classroom sentences: *Ich verstehe das nicht.* (I don't understand that.) *Sprechen Sie bitte langsam.* (Please speak slowly.) Use them often: teachers expect them!",
+      "examples": [
+        {
+          "de": "Sprechen Sie Englisch? – Ja, ein bisschen.",
+          "en": "Do you speak English? – Yes, a little."
+        },
+        {
+          "de": "Versteht Tom Deutsch? – Ja, gut.",
+          "en": "Does Tom understand German? – Yes, well."
+        },
+        {
+          "de": "Ich verstehe das nicht.",
+          "en": "I don't understand that."
+        }
+      ]
+    },
+    "culturalTip": "German is an official language in Germany, Austria, Switzerland, Liechtenstein and Luxembourg. Swiss German sounds very different, but the Swiss also understand standard German.",
+    "review": null
+  },
+  {
+    "id": "day-005",
+    "day": 5,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Zahlen von 0 bis 20",
+    "theme": "numbers",
+    "objectives": [
+      "Count from 0 to 20",
+      "Say how old you are"
+    ],
+    "newWordIds": [
+      "w-easy-017",
+      "w-easy-018",
+      "w-easy-019",
+      "w-easy-020"
+    ],
+    "exerciseIds": [
+      "wr-easy-03",
+      "rd-easy-04"
+    ],
+    "grammarNote": {
+      "title": "Numbers 0–20 and age",
+      "bodyMarkdown": "**0–12** must be learned by heart: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf.\n\n**13–19** are the small number + **zehn**: dreizehn, vierzehn, fünfzehn, **sechzehn** (no -s), **siebzehn** (no -en), achtzehn, neunzehn. **20** is zwanzig.\n\nWhen you count, you say **eins**. Before a noun it becomes **ein/eine**: *ein Kind, eine Schwester*.\n\nTo talk about age, use **sein** + number + **Jahre alt**:\n*Wie alt bist du? – Ich bin neunzehn Jahre alt.*\nYou can also leave out \"Jahre alt\": *Ich bin neunzehn.*",
+      "examples": [
+        {
+          "de": "Wie alt bist du? – Ich bin zwanzig Jahre alt.",
+          "en": "How old are you? – I am twenty years old."
+        },
+        {
+          "de": "Das Kind zählt: eins, zwei, drei.",
+          "en": "The child counts: one, two, three."
+        }
+      ]
+    },
+    "culturalTip": "On the phone, Germans often say \"zwo\" instead of \"zwei\" so it does not sound like \"drei\".",
+    "review": null
+  },
+  {
+    "id": "day-006",
+    "day": 6,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Meine Familie",
+    "theme": "family",
+    "objectives": [
+      "Name family members",
+      "Use the verb haben"
+    ],
+    "newWordIds": [
+      "w-easy-021",
+      "w-easy-022",
+      "w-easy-023",
+      "w-easy-024"
+    ],
+    "exerciseIds": [
+      "ls-easy-04",
+      "wr-easy-04"
+    ],
+    "grammarNote": {
+      "title": "The verb haben (to have)",
+      "bodyMarkdown": "**haben** is the second key verb. It is almost regular, but *du* and *er/sie/es* lose the **b**:\n\n| person | haben |\n|---|---|\n| ich | habe |\n| du | **hast** |\n| er / sie / es | **hat** |\n| wir | haben |\n| ihr | habt |\n| sie / Sie | haben |\n\nUse it for family and things you own: *Ich habe eine Schwester. Hast du Kinder?*\n\nGerman nouns have a gender. The word for \"a/an\" follows it: **ein** Vater (masculine), **eine** Mutter (feminine), **ein** Kind (neuter). After *haben*, masculine **ein** becomes **einen**: *Ich habe einen Bruder.* You will practise this \"accusative\" later.",
+      "examples": [
+        {
+          "de": "Ich habe eine Familie in Indien.",
+          "en": "I have a family in India."
+        },
+        {
+          "de": "Hast du Geschwister? – Ja, ich habe einen Bruder.",
+          "en": "Do you have siblings? – Yes, I have a brother."
+        },
+        {
+          "de": "Meine Mutter hat zwei Kinder.",
+          "en": "My mother has two children."
+        }
+      ]
+    },
+    "culturalTip": "Families in Germany are often small; many have one or two children. Grandparents (Großeltern) often live in another town and are visited at weekends or holidays.",
+    "review": null
+  },
+  {
+    "id": "day-007",
+    "day": 7,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Geschwister",
+    "theme": "family",
+    "objectives": [
+      "Talk about brothers and sisters",
+      "Use mein and meine"
+    ],
+    "newWordIds": [
+      "w-easy-025",
+      "w-easy-026",
+      "w-easy-027",
+      "w-easy-028"
+    ],
+    "exerciseIds": [
+      "rd-easy-05",
+      "ls-easy-05"
+    ],
+    "grammarNote": {
+      "title": "der, die, das and mein / meine",
+      "bodyMarkdown": "Every German noun has one of three genders. The article shows it:\n\n- **der** (masculine): der Bruder, der Vater\n- **die** (feminine): die Schwester, die Mutter\n- **das** (neuter): das Kind\n\nThe gender is often not logical (*das Mädchen*, the girl, is neuter), so always learn a noun **with its article**.\n\nThe possessive **mein** (my) follows the same pattern as *ein*:\n- mein Bruder (der), **meine** Schwester (die), mein Kind (das)\n- plural: **meine** Kinder\n\nSo: masculine and neuter → *mein*, feminine and plural → *meine*. The plural article is always **die**: die Brüder, die Schwestern, die Kinder.",
+      "examples": [
+        {
+          "de": "Das ist mein Bruder.",
+          "en": "This is my brother."
+        },
+        {
+          "de": "Meine Schwester heißt Mia.",
+          "en": "My sister is called Mia."
+        },
+        {
+          "de": "Meine Kinder sind zwei und fünf.",
+          "en": "My children are two and five."
+        }
+      ]
+    },
+    "culturalTip": "In Germany children usually call their parents \"Mama\" and \"Papa\", and many adults keep doing so.",
+    "review": null
+  },
+  {
+    "id": "day-008",
+    "day": 8,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Essen und Trinken",
+    "theme": "food",
+    "objectives": [
+      "Say what you eat and drink",
+      "Use essen with its vowel change"
+    ],
+    "newWordIds": [
+      "w-easy-029",
+      "w-easy-030",
+      "w-easy-031",
+      "w-easy-032"
+    ],
+    "exerciseIds": [
+      "wr-easy-05",
+      "rd-easy-06"
+    ],
+    "grammarNote": {
+      "title": "Stem change e → i: essen",
+      "bodyMarkdown": "Some verbs change the vowel in the stem for **du** and **er/sie/es**. *essen* changes **e → i**:\n\n| ich | esse |\n|---|---|\n| du | **isst** |\n| er / sie / es | **isst** |\n| wir | essen |\n| ihr | esst |\n| sie / Sie | essen |\n\nNote that *du isst* and *er isst* are the same, because the stem already ends in **-ss**.\nOther e → i verbs: *sprechen* (du sprichst), *helfen* (du hilfst), *nehmen* (du nimmst).\n\n**trinken** is regular: ich trinke, du trinkst, er trinkt.\n\nFor food in general, use no article: *Ich esse Brot. Ich trinke Wasser.*",
+      "examples": [
+        {
+          "de": "Was isst du? – Ich esse Brot.",
+          "en": "What are you eating? – I am eating bread."
+        },
+        {
+          "de": "Anna trinkt Wasser.",
+          "en": "Anna is drinking water."
+        },
+        {
+          "de": "Wir essen zusammen.",
+          "en": "We eat together."
+        }
+      ]
+    },
+    "culturalTip": "Germany has a huge variety of bread: more than 3,000 kinds are registered. A bakery (Bäckerei) is on almost every corner.",
+    "review": null
+  },
+  {
+    "id": "day-009",
+    "day": 9,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Im Café",
+    "theme": "cafe",
+    "objectives": [
+      "Order a drink",
+      "Say what you like with gern"
+    ],
+    "newWordIds": [
+      "w-easy-033",
+      "w-easy-034",
+      "w-easy-035",
+      "w-easy-036"
+    ],
+    "exerciseIds": [
+      "ls-easy-06",
+      "wr-easy-06"
+    ],
+    "grammarNote": {
+      "title": "Saying what you like: gern",
+      "bodyMarkdown": "To say you like **doing** something, put **gern** after the verb:\n\n- *Ich trinke **gern** Kaffee.* – I like drinking coffee.\n- *Ich trinke **nicht gern** Tee.* – I don't like drinking tea.\n\nThe verb stays in position 2; *gern* comes right after it (or after the subject in a question):\n*Trinkst du **gern** Milch?*\n\n*gern* is an adverb. It does not change its form. In speech you will also hear **gerne**; both are correct.\n\nCompare: *Ich trinke Kaffee.* (a fact) – *Ich trinke gern Kaffee.* (I enjoy it).",
+      "examples": [
+        {
+          "de": "Ich trinke gern Tee mit Milch.",
+          "en": "I like drinking tea with milk."
+        },
+        {
+          "de": "Trinkst du gern Kaffee?",
+          "en": "Do you like drinking coffee?"
+        },
+        {
+          "de": "Tom isst nicht gern Brot.",
+          "en": "Tom doesn't like eating bread."
+        }
+      ]
+    },
+    "culturalTip": "In a German café you usually pay at the table. Say \"Zahlen, bitte!\" and round up the bill a little as a tip (Trinkgeld), for example from 4,60 to 5 euros.",
+    "review": null
+  },
+  {
+    "id": "day-010",
+    "day": 10,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Einkaufen: nicht oder kein?",
+    "theme": "shopping",
+    "objectives": [
+      "Buy simple food",
+      "Say no with nicht and kein"
+    ],
+    "newWordIds": [
+      "w-easy-037",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-040"
+    ],
+    "exerciseIds": [
+      "rd-easy-07",
+      "ls-easy-07"
+    ],
+    "grammarNote": {
+      "title": "Negation: nicht vs. kein",
+      "bodyMarkdown": "German has two ways to say \"not\".\n\n**kein** negates a noun that would have **ein/eine** or **no article**:\n- *Ich habe ein Auto.* → *Ich habe **kein** Auto.*\n- *Ich habe Milch.* → *Ich habe **keine** Milch.*\n*kein* takes the same endings as *ein*: kein, keine, keinen.\n\n**nicht** negates everything else: verbs, adjectives, names, and nouns with *der/die/das*:\n- *Ich kaufe heute **nicht**.*\n- *Das Brot ist **nicht** frisch.*\n- *Das ist **nicht** mein Apfel.*\n\nTip:: if you could say \"ein\" or nothing in front of the noun, use **kein**.",
+      "examples": [
+        {
+          "de": "Ich kaufe keine Äpfel.",
+          "en": "I'm not buying any apples."
+        },
+        {
+          "de": "Der Apfel ist nicht rot.",
+          "en": "The apple is not red."
+        },
+        {
+          "de": "Wir haben kein Brot.",
+          "en": "We have no bread."
+        }
+      ]
+    },
+    "culturalTip": "Bring your own bag when you go shopping in Germany: plastic bags cost extra or are not available at all. At the checkout you pack your things yourself, and quickly.",
+    "review": null
+  },
+  {
+    "id": "day-011",
+    "day": 11,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Mein Haus, meine Wohnung",
+    "theme": "home",
+    "objectives": [
+      "Describe where you live",
+      "Use adjectives after sein"
+    ],
+    "newWordIds": [
+      "w-easy-041",
+      "w-easy-042",
+      "w-easy-043"
+    ],
+    "exerciseIds": [
+      "wr-easy-07",
+      "rd-easy-08"
+    ],
+    "grammarNote": {
+      "title": "Adjectives after sein",
+      "bodyMarkdown": "When an adjective comes **after sein**, it never changes:\n\n- *Das Haus ist **groß**.*\n- *Die Wohnung ist **groß**.*\n- *Die Häuser sind **groß**.*\n\nOnly when an adjective stands **before** a noun does it get an ending (*ein großes Haus*). You will learn those endings later. For now, use the simple pattern **Subject + sein + adjective**.\n\nSmall words help you sound natural:\n- **sehr** (very): *Die Wohnung ist sehr groß.*\n- **nicht** (not): *Das Haus ist nicht groß.*\n- **ein bisschen** (a bit): *Es ist ein bisschen groß.*",
+      "examples": [
+        {
+          "de": "Unsere Wohnung ist groß.",
+          "en": "Our flat is big."
+        },
+        {
+          "de": "Das Haus ist sehr alt.",
+          "en": "The house is very old."
+        },
+        {
+          "de": "Ist die Wohnung groß? – Nein, nicht sehr.",
+          "en": "Is the flat big? – No, not very."
+        }
+      ]
+    },
+    "culturalTip": "About half of all people in Germany rent their home. Flats are often described by the number of rooms, for example a \"3-Zimmer-Wohnung\", where the kitchen and bathroom are not counted.",
+    "review": null
+  },
+  {
+    "id": "day-012",
+    "day": 12,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Zimmer und Küche",
+    "theme": "home",
+    "objectives": [
+      "Name rooms",
+      "Form common plurals"
+    ],
+    "newWordIds": [
+      "w-easy-044",
+      "w-easy-045",
+      "w-easy-046"
+    ],
+    "exerciseIds": [
+      "ls-easy-08",
+      "wr-easy-08"
+    ],
+    "grammarNote": {
+      "title": "Plural forms",
+      "bodyMarkdown": "German plurals have several patterns, so learn each noun with its plural. The plural article is always **die**.\n\n| pattern | singular | plural |\n|---|---|---|\n| no change | das Zimmer | die Zimmer |\n| -e | der Tag | die Tage |\n| umlaut + -e | der Stuhl | die Stühle |\n| -er (+ umlaut) | das Haus | die Häuser |\n| -n / -en | die Küche | die Küchen |\n| -s | das Auto | die Autos |\n\nTips: most feminine nouns ending in **-e** add **-n** (die Küche → die Küchen). Words from English often add **-s**. Nouns ending in **-er** often stay the same.",
+      "examples": [
+        {
+          "de": "Die Wohnung hat drei Zimmer.",
+          "en": "The flat has three rooms."
+        },
+        {
+          "de": "Die Küchen sind klein.",
+          "en": "The kitchens are small."
+        },
+        {
+          "de": "Die Häuser in der Stadt sind groß.",
+          "en": "The houses in the town are big."
+        }
+      ]
+    },
+    "culturalTip": "In Germany a rented flat is often unfurnished, and sometimes even without a kitchen. People take their kitchen with them when they move!",
+    "review": null
+  },
+  {
+    "id": "day-013",
+    "day": 13,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Möbel kaufen",
+    "theme": "furniture",
+    "objectives": [
+      "Name furniture",
+      "Use the accusative with ein"
+    ],
+    "newWordIds": [
+      "w-easy-047",
+      "w-easy-048",
+      "w-easy-049"
+    ],
+    "exerciseIds": [
+      "rd-easy-09",
+      "ls-easy-09"
+    ],
+    "grammarNote": {
+      "title": "The accusative: einen, eine, ein",
+      "bodyMarkdown": "The **direct object** of a verb (the thing you have, buy, need ...) is in the **accusative case**. Only the **masculine** form changes:\n\n| | nominative | accusative |\n|---|---|---|\n| masculine | ein Tisch | **einen** Tisch |\n| feminine | eine Lampe | eine Lampe |\n| neuter | ein Bett | ein Bett |\n| plural | – Stühle | – Stühle |\n\n*kein* and *mein* work the same way: *Ich habe **keinen** Stuhl. Ich suche **meinen** Stuhl.*\n\nVerbs that take the accusative include **haben, kaufen, essen, trinken, möchten, brauchen**. Most verbs with an object work like this.\n*Ich kaufe einen Tisch und ein Bett.*",
+      "examples": [
+        {
+          "de": "Ich kaufe einen Tisch.",
+          "en": "I am buying a table."
+        },
+        {
+          "de": "Wir haben keinen Stuhl.",
+          "en": "We don't have a chair."
+        },
+        {
+          "de": "Das Kind hat ein Bett.",
+          "en": "The child has a bed."
+        }
+      ]
+    },
+    "culturalTip": "Many people in Germany buy second-hand furniture online or at flea markets (Flohmarkt). When someone moves out, they sometimes put free furniture on the street with a sign \"zu verschenken\" (free to take).",
+    "review": null
+  },
+  {
+    "id": "day-014",
+    "day": 14,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Farben",
+    "theme": "colors",
+    "objectives": [
+      "Name colours",
+      "Use den / die / das in the accusative"
+    ],
+    "newWordIds": [
+      "w-easy-050",
+      "w-easy-051",
+      "w-easy-052"
+    ],
+    "exerciseIds": [
+      "wr-easy-09",
+      "rd-easy-10"
+    ],
+    "grammarNote": {
+      "title": "The accusative with der, die, das",
+      "bodyMarkdown": "In the accusative, the definite article changes only for **masculine** nouns: **der → den**.\n\n| | nominative | accusative |\n|---|---|---|\n| masculine | der Stuhl | **den** Stuhl |\n| feminine | die Farbe | die Farbe |\n| neuter | das Bett | das Bett |\n| plural | die Stühle | die Stühle |\n\n*Der Stuhl ist rot. → Ich kaufe **den** roten Stuhl.*\n\nTo ask about colours: **Welche Farbe hat ...?** (What colour is ...?)\n*Welche Farbe hat dein Tisch? – Er ist blau.*\nNote: for *der* nouns use **er** (it), for *die* nouns **sie**, for *das* nouns **es**. So a table is \"he\" and a colour is \"she\" in German!",
+      "examples": [
+        {
+          "de": "Welche Farbe hat das Auto? – Es ist rot.",
+          "en": "What colour is the car? – It is red."
+        },
+        {
+          "de": "Ich nehme den Stuhl.",
+          "en": "I'll take the chair."
+        },
+        {
+          "de": "Der Tisch ist blau.",
+          "en": "The table is blue."
+        }
+      ]
+    },
+    "culturalTip": "Recycling bins in Germany are colour-coded: blue for paper, yellow for packaging, brown or green for organic waste, and black or grey for everything else.",
+    "review": null
+  },
+  {
+    "id": "day-015",
+    "day": 15,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Die Woche",
+    "theme": "week",
+    "objectives": [
+      "Name the days of the week",
+      "Start a sentence with a time word"
+    ],
+    "newWordIds": [
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-055"
+    ],
+    "exerciseIds": [
+      "ls-easy-10",
+      "wr-easy-10"
+    ],
+    "grammarNote": {
+      "title": "The verb is always in position 2",
+      "bodyMarkdown": "In a German statement, the conjugated verb is **always the second element**. The first position can be the subject, but also a time word:\n\n| position 1 | position 2 (verb) | rest |\n|---|---|---|\n| Ich | **gehe** | heute ins Kino. |\n| Heute | **gehe** | ich ins Kino. |\n| Am Montag | **arbeite** | ich. |\n\nWhen something else comes first, the subject moves **behind** the verb. Never say ~~Heute ich gehe~~.\n\nDays of the week are masculine: **der Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag**. \"On Monday\" is **am Montag**, and \"every Monday\" is **montags**, written with a small letter.",
+      "examples": [
+        {
+          "de": "Heute ist Freitag.",
+          "en": "Today is Friday."
+        },
+        {
+          "de": "Am Sonntag schlafe ich lange.",
+          "en": "On Sunday I sleep in."
+        },
+        {
+          "de": "Die Woche hat sieben Tage.",
+          "en": "The week has seven days."
+        }
+      ]
+    },
+    "culturalTip": "In Germany most shops are closed on Sundays. Sunday is a quiet day: people go for walks, visit family or meet friends for \"Kaffee und Kuchen\".",
+    "review": null
+  },
+  {
+    "id": "day-016",
+    "day": 16,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Wie spät ist es?",
+    "theme": "time",
+    "objectives": [
+      "Ask for and tell the time",
+      "Say when something happens"
+    ],
+    "newWordIds": [
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-058"
+    ],
+    "exerciseIds": [
+      "rd-easy-11",
+      "ls-easy-11"
+    ],
+    "grammarNote": {
+      "title": "Telling the time",
+      "bodyMarkdown": "To ask the time: **Wie spät ist es?** or **Wie viel Uhr ist es?**\n\n**Official time** (radio, trains, timetables) uses 24 hours: *Es ist 14 Uhr 30* (vierzehn Uhr dreißig).\n\n**Everyday time** uses 12 hours:\n- 8:00 – *acht Uhr*\n- 8:15 – *Viertel nach acht*\n- 8:45 – *Viertel vor neun*\n- 8:30 – ***halb neun*** (half **to** nine, not half past eight!)\n\nTo say **when** something happens, use **um**: *Der Kurs beginnt **um** neun Uhr.*\n**Uhr** means \"o'clock\" and also \"clock\" or \"watch\"; **Stunde** means \"hour\" (a length of time): *Der Film dauert zwei Stunden.*",
+      "examples": [
+        {
+          "de": "Wie spät ist es? – Es ist halb drei.",
+          "en": "What time is it? – It is half past two."
+        },
+        {
+          "de": "Ich arbeite um acht Uhr.",
+          "en": "I work at eight o'clock."
+        },
+        {
+          "de": "Hast du um zehn Uhr Zeit?",
+          "en": "Do you have time at ten o'clock?"
+        }
+      ]
+    },
+    "culturalTip": "Being on time (Pünktlichkeit) matters a lot in Germany. If you will be more than five minutes late for a meeting, send a short message.",
+    "review": null
+  },
+  {
+    "id": "day-017",
+    "day": 17,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Mein Tag",
+    "theme": "routine",
+    "objectives": [
+      "Describe parts of the day",
+      "Use schlafen with its vowel change"
+    ],
+    "newWordIds": [
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-061"
+    ],
+    "exerciseIds": [
+      "wr-easy-11",
+      "rd-easy-12"
+    ],
+    "grammarNote": {
+      "title": "Stem change a → ä and parts of the day",
+      "bodyMarkdown": "Some verbs change **a → ä** for *du* and *er/sie/es*:\n\n| | schlafen | fahren |\n|---|---|---|\n| ich | schlafe | fahre |\n| du | schl**ä**fst | f**ä**hrst |\n| er / sie / es | schl**ä**ft | f**ä**hrt |\n| wir | schlafen | fahren |\n\nThe plural forms stay regular.\n\n**Parts of the day** use **am**: *am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend*, but **in der Nacht** (at night).\n\n**Guten Morgen! Guten Tag! Guten Abend! Gute Nacht!** are greetings for the different times of day. *Gute Nacht* is only said when someone goes to bed or leaves late at night.\n\nWord order reminder: *Am Abend **schläft** das Kind.* (time first, then verb, then subject)",
+      "examples": [
+        {
+          "de": "Am Morgen trinke ich Kaffee.",
+          "en": "In the morning I drink coffee."
+        },
+        {
+          "de": "Das Baby schläft am Nachmittag.",
+          "en": "The baby sleeps in the afternoon."
+        },
+        {
+          "de": "Am Abend bin ich zu Hause.",
+          "en": "In the evening I am at home."
+        }
+      ]
+    },
+    "culturalTip": "Quiet hours (Ruhezeit) are taken seriously in German apartment buildings: usually from 10 p.m. to 6 a.m. and often all day on Sundays.",
+    "review": null
+  },
+  {
+    "id": "day-018",
+    "day": 18,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Was machst du?",
+    "theme": "activities",
+    "objectives": [
+      "Talk about daily activities",
+      "Conjugate verbs like arbeiten"
+    ],
+    "newWordIds": [
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-064"
+    ],
+    "exerciseIds": [
+      "ls-easy-12",
+      "wr-easy-12"
+    ],
+    "grammarNote": {
+      "title": "Verbs with a stem ending in -t or -d",
+      "bodyMarkdown": "If the stem of a verb ends in **-t** or **-d**, add an extra **-e-** before the endings **-st** and **-t**. Otherwise the word is hard to pronounce.\n\n| | arbeiten | machen (normal) |\n|---|---|---|\n| ich | arbeite | mache |\n| du | arbeit**est** | machst |\n| er / sie / es | arbeit**et** | macht |\n| wir | arbeiten | machen |\n| ihr | arbeit**et** | macht |\n\nThe same happens with *finden* (du find**est**), *warten* (er wart**et**) and *reden*.\n\n**gehen** is regular in the present: ich gehe, du gehst, er geht. Use it for going on foot and for activities: *ins Kino gehen, schlafen gehen*.",
+      "examples": [
+        {
+          "de": "Arbeitest du heute?",
+          "en": "Are you working today?"
+        },
+        {
+          "de": "Mehmet arbeitet in einem Café.",
+          "en": "Mehmet works in a café."
+        },
+        {
+          "de": "Was machst du am Abend? – Ich gehe ins Kino.",
+          "en": "What are you doing this evening? – I am going to the cinema."
+        }
+      ]
+    },
+    "culturalTip": "A full-time working week in Germany is usually 38 to 40 hours, and employees have at least 20 days of paid holiday a year; most get 25 to 30.",
+    "review": null
+  },
+  {
+    "id": "day-019",
+    "day": 19,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Der Körper",
+    "theme": "body",
+    "objectives": [
+      "Name parts of the body",
+      "Use possessive articles"
+    ],
+    "newWordIds": [
+      "w-easy-065",
+      "w-easy-066",
+      "w-easy-067"
+    ],
+    "exerciseIds": [
+      "rd-easy-13",
+      "ls-easy-13"
+    ],
+    "grammarNote": {
+      "title": "Possessive articles: mein, dein, sein, ihr",
+      "bodyMarkdown": "Possessive articles say whose something is. They take the same endings as **ein**:\n\n| person | possessive | example |\n|---|---|---|\n| ich | **mein** | mein Kopf, meine Hand |\n| du | **dein** | dein Kopf, deine Hand |\n| er / es | **sein** | sein Kopf, seine Hand |\n| sie (she) | **ihr** | ihr Kopf, ihre Hand |\n| Sie (formal) | **Ihr** | Ihr Kopf, Ihre Hand |\n\nMasculine and neuter: no ending. Feminine and plural: **-e**.\n*Meine Augen sind blau. Seine Hand ist kalt.*\n\nCareful: *sein* (his) looks like the verb *sein* (to be), and *ihr* can mean \"her\" or \"you (plural)\". The context tells you which one it is.",
+      "examples": [
+        {
+          "de": "Meine Augen sind braun.",
+          "en": "My eyes are brown."
+        },
+        {
+          "de": "Lena hat kalte Hände. Ihre Hände sind kalt.",
+          "en": "Lena has cold hands. Her hands are cold."
+        },
+        {
+          "de": "Wie ist dein Kopf? Besser?",
+          "en": "How is your head? Better?"
+        }
+      ]
+    },
+    "culturalTip": "If you feel ill in Germany, you usually call your family doctor (Hausarzt) in the morning. Employees need a doctor's note if they are off sick for more than three days.",
+    "review": null
+  },
+  {
+    "id": "day-020",
+    "day": 20,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Das Wetter",
+    "theme": "weather",
+    "objectives": [
+      "Talk about the weather",
+      "Use impersonal es"
+    ],
+    "newWordIds": [
+      "w-easy-068",
+      "w-easy-069",
+      "w-easy-070"
+    ],
+    "exerciseIds": [
+      "wr-easy-13",
+      "rd-easy-14"
+    ],
+    "grammarNote": {
+      "title": "Impersonal es",
+      "bodyMarkdown": "When you talk about the weather, the subject is **es** (it), just like in English:\n\n- *Es ist kalt.* – It is cold.\n- *Es ist warm.* – It is warm.\n- *Es regnet.* – It is raining.\n- *Es schneit.* – It is snowing.\n\nGerman has no special \"-ing\" form: *es regnet* means both \"it rains\" and \"it is raining\".\n\n**es** stays in the sentence even when something else comes first: *Heute ist **es** kalt.*\n\nAsk about the weather with **Wie ist das Wetter?** and answer with *Das Wetter ist schön / schlecht* or *Die Sonne scheint*.",
+      "examples": [
+        {
+          "de": "Wie ist das Wetter in Berlin? – Es ist kalt.",
+          "en": "What is the weather like in Berlin? – It is cold."
+        },
+        {
+          "de": "Heute scheint die Sonne.",
+          "en": "Today the sun is shining."
+        },
+        {
+          "de": "Im Januar ist es sehr kalt.",
+          "en": "In January it is very cold."
+        }
+      ]
+    },
+    "culturalTip": "German weather changes quickly, especially in April (\"April, April, der macht, was er will\"). Many people carry an umbrella or a rain jacket just in case.",
+    "review": null
+  },
+  {
+    "id": "day-021",
+    "day": 21,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Jahreszeiten",
+    "theme": "seasons",
+    "objectives": [
+      "Name the seasons",
+      "Say what happens in each season"
+    ],
+    "newWordIds": [
+      "w-easy-071",
+      "w-easy-072",
+      "w-easy-073"
+    ],
+    "exerciseIds": [
+      "ls-easy-14",
+      "wr-easy-14"
+    ],
+    "grammarNote": {
+      "title": "Seasons and months with im",
+      "bodyMarkdown": "The four seasons are all masculine: **der Frühling, der Sommer, der Herbst, der Winter**. The months are masculine too: *der Januar, der Februar, der März* ...\n\nTo say \"in\" a season or month, use **im** (= in + dem):\n- *im Sommer* – in summer\n- *im Winter* – in winter\n- *im Mai* – in May\n\nRemember: after a time phrase in position 1, the verb comes next, then the subject:\n*Im Sommer **ist** es warm. Im Herbst **regnet** es oft.*\n\n**regnen** only has the form *es regnet* in daily use; the subject is always *es*.",
+      "examples": [
+        {
+          "de": "Im Sommer ist es warm.",
+          "en": "In summer it is warm."
+        },
+        {
+          "de": "Im Herbst regnet es oft.",
+          "en": "In autumn it often rains."
+        },
+        {
+          "de": "Mein Geburtstag ist im Mai.",
+          "en": "My birthday is in May."
+        }
+      ]
+    },
+    "culturalTip": "German summers are mild compared to India: often 20 to 30 degrees. Many homes have no air conditioning, so people air their rooms in the early morning and close the shutters during the day.",
+    "review": null
+  },
+  {
+    "id": "day-022",
+    "day": 22,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Fragen stellen",
+    "theme": "questions",
+    "objectives": [
+      "Ask W-questions",
+      "Tell wer, was and wo apart"
+    ],
+    "newWordIds": [
+      "w-easy-074",
+      "w-easy-075",
+      "w-easy-076"
+    ],
+    "exerciseIds": [
+      "rd-easy-15",
+      "ls-easy-15"
+    ],
+    "grammarNote": {
+      "title": "W-questions",
+      "bodyMarkdown": "W-questions ask for information. The question word comes **first**, the verb **second**:\n\n| question word | meaning | example |\n|---|---|---|\n| **wer** | who | *Wer ist das?* |\n| **was** | what | *Was machst du?* |\n| **wo** | where | *Wo wohnst du?* |\n| **woher** | where from | *Woher kommst du?* |\n| **wie** | how | *Wie heißt du?* |\n| **wann** | when | *Wann kommst du?* |\n| **warum** | why | *Warum lernst du Deutsch?* |\n\nWatch out for false friends: German **wer** = who, **wo** = where, **was** = what.\nThe voice goes **down** at the end of a W-question, but **up** in a yes/no question.",
+      "examples": [
+        {
+          "de": "Wer ist das? – Das ist meine Schwester.",
+          "en": "Who is that? – That is my sister."
+        },
+        {
+          "de": "Was trinkst du? – Wasser.",
+          "en": "What are you drinking? – Water."
+        },
+        {
+          "de": "Ich frage: Wann kommt der Bus?",
+          "en": "I ask: When does the bus come?"
+        }
+      ]
+    },
+    "culturalTip": "Germans often ask direct questions and give direct answers. It is not rude; it is considered clear and efficient.",
+    "review": null
+  },
+  {
+    "id": "day-023",
+    "day": 23,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "In, mit, für",
+    "theme": "prepositions",
+    "objectives": [
+      "Use three common prepositions",
+      "Say who something is for"
+    ],
+    "newWordIds": [
+      "w-easy-077",
+      "w-easy-078",
+      "w-easy-079"
+    ],
+    "exerciseIds": [
+      "wr-easy-15",
+      "rd-easy-16"
+    ],
+    "grammarNote": {
+      "title": "Three useful prepositions",
+      "bodyMarkdown": "Prepositions decide the case of the noun after them. Learn them in chunks first.\n\n**für** (for) always takes the **accusative**:\n*für mich, für dich, für den Vater, für meinen Bruder*\n\n**mit** (with, by) always takes the **dative**:\n*mit dem Bus, mit der Familie, mit meinem Freund*\n\n**in** (in) answers \"where?\" with the **dative**:\n*in der Küche, im Haus (in + dem), in Berlin*\n\nFor now, learn these phrases as fixed expressions: *mit dem Auto fahren, mit Milch, im Zimmer, in der Stadt, für dich*. You will learn the full dative table in level A2.",
+      "examples": [
+        {
+          "de": "Der Tee ist für dich.",
+          "en": "The tea is for you."
+        },
+        {
+          "de": "Ich fahre mit dem Bus.",
+          "en": "I go by bus."
+        },
+        {
+          "de": "Wir sind in der Küche.",
+          "en": "We are in the kitchen."
+        }
+      ]
+    },
+    "culturalTip": "Public transport in German cities is very good. One ticket is usually valid for buses, trams and trains in the whole city zone.",
+    "review": null
+  },
+  {
+    "id": "day-024",
+    "day": 24,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Wie geht es dir?",
+    "theme": "describing",
+    "objectives": [
+      "Say how you are",
+      "Make adjectives stronger or weaker"
+    ],
+    "newWordIds": [
+      "w-easy-080",
+      "w-easy-081",
+      "w-easy-082"
+    ],
+    "exerciseIds": [
+      "ls-easy-16",
+      "wr-easy-16"
+    ],
+    "grammarNote": {
+      "title": "sehr, zu, nicht so + adjective",
+      "bodyMarkdown": "Small words before an adjective change its strength:\n\n- **sehr** (very): *Ich bin **sehr** müde.*\n- **ziemlich** (quite): *Das Wetter ist **ziemlich** schön.*\n- **zu** (too, negative!): *Der Kaffee ist **zu** heiß.*\n- **nicht so** (not so): *Es geht mir **nicht so** gut.*\n\n**Wie geht es dir?** / **Wie geht es Ihnen?** means \"How are you?\". Typical answers:\n*Sehr gut, danke! – Gut. – Es geht. – Nicht so gut. – Schlecht.* After answering, ask back: *Und dir?* or *Und Ihnen?*\n\nThe irregular comparison of **gut** is worth learning now: **gut – besser – am besten**.",
+      "examples": [
+        {
+          "de": "Wie geht es dir? – Danke, sehr gut!",
+          "en": "How are you? – Very well, thanks!"
+        },
+        {
+          "de": "Ich bin heute zu müde.",
+          "en": "I am too tired today."
+        },
+        {
+          "de": "Das Buch ist ziemlich gut.",
+          "en": "The book is quite good."
+        }
+      ]
+    },
+    "culturalTip": "\"Wie geht es Ihnen?\" is a real question in Germany, not just a greeting. People may answer honestly, so be ready for more than \"fine\".",
+    "review": null
+  },
+  {
+    "id": "day-025",
+    "day": 25,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Freunde",
+    "theme": "friends",
+    "objectives": [
+      "Talk about friends",
+      "Form female nouns with -in"
+    ],
+    "newWordIds": [
+      "w-easy-083",
+      "w-easy-084",
+      "w-easy-085"
+    ],
+    "exerciseIds": [
+      "rd-easy-17",
+      "ls-easy-17"
+    ],
+    "grammarNote": {
+      "title": "Female nouns with -in",
+      "bodyMarkdown": "Many nouns for people have a male form and a female form with **-in**. The female form is always **die**:\n\n| male (der) | female (die) |\n|---|---|\n| der Freund | die Freund**in** |\n| der Lehrer | die Lehrer**in** |\n| der Student | die Student**in** |\n| der Arzt | die **Ä**rzt**in** |\n\nThe plural of *-in* is **-innen**: *die Freundinnen, die Lehrerinnen*.\n\nNote: **mein Freund / meine Freundin** often means \"my boyfriend / girlfriend\". For a friend in general, Germans say *ein Freund von mir* or *eine Freundin von mir*. In job ads you often see both forms together, e.g. *Lehrer/in*.",
+      "examples": [
+        {
+          "de": "Meine Freundin heißt Fatima.",
+          "en": "My (girl)friend is called Fatima."
+        },
+        {
+          "de": "Ein Freund von mir spielt Gitarre.",
+          "en": "A friend of mine plays guitar."
+        },
+        {
+          "de": "Die Lehrerinnen sind nett.",
+          "en": "The (female) teachers are nice."
+        }
+      ]
+    },
+    "culturalTip": "Germans can seem reserved with strangers, but friendships, once made, are often very close and last a long time.",
+    "review": null
+  },
+  {
+    "id": "day-026",
+    "day": 26,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Hobbys",
+    "theme": "hobbies",
+    "objectives": [
+      "Talk about free-time activities",
+      "Use lesen with its vowel change"
+    ],
+    "newWordIds": [
+      "w-easy-086",
+      "w-easy-087",
+      "w-easy-088"
+    ],
+    "exerciseIds": [
+      "wr-easy-17",
+      "rd-easy-18"
+    ],
+    "grammarNote": {
+      "title": "Stem change e → ie: lesen",
+      "bodyMarkdown": "Some verbs change **e → ie** for *du* and *er/sie/es*:\n\n| | lesen | sehen |\n|---|---|---|\n| ich | lese | sehe |\n| du | l**ie**st | s**ie**hst |\n| er / sie / es | l**ie**st | s**ie**ht |\n| wir | lesen | sehen |\n\n*lesen* has **du liest** (not ~~liesst~~): the *s* of the stem and the *s* of the ending merge.\n\n**hören** is regular: ich höre, du hörst, er hört. *Musik hören* = to listen to music (no extra preposition, unlike English \"listen **to**\").\n\nCombine with **gern** to talk about hobbies: *Ich lese gern. Hörst du gern Musik?* To ask about hobbies in general, say *Was machst du gern?*",
+      "examples": [
+        {
+          "de": "Was liest du gerade?",
+          "en": "What are you reading at the moment?"
+        },
+        {
+          "de": "Mein Vater hört gern Musik.",
+          "en": "My father likes listening to music."
+        },
+        {
+          "de": "Priya liest jeden Abend.",
+          "en": "Priya reads every evening."
+        }
+      ]
+    },
+    "culturalTip": "Germany has many public libraries (Stadtbibliothek). Membership is cheap, and you can borrow books, films and even board games.",
+    "review": null
+  },
+  {
+    "id": "day-027",
+    "day": 27,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Frühstück",
+    "theme": "breakfast",
+    "objectives": [
+      "Talk about breakfast",
+      "Use food words with and without an article"
+    ],
+    "newWordIds": [
+      "w-easy-089",
+      "w-easy-090",
+      "w-easy-091"
+    ],
+    "exerciseIds": [
+      "ls-easy-18",
+      "wr-easy-18"
+    ],
+    "grammarNote": {
+      "title": "Food with and without an article",
+      "bodyMarkdown": "For **food and drinks in general** (an amount you don't count), German uses **no article**:\n*Ich esse Brot. Ich trinke Kaffee. Wir kaufen Milch.*\n\nUse **ein/eine** for one countable item:\n*Ich esse **einen** Apfel. Ich trinke **einen** Kaffee.* (= a cup of coffee)\n\nUse **der/die/das** for a specific item you both know:\n*Der Kaffee ist lecker.* (this coffee here)\n\nFixed phrases:\n- **zum Frühstück** – for breakfast\n- **zum Mittagessen** – for lunch\n- **zum Abendessen** – for dinner\n\nIn the evening many Germans eat a cold meal with bread, called *Abendbrot*.",
+      "examples": [
+        {
+          "de": "Zum Frühstück esse ich Brot mit Käse.",
+          "en": "For breakfast I eat bread with cheese."
+        },
+        {
+          "de": "Ich koche Tee.",
+          "en": "I make tea."
+        },
+        {
+          "de": "Das Frühstück ist lecker.",
+          "en": "The breakfast is delicious."
+        }
+      ]
+    },
+    "culturalTip": "A typical German breakfast is bread or rolls (Brötchen) with butter, jam, cheese or cold meat. On weekends many families enjoy a long breakfast together.",
+    "review": null
+  },
+  {
+    "id": "day-028",
+    "day": 28,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Im Restaurant",
+    "theme": "restaurant",
+    "objectives": [
+      "Order food politely",
+      "Ask for the bill"
+    ],
+    "newWordIds": [
+      "w-easy-092",
+      "w-easy-093",
+      "w-easy-094"
+    ],
+    "exerciseIds": [
+      "rd-easy-19",
+      "ls-easy-19"
+    ],
+    "grammarNote": {
+      "title": "möchte + noun or infinitive",
+      "bodyMarkdown": "**möchte** (would like) is the polite way to order and to say what you want:\n\n| ich | möchte |\n|---|---|\n| du | möchtest |\n| er / sie / es | möchte |\n| wir / sie / Sie | möchten |\n\nNote: *ich* and *er/sie/es* have the **same** form (no -t).\n\nWith a noun (accusative): *Ich möchte **einen** Tee.*\n\nWith another verb: the second verb goes to the **end** of the sentence in the infinitive:\n*Ich möchte bitte **bezahlen**.*\n*Wir möchten Pizza **essen**.*\n\nThis \"sentence bracket\" (verb in position 2, infinitive at the end) is very common in German.",
+      "examples": [
+        {
+          "de": "Ich möchte einen Kaffee, bitte.",
+          "en": "I would like a coffee, please."
+        },
+        {
+          "de": "Möchten Sie bezahlen?",
+          "en": "Would you like to pay?"
+        },
+        {
+          "de": "Wir möchten heute Fisch essen.",
+          "en": "We would like to eat fish today."
+        }
+      ]
+    },
+    "culturalTip": "In restaurants, tap water is not served automatically; you usually order bottled water. When paying, tell the waiter the total including the tip, e.g. \"28 Euro, bitte\".",
+    "review": null
+  },
+  {
+    "id": "day-029",
+    "day": 29,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Schule und Lernen",
+    "theme": "school",
+    "objectives": [
+      "Talk about school and learning",
+      "Use dein and Ihr correctly"
+    ],
+    "newWordIds": [
+      "w-easy-095",
+      "w-easy-096",
+      "w-easy-097"
+    ],
+    "exerciseIds": [
+      "wr-easy-19",
+      "rd-easy-20"
+    ],
+    "grammarNote": {
+      "title": "dein vs. Ihr",
+      "bodyMarkdown": "There are two words for \"your\", just as there are two words for \"you\":\n\n| you | your |\n|---|---|\n| du (informal) | **dein / deine** |\n| Sie (formal) | **Ihr / Ihre** |\n\nThe formal **Ihr** is always written with a capital **I**.\n\n- *Wie heißt **deine** Lehrerin?* (talking to a friend)\n- *Wie ist **Ihr** Name?* (talking to an official)\n\nBoth take the same endings as *ein*: *dein Buch, deine Schule, deinen Stuhl*.\n\n**lernen** means both \"to learn\" and \"to study (for a test)\": *Ich lerne für den Test.* For studying at university, Germans use *studieren*.",
+      "examples": [
+        {
+          "de": "Wie heißt deine Schule?",
+          "en": "What is your school called?"
+        },
+        {
+          "de": "Wie ist Ihr Name, bitte?",
+          "en": "What is your name, please?"
+        },
+        {
+          "de": "Wir lernen jeden Tag neue Wörter.",
+          "en": "We learn new words every day."
+        }
+      ]
+    },
+    "culturalTip": "In Germany children start school at about six. Many schools finish at lunchtime, so the afternoon is often for homework, sports or music.",
+    "review": null
+  },
+  {
+    "id": "day-030",
+    "day": 30,
+    "level": "EASY",
+    "kind": "LEARN",
+    "title": "Unterwegs in der Stadt",
+    "theme": "town",
+    "objectives": [
+      "Talk about getting around town",
+      "Use fahren and mit + transport"
+    ],
+    "newWordIds": [
+      "w-easy-098",
+      "w-easy-099",
+      "w-easy-100"
+    ],
+    "exerciseIds": [
+      "ls-easy-20",
+      "wr-easy-20"
+    ],
+    "grammarNote": {
+      "title": "fahren vs. gehen; mit + transport",
+      "bodyMarkdown": "**gehen** means going **on foot**. **fahren** means going **by vehicle** (car, bus, train, bike):\n*Ich **gehe** zur Schule.* (I walk.) – *Ich **fahre** zur Schule.* (I take a vehicle.)\n\n*fahren* changes **a → ä**: *du fährst, er fährt*.\n\nUse **mit** + dative for the means of transport:\n- *mit **dem** Auto, mit **dem** Bus, mit **dem** Fahrrad* (der/das → dem)\n- *mit **der** U-Bahn, mit **der** Straßenbahn* (die → der)\n\nBut: **zu Fuß** gehen = to walk.\n\nWord order: time – manner – place: *Ich fahre **heute mit dem Bus in die Stadt**.*",
+      "examples": [
+        {
+          "de": "Fährst du mit dem Auto?",
+          "en": "Are you going by car?"
+        },
+        {
+          "de": "Ich gehe zu Fuß in die Stadt.",
+          "en": "I walk into town."
+        },
+        {
+          "de": "Anna fährt heute mit der U-Bahn.",
+          "en": "Anna is taking the underground today."
+        }
+      ]
+    },
+    "culturalTip": "Cycling is very popular in German cities, and bike lanes are common. Don't walk on the bike lane (usually red): cyclists ring their bell and may not stop.",
+    "review": null
+  }
+]

@@ -1,0 +1,3004 @@
+[
+  {
+    "id": "rd-hard-01",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Stadt oder Land?",
+    "topic": "opinions",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-012",
+      "w-easy-016",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-041",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-053",
+      "w-easy-056",
+      "w-easy-063",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-085",
+      "w-easy-092",
+      "w-easy-098",
+      "w-easy-099",
+      "w-easy-100",
+      "w-hard-001",
+      "w-hard-002",
+      "w-hard-003",
+      "w-hard-004",
+      "w-hard-006",
+      "w-hard-007",
+      "w-medium-006",
+      "w-medium-021",
+      "w-medium-035",
+      "w-medium-089",
+      "w-medium-090",
+      "w-medium-096",
+      "w-medium-098",
+      "w-medium-114",
+      "w-medium-121",
+      "w-medium-122",
+      "w-medium-149"
+    ],
+    "reading": {
+      "passageDe": "In unserem Onlineforum haben wir gefragt: Wo lebt man besser, in der Stadt oder auf dem Land? Hier sind zwei Antworten.\n\nMilan, 29, Leipzig: Meiner Meinung nach hat das Leben in der Stadt mehr Vorteile. Ich brauche kein Auto, weil Busse und Bahnen fast rund um die Uhr fahren. Außerdem gibt es viele Kinos, Cafés und Konzerte. Ein Nachteil ist natürlich die Miete. Für meine kleine Wohnung zahle ich fast die Hälfte meines Gehalts. Eigentlich würde ich gern mehr Platz haben, aber für mich ist das Angebot an Kultur wichtiger. Ich bin der Meinung, dass man in der Stadt einfach mehr erleben kann.\n\nGrete, 41, ein Dorf bei Kassel: Ich stimme Milan nur teilweise zu. Ja, in der Stadt ist mehr los. Aber ich finde, dass Ruhe und Natur auch viel wert sind. Wir haben ein Haus mit Garten, und unsere Kinder können draußen spielen. Das stärkste Argument für das Land ist für mich aber die Gemeinschaft: Hier kennt jeder jeden, und die Nachbarn helfen sich. Der größte Nachteil ist der Verkehr: Ohne Auto geht es nicht, denn der Bus fährt nur dreimal am Tag. Milans Argumente überzeugen mich trotzdem nicht. Ich möchte nicht zurück in die Stadt.",
+      "passageEn": "In our online forum we asked: Where is life better, in the city or in the countryside? Here are two answers.\n\nMilan, 29, Leipzig: In my opinion, life in the city has more advantages. I don't need a car, because buses and trains run almost around the clock. Besides, there are lots of cinemas, cafés and concerts. One disadvantage is the rent, of course. For my small flat I pay almost half of my salary. Actually I would like to have more space, but for me the cultural offer is more important. I am of the opinion that you can simply experience more in the city.\n\nGrete, 41, a village near Kassel: I only partly agree with Milan. Yes, there is more going on in the city. But I think that peace and nature are also worth a lot. We have a house with a garden, and our children can play outside. For me, though, the strongest argument for the countryside is the community: here everyone knows everyone, and the neighbours help each other. The biggest disadvantage is transport: it doesn't work without a car, because the bus only runs three times a day. Milan's arguments still don't convince me. I don't want to go back to the city.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Warum braucht Milan kein Auto?",
+          "options": [
+            "Busse und Bahnen fahren fast rund um die Uhr.",
+            "Er wohnt direkt neben seiner Arbeit.",
+            "Er fährt lieber Fahrrad.",
+            "Ein Auto ist in Leipzig verboten."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich brauche kein Auto, weil Busse und Bahnen fast rund um die Uhr fahren.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Was ist für Milan der größte Nachteil der Stadt?",
+          "options": [
+            "der Lärm",
+            "die vielen Touristen",
+            "die hohe Miete",
+            "die schlechte Luft"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Ein Nachteil ist natürlich die Miete. Für meine kleine Wohnung zahle ich fast die Hälfte meines Gehalts.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Milan ist mit der Größe seiner Wohnung völlig zufrieden.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Eigentlich würde ich gern mehr Platz haben, ...\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Grete stimmt Milan in einem Punkt zu.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich stimme Milan nur teilweise zu. Ja, in der Stadt ist mehr los.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was ist für Grete das stärkste Argument für das Land?",
+          "options": [
+            "der große Garten",
+            "die Gemeinschaft",
+            "die niedrigen Preise",
+            "die guten Schulen"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Das stärkste Argument für das Land ist für mich aber die Gemeinschaft.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wie oft fährt in Gretes Dorf der Bus?",
+          "options": [
+            "jede Stunde",
+            "nur am Wochenende",
+            "zweimal pro Woche",
+            "dreimal am Tag"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... der Bus fährt nur dreimal am Tag.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Grete möchte wieder in der Stadt wohnen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich möchte nicht zurück in die Stadt.\""
+        },
+        {
+          "id": "q8",
+          "kind": "TRUE_FALSE",
+          "prompt": "Milan findet das kulturelle Angebot wichtiger als eine große Wohnung.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... aber für mich ist das Angebot an Kultur wichtiger.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-02",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Diskussion im Deutschkurs: Handys in der Schule",
+    "topic": "discussion",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-015",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-039",
+      "w-easy-054",
+      "w-easy-055",
+      "w-easy-066",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-083",
+      "w-easy-088",
+      "w-easy-095",
+      "w-easy-096",
+      "w-hard-001",
+      "w-hard-004",
+      "w-hard-008",
+      "w-hard-009",
+      "w-hard-010",
+      "w-hard-011",
+      "w-hard-012",
+      "w-hard-013",
+      "w-hard-014",
+      "w-medium-017",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-025",
+      "w-medium-079",
+      "w-medium-082",
+      "w-medium-118",
+      "w-medium-146"
+    ],
+    "reading": {
+      "passageDe": "Letzte Woche haben wir im Deutschkurs über ein aktuelles Thema diskutiert: Sollen Handys in der Schule verboten werden? Unsere Lehrerin, Frau Okafor, hat die Klasse in zwei Gruppen geteilt. Jede Gruppe musste Argumente sammeln.\n\nDie erste Gruppe war für ein Verbot. Sie behauptete, dass Schüler ohne Handy besser aufpassen. Außerdem sprechen sie in der Pause mehr miteinander, statt nur auf den Bildschirm zu schauen. Lukas erzählte, dass seine Tochter in einer Schule ohne Handys ist und dort mehr Freunde gefunden hat.\n\nDie zweite Gruppe widersprach. Ihrer Meinung nach gehört das Handy heute zum Leben. Man kann damit Wörter nachschlagen, Videos für den Unterricht ansehen und im Notfall die Eltern anrufen. Amira sagte: „Die Kinder müssen lernen, das Handy richtig zu benutzen. Ein Verbot hilft dabei nicht.“\n\nDie Diskussion war lebhaft, und manchmal sprachen alle gleichzeitig. Trotzdem blieben alle höflich. Am Ende fragte Frau Okafor, wer seine Meinung geändert hatte. Nur zwei Personen hoben die Hand. Die meisten fanden einen Kompromiss am besten: Handys sollen im Unterricht in der Tasche bleiben, aber in der Pause sind sie erlaubt.\n\nFür uns war die Übung sehr nützlich. Wir haben gelernt, wie man auf Deutsch widerspricht, ohne unhöflich zu sein.",
+      "passageEn": "Last week in our German course we discussed a current topic: Should mobile phones be banned at school? Our teacher, Ms Okafor, divided the class into two groups. Each group had to collect arguments.\n\nThe first group was in favour of a ban. It claimed that pupils pay better attention without a phone. Besides, they talk to each other more during the break instead of just looking at the screen. Lukas said that his daughter is at a school without phones and has found more friends there.\n\nThe second group disagreed. In their opinion, the phone is part of life today. You can use it to look up words, watch videos for lessons and call your parents in an emergency. Amira said: \"Children have to learn to use the phone properly. A ban doesn't help with that.\"\n\nThe discussion was lively, and sometimes everyone spoke at the same time. Nevertheless, everyone stayed polite. At the end Ms Okafor asked who had changed their opinion. Only two people raised their hands. Most found a compromise best: phones should stay in the bag during lessons, but they are allowed during the break.\n\nFor us the exercise was very useful. We learned how to disagree in German without being impolite.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Was hat Frau Okafor am Anfang gemacht?",
+          "options": [
+            "Sie hat die Klasse in zwei Gruppen geteilt.",
+            "Sie hat ein Video gezeigt.",
+            "Sie hat alle Handys eingesammelt.",
+            "Sie hat einen Artikel vorgelesen."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... Frau Okafor, hat die Klasse in zwei Gruppen geteilt.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die erste Gruppe war gegen ein Handyverbot.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die erste Gruppe war für ein Verbot.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was erzählte Lukas über seine Tochter?",
+          "options": [
+            "Sie hat kein eigenes Handy.",
+            "Sie hat in ihrer Schule ohne Handys mehr Freunde gefunden.",
+            "Sie lernt mit dem Handy Vokabeln.",
+            "Sie hat ihr Handy in der Schule verloren."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... seine Tochter in einer Schule ohne Handys ist und dort mehr Freunde gefunden hat.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Welches Argument nannte die zweite Gruppe?",
+          "options": [
+            "Handys sind billig geworden.",
+            "Lehrer benutzen auch Handys.",
+            "Schüler sind ohne Handy nervös.",
+            "Man kann im Notfall die Eltern anrufen."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Man kann damit ... im Notfall die Eltern anrufen.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Amira glaubt, dass ein Verbot den Kindern hilft.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ein Verbot hilft dabei nicht.\""
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "prompt": "Während der Diskussion blieben alle höflich.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Trotzdem blieben alle höflich.\""
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "prompt": "Wie viele Personen haben ihre Meinung geändert?",
+          "options": [
+            "keine",
+            "die Hälfte",
+            "zwei",
+            "alle"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Nur zwei Personen hoben die Hand.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Welchen Kompromiss fanden die meisten am besten?",
+          "options": [
+            "Handys nur für ältere Schüler",
+            "Handys im Unterricht in der Tasche, in der Pause erlaubt",
+            "Handys nur am Freitag",
+            "Handys ganz verbieten"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Handys sollen im Unterricht in der Tasche bleiben, aber in der Pause sind sie erlaubt.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-03",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Eine Woche offline",
+    "topic": "digital life",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-060",
+      "w-easy-061",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-068",
+      "w-easy-080",
+      "w-easy-083",
+      "w-easy-084",
+      "w-easy-087",
+      "w-easy-092",
+      "w-easy-100",
+      "w-hard-013",
+      "w-hard-015",
+      "w-hard-019",
+      "w-hard-022",
+      "w-hard-027",
+      "w-medium-007",
+      "w-medium-010",
+      "w-medium-018",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-071",
+      "w-medium-077",
+      "w-medium-085",
+      "w-medium-088",
+      "w-medium-109",
+      "w-medium-141",
+      "w-medium-146",
+      "w-medium-147"
+    ],
+    "reading": {
+      "passageDe": "Die Journalistin Hanna Vogt wollte wissen, wie das Leben ohne Internet ist. Deshalb machte sie ein Experiment: eine Woche ganz offline. Hier ist ihr Bericht.\n\nAm ersten Tag war es schwierig. Morgens griff ich sofort nach meinem Handy, aber der Bildschirm blieb schwarz, denn ich hatte es ausgeschaltet. Ich wusste nicht, wie das Wetter wird, und ich konnte keine Nachrichten lesen. Also kaufte ich zum ersten Mal seit Jahren eine Zeitung am Kiosk.\n\nAm zweiten Tag musste ich mit dem Zug nach Hannover fahren. Normalerweise lade ich die Fahrkarte als App herunter. Diesmal ging ich zum Schalter und kaufte ein Ticket aus Papier. Das dauerte zwanzig Minuten. Im Zug las ich ein Buch, statt im Internet zu surfen.\n\nAb dem dritten Tag wurde es leichter. Ich schlief besser, und abends hatte ich plötzlich viel Zeit. Ich rief meine Großmutter an, und wir sprachen eine ganze Stunde. Das hatte ich lange nicht gemacht.\n\nNicht alles war positiv. Bei der Arbeit konnte ich keine E-Mails beantworten, und mein Chef war nicht begeistert. Außerdem vergaß ich den Geburtstag einer Freundin, weil mein Kalender online ist.\n\nMein Fazit: Ganz ohne Internet möchte ich nicht leben. Aber jetzt bleibt mein Handy jeden Abend ab 21 Uhr aus.",
+      "passageEn": "The journalist Hanna Vogt wanted to know what life without the internet is like. That is why she did an experiment: one week completely offline. Here is her report.\n\nOn the first day it was difficult. In the morning I immediately reached for my phone, but the screen stayed black, because I had switched it off. I didn't know what the weather would be like, and I couldn't read any news. So I bought a newspaper at the kiosk for the first time in years.\n\nOn the second day I had to go to Hanover by train. Normally I download the ticket in an app. This time I went to the counter and bought a paper ticket. That took twenty minutes. On the train I read a book instead of surfing the internet.\n\nFrom the third day on it got easier. I slept better, and in the evenings I suddenly had a lot of time. I called my grandmother and we talked for a whole hour. I hadn't done that for a long time.\n\nNot everything was positive. At work I couldn't answer any emails, and my boss was not thrilled. Besides, I forgot a friend's birthday because my calendar is online.\n\nMy conclusion: I don't want to live completely without the internet. But now my phone stays off every evening from 9 pm.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Warum machte Hanna das Experiment?",
+          "options": [
+            "Sie wollte wissen, wie das Leben ohne Internet ist.",
+            "Ihr Handy war kaputt.",
+            "Ihr Chef hat es verlangt.",
+            "Sie hatte kein Geld für das Internet."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Journalistin Hanna Vogt wollte wissen, wie das Leben ohne Internet ist.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Was kaufte Hanna am ersten Tag?",
+          "options": [
+            "ein neues Handy",
+            "ein Buch",
+            "eine Fahrkarte",
+            "eine Zeitung"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Also kaufte ich zum ersten Mal seit Jahren eine Zeitung am Kiosk.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Am zweiten Tag lud Hanna die Fahrkarte als App herunter.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Diesmal ging ich zum Schalter und kaufte ein Ticket aus Papier.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie lange dauerte der Fahrkartenkauf?",
+          "options": [
+            "zwei Minuten",
+            "eine Stunde",
+            "zwanzig Minuten",
+            "zehn Minuten"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Das dauerte zwanzig Minuten.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ab dem dritten Tag schlief Hanna besser.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ab dem dritten Tag wurde es leichter. Ich schlief besser, ...\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Mit wem telefonierte Hanna eine Stunde lang?",
+          "options": [
+            "mit ihrer Großmutter",
+            "mit ihrem Chef",
+            "mit einer Freundin",
+            "mit ihrer Schwester"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich rief meine Großmutter an, und wir sprachen eine ganze Stunde.\""
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "prompt": "Warum vergaß Hanna den Geburtstag einer Freundin?",
+          "options": [
+            "Sie war zu müde.",
+            "Sie war in Hannover.",
+            "Ihr Kalender ist online.",
+            "Die Freundin hat es ihr nicht gesagt."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... weil mein Kalender online ist.\""
+        },
+        {
+          "id": "q8",
+          "kind": "TRUE_FALSE",
+          "prompt": "Hanna möchte in Zukunft ganz ohne Internet leben.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ganz ohne Internet möchte ich nicht leben.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-04",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Die Klimaschule",
+    "topic": "environment",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-012",
+      "w-easy-020",
+      "w-easy-032",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-053",
+      "w-easy-055",
+      "w-easy-062",
+      "w-easy-071",
+      "w-easy-093",
+      "w-easy-094",
+      "w-easy-095",
+      "w-hard-013",
+      "w-hard-014",
+      "w-hard-029",
+      "w-hard-030",
+      "w-hard-031",
+      "w-hard-032",
+      "w-hard-033",
+      "w-hard-034",
+      "w-hard-035",
+      "w-medium-020",
+      "w-medium-021",
+      "w-medium-023",
+      "w-medium-029",
+      "w-medium-034",
+      "w-medium-082",
+      "w-medium-089",
+      "w-medium-119",
+      "w-medium-140"
+    ],
+    "reading": {
+      "passageDe": "Die Erich-Kästner-Schule in Freiburg ist seit zwei Jahren eine „Klimaschule“. Die Idee kam von den Schülern selbst. Sie wollten nicht nur über die Umwelt reden, sondern etwas tun.\n\nZuerst untersuchte eine Gruppe aus der neunten Klasse, wo die Schule Energie verschwendet. Das Ergebnis überraschte alle: In vielen Räumen brannte das Licht den ganzen Tag, auch wenn niemand da war. Außerdem waren die Heizungen im Winter oft zu warm, und die Fenster standen trotzdem offen. Heute gibt es in jeder Klasse zwei „Energiedetektive“. Sie achten darauf, das Licht auszuschalten und richtig zu lüften. So spart die Schule jedes Jahr etwa 15 Prozent Energie.\n\nDas zweite Projekt betrifft Plastik. In der Cafeteria gab es früher Getränke in Plastikflaschen und Brötchen in Plastiktüten. Jetzt bringen alle ihre eigenen Flaschen mit, und es gibt einen Wasserspender. Die Brötchen werden in Papier verkauft.\n\nNicht alle waren sofort begeistert. Einige Lehrer fanden die Projekte zu teuer. Der Wasserspender kostete 3.000 Euro. Aber ein Elternverein bezahlte die Hälfte.\n\nDie Schülerin Defne, 15, sagt: „Es ist wichtig, das Klima zu schützen, und man kann im Kleinen anfangen. Ich finde es toll, dass wir als Schule etwas Nachhaltiges machen.“ Im nächsten Jahr will die Schule Solarzellen auf das Dach bauen.",
+      "passageEn": "The Erich Kästner School in Freiburg has been a \"climate school\" for two years. The idea came from the pupils themselves. They didn't just want to talk about the environment, but to do something.\n\nFirst a group from year nine examined where the school wastes energy. The result surprised everyone: in many rooms the light was on all day, even when nobody was there. Besides, the radiators were often too hot in winter, and the windows were still open. Today there are two \"energy detectives\" in every class. They make sure to switch off the light and air the room properly. This way the school saves about 15 percent of energy every year.\n\nThe second project is about plastic. In the cafeteria there used to be drinks in plastic bottles and rolls in plastic bags. Now everyone brings their own bottle, and there is a water dispenser. The rolls are sold in paper.\n\nNot everyone was enthusiastic straight away. Some teachers found the projects too expensive. The water dispenser cost 3,000 euros. But a parents' association paid half.\n\nThe pupil Defne, 15, says: \"It is important to protect the climate, and you can start small. I think it's great that we are doing something sustainable as a school.\" Next year the school wants to put solar panels on the roof.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Von wem kam die Idee der Klimaschule?",
+          "options": [
+            "von den Lehrern",
+            "von den Schülern",
+            "von der Stadt Freiburg",
+            "von den Eltern"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Idee kam von den Schülern selbst.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "In vielen Räumen brannte früher das Licht, auch wenn niemand da war.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"In vielen Räumen brannte das Licht den ganzen Tag, auch wenn niemand da war.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was machen die „Energiedetektive“?",
+          "options": [
+            "Sie reparieren die Heizungen.",
+            "Sie verkaufen Brötchen.",
+            "Sie bauen Solarzellen.",
+            "Sie schalten das Licht aus und lüften richtig."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Sie achten darauf, das Licht auszuschalten und richtig zu lüften.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie viel Energie spart die Schule pro Jahr?",
+          "options": [
+            "etwa 15 Prozent",
+            "etwa 5 Prozent",
+            "etwa 50 Prozent",
+            "etwa 3.000 Euro"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"So spart die Schule jedes Jahr etwa 15 Prozent Energie.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "In der Cafeteria gibt es heute noch Getränke in Plastikflaschen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Jetzt bringen alle ihre eigenen Flaschen mit, und es gibt einen Wasserspender.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wer bezahlte die Hälfte des Wasserspenders?",
+          "options": [
+            "die Lehrer",
+            "die Schüler",
+            "ein Elternverein",
+            "die Cafeteria"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Aber ein Elternverein bezahlte die Hälfte.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Alle Lehrer waren von Anfang an begeistert.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Einige Lehrer fanden die Projekte zu teuer.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Was plant die Schule für das nächste Jahr?",
+          "options": [
+            "eine neue Cafeteria",
+            "Solarzellen auf dem Dach",
+            "mehr Energiedetektive",
+            "ein Fest für die Eltern"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Im nächsten Jahr will die Schule Solarzellen auf das Dach bauen.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-05",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Abschalten lernen",
+    "topic": "wellbeing",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-033",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-059",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-080",
+      "w-easy-082",
+      "w-easy-083",
+      "w-easy-086",
+      "w-easy-087",
+      "w-easy-092",
+      "w-hard-014",
+      "w-hard-016",
+      "w-hard-043",
+      "w-hard-044",
+      "w-hard-045",
+      "w-hard-046",
+      "w-hard-047",
+      "w-hard-048",
+      "w-hard-049",
+      "w-medium-020",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-056",
+      "w-medium-062",
+      "w-medium-073",
+      "w-medium-083",
+      "w-medium-090",
+      "w-medium-092",
+      "w-medium-109",
+      "w-medium-119",
+      "w-medium-120",
+      "w-medium-139",
+      "w-medium-140"
+    ],
+    "reading": {
+      "passageDe": "Ein Leserbrief an die Zeitschrift „Gut leben“:\n\nLiebe Redaktion,\nich habe Ihren Artikel über Stress gelesen und möchte Ihnen meine Geschichte erzählen. Ich heiße Tomasz, bin 36 Jahre alt und arbeite als Krankenpfleger in Dortmund. Vor einem Jahr fühlte ich mich ständig müde. Ich ärgerte mich über Kleinigkeiten, und auch im Urlaub konnte ich mich nicht erholen. Jeden Morgen musste ich mich beeilen, und abends lag ich lange wach.\n\nEine Kollegin gab mir einen Tipp: einen Kurs für Entspannung an der Volkshochschule. Zuerst war ich skeptisch, aber ich meldete mich trotzdem an. Der Kurs fand jeden Dienstag statt. Wir lernten einfache Atemübungen und machten am Ende jeder Stunde zehn Minuten nichts, ganz bewusst. Das war am Anfang für mich das Schwerste.\n\nNach etwa zwei Monaten merkte ich eine Veränderung. Ich stehe jetzt zwanzig Minuten früher auf und trinke meinen Kaffee in Ruhe. Am Wochenende verabrede ich mich öfter mit Freunden, statt Überstunden zu machen. Und wenn ich mich ärgere, mache ich eine kurze Atemübung.\n\nNatürlich habe ich immer noch stressige Tage. Aber ich weiß jetzt, wie ich mich entspannen kann. Mein Rat an Ihre Leser: Probieren Sie verschiedene Dinge aus. Für mich war es der Kurs, für andere ist es vielleicht Sport oder Musik.\n\nViele Grüße\nTomasz Nowak",
+      "passageEn": "A letter to the editor of the magazine \"Gut leben\":\n\nDear editorial team,\nI read your article about stress and would like to tell you my story. My name is Tomasz, I am 36 years old and I work as a nurse in Dortmund. A year ago I felt tired all the time. I got annoyed about little things, and even on holiday I couldn't recover. Every morning I had to hurry, and in the evenings I lay awake for a long time.\n\nA colleague gave me a tip: a relaxation course at the adult education centre. At first I was sceptical, but I signed up anyway. The course took place every Tuesday. We learned simple breathing exercises and at the end of every lesson we did nothing for ten minutes, quite deliberately. At first that was the hardest thing for me.\n\nAfter about two months I noticed a change. I now get up twenty minutes earlier and drink my coffee in peace. At the weekend I meet up with friends more often instead of working overtime. And when I get annoyed, I do a short breathing exercise.\n\nOf course I still have stressful days. But now I know how I can relax. My advice to your readers: try out different things. For me it was the course, for others it might be sport or music.\n\nBest regards\nTomasz Nowak",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Warum schreibt Tomasz an die Zeitschrift?",
+          "options": [
+            "Er möchte einen Kurs verkaufen.",
+            "Er sucht eine neue Stelle.",
+            "Er ist mit der Zeitschrift unzufrieden.",
+            "Er hat einen Artikel über Stress gelesen."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... ich habe Ihren Artikel über Stress gelesen und möchte Ihnen meine Geschichte erzählen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Was ist Tomasz von Beruf?",
+          "options": [
+            "Krankenpfleger",
+            "Lehrer",
+            "Journalist",
+            "Koch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... arbeite als Krankenpfleger in Dortmund.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Vor einem Jahr konnte sich Tomasz im Urlaub gut erholen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... auch im Urlaub konnte ich mich nicht erholen.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wer gab Tomasz den Tipp mit dem Kurs?",
+          "options": [
+            "sein Arzt",
+            "seine Mutter",
+            "ein Freund",
+            "eine Kollegin"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Eine Kollegin gab mir einen Tipp: ...\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Tomasz war am Anfang skeptisch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Zuerst war ich skeptisch, aber ich meldete mich trotzdem an.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was war für Tomasz am Anfang am schwersten?",
+          "options": [
+            "die Atemübungen",
+            "jeden Dienstag zu kommen",
+            "zehn Minuten nichts zu tun",
+            "früh aufzustehen"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... zehn Minuten nichts, ganz bewusst. Das war am Anfang für mich das Schwerste.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Heute steht Tomasz zwanzig Minuten früher auf.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich stehe jetzt zwanzig Minuten früher auf ...\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Was rät Tomasz den Lesern?",
+          "options": [
+            "Sie sollen weniger arbeiten.",
+            "Sie sollen verschiedene Dinge ausprobieren.",
+            "Sie sollen denselben Kurs machen.",
+            "Sie sollen mehr Kaffee trinken."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Mein Rat an Ihre Leser: Probieren Sie verschiedene Dinge aus.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-06",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Worauf freust du dich?",
+    "topic": "plans & feelings",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-054",
+      "w-easy-057",
+      "w-easy-062",
+      "w-easy-073",
+      "w-easy-076",
+      "w-easy-083",
+      "w-easy-092",
+      "w-easy-099",
+      "w-hard-040",
+      "w-hard-050",
+      "w-hard-051",
+      "w-hard-052",
+      "w-hard-053",
+      "w-hard-054",
+      "w-hard-055",
+      "w-hard-056",
+      "w-medium-028",
+      "w-medium-035",
+      "w-medium-061",
+      "w-medium-064",
+      "w-medium-073",
+      "w-medium-075",
+      "w-medium-104",
+      "w-medium-113",
+      "w-medium-114",
+      "w-medium-119"
+    ],
+    "reading": {
+      "passageDe": "Für die Schülerzeitung haben wir drei Menschen in unserer Stadt gefragt: Worauf freuen Sie sich in diesem Jahr?\n\nIngrid, 72, Rentnerin: Ich freue mich auf den Sommer, denn dann kommt meine Enkelin aus Kanada zu Besuch. Ich habe sie seit drei Jahren nicht gesehen. Wir telefonieren jede Woche, aber das ist nicht dasselbe. Ich denke oft an die Zeit, als sie noch klein war und bei uns gewohnt hat. Ich erinnere mich besonders gern an unsere Ausflüge an den See.\n\nKwame, 24, Student: Ich warte gerade auf eine Antwort von einer Firma in München. Dort möchte ich ein Praktikum machen. Ich interessiere mich schon lange für Architektur, und die Firma ist sehr bekannt. Ehrlich gesagt bin ich ziemlich nervös. Meine Freunde sagen, ich brauche mehr Geduld. Sie haben recht, aber das Warten ist schwer!\n\nSofia, 38, Busfahrerin: Ich träume schon lange von einer Reise nach Island. In diesem Herbst mache ich es endlich! Ich habe drei Jahre lang jeden Monat Geld gespart. Ich freue mich besonders auf die Natur: die Vulkane, die heißen Quellen und vielleicht das Nordlicht. Meine Kollegen haben mir schon viele Tipps gegeben. Darauf freue ich mich mehr als auf alles andere in diesem Jahr.",
+      "passageEn": "For the school newspaper we asked three people in our town: What are you looking forward to this year?\n\nIngrid, 72, pensioner: I am looking forward to the summer, because then my granddaughter is coming to visit from Canada. I haven't seen her for three years. We talk on the phone every week, but that is not the same. I often think of the time when she was still little and lived with us. I particularly like remembering our trips to the lake.\n\nKwame, 24, student: I am currently waiting for an answer from a company in Munich. I would like to do an internship there. I have been interested in architecture for a long time, and the company is very well known. To be honest, I am quite nervous. My friends say I need more patience. They are right, but waiting is hard!\n\nSofia, 38, bus driver: I have dreamt of a trip to Iceland for a long time. This autumn I am finally doing it! For three years I saved money every month. I am particularly looking forward to the nature: the volcanoes, the hot springs and maybe the northern lights. My colleagues have already given me lots of tips. I am looking forward to that more than to anything else this year.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Warum freut sich Ingrid auf den Sommer?",
+          "options": [
+            "Sie fliegt nach Kanada.",
+            "Ihre Enkelin kommt zu Besuch.",
+            "Sie macht einen Ausflug an den See.",
+            "Sie hat dann Geburtstag."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... dann kommt meine Enkelin aus Kanada zu Besuch.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ingrid hat ihre Enkelin letztes Jahr gesehen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich habe sie seit drei Jahren nicht gesehen.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Woran erinnert sich Ingrid besonders gern?",
+          "options": [
+            "an Ausflüge an den See",
+            "an ihre Hochzeit",
+            "an ihre Arbeit",
+            "an eine Reise nach Kanada"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich erinnere mich besonders gern an unsere Ausflüge an den See.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Worauf wartet Kwame?",
+          "options": [
+            "auf seine Prüfungsergebnisse",
+            "auf einen Brief von seiner Familie",
+            "auf den Bus nach München",
+            "auf eine Antwort von einer Firma"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Ich warte gerade auf eine Antwort von einer Firma in München.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wofür interessiert sich Kwame?",
+          "options": [
+            "für Musik",
+            "für Vulkane",
+            "für Architektur",
+            "für Sprachen"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Ich interessiere mich schon lange für Architektur ...\""
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "prompt": "Kwames Freunde finden, dass er mehr Geduld braucht.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Meine Freunde sagen, ich brauche mehr Geduld.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Sofia hat das Geld für die Reise in einem Monat gespart.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich habe drei Jahre lang jeden Monat Geld gespart.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Wann fährt Sofia nach Island?",
+          "options": [
+            "im Sommer",
+            "im Winter",
+            "nächstes Jahr",
+            "im Herbst"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"In diesem Herbst mache ich es endlich!\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-07",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Mein erster Monat als Teamleiterin",
+    "topic": "workplace",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-056",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-097",
+      "w-hard-058",
+      "w-hard-064",
+      "w-hard-065",
+      "w-hard-066",
+      "w-hard-067",
+      "w-hard-068",
+      "w-hard-069",
+      "w-hard-070",
+      "w-medium-020",
+      "w-medium-022",
+      "w-medium-025",
+      "w-medium-071",
+      "w-medium-073",
+      "w-medium-075",
+      "w-medium-076",
+      "w-medium-080",
+      "w-medium-088",
+      "w-medium-089",
+      "w-medium-108",
+      "w-medium-119"
+    ],
+    "reading": {
+      "passageDe": "Seit einem Monat bin ich, Leonie Hartmann, Teamleiterin in einer Softwarefirma in Köln. Vorher war ich drei Jahre lang Mitglied des Teams. Jetzt habe ich plötzlich viel mehr Verantwortung.\n\nMeine wichtigste Aufgabe ist es, die Arbeit des Teams zu planen. Wir sind sechs Personen und arbeiten gerade an einer App für einen großen Kunden, eine Krankenkasse. Der Vertrag mit diesem Kunden ist für unsere Firma sehr wichtig, deshalb ist der Druck groß. Jeden Montag haben wir eine Besprechung, und jeden Freitag schreibe ich einen Bericht für die Chefin.\n\nAm Anfang war es komisch, die Chefin meiner früheren Kollegen zu sein. Einige waren etwas unsicher, wie sie mit mir sprechen sollen. Deshalb habe ich mit jeder Person ein persönliches Gespräch geführt. Das hat sehr geholfen.\n\nNatürlich verdiene ich jetzt mehr. Aber ich arbeite auch länger, oft bis 19 Uhr. Das Schwierigste ist für mich, Aufgaben abzugeben. Früher habe ich alles selbst gemacht. Jetzt muss ich den anderen vertrauen.\n\nMein Bruder ist selbstständig und hat eine eigene kleine Firma. Er sagt: „Du wirst sehen, nach einem halben Jahr ist alles normal.“ Ich hoffe, er hat recht. Trotz des Stresses macht mir die neue Stelle viel Spaß.",
+      "passageEn": "For a month I, Leonie Hartmann, have been team leader at a software company in Cologne. Before that I was a member of the team for three years. Now I suddenly have much more responsibility.\n\nMy most important task is to plan the team's work. We are six people and are currently working on an app for a big customer, a health insurance company. The contract with this customer is very important for our company, so the pressure is high. Every Monday we have a meeting, and every Friday I write a report for the boss.\n\nAt first it was strange to be the boss of my former colleagues. Some were a bit unsure how they should talk to me. That is why I had a personal conversation with each person. That helped a lot.\n\nOf course I earn more now. But I also work longer, often until 7 pm. The hardest thing for me is to hand over tasks. In the past I did everything myself. Now I have to trust the others.\n\nMy brother is self-employed and has his own small company. He says: \"You will see, after half a year everything will be normal.\" I hope he's right. Despite the stress, I really enjoy the new position.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Was war Leonie, bevor sie Teamleiterin wurde?",
+          "options": [
+            "Chefin der Firma",
+            "Mitglied des Teams",
+            "Kundin der Firma",
+            "Studentin"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Vorher war ich drei Jahre lang Mitglied des Teams.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Für wen entwickelt das Team gerade eine App?",
+          "options": [
+            "für eine Krankenkasse",
+            "für eine Bank",
+            "für eine Schule",
+            "für die Stadt Köln"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... an einer App für einen großen Kunden, eine Krankenkasse.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Das Team hat jeden Freitag eine Besprechung.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Jeden Montag haben wir eine Besprechung, und jeden Freitag schreibe ich einen Bericht ...\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was hat Leonie gemacht, weil einige Kollegen unsicher waren?",
+          "options": [
+            "Sie hat ein Fest organisiert.",
+            "Sie hat die Chefin um Hilfe gebeten.",
+            "Sie hat mit jeder Person ein Gespräch geführt.",
+            "Sie hat neue Kollegen gesucht."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Deshalb habe ich mit jeder Person ein persönliches Gespräch geführt.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Leonie verdient jetzt mehr als früher.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Natürlich verdiene ich jetzt mehr.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was ist für Leonie am schwierigsten?",
+          "options": [
+            "früh aufzustehen",
+            "Berichte zu schreiben",
+            "mit dem Kunden zu sprechen",
+            "Aufgaben abzugeben"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Das Schwierigste ist für mich, Aufgaben abzugeben.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Leonies Bruder arbeitet in derselben Firma.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Mein Bruder ist selbstständig und hat eine eigene kleine Firma.\""
+        },
+        {
+          "id": "q8",
+          "kind": "TRUE_FALSE",
+          "prompt": "Leonie hat Spaß an ihrer neuen Stelle.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Trotz des Stresses macht mir die neue Stelle viel Spaß.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-08",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Ein neues Leben in Graz",
+    "topic": "connecting ideas",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-013",
+      "w-easy-014",
+      "w-easy-015",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-042",
+      "w-easy-054",
+      "w-easy-055",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-096",
+      "w-hard-050",
+      "w-hard-051",
+      "w-hard-071",
+      "w-hard-072",
+      "w-hard-073",
+      "w-hard-074",
+      "w-hard-075",
+      "w-hard-076",
+      "w-medium-021",
+      "w-medium-060",
+      "w-medium-073",
+      "w-medium-085",
+      "w-medium-090",
+      "w-medium-118",
+      "w-medium-119"
+    ],
+    "reading": {
+      "passageDe": "Rahul Menon kommt aus Kochi in Indien. Vor zwei Jahren zog er nach Graz in Österreich, um an der Technischen Universität zu forschen. Hier erzählt er von seinem Start.\n\nBevor ich nach Österreich kam, hatte ich nur sechs Monate Deutsch gelernt. Obwohl ich viel geübt hatte, verstand ich am Anfang fast nichts. Die Menschen in Graz sprechen nämlich einen Dialekt, und das ist ganz anders als im Lehrbuch.\n\nWährend der ersten Wochen wohnte ich bei einer Gastfamilie. Das war eine gute Entscheidung. Die Familie sprach langsam mit mir, damit ich alles verstehen konnte. Abends kochten wir oft zusammen. Ich zeigte ihnen indische Gerichte, und sie zeigten mir, wie man Kürbiskernöl benutzt.\n\nNachdem ich eine eigene Wohnung gefunden hatte, wurde es schwieriger. Ich war oft allein und fragte mich manchmal, ob ich die richtige Wahl getroffen hatte. Dann trat ich einem Kricketverein bei. Ja, in Graz gibt es Kricket! Dort lernte ich Leute aus der ganzen Welt kennen.\n\nHeute spreche ich gut Deutsch, solange die Leute nicht zu schnell sprechen. Meine Kollegen sagen, mein Deutsch ist schon besser als mein Englisch. Das stimmt natürlich nicht, aber es freut mich. Mein Tipp: Wartet nicht, bis euer Deutsch perfekt ist. Sprecht einfach!",
+      "passageEn": "Rahul Menon is from Kochi in India. Two years ago he moved to Graz in Austria to do research at the Technical University. Here he tells us about his start.\n\nBefore I came to Austria, I had only learned German for six months. Although I had practised a lot, at first I understood almost nothing. You see, people in Graz speak a dialect, and that is quite different from the textbook.\n\nDuring the first weeks I lived with a host family. That was a good decision. The family spoke slowly with me so that I could understand everything. In the evenings we often cooked together. I showed them Indian dishes, and they showed me how to use pumpkin seed oil.\n\nAfter I had found my own flat, it got harder. I was often alone and sometimes asked myself whether I had made the right choice. Then I joined a cricket club. Yes, there is cricket in Graz! There I got to know people from all over the world.\n\nToday I speak German well, provided people don't speak too fast. My colleagues say my German is already better than my English. That is of course not true, but it makes me happy. My tip: Don't wait until your German is perfect. Just speak!",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Warum zog Rahul nach Graz?",
+          "options": [
+            "um an der Universität zu forschen",
+            "um Deutsch zu unterrichten",
+            "um Kricket zu spielen",
+            "um bei seiner Familie zu wohnen"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Vor zwei Jahren zog er nach Graz in Österreich, um an der Technischen Universität zu forschen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wie lange hatte Rahul vor der Reise Deutsch gelernt?",
+          "options": [
+            "zwei Jahre",
+            "sechs Monate",
+            "sechs Wochen",
+            "ein Jahr"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Bevor ich nach Österreich kam, hatte ich nur sechs Monate Deutsch gelernt.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Am Anfang verstand Rahul fast alles.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Obwohl ich viel geübt hatte, verstand ich am Anfang fast nichts.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Warum war es am Anfang schwer, die Leute zu verstehen?",
+          "options": [
+            "Sie sprechen nur Englisch.",
+            "Sie sprechen sehr leise.",
+            "Sie sprechen einen Dialekt.",
+            "Rahul hatte kein Lehrbuch."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Die Menschen in Graz sprechen nämlich einen Dialekt ...\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Gastfamilie sprach langsam, damit Rahul sie verstehen konnte.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Familie sprach langsam mit mir, damit ich alles verstehen konnte.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wann wurde es für Rahul schwieriger?",
+          "options": [
+            "während er bei der Gastfamilie wohnte",
+            "bevor er nach Graz kam",
+            "als er dem Verein beitrat",
+            "nachdem er eine eigene Wohnung gefunden hatte"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Nachdem ich eine eigene Wohnung gefunden hatte, wurde es schwieriger.\""
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "prompt": "Wo lernte Rahul Leute aus der ganzen Welt kennen?",
+          "options": [
+            "in einem Kricketverein",
+            "an der Universität",
+            "bei der Gastfamilie",
+            "im Deutschkurs"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Dann trat ich einem Kricketverein bei. ... Dort lernte ich Leute aus der ganzen Welt kennen.\""
+        },
+        {
+          "id": "q8",
+          "kind": "TRUE_FALSE",
+          "prompt": "Rahul glaubt, dass sein Deutsch besser ist als sein Englisch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Das stimmt natürlich nicht, aber es freut mich.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-09",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Wie wir uns kennengelernt haben",
+    "topic": "relationships",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-057",
+      "w-easy-060",
+      "w-easy-090",
+      "w-easy-096",
+      "w-hard-083",
+      "w-hard-087",
+      "w-hard-088",
+      "w-hard-089",
+      "w-hard-090",
+      "w-hard-091",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-073",
+      "w-medium-083",
+      "w-medium-085",
+      "w-medium-100",
+      "w-medium-105",
+      "w-medium-119",
+      "w-medium-140",
+      "w-medium-150"
+    ],
+    "reading": {
+      "passageDe": "In unserer Serie erzählen Paare, wie sie sich kennengelernt haben. Heute: Jonas und Mei aus Bremen.\n\nJonas: Es war im Winter vor acht Jahren. Ich hatte gerade mein Studium beendet und war nach Bremen gezogen. Ich kannte niemanden. Eine Kollegin hatte mir von einem Kochkurs erzählt, und ich hatte mich spontan angemeldet. Am ersten Abend stand ich neben Mei. Wir mussten zusammen eine Suppe kochen. Leider war die Suppe viel zu salzig, weil ich das Salz zweimal hineingegeben hatte. Mei hat sehr gelacht, und ich war ziemlich peinlich berührt.\n\nMei: Ich fand ihn sofort sympathisch, gerade weil er so ehrlich war. Er hat nicht so getan, als wäre alles in Ordnung. Nach dem Kurs gingen wir noch etwas trinken. Wir sprachen stundenlang. Ich hatte mich nicht sofort verliebt, aber ich wollte ihn wiedersehen.\n\nJonas: Natürlich hatten wir auch schwierige Zeiten. Am Anfang haben wir uns oft gestritten, besonders über Kleinigkeiten wie den Haushalt. Aber wir haben gelernt, miteinander zu reden. Vertrauen ist für uns das Wichtigste.\n\nMei: Vor drei Jahren haben wir geheiratet. Die Hochzeit fand natürlich in einem Restaurant statt, und die Suppe war perfekt gewürzt. Die Kursleiterin von damals war auch eingeladen.",
+      "passageEn": "In our series couples tell how they met. Today: Jonas and Mei from Bremen.\n\nJonas: It was in winter eight years ago. I had just finished my degree and had moved to Bremen. I didn't know anybody. A colleague had told me about a cooking class, and I had signed up spontaneously. On the first evening I stood next to Mei. We had to cook a soup together. Unfortunately the soup was much too salty because I had put the salt in twice. Mei laughed a lot, and I was quite embarrassed.\n\nMei: I liked him immediately, precisely because he was so honest. He didn't pretend that everything was fine. After the class we went for a drink. We talked for hours. I hadn't fallen in love immediately, but I wanted to see him again.\n\nJonas: Of course we also had difficult times. At first we often argued, especially about little things like the housework. But we learned to talk to each other. Trust is the most important thing for us.\n\nMei: Three years ago we got married. The wedding took place in a restaurant, of course, and the soup was perfectly seasoned. The course leader from back then was invited too.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Was hatte Jonas gerade gemacht, als er nach Bremen kam?",
+          "options": [
+            "Er hatte geheiratet.",
+            "Er hatte sein Studium beendet.",
+            "Er hatte einen Kochkurs gegeben.",
+            "Er hatte seine Stelle verloren."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich hatte gerade mein Studium beendet und war nach Bremen gezogen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wer hatte Jonas von dem Kochkurs erzählt?",
+          "options": [
+            "Mei",
+            "seine Mutter",
+            "eine Kollegin",
+            "ein Nachbar"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Eine Kollegin hatte mir von einem Kochkurs erzählt ...\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Warum war die Suppe zu salzig?",
+          "options": [
+            "Mei hatte zu viel Salz genommen.",
+            "Das Rezept war falsch.",
+            "Jonas hatte das Salz zweimal hineingegeben.",
+            "Die Kursleiterin hatte einen Fehler gemacht."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... weil ich das Salz zweimal hineingegeben hatte.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Mei fand Jonas sympathisch, weil er ehrlich war.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich fand ihn sofort sympathisch, gerade weil er so ehrlich war.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Mei hatte sich am ersten Abend sofort verliebt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich hatte mich nicht sofort verliebt, aber ich wollte ihn wiedersehen.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Worüber haben sich Jonas und Mei am Anfang oft gestritten?",
+          "options": [
+            "über den Haushalt",
+            "über Geld",
+            "über das Essen",
+            "über ihre Familien"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... besonders über Kleinigkeiten wie den Haushalt.\""
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "prompt": "Was ist für das Paar das Wichtigste?",
+          "options": [
+            "gutes Essen",
+            "Vertrauen",
+            "viel Zeit",
+            "eine große Wohnung"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Vertrauen ist für uns das Wichtigste.\""
+        },
+        {
+          "id": "q8",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Kursleiterin war zur Hochzeit eingeladen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Kursleiterin von damals war auch eingeladen.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-10",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Streit in der WG",
+    "topic": "conflict",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-013",
+      "w-easy-014",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-054",
+      "w-easy-057",
+      "w-easy-062",
+      "w-easy-073",
+      "w-easy-080",
+      "w-easy-088",
+      "w-easy-094",
+      "w-easy-097",
+      "w-hard-013",
+      "w-hard-014",
+      "w-hard-044",
+      "w-hard-053",
+      "w-hard-092",
+      "w-hard-093",
+      "w-hard-094",
+      "w-hard-095",
+      "w-hard-096",
+      "w-hard-097",
+      "w-hard-098",
+      "w-medium-021",
+      "w-medium-023",
+      "w-medium-025",
+      "w-medium-035",
+      "w-medium-080",
+      "w-medium-090",
+      "w-medium-109",
+      "w-medium-110",
+      "w-medium-117",
+      "w-medium-139",
+      "w-medium-142"
+    ],
+    "reading": {
+      "passageDe": "Liebe Frau Dr. Sommer,\nich wohne seit einem Jahr mit drei anderen Studentinnen in einer WG in Münster. Normalerweise verstehen wir uns gut, aber seit zwei Wochen gibt es einen Streit, und ich weiß nicht, was ich machen soll.\n\nAlles begann mit einem kleinen Missverständnis. Meine Mitbewohnerin Clara hatte einen teuren Käse im Kühlschrank. Ich dachte, er gehört allen, weil er im gemeinsamen Fach lag. Also habe ich ihn für eine Pizza benutzt. Clara war sehr enttäuscht. Sie sagte, der Käse war ein Geschenk von ihrer Oma aus der Schweiz.\n\nIch habe mich sofort entschuldigt und wollte einen neuen Käse kaufen. Aber Clara sagte, das ist nicht dasselbe. Seitdem spricht sie kaum mit mir. Die anderen zwei Mitbewohnerinnen wollen sich nicht einmischen.\n\nIch finde, ich habe ehrlich reagiert. Trotzdem fühle ich mich schlecht. Wie kann ich die Situation lösen?\n\nAylin, 22\n\nLiebe Aylin,\nes ist gut, dass Sie sich entschuldigt haben. Vielleicht braucht Clara einfach noch Zeit. Mein Vorschlag: Schreiben Sie ihr einen kurzen Brief und laden Sie sie zum Essen ein. Sie könnten außerdem mit allen eine klare Regel für den Kühlschrank vereinbaren. Ein guter Kompromiss hilft, damit so ein Missverständnis nicht wieder passiert. Ich bin sicher, dass Clara Ihnen bald verzeihen wird.",
+      "passageEn": "Dear Dr Sommer,\nfor a year I have been living with three other students in a shared flat in Münster. Normally we get on well, but for two weeks there has been an argument, and I don't know what to do.\n\nIt all started with a small misunderstanding. My flatmate Clara had an expensive cheese in the fridge. I thought it belonged to everyone because it was on the shared shelf. So I used it for a pizza. Clara was very disappointed. She said the cheese was a present from her grandma from Switzerland.\n\nI apologised immediately and wanted to buy a new cheese. But Clara said that is not the same. Since then she hardly talks to me. The other two flatmates don't want to get involved.\n\nI think I reacted honestly. Nevertheless I feel bad. How can I solve the situation?\n\nAylin, 22\n\nDear Aylin,\nit is good that you apologised. Maybe Clara simply needs more time. My suggestion: Write her a short letter and invite her for a meal. You could also agree on a clear rule for the fridge with everyone. A good compromise helps so that such a misunderstanding doesn't happen again. I am sure that Clara will forgive you soon.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Mit wie vielen Personen wohnt Aylin zusammen?",
+          "options": [
+            "mit zwei",
+            "mit vier",
+            "allein",
+            "mit drei"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... ich wohne seit einem Jahr mit drei anderen Studentinnen in einer WG ...\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Warum hat Aylin den Käse benutzt?",
+          "options": [
+            "Clara hatte es ihr erlaubt.",
+            "Sie hatte keinen eigenen Käse gekauft.",
+            "Er lag im gemeinsamen Fach.",
+            "Der Käse war alt."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Ich dachte, er gehört allen, weil er im gemeinsamen Fach lag.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Der Käse war ein Geschenk von Claras Oma.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... der Käse war ein Geschenk von ihrer Oma aus der Schweiz.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Aylin hat sich erst nach einer Woche entschuldigt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich habe mich sofort entschuldigt ...\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wie reagieren die anderen Mitbewohnerinnen?",
+          "options": [
+            "Sie helfen Aylin.",
+            "Sie sind auf Claras Seite.",
+            "Sie sind ausgezogen.",
+            "Sie wollen sich nicht einmischen."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Die anderen zwei Mitbewohnerinnen wollen sich nicht einmischen.\""
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "prompt": "Clara spricht seit dem Streit normal mit Aylin.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Seitdem spricht sie kaum mit mir.\""
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "prompt": "Was schlägt Frau Dr. Sommer vor?",
+          "options": [
+            "aus der WG ausziehen",
+            "einen Brief schreiben und Clara zum Essen einladen",
+            "einen neuen Käse aus der Schweiz bestellen",
+            "mit Claras Oma sprechen"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Schreiben Sie ihr einen kurzen Brief und laden Sie sie zum Essen ein.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Wozu soll eine Regel für den Kühlschrank helfen?",
+          "options": [
+            "damit so ein Missverständnis nicht wieder passiert",
+            "damit Aylin mehr Platz hat",
+            "damit alle weniger Geld ausgeben",
+            "damit Clara auszieht"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ein guter Kompromiss hilft, damit so ein Missverständnis nicht wieder passiert.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-11",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Häufige Fragen: Personalausweis",
+    "topic": "bureaucracy",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-054",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-093",
+      "w-easy-097",
+      "w-easy-099",
+      "w-hard-027",
+      "w-hard-028",
+      "w-hard-099",
+      "w-hard-100",
+      "w-hard-106",
+      "w-hard-107",
+      "w-hard-108",
+      "w-hard-109",
+      "w-hard-110",
+      "w-hard-111",
+      "w-hard-112",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-029",
+      "w-medium-035",
+      "w-medium-061",
+      "w-medium-064",
+      "w-medium-120",
+      "w-medium-150"
+    ],
+    "reading": {
+      "passageDe": "Bürgeramt Mitte – Häufige Fragen zum Personalausweis\n\nWer ist für meinen Antrag zuständig?\nZuständig ist immer das Bürgeramt in der Stadt, in der Sie gemeldet sind. Wenn Sie im Ausland wohnen, wenden Sie sich bitte an die deutsche Botschaft.\n\nWie kann ich einen neuen Ausweis beantragen?\nSie müssen persönlich kommen. Ein Termin kann online oder telefonisch vereinbart werden. Ohne Termin können wir Sie leider nicht bedienen. Bitte bringen Sie Ihren alten Ausweis und ein aktuelles biometrisches Foto mit.\n\nWas kostet der Ausweis?\nFür Personen ab 24 Jahren beträgt die Gebühr 37 Euro. Jüngere Personen zahlen 22,80 Euro. Die Gebühr muss bei der Antragstellung bezahlt werden, am besten mit Karte.\n\nWie lange dauert es?\nNormalerweise ist der Ausweis nach drei bis vier Wochen fertig. Sie bekommen dann einen Brief. Wenn Sie schnell einen Ausweis für eine Reise brauchen, können wir einen vorläufigen Ausweis ausstellen. Dieser ist drei Monate gültig und kostet 10 Euro.\n\nKann ich meinen Ausweis verlängern?\nNein. Ein Personalausweis kann nicht verlängert werden. Wenn er abgelaufen ist, müssen Sie einen neuen beantragen. Beachten Sie die Frist: Beantragen Sie den neuen Ausweis am besten sechs Wochen vor dem Ablaufdatum.\n\nIch habe meinen Ausweis verloren. Was nun?\nMelden Sie den Verlust sofort bei uns oder bei der Polizei. Sie bekommen eine Bescheinigung über den Verlust.",
+      "passageEn": "Citizens' Office Mitte – Frequently asked questions about the identity card\n\nWho is responsible for my application?\nThe responsible office is always the citizens' office in the town where you are registered. If you live abroad, please contact the German embassy.\n\nHow can I apply for a new ID card?\nYou have to come in person. An appointment can be made online or by phone. Without an appointment we unfortunately cannot serve you. Please bring your old ID card and a current biometric photo.\n\nWhat does the ID card cost?\nFor people aged 24 and over the fee is 37 euros. Younger people pay 22.80 euros. The fee must be paid when you apply, preferably by card.\n\nHow long does it take?\nNormally the ID card is ready after three to four weeks. You will then receive a letter. If you need an ID card quickly for a trip, we can issue a temporary ID card. This is valid for three months and costs 10 euros.\n\nCan I renew my ID card?\nNo. An identity card cannot be renewed. When it has expired, you have to apply for a new one. Note the deadline: it is best to apply for the new ID card six weeks before the expiry date.\n\nI have lost my ID card. What now?\nReport the loss immediately to us or to the police. You will receive a certificate confirming the loss.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Welches Amt ist für den Antrag zuständig?",
+          "options": [
+            "jedes Bürgeramt in Deutschland",
+            "immer die Polizei",
+            "das Bürgeramt Mitte für alle",
+            "das Bürgeramt in der Stadt, in der man gemeldet ist"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Zuständig ist immer das Bürgeramt in der Stadt, in der Sie gemeldet sind.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Man kann ohne Termin ins Bürgeramt kommen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ohne Termin können wir Sie leider nicht bedienen.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was muss man zum Termin mitbringen?",
+          "options": [
+            "nur einen Brief vom Amt",
+            "eine Bescheinigung von der Polizei",
+            "den alten Ausweis und ein biometrisches Foto",
+            "zwei Fotos und den Mietvertrag"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Bitte bringen Sie Ihren alten Ausweis und ein aktuelles biometrisches Foto mit.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie viel zahlt eine Person mit 30 Jahren?",
+          "options": [
+            "22,80 Euro",
+            "37 Euro",
+            "10 Euro",
+            "24 Euro"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Für Personen ab 24 Jahren beträgt die Gebühr 37 Euro.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Gebühr kann man später per Überweisung bezahlen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Gebühr muss bei der Antragstellung bezahlt werden, am besten mit Karte.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wie lange ist ein vorläufiger Ausweis gültig?",
+          "options": [
+            "drei Monate",
+            "drei Wochen",
+            "ein Jahr",
+            "zehn Jahre"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Dieser ist drei Monate gültig und kostet 10 Euro.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ein Personalausweis kann nicht verlängert werden.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ein Personalausweis kann nicht verlängert werden.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Was bekommt man, wenn man den Verlust meldet?",
+          "options": [
+            "eine Bescheinigung",
+            "sofort einen neuen Ausweis",
+            "einen Termin bei der Botschaft",
+            "das Geld zurück"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Sie bekommen eine Bescheinigung über den Verlust.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-12",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Was wäre, wenn ...?",
+    "topic": "wishes",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-029",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-041",
+      "w-easy-043",
+      "w-easy-053",
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-084",
+      "w-easy-092",
+      "w-easy-100",
+      "w-hard-113",
+      "w-hard-114",
+      "w-hard-115",
+      "w-hard-116",
+      "w-hard-117",
+      "w-hard-118",
+      "w-hard-119",
+      "w-medium-006",
+      "w-medium-023",
+      "w-medium-028",
+      "w-medium-061",
+      "w-medium-064",
+      "w-medium-080",
+      "w-medium-085",
+      "w-medium-088",
+      "w-medium-109",
+      "w-medium-117",
+      "w-medium-140",
+      "w-medium-149"
+    ],
+    "reading": {
+      "passageDe": "Unsere Zeitschrift hat Leserinnen und Leser gefragt: Was würden Sie machen, wenn Sie ein Jahr frei hätten und genug Geld hätten? Hier sind drei Antworten.\n\nNadia, 34, Ingenieurin aus Stuttgart: Ich würde unbedingt eine Weltreise machen. Mein größter Wunsch ist, Südamerika kennenzulernen. Ich würde in Peru beginnen und dann mit dem Bus bis nach Argentinien fahren. Spanisch spreche ich schon ein bisschen, aber ich würde gern einen Sprachkurs in Buenos Aires machen. Mit Kindern wäre das schwieriger, deshalb möchte ich es bald machen.\n\nPeter, 58, Bäcker aus Rostock: Ich würde lieber zu Hause bleiben. Reisen ist nichts für mich. Mein Traum ist ein großer Garten mit Obstbäumen. Ich hätte endlich Zeit, ein Buch über das Brotbacken zu schreiben. Und ich würde jeden Tag ausschlafen, denn als Bäcker stehe ich seit dreißig Jahren um drei Uhr auf!\n\nYusuf, 19, Schüler aus Essen: Wenn ich die Möglichkeit hätte, würde ich ein Jahr lang als Freiwilliger arbeiten, vielleicht in einem Krankenhaus oder in einem Naturschutzprojekt. Ich weiß noch nicht genau, was ich studieren will. So ein Jahr wäre eine gute Gelegenheit, verschiedene Dinge auszuprobieren. Wenn ich im Lotto gewinnen würde, würde ich das Geld aber zuerst meinen Eltern geben. Sie haben so viel für mich getan.",
+      "passageEn": "Our magazine asked readers: What would you do if you had a year off and enough money? Here are three answers.\n\nNadia, 34, engineer from Stuttgart: I would definitely travel around the world. My biggest wish is to get to know South America. I would start in Peru and then travel by bus to Argentina. I already speak a little Spanish, but I would like to take a language course in Buenos Aires. With children it would be more difficult, so I would like to do it soon.\n\nPeter, 58, baker from Rostock: I would rather stay at home. Travelling is not for me. My dream is a big garden with fruit trees. I would finally have time to write a book about baking bread. And I would sleep in every day, because as a baker I have been getting up at three o'clock for thirty years!\n\nYusuf, 19, pupil from Essen: If I had the opportunity, I would work as a volunteer for a year, maybe in a hospital or in a nature conservation project. I don't know exactly yet what I want to study. Such a year would be a good opportunity to try out different things. If I won the lottery, though, I would first give the money to my parents. They have done so much for me.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wo würde Nadia ihre Reise beginnen?",
+          "options": [
+            "in Argentinien",
+            "in Buenos Aires",
+            "in Peru",
+            "in Spanien"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Ich würde in Peru beginnen ...\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Nadia spricht noch gar kein Spanisch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Spanisch spreche ich schon ein bisschen ...\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Warum möchte Nadia die Reise bald machen?",
+          "options": [
+            "Sie hat bald keinen Job mehr.",
+            "Die Reise wird teurer.",
+            "Ihr Sprachkurs beginnt bald.",
+            "Mit Kindern wäre es schwieriger."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Mit Kindern wäre das schwieriger, deshalb möchte ich es bald machen.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Peter möchte nicht reisen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich würde lieber zu Hause bleiben. Reisen ist nichts für mich.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Worüber würde Peter ein Buch schreiben?",
+          "options": [
+            "über Obstbäume",
+            "über das Brotbacken",
+            "über seine Reisen",
+            "über Rostock"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich hätte endlich Zeit, ein Buch über das Brotbacken zu schreiben.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Warum würde Peter gern ausschlafen?",
+          "options": [
+            "Er ist oft krank.",
+            "Er arbeitet nachts im Garten.",
+            "Er steht seit dreißig Jahren um drei Uhr auf.",
+            "Er schläft schlecht."
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... denn als Bäcker stehe ich seit dreißig Jahren um drei Uhr auf!\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Yusuf weiß schon genau, was er studieren will.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich weiß noch nicht genau, was ich studieren will.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Was würde Yusuf mit einem Lottogewinn zuerst machen?",
+          "options": [
+            "Er würde ein Auto kaufen.",
+            "Er würde das Geld seinen Eltern geben.",
+            "Er würde eine Weltreise machen.",
+            "Er würde ein Krankenhaus bauen."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... würde ich das Geld aber zuerst meinen Eltern geben.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-13",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Mitbewohnerin gesucht",
+    "topic": "personality",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-013",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-043",
+      "w-easy-044",
+      "w-easy-046",
+      "w-easy-064",
+      "w-easy-071",
+      "w-easy-080",
+      "w-easy-083",
+      "w-easy-085",
+      "w-easy-086",
+      "w-easy-090",
+      "w-easy-097",
+      "w-hard-050",
+      "w-hard-067",
+      "w-hard-116",
+      "w-hard-127",
+      "w-hard-129",
+      "w-hard-130",
+      "w-hard-131",
+      "w-hard-132",
+      "w-hard-133",
+      "w-medium-035",
+      "w-medium-044",
+      "w-medium-057",
+      "w-medium-089",
+      "w-medium-105",
+      "w-medium-119",
+      "w-medium-121",
+      "w-medium-123",
+      "w-medium-147",
+      "w-medium-150"
+    ],
+    "reading": {
+      "passageDe": "Wir, das sind Ben (27), Selin (25) und Kofi (30), suchen ab dem 1. März eine neue Mitbewohnerin oder einen neuen Mitbewohner für unsere WG in Hamburg-Altona. Unsere Freundin Paula, die drei Jahre bei uns gewohnt hat, zieht leider nach Wien.\n\nDas Zimmer, das frei wird, ist 16 Quadratmeter groß und hat einen kleinen Balkon. Die Miete beträgt 520 Euro warm.\n\nWer sind wir? Ben ist Krankenpfleger und arbeitet oft nachts. Er ist sehr ruhig und geduldig, aber morgens braucht er seinen Schlaf. Selin studiert Musik und spielt Geige. Sie ist neugierig, lacht viel und kocht gern für alle. Kofi ist Programmierer und arbeitet meistens im Homeoffice. Er ist der Ordentlichste von uns und organisiert den Putzplan.\n\nWen suchen wir? Wir wünschen uns eine Person, die zuverlässig ist und ihre Aufgaben im Haushalt erledigt. Wichtig ist uns auch, dass man höflich miteinander umgeht und Probleme offen anspricht. Wir sind keine Party-WG, aber wir essen gern am Sonntagabend zusammen. Jemand, der nur sein Zimmer benutzt und nie mit uns spricht, passt nicht so gut zu uns.\n\nWenn du Interesse hast, schreib uns eine Nachricht und erzähl ein bisschen über dich und deinen Charakter. Welche Eigenschaften beschreiben dich am besten? Wir freuen uns auf dich!",
+      "passageEn": "We, that is Ben (27), Selin (25) and Kofi (30), are looking for a new flatmate from 1 March for our shared flat in Hamburg-Altona. Our friend Paula, who lived with us for three years, is unfortunately moving to Vienna.\n\nThe room that is becoming free is 16 square metres and has a small balcony. The rent is 520 euros including heating.\n\nWho are we? Ben is a nurse and often works at night. He is very calm and patient, but in the mornings he needs his sleep. Selin studies music and plays the violin. She is curious, laughs a lot and likes cooking for everyone. Kofi is a programmer and mostly works from home. He is the tidiest of us and organises the cleaning schedule.\n\nWho are we looking for? We would like a person who is reliable and does their household tasks. It is also important to us that people are polite to each other and address problems openly. We are not a party flat, but we like eating together on Sunday evening. Someone who only uses their room and never talks to us doesn't fit us so well.\n\nIf you are interested, send us a message and tell us a bit about yourself and your character. Which qualities describe you best? We are looking forward to meeting you!",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Warum wird das Zimmer frei?",
+          "options": [
+            "Ben zieht aus.",
+            "Das Zimmer ist neu.",
+            "Paula hat einen Streit gehabt.",
+            "Paula zieht nach Wien."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Unsere Freundin Paula, die drei Jahre bei uns gewohnt hat, zieht leider nach Wien.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wie groß ist das Zimmer?",
+          "options": [
+            "16 Quadratmeter",
+            "20 Quadratmeter",
+            "25 Quadratmeter",
+            "12 Quadratmeter"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Das Zimmer, das frei wird, ist 16 Quadratmeter groß ...\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ben arbeitet oft nachts.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ben ist Krankenpfleger und arbeitet oft nachts.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wer kocht gern für alle?",
+          "options": [
+            "Ben",
+            "Kofi",
+            "Paula",
+            "Selin"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Selin ... ist neugierig, lacht viel und kocht gern für alle.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wer organisiert den Putzplan?",
+          "options": [
+            "Kofi",
+            "Selin",
+            "Ben",
+            "die neue Person"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Kofi ... ist der Ordentlichste von uns und organisiert den Putzplan.\""
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die drei suchen jemanden, der gern große Partys feiert.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Wir sind keine Party-WG ...\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Am Sonntagabend essen die Mitbewohner gern zusammen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... aber wir essen gern am Sonntagabend zusammen.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Was soll man in der Nachricht schreiben?",
+          "options": [
+            "nur sein Alter und seinen Beruf",
+            "seine Gehaltsabrechnung",
+            "etwas über sich und seinen Charakter",
+            "eine Liste mit Freunden"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... schreib uns eine Nachricht und erzähl ein bisschen über dich und deinen Charakter.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-14",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Zwei Wege zum Beruf",
+    "topic": "education",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-073",
+      "w-easy-080",
+      "w-easy-092",
+      "w-easy-093",
+      "w-easy-095",
+      "w-hard-060",
+      "w-hard-069",
+      "w-hard-116",
+      "w-hard-118",
+      "w-hard-122",
+      "w-hard-134",
+      "w-hard-135",
+      "w-hard-136",
+      "w-hard-137",
+      "w-hard-138",
+      "w-hard-139",
+      "w-medium-023",
+      "w-medium-028",
+      "w-medium-035",
+      "w-medium-044",
+      "w-medium-073",
+      "w-medium-075",
+      "w-medium-081",
+      "w-medium-082",
+      "w-medium-088",
+      "w-medium-089",
+      "w-medium-118",
+      "w-medium-120",
+      "w-medium-140"
+    ],
+    "reading": {
+      "passageDe": "Nach der Schule stehen viele junge Menschen in Deutschland vor einer wichtigen Entscheidung: Ausbildung oder Studium? Zwei junge Leute erzählen, welchen Weg sie gewählt haben.\n\nEmre, 21, macht eine Ausbildung als Mechatroniker bei einem Autohersteller in Wolfsburg. „Nach dem Abitur wollten meine Eltern, dass ich studiere. Aber ich wollte lieber praktisch arbeiten und sofort Geld verdienen. In der Ausbildung bin ich drei Tage pro Woche in der Firma und zwei Tage in der Berufsschule. Die Kollegen, mit denen ich arbeite, haben mir viel beigebracht. Im Sommer habe ich meinen Abschluss. Danach möchte ich eine Weiterbildung zum Techniker machen, die die Firma bezahlt.“\n\nLaura, 23, studiert Lehramt für Mathematik und Biologie in Heidelberg. „Für mich war immer klar, dass ich Lehrerin werden will. Dafür braucht man ein Studium. Das Studium ist interessant, aber manchmal sehr theoretisch. Deshalb arbeite ich nebenbei als Nachhilfelehrerin. So sammle ich Erfahrung und verdiene etwas Geld. Im Moment bereite ich mich auf eine wichtige Prüfung vor. Mein Zeugnis vom Abitur war nicht perfekt, aber an der Uni läuft es sehr gut.“\n\nBeide sind mit ihrer Wahl zufrieden. Emre sagt: „Es gibt keinen besseren oder schlechteren Weg. Wichtig ist, dass man etwas macht, das zu einem passt.“",
+      "passageEn": "After school many young people in Germany face an important decision: vocational training or university? Two young people tell us which path they chose.\n\nEmre, 21, is doing an apprenticeship as a mechatronics technician at a car manufacturer in Wolfsburg. \"After my Abitur my parents wanted me to study. But I preferred to work practically and earn money straight away. In the apprenticeship I am at the company three days a week and at vocational school two days. The colleagues I work with have taught me a lot. In summer I get my qualification. After that I would like to do further training as a technician, which the company pays for.\"\n\nLaura, 23, is studying to become a maths and biology teacher in Heidelberg. \"It was always clear to me that I want to become a teacher. For that you need a degree. The course is interesting, but sometimes very theoretical. That's why I work as a tutor on the side. That way I gain experience and earn some money. At the moment I am preparing for an important exam. My Abitur certificate wasn't perfect, but at university it is going very well.\"\n\nBoth are happy with their choice. Emre says: \"There is no better or worse path. What matters is that you do something that suits you.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Was wollten Emres Eltern?",
+          "options": [
+            "dass er Mechatroniker wird",
+            "dass er studiert",
+            "dass er nach Wolfsburg zieht",
+            "dass er Lehrer wird"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Nach dem Abitur wollten meine Eltern, dass ich studiere.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wie viele Tage pro Woche ist Emre in der Berufsschule?",
+          "options": [
+            "drei Tage",
+            "einen Tag",
+            "fünf Tage",
+            "zwei Tage"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... drei Tage pro Woche in der Firma und zwei Tage in der Berufsschule.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Emre muss die Weiterbildung zum Techniker selbst bezahlen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... eine Weiterbildung zum Techniker machen, die die Firma bezahlt.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was studiert Laura?",
+          "options": [
+            "Lehramt für Mathematik und Biologie",
+            "Medizin",
+            "Maschinenbau",
+            "Chemie und Physik"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Laura, 23, studiert Lehramt für Mathematik und Biologie in Heidelberg.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Laura findet ihr Studium manchmal sehr theoretisch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Das Studium ist interessant, aber manchmal sehr theoretisch.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Warum arbeitet Laura als Nachhilfelehrerin?",
+          "options": [
+            "weil ihre Eltern es wollen",
+            "weil die Uni es verlangt",
+            "um Erfahrung zu sammeln und Geld zu verdienen",
+            "weil sie ihr Studium beenden will"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"So sammle ich Erfahrung und verdiene etwas Geld.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Lauras Abiturzeugnis war perfekt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Mein Zeugnis vom Abitur war nicht perfekt ...\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Was ist nach Emres Meinung wichtig?",
+          "options": [
+            "viel Geld zu verdienen",
+            "etwas zu machen, das zu einem passt",
+            "an einer Universität zu studieren",
+            "so schnell wie möglich fertig zu sein"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Wichtig ist, dass man etwas macht, das zu einem passt.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-15",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Kleine Schritte, große Wirkung",
+    "topic": "healthy living",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-030",
+      "w-easy-031",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-048",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-080",
+      "w-easy-088",
+      "w-easy-097",
+      "w-easy-100",
+      "w-hard-048",
+      "w-hard-060",
+      "w-hard-123",
+      "w-hard-148",
+      "w-hard-149",
+      "w-hard-150",
+      "w-hard-151",
+      "w-hard-152",
+      "w-medium-006",
+      "w-medium-008",
+      "w-medium-020",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-035",
+      "w-medium-050",
+      "w-medium-071",
+      "w-medium-074",
+      "w-medium-089",
+      "w-medium-090",
+      "w-medium-092",
+      "w-medium-119",
+      "w-medium-139"
+    ],
+    "reading": {
+      "passageDe": "Viele Menschen nehmen sich am Anfang des Jahres vor, gesünder zu leben. Oft hören sie aber schon nach wenigen Wochen wieder auf. Woran liegt das? Die Sportwissenschaftlerin Dr. Anja Roth erklärt: „Die meisten Menschen wollen zu viel auf einmal ändern. Sie versuchen, jeden Tag Sport zu machen, auf Zucker zu verzichten und früher ins Bett zu gehen, alles in derselben Woche. Das funktioniert selten.“\n\nIhr Tipp: mit einer einzigen neuen Gewohnheit anfangen. „Wer sich mehr bewegen will, kann zum Beispiel jeden Tag die Treppe statt des Aufzugs nehmen oder eine Station früher aus dem Bus aussteigen. Das klingt wenig, aber nach einigen Wochen merkt man den Unterschied.“\n\nAuch bei der Ernährung empfiehlt sie kleine Schritte. „Man muss nicht sofort auf alles verzichten, was man gern isst. Es hilft schon, regelmäßig zu frühstücken und mehr Wasser zu trinken.“ Eine neue Gewohnheit braucht nach ihrer Erfahrung etwa zwei Monate, bis sie ganz normal ist.\n\nWichtig ist auch, sich nicht zu ärgern, wenn es einmal nicht klappt. „Wenn Sie einen Tag keinen Sport gemacht haben, ist das kein Problem. Machen Sie am nächsten Tag einfach weiter.“\n\nDr. Roth selbst fährt jeden Tag mit dem Fahrrad zur Arbeit, auch im Winter. „Das ist meine beste Gewohnheit. Ich komme wach im Büro an und muss nicht ins Fitnessstudio gehen.“",
+      "passageEn": "Many people resolve at the start of the year to live more healthily. But often they stop again after just a few weeks. Why is that? The sports scientist Dr Anja Roth explains: \"Most people want to change too much at once. They try to do sport every day, give up sugar and go to bed earlier, all in the same week. That rarely works.\"\n\nHer tip: start with a single new habit. \"Anyone who wants to move more can, for example, take the stairs instead of the lift every day or get off the bus one stop earlier. That sounds like little, but after a few weeks you notice the difference.\"\n\nShe also recommends small steps when it comes to diet. \"You don't have to give up everything you like eating right away. It already helps to eat breakfast regularly and drink more water.\" In her experience a new habit takes about two months until it feels completely normal.\n\nIt is also important not to get annoyed when something doesn't work out. \"If you haven't done any sport for a day, that is not a problem. Just carry on the next day.\"\n\nDr Roth herself cycles to work every day, even in winter. \"That is my best habit. I arrive at the office awake and don't have to go to the gym.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Warum hören viele Menschen nach wenigen Wochen auf?",
+          "options": [
+            "Sie wollen zu viel auf einmal ändern.",
+            "Sie haben keine Zeit.",
+            "Sport ist zu teuer.",
+            "Sie werden krank."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die meisten Menschen wollen zu viel auf einmal ändern.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Womit soll man nach Dr. Roth anfangen?",
+          "options": [
+            "mit einem Fitnessstudio",
+            "mit einer einzigen neuen Gewohnheit",
+            "mit einer strengen Diät",
+            "mit drei neuen Gewohnheiten"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ihr Tipp: mit einer einzigen neuen Gewohnheit anfangen.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Dr. Roth empfiehlt, die Treppe statt des Aufzugs zu nehmen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... kann zum Beispiel jeden Tag die Treppe statt des Aufzugs nehmen ...\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Man muss sofort auf alles verzichten, was man gern isst.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Man muss nicht sofort auf alles verzichten, was man gern isst.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was hilft schon bei der Ernährung?",
+          "options": [
+            "nur Gemüse essen",
+            "abends nichts essen",
+            "regelmäßig frühstücken und mehr Wasser trinken",
+            "auf Kaffee verzichten"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Es hilft schon, regelmäßig zu frühstücken und mehr Wasser zu trinken.\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wie lange braucht eine neue Gewohnheit, bis sie normal ist?",
+          "options": [
+            "etwa zwei Wochen",
+            "etwa ein Jahr",
+            "etwa drei Tage",
+            "etwa zwei Monate"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Eine neue Gewohnheit braucht nach ihrer Erfahrung etwa zwei Monate ...\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Wenn man einen Tag keinen Sport macht, soll man ganz aufhören.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... ist das kein Problem. Machen Sie am nächsten Tag einfach weiter.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Wie kommt Dr. Roth zur Arbeit?",
+          "options": [
+            "mit dem Bus",
+            "zu Fuß",
+            "mit dem Auto",
+            "mit dem Fahrrad"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Dr. Roth selbst fährt jeden Tag mit dem Fahrrad zur Arbeit, auch im Winter.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-16",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Ehrenamt bei der Tafel",
+    "topic": "volunteering",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-013",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-048",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-092",
+      "w-easy-099",
+      "w-easy-100",
+      "w-hard-013",
+      "w-hard-064",
+      "w-hard-116",
+      "w-hard-153",
+      "w-hard-154",
+      "w-hard-155",
+      "w-hard-156",
+      "w-hard-157",
+      "w-hard-158",
+      "w-medium-003",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-026",
+      "w-medium-028",
+      "w-medium-031",
+      "w-medium-032",
+      "w-medium-035",
+      "w-medium-120",
+      "w-medium-140"
+    ],
+    "reading": {
+      "passageDe": "Jeden Donnerstag um 14 Uhr steht Margarete Lindner, 67, in einer alten Turnhalle in Kassel. Zusammen mit zwölf anderen Freiwilligen verteilt sie dort Lebensmittel an Menschen mit wenig Geld. Die Lebensmittel kommen von Supermärkten und Bäckereien, die sie sonst wegwerfen würden.\n\n„Als ich in Rente ging, hatte ich plötzlich viel Zeit“, erzählt Margarete. „Ich wollte etwas Sinnvolles machen, um der Gesellschaft etwas zurückzugeben.“ Seit fünf Jahren ist sie Mitglied im Verein „Kasseler Tafel“. Für ihr Ehrenamt bekommt sie kein Geld, aber sie sagt: „Ich bekomme viel mehr zurück: Dankbarkeit, Kontakte und das Gefühl, gebraucht zu werden.“\n\nDer Verein hat inzwischen über 200 Mitglieder. Die jüngste ist 16, der älteste 84 Jahre alt. Einige fahren mit dem Lieferwagen zu den Geschäften, andere sortieren das Obst und Gemüse, und wieder andere sprechen mit den Kunden. Viele Freiwillige engagieren sich, damit niemand in ihrer Stadt hungrig ins Bett gehen muss.\n\nDoch der Verein hat auch Probleme. Es kommen immer mehr Menschen, aber es gibt nicht genug Lebensmittel. Außerdem sucht die Tafel dringend Fahrer mit Führerschein.\n\nWer den Verein unterstützen möchte, kann sich auf der Website melden. „Man muss nicht jede Woche kommen“, sagt Margarete. „Schon zwei Stunden im Monat helfen uns sehr.“",
+      "passageEn": "Every Thursday at 2 pm Margarete Lindner, 67, stands in an old gym in Kassel. Together with twelve other volunteers she hands out food there to people with little money. The food comes from supermarkets and bakeries that would otherwise throw it away.\n\n\"When I retired, I suddenly had a lot of time,\" says Margarete. \"I wanted to do something meaningful in order to give something back to society.\" She has been a member of the association \"Kasseler Tafel\" for five years. She receives no money for her volunteer work, but she says: \"I get much more back: gratitude, contacts and the feeling of being needed.\"\n\nThe association now has over 200 members. The youngest is 16, the oldest 84 years old. Some drive the delivery van to the shops, others sort the fruit and vegetables, and still others talk to the customers. Many volunteers get involved so that nobody in their town has to go to bed hungry.\n\nBut the association also has problems. More and more people are coming, but there is not enough food. In addition, the Tafel urgently needs drivers with a driving licence.\n\nAnyone who wants to support the association can register on the website. \"You don't have to come every week,\" says Margarete. \"Even two hours a month help us a lot.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Woher kommen die Lebensmittel der Tafel?",
+          "options": [
+            "von Supermärkten und Bäckereien",
+            "von Bauernhöfen",
+            "von der Stadt Kassel",
+            "von den Mitgliedern"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Lebensmittel kommen von Supermärkten und Bäckereien, die sie sonst wegwerfen würden.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wann hat Margarete mit dem Ehrenamt angefangen?",
+          "options": [
+            "als sie 16 war",
+            "als sie in Rente ging",
+            "als sie ihren Führerschein bekam",
+            "als die Tafel gegründet wurde"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Als ich in Rente ging, hatte ich plötzlich viel Zeit.\""
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "prompt": "Margarete bekommt für ihre Arbeit bei der Tafel Geld.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Für ihr Ehrenamt bekommt sie kein Geld ...\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie viele Mitglieder hat der Verein?",
+          "options": [
+            "zwölf",
+            "etwa 84",
+            "über 200",
+            "genau 67"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Der Verein hat inzwischen über 200 Mitglieder.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Das jüngste Mitglied ist 16 Jahre alt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die jüngste ist 16 ...\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Was ist ein Problem des Vereins?",
+          "options": [
+            "Es kommen zu wenige Kunden.",
+            "Es gibt nicht genug Lebensmittel.",
+            "Die Turnhalle ist zu klein.",
+            "Die Mitglieder streiten sich."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Es kommen immer mehr Menschen, aber es gibt nicht genug Lebensmittel.\""
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "prompt": "Wen sucht die Tafel dringend?",
+          "options": [
+            "Fahrer mit Führerschein",
+            "Köche",
+            "junge Mitglieder",
+            "neue Supermärkte"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Außerdem sucht die Tafel dringend Fahrer mit Führerschein.\""
+        },
+        {
+          "id": "q8",
+          "kind": "TRUE_FALSE",
+          "prompt": "Freiwillige müssen jede Woche kommen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Man muss nicht jede Woche kommen ... Schon zwei Stunden im Monat helfen uns sehr.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-17",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Erfindungen aus Deutschland",
+    "topic": "technology",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-053",
+      "w-easy-055",
+      "w-easy-058",
+      "w-easy-086",
+      "w-easy-092",
+      "w-easy-097",
+      "w-easy-098",
+      "w-easy-100",
+      "w-hard-068",
+      "w-hard-083",
+      "w-hard-116",
+      "w-hard-166",
+      "w-hard-167",
+      "w-hard-168",
+      "w-hard-169",
+      "w-hard-170",
+      "w-medium-008",
+      "w-medium-021",
+      "w-medium-025",
+      "w-medium-035",
+      "w-medium-059",
+      "w-medium-078",
+      "w-medium-101",
+      "w-medium-146"
+    ],
+    "reading": {
+      "passageDe": "Viele Dinge, die wir jeden Tag benutzen, wurden in Deutschland erfunden. Eine kleine Auswahl:\n\nDas Fahrrad: Im Jahr 1817 stellte Karl Drais in Mannheim eine „Laufmaschine“ vor. Sie hatte zwei Räder, aber keine Pedale. Man saß darauf und lief mit den Füßen. Die Pedale wurden erst etwa fünfzig Jahre später in Frankreich entwickelt.\n\nDas Auto: 1886 baute Carl Benz in Mannheim das erste Auto mit Benzinmotor. Viele Menschen hatten damals Angst vor der neuen Technik. Seine Frau Bertha Benz fuhr 1888 mit ihren zwei Söhnen über 100 Kilometer von Mannheim nach Pforzheim. Damit zeigte sie, dass das Auto funktioniert. Es war die erste lange Autofahrt der Geschichte.\n\nDer Computer: Der erste programmierbare Computer, die Z3, wurde 1941 von Konrad Zuse in Berlin gebaut. Er war so groß wie ein Schrank und viel langsamer als jedes Handy heute.\n\nDie MP3: In den 1980er- und 1990er-Jahren entwickelte ein Team des Fraunhofer-Instituts in Erlangen das MP3-Format. Dank dieser Erfindung konnte man Musik so speichern, dass sie wenig Platz braucht.\n\nNicht jede Erfindung war sofort ein Erfolg. Aber jede war ein Schritt zum Fortschritt. Wer mehr darüber erfahren möchte, sollte das Deutsche Museum in München besuchen. Dort kann man viele dieser Erfindungen selbst sehen.",
+      "passageEn": "Many things we use every day were invented in Germany. A small selection:\n\nThe bicycle: In 1817 Karl Drais presented a \"running machine\" in Mannheim. It had two wheels but no pedals. You sat on it and ran with your feet. The pedals were only developed about fifty years later in France.\n\nThe car: In 1886 Carl Benz built the first car with a petrol engine in Mannheim. Many people at the time were afraid of the new technology. His wife Bertha Benz drove over 100 kilometres from Mannheim to Pforzheim in 1888 with her two sons. With that she showed that the car worked. It was the first long car journey in history.\n\nThe computer: The first programmable computer, the Z3, was built in 1941 by Konrad Zuse in Berlin. It was as big as a wardrobe and much slower than any mobile phone today.\n\nThe MP3: In the 1980s and 1990s a team from the Fraunhofer Institute in Erlangen developed the MP3 format. Thanks to this invention, music could be stored so that it needs little space.\n\nNot every invention was immediately a success. But each one was a step towards progress. Anyone who wants to find out more should visit the Deutsches Museum in Munich. There you can see many of these inventions for yourself.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die erste „Laufmaschine“ von Karl Drais hatte Pedale.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Sie hatte zwei Räder, aber keine Pedale.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wo wurden die Pedale entwickelt?",
+          "options": [
+            "in Mannheim",
+            "in Berlin",
+            "in Frankreich",
+            "in Erlangen"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Die Pedale wurden erst etwa fünfzig Jahre später in Frankreich entwickelt.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wann baute Carl Benz das erste Auto mit Benzinmotor?",
+          "options": [
+            "1817",
+            "1888",
+            "1941",
+            "1886"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"1886 baute Carl Benz in Mannheim das erste Auto mit Benzinmotor.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was zeigte Bertha Benz mit ihrer Fahrt?",
+          "options": [
+            "dass Frauen besser fahren",
+            "dass das Auto funktioniert",
+            "dass Pforzheim schöner ist",
+            "dass das Fahrrad schneller ist"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Damit zeigte sie, dass das Auto funktioniert.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Bertha Benz fuhr allein nach Pforzheim.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Seine Frau Bertha Benz fuhr 1888 mit ihren zwei Söhnen ...\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Wer baute die Z3?",
+          "options": [
+            "Konrad Zuse",
+            "Carl Benz",
+            "Karl Drais",
+            "das Fraunhofer-Institut"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... die Z3, wurde 1941 von Konrad Zuse in Berlin gebaut.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Mit dem MP3-Format braucht Musik wenig Platz.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... konnte man Musik so speichern, dass sie wenig Platz braucht.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Wo kann man viele dieser Erfindungen sehen?",
+          "options": [
+            "im Fraunhofer-Institut",
+            "in einem Museum in Mannheim",
+            "im Deutschen Museum in München",
+            "in Berlin"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... sollte das Deutsche Museum in München besuchen. Dort kann man viele dieser Erfindungen selbst sehen.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-18",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Kulturprogramm im Mai",
+    "topic": "culture",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-027",
+      "w-easy-039",
+      "w-easy-043",
+      "w-easy-056",
+      "w-easy-060",
+      "w-easy-068",
+      "w-easy-076",
+      "w-easy-080",
+      "w-easy-081",
+      "w-easy-085",
+      "w-easy-086",
+      "w-easy-087",
+      "w-easy-097",
+      "w-hard-027",
+      "w-hard-050",
+      "w-hard-101",
+      "w-hard-116",
+      "w-hard-171",
+      "w-hard-172",
+      "w-hard-174",
+      "w-hard-175",
+      "w-medium-021",
+      "w-medium-029",
+      "w-medium-060",
+      "w-medium-098"
+    ],
+    "reading": {
+      "passageDe": "Kulturzentrum „Alte Fabrik“ – Unser Programm im Mai\n\nAusstellung „Licht und Schatten“ (2. bis 31. Mai)\nDie junge Fotografin Amara Diallo zeigt Bilder aus Dakar und Leipzig. Ihre Fotos sind nicht nur schön, sondern auch sehr persönlich. Die Ausstellung ist dienstags bis sonntags von 11 bis 18 Uhr geöffnet. Der Eintritt kostet 6 Euro, für Studierende 4 Euro. Am Eröffnungsabend, dem 2. Mai, ist der Eintritt frei, und die Künstlerin ist persönlich anwesend.\n\nKonzert: „Klassik trifft Jazz“ (Samstag, 10. Mai, 20 Uhr)\nDas Leipziger Kammerorchester spielt zusammen mit dem Jazz-Trio „Blue Notes“. Sowohl Fans der klassischen Musik als auch Jazz-Liebhaber werden diesen Abend genießen. Karten kosten 18 Euro. Achtung: Letztes Jahr war das Konzert schnell ausverkauft!\n\nLesung mit Jakob Brenner (Donnerstag, 15. Mai, 19 Uhr)\nDer Autor liest aus seinem neuen Roman über eine Familie im Ruhrgebiet. Danach kann das Publikum Fragen stellen. Der Eintritt ist frei, aber wir bitten um eine Anmeldung, da es nur 60 Plätze gibt.\n\nFamilientag (Sonntag, 25. Mai, ab 10 Uhr)\nFür Kinder gibt es Theater, Malkurse und einen Zirkusworkshop. Die Veranstaltung findet bei gutem Wetter im Garten statt, bei Regen in der großen Halle. Eintritt: Erwachsene 3 Euro, Kinder frei.\n\nKarten bekommen Sie entweder online oder an unserer Kasse. Wir freuen uns auf Ihren Besuch!",
+      "passageEn": "Cultural centre \"Alte Fabrik\" – Our programme in May\n\nExhibition \"Light and Shadow\" (2 to 31 May)\nThe young photographer Amara Diallo shows pictures from Dakar and Leipzig. Her photos are not only beautiful but also very personal. The exhibition is open Tuesday to Sunday from 11 am to 6 pm. Admission costs 6 euros, 4 euros for students. On the opening evening, 2 May, admission is free and the artist is there in person.\n\nConcert: \"Classical meets Jazz\" (Saturday, 10 May, 8 pm)\nThe Leipzig Chamber Orchestra plays together with the jazz trio \"Blue Notes\". Both fans of classical music and jazz lovers will enjoy this evening. Tickets cost 18 euros. Note: Last year the concert sold out quickly!\n\nReading with Jakob Brenner (Thursday, 15 May, 7 pm)\nThe author reads from his new novel about a family in the Ruhr area. Afterwards the audience can ask questions. Admission is free, but we ask you to register, as there are only 60 seats.\n\nFamily day (Sunday, 25 May, from 10 am)\nFor children there is theatre, painting classes and a circus workshop. In good weather the event takes place in the garden, if it rains in the big hall. Admission: adults 3 euros, children free.\n\nYou can get tickets either online or at our box office. We look forward to your visit!",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Woher kommen die Fotos von Amara Diallo?",
+          "options": [
+            "aus dem Ruhrgebiet",
+            "aus Paris und Berlin",
+            "nur aus Leipzig",
+            "aus Dakar und Leipzig"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Die junge Fotografin Amara Diallo zeigt Bilder aus Dakar und Leipzig.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Ausstellung ist montags geschlossen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Ausstellung ist dienstags bis sonntags von 11 bis 18 Uhr geöffnet.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wann ist der Eintritt zur Ausstellung frei?",
+          "options": [
+            "am Eröffnungsabend",
+            "jeden Sonntag",
+            "für Studierende",
+            "am 31. Mai"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Eröffnungsabend, dem 2. Mai, ist der Eintritt frei ...\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wer spielt beim Konzert am 10. Mai?",
+          "options": [
+            "nur ein Jazz-Trio",
+            "eine Rockband",
+            "ein Kammerorchester und ein Jazz-Trio",
+            "ein Kinderchor"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Das Leipziger Kammerorchester spielt zusammen mit dem Jazz-Trio „Blue Notes“.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Für die Lesung muss man Eintritt bezahlen.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Der Eintritt ist frei, aber wir bitten um eine Anmeldung ...\""
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "prompt": "Warum soll man sich für die Lesung anmelden?",
+          "options": [
+            "Der Autor will die Namen wissen.",
+            "Die Lesung ist im Garten.",
+            "Es gibt ein Abendessen.",
+            "Es gibt nur 60 Plätze."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"... da es nur 60 Plätze gibt.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Der Familientag fällt bei Regen aus.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Veranstaltung findet bei gutem Wetter im Garten statt, bei Regen in der großen Halle.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet der Familientag für Kinder?",
+          "options": [
+            "3 Euro",
+            "nichts",
+            "4 Euro",
+            "6 Euro"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Eintritt: Erwachsene 3 Euro, Kinder frei.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-19",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Warum kommt der Bus zu spät?",
+    "topic": "problem solving",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-055",
+      "w-easy-058",
+      "w-easy-062",
+      "w-easy-095",
+      "w-easy-098",
+      "w-easy-100",
+      "w-hard-013",
+      "w-hard-036",
+      "w-hard-053",
+      "w-hard-116",
+      "w-hard-121",
+      "w-hard-183",
+      "w-hard-184",
+      "w-hard-185",
+      "w-hard-186",
+      "w-hard-187",
+      "w-hard-188",
+      "w-medium-006",
+      "w-medium-009",
+      "w-medium-011",
+      "w-medium-015",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-071",
+      "w-medium-088",
+      "w-medium-090",
+      "w-medium-118",
+      "w-medium-119"
+    ],
+    "reading": {
+      "passageDe": "Seit Monaten ärgerten sich die Fahrgäste der Buslinie 42 in Nürnberg. Die Busse kamen fast nie pünktlich, oft mit zehn oder fünfzehn Minuten Verspätung. Viele Menschen kamen deshalb zu spät zur Arbeit oder zur Schule. Einige stiegen sogar wieder auf das Auto um, sodass der Verkehr noch schlimmer wurde.\n\nDie Verkehrsbetriebe wollten das Problem lösen und baten eine Gruppe von Studierenden der Technischen Hochschule um Hilfe. Ihr Ziel: die Ursachen finden und Vorschläge machen.\n\nDie Studierenden fuhren drei Wochen lang jeden Tag mit der Linie 42 und notierten alle Verspätungen. Das Ergebnis war überraschend. Der Hauptgrund war nicht der Verkehr, sondern der Ticketverkauf. An jeder Haltestelle kauften mehrere Fahrgäste ein Ticket beim Fahrer und bezahlten bar. Das dauerte oft mehrere Minuten. Ein zweiter Grund war eine Baustelle in der Innenstadt. Wegen dieser Baustelle mussten die Busse einen Umweg fahren.\n\nDie Studierenden schlugen zwei Lösungen vor: Ticketautomaten an den wichtigsten Haltestellen und eine eigene Busspur an der Baustelle. Beide Vorschläge wurden im Frühling umgesetzt.\n\nDie Folgen waren deutlich: Heute sind über 90 Prozent der Busse pünktlich. Außerdem fahren wieder mehr Menschen mit dem Bus. Die Studentin Lea Fischer sagt: „Wir sind stolz, dass wir dieses Ziel erreicht haben. Manchmal ist die Lösung einfacher, als man denkt.“",
+      "passageEn": "For months passengers on bus line 42 in Nuremberg had been annoyed. The buses almost never came on time, often ten or fifteen minutes late. As a result many people arrived late for work or school. Some even switched back to the car, so that the traffic got even worse.\n\nThe transport company wanted to solve the problem and asked a group of students from the technical university for help. Their goal: to find the causes and make suggestions.\n\nFor three weeks the students travelled on line 42 every day and noted all delays. The result was surprising. The main reason was not the traffic but ticket sales. At every stop several passengers bought a ticket from the driver and paid cash. That often took several minutes. A second reason was a building site in the city centre. Because of this building site the buses had to make a detour.\n\nThe students suggested two solutions: ticket machines at the most important stops and a separate bus lane at the building site. Both suggestions were implemented in spring.\n\nThe consequences were clear: today over 90 percent of buses are on time. In addition, more people are taking the bus again. The student Lea Fischer says: \"We are proud that we reached this goal. Sometimes the solution is simpler than you think.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie viel Verspätung hatten die Busse oft?",
+          "options": [
+            "zehn oder fünfzehn Minuten",
+            "eine Stunde",
+            "zwei Minuten",
+            "einen halben Tag"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... oft mit zehn oder fünfzehn Minuten Verspätung.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Wegen der Verspätungen fuhren einige Menschen wieder mit dem Auto.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Einige stiegen sogar wieder auf das Auto um ...\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wen baten die Verkehrsbetriebe um Hilfe?",
+          "options": [
+            "die Polizei",
+            "die Busfahrer",
+            "Studierende einer Hochschule",
+            "eine Zeitung"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... baten eine Gruppe von Studierenden der Technischen Hochschule um Hilfe.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie lange fuhren die Studierenden mit der Linie 42?",
+          "options": [
+            "drei Tage",
+            "drei Wochen",
+            "drei Monate",
+            "ein Jahr"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Studierenden fuhren drei Wochen lang jeden Tag mit der Linie 42 ...\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was war der Hauptgrund für die Verspätungen?",
+          "options": [
+            "der starke Verkehr",
+            "alte Busse",
+            "zu wenige Fahrer",
+            "der Ticketverkauf beim Fahrer"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Der Hauptgrund war nicht der Verkehr, sondern der Ticketverkauf.\""
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "prompt": "Wegen einer Baustelle mussten die Busse einen Umweg fahren.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Wegen dieser Baustelle mussten die Busse einen Umweg fahren.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Nur einer der beiden Vorschläge wurde umgesetzt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Beide Vorschläge wurden im Frühling umgesetzt.\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Wie viele Busse sind heute pünktlich?",
+          "options": [
+            "etwa die Hälfte",
+            "über 90 Prozent",
+            "alle",
+            "weniger als 50 Prozent"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Heute sind über 90 Prozent der Busse pünktlich.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-hard-20",
+    "type": "READING",
+    "level": "HARD",
+    "title": "Vier Tage arbeiten, drei Tage frei?",
+    "topic": "work-life balance",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-057",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-064",
+      "w-easy-080",
+      "w-hard-013",
+      "w-hard-014",
+      "w-hard-043",
+      "w-hard-061",
+      "w-hard-068",
+      "w-hard-116",
+      "w-hard-118",
+      "w-hard-125",
+      "w-hard-185",
+      "w-hard-189",
+      "w-hard-190",
+      "w-hard-191",
+      "w-hard-192",
+      "w-hard-193",
+      "w-hard-194",
+      "w-medium-020",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-024",
+      "w-medium-071",
+      "w-medium-075",
+      "w-medium-076",
+      "w-medium-077",
+      "w-medium-080",
+      "w-medium-094",
+      "w-medium-101",
+      "w-medium-118",
+      "w-medium-120"
+    ],
+    "reading": {
+      "passageDe": "Immer mehr Firmen in Deutschland testen die Vier-Tage-Woche. Auch die Marketingagentur „Blickfang“ in Frankfurt hat es ein Jahr lang ausprobiert. Die 25 Mitarbeiterinnen und Mitarbeiter arbeiteten nur noch von Montag bis Donnerstag, bekamen aber dasselbe Gehalt wie vorher.\n\nDie Chefin, Sabine Krüger, war am Anfang skeptisch. „Ich hatte Angst, dass wir die Arbeit nicht schaffen. Aber ich wollte etwas gegen den Stress im Team tun. Viele hatten zu viele Überstunden gemacht.“\n\nUm die Arbeitszeit besser zu nutzen, änderte das Team einige Regeln. Besprechungen dürfen nur noch 30 Minuten dauern. Außerdem gibt es jeden Vormittag zwei Stunden, in denen niemand E-Mails schreibt oder anruft. So können sich alle besser konzentrieren.\n\nNach einem Jahr ist das Ergebnis positiv. Die Firma hat genauso viele Aufträge erledigt wie vorher, und es gab weniger Krankheitstage. Der Grafiker Daniel Osei sagt: „Je ausgeruhter ich bin, desto bessere Ideen habe ich. Am Freitag gehe ich mit meiner Tochter schwimmen. Das Gleichgewicht zwischen Arbeit und Familie ist viel besser geworden.“\n\nAber nicht alle sind begeistert. Die Projektleiterin Mia Schulz findet die vier Tage sehr intensiv: „Manchmal ist es stressiger als früher, weil wir in weniger Zeit dasselbe schaffen müssen.“ Sie würde lieber flexibel entscheiden, wann sie arbeitet, zum Beispiel teilweise im Homeoffice.\n\nDie Firma hat trotzdem beschlossen, bei der Vier-Tage-Woche zu bleiben.",
+      "passageEn": "More and more companies in Germany are testing the four-day week. The marketing agency \"Blickfang\" in Frankfurt also tried it for a year. The 25 employees only worked from Monday to Thursday but received the same salary as before.\n\nThe boss, Sabine Krüger, was sceptical at first. \"I was afraid that we wouldn't manage the work. But I wanted to do something about the stress in the team. Many had done too much overtime.\"\n\nTo use the working time better, the team changed some rules. Meetings may now only last 30 minutes. In addition, there are two hours every morning during which nobody writes emails or makes calls. That way everyone can concentrate better.\n\nAfter one year the result is positive. The company completed just as many orders as before, and there were fewer sick days. The graphic designer Daniel Osei says: \"The more rested I am, the better ideas I have. On Fridays I go swimming with my daughter. The balance between work and family has become much better.\"\n\nBut not everyone is enthusiastic. The project manager Mia Schulz finds the four days very intense: \"Sometimes it is more stressful than before, because we have to get the same done in less time.\" She would prefer to decide flexibly when she works, for example partly from home.\n\nThe company has nevertheless decided to stay with the four-day week.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie lange hat die Agentur die Vier-Tage-Woche getestet?",
+          "options": [
+            "ein Jahr",
+            "einen Monat",
+            "ein halbes Jahr",
+            "zwei Jahre"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... hat es ein Jahr lang ausprobiert.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Mitarbeiter bekamen in der Vier-Tage-Woche weniger Geld.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... bekamen aber dasselbe Gehalt wie vorher.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Warum wollte Sabine Krüger die Vier-Tage-Woche testen?",
+          "options": [
+            "Die Firma hatte zu wenig Aufträge.",
+            "Die Mitarbeiter wollten mehr Geld.",
+            "Das Büro war zu klein.",
+            "Sie wollte etwas gegen den Stress im Team tun."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Aber ich wollte etwas gegen den Stress im Team tun.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie lange dürfen Besprechungen jetzt dauern?",
+          "options": [
+            "zwei Stunden",
+            "eine Stunde",
+            "höchstens 30 Minuten",
+            "15 Minuten"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Besprechungen dürfen nur noch 30 Minuten dauern.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wozu gibt es jeden Vormittag zwei Stunden ohne E-Mails und Anrufe?",
+          "options": [
+            "damit alle Pause machen können",
+            "damit die Chefin telefonieren kann",
+            "damit sich alle besser konzentrieren können",
+            "damit Kunden kommen können"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"So können sich alle besser konzentrieren.\""
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "prompt": "Während des Tests gab es weniger Krankheitstage.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"... und es gab weniger Krankheitstage.\""
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "prompt": "Mia Schulz findet die Vier-Tage-Woche manchmal stressiger als früher.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Manchmal ist es stressiger als früher ...\""
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "prompt": "Was hat die Firma am Ende beschlossen?",
+          "options": [
+            "zur Fünf-Tage-Woche zurückzukehren",
+            "bei der Vier-Tage-Woche zu bleiben",
+            "nur noch im Homeoffice zu arbeiten",
+            "neue Mitarbeiter zu suchen"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Firma hat trotzdem beschlossen, bei der Vier-Tage-Woche zu bleiben.\""
+        }
+      ]
+    }
+  }
+]

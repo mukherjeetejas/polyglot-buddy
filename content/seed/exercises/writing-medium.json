@@ -1,0 +1,894 @@
+[
+  {
+    "id": "wr-medium-01",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Vom Bahnhof zu mir",
+    "topic": "transport",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-038",
+      "w-easy-078",
+      "w-easy-080",
+      "w-easy-081",
+      "w-easy-100",
+      "w-medium-001",
+      "w-medium-003",
+      "w-medium-004",
+      "w-medium-006",
+      "w-medium-009",
+      "w-medium-010"
+    ],
+    "writing": {
+      "promptEn": "A friend is visiting your city for the first time. Write a message explaining how to get from the station to your place by public transport: which bus or train, where to buy a ticket and where to get off.",
+      "requiredWordIds": [
+        "w-medium-006",
+        "w-medium-010",
+        "w-medium-009",
+        "w-easy-078"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Sven, schön, dass du kommst! Vom Bahnhof fährst du am besten mit dem Bus. Die Haltestelle ist direkt vor dem Bahnhof, links neben dem Supermarkt. Nimm den Bus Nummer 12 Richtung Universität. Eine Fahrkarte kaufst du am Automaten an der Haltestelle. Sie kostet 2,80 Euro. Fahr bis zur Haltestelle „Lindenplatz“. Das dauert ungefähr fünfzehn Minuten. Dort warte ich auf dich. Bis Samstag! Deine Ines",
+      "rubricFocus": [
+        "mit + dative",
+        "imperative (du-form)"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-02",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Mein Zug hat Verspätung",
+    "topic": "transport",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-056",
+      "w-easy-058",
+      "w-easy-063",
+      "w-easy-097",
+      "w-easy-100",
+      "w-medium-001",
+      "w-medium-007",
+      "w-medium-011",
+      "w-medium-013",
+      "w-medium-014"
+    ],
+    "writing": {
+      "promptEn": "Your train is delayed. Write a message to the friend who is picking you up: say why you are late, where you have to change trains, and when you will arrive now.",
+      "requiredWordIds": [
+        "w-medium-011",
+        "w-medium-013",
+        "w-medium-014"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Mia, leider hat mein Zug Verspätung. In Köln hatte der ICE ein technisches Problem. Jetzt muss ich in Frankfurt umsteigen, und mein neuer Zug fährt erst um 17:20 Uhr ab. Ich komme also nicht um 18 Uhr an, sondern ungefähr um 19:30 Uhr. Kannst du trotzdem zum Bahnhof kommen? Wenn das nicht geht, nehme ich ein Taxi. Ich schreibe dir noch einmal aus dem Zug. Bis später! Viele Grüße, Omar",
+      "rubricFocus": [
+        "separable verbs (ankommen, abfahren)",
+        "modal verb + infinitive at the end"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-03",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Regeln in der WG",
+    "topic": "rules & abilities",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-045",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-061",
+      "w-easy-086",
+      "w-easy-088",
+      "w-easy-090",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-024"
+    ],
+    "writing": {
+      "promptEn": "Write to a new flatmate about the rules and plans in your shared flat: what people must do, what they may or may not do, and what you want to do together.",
+      "requiredWordIds": [
+        "w-medium-021",
+        "w-medium-022",
+        "w-medium-024",
+        "w-medium-023"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Leon, herzlich willkommen in unserer WG! Hier sind ein paar Regeln. In der Küche darf man nicht rauchen. Jeder muss einmal pro Woche das Bad putzen. Nach 22 Uhr dürfen wir keine laute Musik hören, denn die Nachbarn wollen schlafen. Du kannst aber gern Besuch haben. Am Freitag wollen wir zusammen kochen. Kannst du auch kochen? Dann bist du unser Star! Liebe Grüße, Hana",
+      "rubricFocus": [
+        "modal verbs in position 2",
+        "infinitive at the end"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-04",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Zwei Angebote",
+    "topic": "shopping",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-080",
+      "w-easy-094",
+      "w-easy-097",
+      "w-medium-008",
+      "w-medium-021",
+      "w-medium-026",
+      "w-medium-027",
+      "w-medium-029",
+      "w-medium-030"
+    ],
+    "writing": {
+      "promptEn": "You want to buy a new bicycle or mobile phone. Compare two offers in a message to a friend: prices, quality, and which one you will buy and why.",
+      "requiredWordIds": [
+        "w-medium-029",
+        "w-medium-030",
+        "w-medium-026",
+        "w-medium-027"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Tim, ich brauche ein neues Fahrrad und habe zwei Angebote gefunden. Im Geschäft in der Bahnhofstraße kostet ein Fahrrad 450 Euro. Es ist sehr gut, aber teuer. Im Internet ist ein ähnliches Fahrrad billiger: Es kostet nur 320 Euro. Der Preis ist super, aber ich kann es vorher nicht testen. Außerdem repariert das Geschäft das Fahrrad ein Jahr lang kostenlos. Deshalb kaufe ich es lieber im Geschäft. Was denkst du? Viele Grüße, Aditi",
+      "rubricFocus": [
+        "comparative with als",
+        "verb in second position"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-05",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Was trägst du?",
+    "topic": "clothing",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-039",
+      "w-easy-051",
+      "w-easy-071",
+      "w-easy-081",
+      "w-medium-036",
+      "w-medium-037",
+      "w-medium-038",
+      "w-medium-039",
+      "w-medium-040"
+    ],
+    "writing": {
+      "promptEn": "Describe what you usually wear to work or class, and what you wear at the weekend. Use adjectives before the nouns (e.g. eine warme Jacke).",
+      "requiredWordIds": [
+        "w-medium-040",
+        "w-medium-039",
+        "w-medium-037",
+        "w-medium-036"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Bei der Arbeit trage ich meistens eine dunkle Hose und ein weißes Hemd. Im Winter trage ich auch eine warme Jacke und einen grauen Pullover. In meinem Büro ist die Kleidung nicht sehr formell, aber ich mag klassische Sachen. Am Wochenende trage ich lieber bequeme Kleidung: eine alte Jeans, ein buntes T-Shirt und meine roten Turnschuhe. Wenn ich abends ausgehe, trage ich eine schwarze Hose und eine schöne Jacke aus Leder.",
+      "rubricFocus": [
+        "adjective endings after ein/eine (accusative)",
+        "tragen: ich trage / er trägt"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-06",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Die Schuhe passen nicht",
+    "topic": "clothing",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-050",
+      "w-easy-054",
+      "w-easy-055",
+      "w-easy-080",
+      "w-medium-021",
+      "w-medium-035",
+      "w-medium-041",
+      "w-medium-042",
+      "w-medium-043",
+      "w-medium-044",
+      "w-medium-045"
+    ],
+    "writing": {
+      "promptEn": "You bought shoes online, but there is a problem. Write an email to the shop: what you ordered, what is wrong (size or colour), and what you would like now.",
+      "requiredWordIds": [
+        "w-medium-045",
+        "w-medium-044",
+        "w-medium-043",
+        "w-medium-042"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Sehr geehrte Damen und Herren, letzte Woche habe ich bei Ihnen ein Paar Schuhe bestellt, Bestellnummer 48213. Heute ist das Paket gekommen. Ich habe die Schuhe sofort anprobiert. Die Farbe gefällt mir sehr gut, aber die Schuhe passen mir leider nicht. Sie sind zu klein. Ich brauche Größe 41, nicht 40. Können Sie mir die Schuhe bitte in Größe 41 schicken? Die alten Schuhe schicke ich Ihnen zurück. Mit freundlichen Grüßen, Carla Mendes",
+      "rubricFocus": [
+        "verbs with dative (gefallen, passen) + mir",
+        "formal email (Sie)"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-07",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Ich bin krank",
+    "topic": "health",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-041",
+      "w-easy-053",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-060",
+      "w-medium-021",
+      "w-medium-025",
+      "w-medium-046",
+      "w-medium-048",
+      "w-medium-049",
+      "w-medium-051",
+      "w-medium-053",
+      "w-medium-055"
+    ],
+    "writing": {
+      "promptEn": "You are ill and cannot go to your German course today. Write an email to your teacher: what is wrong, whether you have seen a doctor, and when you think you will be back.",
+      "requiredWordIds": [
+        "w-medium-046",
+        "w-medium-055",
+        "w-medium-049",
+        "w-medium-051"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Liebe Frau Berger, leider kann ich heute nicht zum Kurs kommen. Ich bin krank. Seit gestern Abend tut mir der Bauch sehr weh, und ich habe Fieber. Heute Morgen war ich beim Arzt. Er hat mir ein Medikament gegeben und sagt, ich soll drei Tage zu Hause bleiben. Ich hoffe, dass ich am Montag wieder im Kurs bin. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Yusuf",
+      "rubricFocus": [
+        "Mir tut ... weh (dative)",
+        "Perfekt and Präteritum (war)"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-08",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Mein Wochenende",
+    "topic": "weekend",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-042",
+      "w-easy-054",
+      "w-easy-060",
+      "w-easy-061",
+      "w-easy-083",
+      "w-easy-084",
+      "w-easy-086",
+      "w-easy-087",
+      "w-easy-088",
+      "w-easy-090",
+      "w-easy-097",
+      "w-medium-056",
+      "w-medium-058",
+      "w-medium-059",
+      "w-medium-060"
+    ],
+    "writing": {
+      "promptEn": "Write a message to a friend about your last weekend: what you did on Saturday and Sunday, and whom you visited or met. Use the Perfekt.",
+      "requiredWordIds": [
+        "w-medium-056",
+        "w-medium-058",
+        "w-medium-059",
+        "w-medium-060"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Clara, wie war dein Wochenende? Meins war super! Am Samstag habe ich meine Tante in Potsdam besucht. Wir haben zusammen gekocht und viel gelacht. Am Abend habe ich in Berlin alte Freunde getroffen, und wir haben in einer Bar Musik gehört. Gestern habe ich lange geschlafen und dann ein Buch gelesen. Am Nachmittag habe ich noch die Wohnung geputzt. Jetzt bin ich bereit für die neue Woche! Liebe Grüße, Rania",
+      "rubricFocus": [
+        "Perfekt with haben",
+        "time expression in position 1"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-09",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Bald geht es los!",
+    "topic": "travel",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-012",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-046",
+      "w-easy-054",
+      "w-easy-055",
+      "w-easy-084",
+      "w-easy-094",
+      "w-medium-021",
+      "w-medium-058",
+      "w-medium-065",
+      "w-medium-066",
+      "w-medium-067",
+      "w-medium-068",
+      "w-medium-069",
+      "w-medium-070"
+    ],
+    "writing": {
+      "promptEn": "You are going on holiday next week. Write an email to a friend: where you are going, what you have already booked, and what you have already packed.",
+      "requiredWordIds": [
+        "w-medium-066",
+        "w-medium-069",
+        "w-medium-070",
+        "w-medium-067"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Liebe Julia, nächste Woche fliege ich endlich nach Kroatien! Ich habe schon vor zwei Monaten ein kleines Hotel in Split gebucht. Es liegt direkt am Strand und war nicht teuer. Gestern habe ich auch einen Ausflug auf eine Insel reserviert. Heute habe ich schon meinen Koffer gepackt: Badesachen, Sonnencreme, drei Bücher und meine Kamera. Nur meinen Reisepass habe ich noch nicht gefunden! Hast du eine Idee, wo er sein könnte? Liebe Grüße, Ben",
+      "rubricFocus": [
+        "Perfekt (gebucht, gepackt, reserviert)",
+        "participles without ge-"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-10",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Neu in der Firma",
+    "topic": "work",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-044",
+      "w-easy-057",
+      "w-easy-080",
+      "w-easy-097",
+      "w-medium-020",
+      "w-medium-045",
+      "w-medium-071",
+      "w-medium-072",
+      "w-medium-073",
+      "w-medium-074",
+      "w-medium-075"
+    ],
+    "writing": {
+      "promptEn": "Write a short text for your company's intranet introducing yourself: your job, where you worked before, and what you like about your new workplace and colleagues.",
+      "requiredWordIds": [
+        "w-medium-072",
+        "w-medium-071",
+        "w-medium-073",
+        "w-medium-075"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo zusammen! Ich heiße Tomás Rivera und bin seit Montag neu in der Firma. Von Beruf bin ich Grafikdesigner. Früher war ich drei Jahre bei einer Werbeagentur in Madrid. Die Arbeit dort war interessant, aber ich hatte oft Stress und wenig Zeit für meine Familie. Hier gefällt mir das Team sehr gut. Meine Kollegen haben mir schon viel geholfen. Mein Büro ist im dritten Stock, Zimmer 305. Kommen Sie gern vorbei! Viele Grüße, Tomás",
+      "rubricFocus": [
+        "war / hatte (Präteritum)",
+        "Von Beruf bin ich ... (no article)"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-11",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Meine Prüfung",
+    "topic": "school",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-013",
+      "w-easy-024",
+      "w-easy-054",
+      "w-easy-060",
+      "w-easy-062",
+      "w-medium-059",
+      "w-medium-077",
+      "w-medium-080",
+      "w-medium-081",
+      "w-medium-082",
+      "w-medium-083",
+      "w-medium-085"
+    ],
+    "writing": {
+      "promptEn": "Write to a friend about an exam you took recently: how you prepared, what you had to do, and what was easy or difficult. Use the Perfekt.",
+      "requiredWordIds": [
+        "w-medium-081",
+        "w-medium-083",
+        "w-medium-085",
+        "w-medium-082"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Nadia, am Freitag habe ich endlich meine Prüfung gemacht! Ich habe vorher drei Monate einen Kurs an der Volkshochschule besucht. Mein Lehrer hat uns viele alte Prüfungen gegeben, und ich habe jeden Abend geübt. Der Lesetext war leicht, aber der Hörtest war sehr schwierig. Die Leute haben so schnell gesprochen! Beim Schreiben habe ich eine E-Mail an einen Vermieter geschrieben. Das Ergebnis bekomme ich in vier Wochen. Drück mir die Daumen! Liebe Grüße, Sergio",
+      "rubricFocus": [
+        "irregular past participles",
+        "Perfekt with haben"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-12",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Warum ich Deutsch lerne",
+    "topic": "reasons",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-013",
+      "w-easy-014",
+      "w-easy-015",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-053",
+      "w-easy-062",
+      "w-easy-064",
+      "w-easy-080",
+      "w-easy-092",
+      "w-easy-096",
+      "w-medium-071",
+      "w-medium-085",
+      "w-medium-086",
+      "w-medium-087",
+      "w-medium-088",
+      "w-medium-089"
+    ],
+    "writing": {
+      "promptEn": "Why are you learning German? Write a short text with at least three reasons. Use weil, denn and deshalb.",
+      "requiredWordIds": [
+        "w-medium-086",
+        "w-medium-087",
+        "w-medium-088",
+        "w-medium-089"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Ich lerne Deutsch, weil ich seit einem Jahr in Hamburg wohne und arbeite. Für meine Arbeit ist die Sprache sehr wichtig, denn viele Kunden sprechen kein Englisch. Außerdem möchte ich mit meinen Nachbarn sprechen. Mein Partner kommt aus Deutschland, deshalb ist Deutsch auch in der Familie wichtig. Ich möchte seine Eltern besser verstehen. Deutsch ist manchmal schwierig, aber es macht mir Spaß. Jeden Tag lerne ich zwanzig Minuten mit einer App.",
+      "rubricFocus": [
+        "weil + verb at the end",
+        "deshalb + verb directly after"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-13",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Eine Einladung ins Kino",
+    "topic": "going out",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-063",
+      "w-easy-087",
+      "w-easy-093",
+      "w-easy-097",
+      "w-medium-021",
+      "w-medium-060",
+      "w-medium-096",
+      "w-medium-097",
+      "w-medium-099",
+      "w-medium-100"
+    ],
+    "writing": {
+      "promptEn": "Invite a friend to go out at the weekend (cinema, concert ...). Say what, when and where, and suggest what you can do afterwards.",
+      "requiredWordIds": [
+        "w-medium-099",
+        "w-medium-100",
+        "w-medium-096",
+        "w-medium-097"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Jana, hast du am Samstag Zeit? Im Kino am Markt läuft ein neuer Film von Maren Ade. Ich habe gelesen, dass er sehr lustig ist. Hast du Lust, mitzukommen? Der Film beginnt um 20 Uhr. Wir können uns um Viertel vor acht vor dem Kino treffen. Ich lade dich ein, denn du hast letztes Mal bezahlt! Danach können wir noch etwas trinken gehen. Sag mir bitte bis Freitag Bescheid. Liebe Grüße, Amir",
+      "rubricFocus": [
+        "invitations (Hast du Lust ...? / Wir können ...)",
+        "separable verbs (einladen)"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-14",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Ein Tag voller Gefühle",
+    "topic": "feelings",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-026",
+      "w-easy-053",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-080",
+      "w-medium-017",
+      "w-medium-049",
+      "w-medium-097",
+      "w-medium-101",
+      "w-medium-102",
+      "w-medium-103",
+      "w-medium-104",
+      "w-medium-105"
+    ],
+    "writing": {
+      "promptEn": "Write a diary entry about a day with ups and downs: what made you happy, what made you sad or afraid, and what made you laugh.",
+      "requiredWordIds": [
+        "w-medium-102",
+        "w-medium-103",
+        "w-medium-101",
+        "w-medium-105"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Liebes Tagebuch, heute war ein Tag mit vielen Gefühlen. Am Morgen war ich nervös, denn ich hatte Angst vor meinem Gespräch mit der Chefin. Aber sie war sehr nett und hat mich gelobt. Da war ich richtig glücklich! Am Nachmittag hat meine Schwester angerufen. Unsere Katze ist krank, und das macht mich traurig. Am Abend habe ich mit meiner Mitbewohnerin einen lustigen Film gesehen. Wir haben so viel gelacht! Jetzt geht es mir besser.",
+      "rubricFocus": [
+        "accusative pronouns (mich)",
+        "Perfekt and war/hatte"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-15",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Ein Ausflug in die Natur",
+    "topic": "nature",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-031",
+      "w-easy-046",
+      "w-easy-053",
+      "w-easy-061",
+      "w-easy-063",
+      "w-easy-070",
+      "w-easy-073",
+      "w-easy-083",
+      "w-easy-100",
+      "w-medium-085",
+      "w-medium-094",
+      "w-medium-112",
+      "w-medium-113",
+      "w-medium-114",
+      "w-medium-115"
+    ],
+    "writing": {
+      "promptEn": "Describe a trip into nature that you made: where you went, what you did there, and how it was.",
+      "requiredWordIds": [
+        "w-medium-115",
+        "w-medium-114",
+        "w-medium-112",
+        "w-medium-113"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Letzten Sommer bin ich mit zwei Freunden in die Alpen gefahren. Wir sind drei Tage gewandert und haben in Hütten geschlafen. Am ersten Tag sind wir auf einen hohen Berg gestiegen. Der Weg war schwierig, aber der Blick war fantastisch. Am zweiten Tag sind wir an einen kleinen See gegangen. Das Wasser war sehr kalt, aber wir sind trotzdem geschwommen. Ich liebe die Natur, denn dort habe ich keinen Stress. Nächstes Jahr wandern wir in Norwegen.",
+      "rubricFocus": [
+        "two-way prepositions with accusative (Wohin?)",
+        "Perfekt with sein"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-16",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Meine Gewohnheiten",
+    "topic": "habits",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-034",
+      "w-easy-057",
+      "w-easy-060",
+      "w-easy-061",
+      "w-easy-063",
+      "w-easy-072",
+      "w-easy-086",
+      "w-easy-088",
+      "w-easy-090",
+      "w-easy-100",
+      "w-medium-006",
+      "w-medium-008",
+      "w-medium-056",
+      "w-medium-059",
+      "w-medium-071",
+      "w-medium-116",
+      "w-medium-118",
+      "w-medium-119",
+      "w-medium-120"
+    ],
+    "writing": {
+      "promptEn": "Describe your habits: what you always, often or sometimes do, and what you do when the weather is bad or when you are stressed. Use wenn.",
+      "requiredWordIds": [
+        "w-medium-116",
+        "w-medium-119",
+        "w-medium-118",
+        "w-medium-120"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Ich stehe immer um halb sieben auf und trinke zuerst einen Tee. Zur Arbeit fahre ich oft mit dem Fahrrad. Wenn es regnet, nehme ich den Bus. Am Abend koche ich manchmal für meine Nachbarin, denn sie wohnt allein. Wenn ich gestresst bin, gehe ich in den Park und höre Musik. Am Wochenende schlafe ich oft lange. Wenn ich Zeit habe, besuche ich meine Eltern. Ich sehe fast nie fern.",
+      "rubricFocus": [
+        "wenn-clause first: verb, verb",
+        "frequency adverbs"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-17",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Ein Putzplan für die WG",
+    "topic": "chores",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-042",
+      "w-easy-045",
+      "w-easy-054",
+      "w-easy-062",
+      "w-medium-088",
+      "w-medium-126",
+      "w-medium-127",
+      "w-medium-129",
+      "w-medium-130"
+    ],
+    "writing": {
+      "promptEn": "Write a message to your flatmates suggesting a cleaning plan: who does which chore and when, and what happens if someone forgets.",
+      "requiredWordIds": [
+        "w-medium-127",
+        "w-medium-129",
+        "w-medium-126",
+        "w-medium-130"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo zusammen, unsere Wohnung ist im Moment nicht sehr sauber. Deshalb schlage ich einen Putzplan vor. Ab Montag putzt jeder eine Woche lang das Bad oder die Küche. Diese Woche putzt Jonas das Bad, und ich mache die Küche. Lea bringt den Müll raus und räumt das Wohnzimmer auf. Am Samstag kontrollieren wir zusammen, ob alles sauber ist. Wer nichts macht, kauft für alle Kuchen! Was meint ihr? Viele Grüße, Anika",
+      "rubricFocus": [
+        "separable verbs (aufräumen, rausbringen)",
+        "man / jeder + verb"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-18",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Meine Erledigungen",
+    "topic": "errands",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-020",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-029",
+      "w-easy-032",
+      "w-easy-038",
+      "w-easy-041",
+      "w-easy-060",
+      "w-easy-063",
+      "w-easy-082",
+      "w-easy-083",
+      "w-easy-100",
+      "w-medium-131",
+      "w-medium-132",
+      "w-medium-133",
+      "w-medium-135"
+    ],
+    "writing": {
+      "promptEn": "Write about your errands last Saturday: where you went one after another (bakery, doctor, post office, friends ...). Use dative prepositions.",
+      "requiredWordIds": [
+        "w-medium-131",
+        "w-medium-132",
+        "w-medium-133",
+        "w-medium-135"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Letzten Samstag hatte ich viel zu tun. Zuerst bin ich zum Bäcker gegangen und habe Brötchen gekauft. Dann war ich beim Friseur, denn meine Haare waren viel zu lang. Nach dem Friseur bin ich zur Post gefahren und habe ein Paket für meinen Bruder abgeschickt. Mittags habe ich bei meiner Freundin Sara gegessen. Sie wohnt seit einem Jahr in der Altstadt. Am Abend bin ich müde nach Hause gekommen.",
+      "rubricFocus": [
+        "dative prepositions (zum, beim, nach, seit)",
+        "Perfekt with sein and haben"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-19",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Einladung zur Geburtstagsparty",
+    "topic": "celebrations",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-043",
+      "w-easy-054",
+      "w-easy-056",
+      "w-easy-083",
+      "w-easy-086",
+      "w-easy-092",
+      "w-medium-023",
+      "w-medium-057",
+      "w-medium-090",
+      "w-medium-141",
+      "w-medium-142",
+      "w-medium-144",
+      "w-medium-145"
+    ],
+    "writing": {
+      "promptEn": "Write an invitation to your birthday party: when and where it is, what you plan, and what guests should or should not bring as a present.",
+      "requiredWordIds": [
+        "w-medium-141",
+        "w-medium-144",
+        "w-medium-142",
+        "w-medium-145"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Liebe Freunde, nächste Woche habe ich Geburtstag, und ich werde dreißig! Das möchte ich mit euch feiern. Die Party ist am Samstag ab 19 Uhr in meinem Garten. Es gibt Essen vom Grill und viel Musik. Bitte bringt keine großen Geschenke mit! Wenn ihr mir etwas schenken wollt, bringt einfach einen Salat oder einen Kuchen mit. Bitte sagt mir bis Mittwoch, ob ihr kommt. Ich freue mich auf euch! Euer Daniel",
+      "rubricFocus": [
+        "dative + accusative objects (mir etwas schenken)",
+        "imperative (ihr-form)"
+      ]
+    }
+  },
+  {
+    "id": "wr-medium-20",
+    "type": "WRITING",
+    "level": "MEDIUM",
+    "title": "Entschuldige die späte Antwort",
+    "topic": "messages",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 12,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-053",
+      "w-easy-057",
+      "w-easy-064",
+      "w-easy-087",
+      "w-easy-097",
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-060",
+      "w-medium-146",
+      "w-medium-147",
+      "w-medium-148",
+      "w-medium-149",
+      "w-medium-150"
+    ],
+    "writing": {
+      "promptEn": "You could not answer a friend's messages for a few days. Write a reply: apologise, explain why, and answer their question about meeting this weekend.",
+      "requiredWordIds": [
+        "w-medium-147",
+        "w-medium-149",
+        "w-medium-150",
+        "w-medium-148"
+      ],
+      "minWords": 50,
+      "maxWords": 100,
+      "minSentences": 5,
+      "modelAnswerDe": "Hallo Ayşe, danke für deine Nachrichten! Es tut mir leid, dass ich erst jetzt antworte. Mein Handy war drei Tage kaputt, und ich konnte nichts lesen. Jetzt habe ich ein neues Handy. Am Samstag habe ich leider keine Zeit, denn ich muss arbeiten. Aber am Sonntag kann ich gern kommen, oder hast du da schon Pläne? Kannst du mir die Adresse vom Café schicken? Dann treffen wir uns dort um drei. Liebe Grüße, Kim",
+      "rubricFocus": [
+        "connectors und, aber, oder, denn",
+        "dass-clause"
+      ]
+    }
+  }
+]

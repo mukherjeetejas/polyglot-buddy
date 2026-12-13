@@ -1,0 +1,2280 @@
+[
+  {
+    "id": "w-easy-001",
+    "level": "EASY",
+    "theme": "greetings",
+    "lemma": "Hallo",
+    "article": null,
+    "partOfSpeech": "PHRASE",
+    "plural": null,
+    "forms": [
+      "hallo"
+    ],
+    "translation": "hello",
+    "altTranslations": [
+      "hi"
+    ],
+    "ipa": "/haˈloː/",
+    "pronunciationHint": "ha-LOH; stress on the second syllable, long 'o' as in 'go' but without the glide",
+    "exampleDe": "Hallo, ich bin Anna.",
+    "exampleEn": "Hello, I am Anna.",
+    "introducedOnDay": 1
+  },
+  {
+    "id": "w-easy-002",
+    "level": "EASY",
+    "theme": "greetings",
+    "lemma": "Tschüss",
+    "article": null,
+    "partOfSpeech": "PHRASE",
+    "plural": null,
+    "forms": [
+      "tschüss",
+      "tschüs"
+    ],
+    "translation": "bye",
+    "altTranslations": [
+      "see you",
+      "goodbye"
+    ],
+    "ipa": "/tʃʏs/",
+    "pronunciationHint": "'ch' as in 'church', then 'ü': say 'ee' while rounding your lips",
+    "exampleDe": "Tschüss, bis morgen!",
+    "exampleEn": "Bye, see you tomorrow!",
+    "introducedOnDay": 1
+  },
+  {
+    "id": "w-easy-003",
+    "level": "EASY",
+    "theme": "greetings",
+    "lemma": "heißen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "heißen",
+      "heiße",
+      "heißt",
+      "hieß",
+      "geheißen"
+    ],
+    "translation": "to be called",
+    "altTranslations": [
+      "to be named"
+    ],
+    "ipa": "/ˈhaɪ̯sn̩/",
+    "pronunciationHint": "HIGH-sen; 'ei' sounds like English 'eye', and ß is a sharp 's'",
+    "exampleDe": "Ich heiße Mehmet.",
+    "exampleEn": "My name is Mehmet.",
+    "introducedOnDay": 1
+  },
+  {
+    "id": "w-easy-004",
+    "level": "EASY",
+    "theme": "greetings",
+    "lemma": "wie",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "wie"
+    ],
+    "translation": "how",
+    "altTranslations": [
+      "what (in \"Wie heißt du?\")",
+      "like"
+    ],
+    "ipa": "/viː/",
+    "pronunciationHint": "like English 'vee'; German 'w' is always a 'v' sound",
+    "exampleDe": "Wie heißt du?",
+    "exampleEn": "What is your name?",
+    "introducedOnDay": 1
+  },
+  {
+    "id": "w-easy-005",
+    "level": "EASY",
+    "theme": "introductions",
+    "lemma": "sein",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "sein",
+      "bin",
+      "bist",
+      "ist",
+      "sind",
+      "seid",
+      "war",
+      "gewesen"
+    ],
+    "translation": "to be",
+    "altTranslations": [],
+    "ipa": "/zaɪ̯n/",
+    "pronunciationHint": "like 'zine'; an 's' before a vowel buzzes like a 'z'",
+    "exampleDe": "Ich bin Priya, und du bist Jonas.",
+    "exampleEn": "I am Priya, and you are Jonas.",
+    "introducedOnDay": 2
+  },
+  {
+    "id": "w-easy-006",
+    "level": "EASY",
+    "theme": "introductions",
+    "lemma": "ich",
+    "article": null,
+    "partOfSpeech": "PRONOUN",
+    "plural": null,
+    "forms": [
+      "ich",
+      "mich",
+      "mir"
+    ],
+    "translation": "I",
+    "altTranslations": [],
+    "ipa": "/ɪç/",
+    "pronunciationHint": "the 'ch' is a soft hiss like the 'h' in 'huge', never 'k' and never 'sh'",
+    "exampleDe": "Ich bin Lena.",
+    "exampleEn": "I am Lena.",
+    "introducedOnDay": 2
+  },
+  {
+    "id": "w-easy-007",
+    "level": "EASY",
+    "theme": "introductions",
+    "lemma": "du",
+    "article": null,
+    "partOfSpeech": "PRONOUN",
+    "plural": null,
+    "forms": [
+      "du",
+      "dich",
+      "dir"
+    ],
+    "translation": "you (informal)",
+    "altTranslations": [
+      "you"
+    ],
+    "ipa": "/duː/",
+    "pronunciationHint": "like 'doo' in 'doodle', with a long 'oo'",
+    "exampleDe": "Bist du Tom?",
+    "exampleEn": "Are you Tom?",
+    "introducedOnDay": 2
+  },
+  {
+    "id": "w-easy-008",
+    "level": "EASY",
+    "theme": "introductions",
+    "lemma": "Name",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Namen",
+    "forms": [
+      "Name",
+      "Namen"
+    ],
+    "translation": "name",
+    "altTranslations": [],
+    "ipa": "/ˈnaːmə/",
+    "pronunciationHint": "NAH-muh; long 'a' as in 'father', the final 'e' is a short 'uh'",
+    "exampleDe": "Mein Name ist Fatima.",
+    "exampleEn": "My name is Fatima.",
+    "introducedOnDay": 2
+  },
+  {
+    "id": "w-easy-009",
+    "level": "EASY",
+    "theme": "origin",
+    "lemma": "kommen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "kommen",
+      "komme",
+      "kommst",
+      "kommt",
+      "kam",
+      "gekommen"
+    ],
+    "translation": "to come",
+    "altTranslations": [],
+    "ipa": "/ˈkɔmən/",
+    "pronunciationHint": "KOM-men; short 'o' as in British 'hot'",
+    "exampleDe": "Ich komme aus Indien.",
+    "exampleEn": "I come from India.",
+    "introducedOnDay": 3
+  },
+  {
+    "id": "w-easy-010",
+    "level": "EASY",
+    "theme": "origin",
+    "lemma": "wohnen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "wohnen",
+      "wohne",
+      "wohnst",
+      "wohnt",
+      "wohnte",
+      "gewohnt"
+    ],
+    "translation": "to live (reside)",
+    "altTranslations": [
+      "to reside",
+      "to stay"
+    ],
+    "ipa": "/ˈvoːnən/",
+    "pronunciationHint": "VOH-nen; 'w' = 'v', the 'h' is silent and makes the 'o' long",
+    "exampleDe": "Wir wohnen in Berlin.",
+    "exampleEn": "We live in Berlin.",
+    "introducedOnDay": 3
+  },
+  {
+    "id": "w-easy-011",
+    "level": "EASY",
+    "theme": "origin",
+    "lemma": "aus",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "aus"
+    ],
+    "translation": "from, out of",
+    "altTranslations": [
+      "from",
+      "out of"
+    ],
+    "ipa": "/aʊ̯s/",
+    "pronunciationHint": "rhymes with 'house'",
+    "exampleDe": "Luca kommt aus Italien.",
+    "exampleEn": "Luca comes from Italy.",
+    "introducedOnDay": 3
+  },
+  {
+    "id": "w-easy-012",
+    "level": "EASY",
+    "theme": "origin",
+    "lemma": "wo",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "wo"
+    ],
+    "translation": "where",
+    "altTranslations": [],
+    "ipa": "/voː/",
+    "pronunciationHint": "like 'voh': a long 'o', with 'w' said as 'v'",
+    "exampleDe": "Wo wohnst du?",
+    "exampleEn": "Where do you live?",
+    "introducedOnDay": 3
+  },
+  {
+    "id": "w-easy-013",
+    "level": "EASY",
+    "theme": "languages",
+    "lemma": "sprechen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "sprechen",
+      "spreche",
+      "sprichst",
+      "spricht",
+      "sprach",
+      "gesprochen"
+    ],
+    "translation": "to speak",
+    "altTranslations": [
+      "to talk"
+    ],
+    "ipa": "/ˈʃprɛçn̩/",
+    "pronunciationHint": "SHPREH-khen; 'sp' at the start of a word is 'shp', and 'ch' is a soft hiss",
+    "exampleDe": "Sprichst du Deutsch?",
+    "exampleEn": "Do you speak German?",
+    "introducedOnDay": 4
+  },
+  {
+    "id": "w-easy-014",
+    "level": "EASY",
+    "theme": "languages",
+    "lemma": "verstehen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verstehen",
+      "verstehe",
+      "verstehst",
+      "versteht",
+      "verstand",
+      "verstanden"
+    ],
+    "translation": "to understand",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈʃteːən/",
+    "pronunciationHint": "fair-SHTAY-en; 'v' sounds like 'f', and 'st' at the start of the stem is 'sht'",
+    "exampleDe": "Ich verstehe das nicht.",
+    "exampleEn": "I don't understand that.",
+    "introducedOnDay": 4
+  },
+  {
+    "id": "w-easy-015",
+    "level": "EASY",
+    "theme": "languages",
+    "lemma": "Deutsch",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Deutsch"
+    ],
+    "translation": "German (the language)",
+    "altTranslations": [
+      "German"
+    ],
+    "ipa": "/dɔʏ̯tʃ/",
+    "pronunciationHint": "'doytch': 'eu' rhymes with 'boy', then 'tsch' as in 'church'",
+    "exampleDe": "Anna spricht gut Deutsch.",
+    "exampleEn": "Anna speaks German well.",
+    "introducedOnDay": 4
+  },
+  {
+    "id": "w-easy-016",
+    "level": "EASY",
+    "theme": "languages",
+    "lemma": "Land",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Länder",
+    "forms": [
+      "Land",
+      "Länder",
+      "Ländern"
+    ],
+    "translation": "country",
+    "altTranslations": [
+      "land",
+      "countryside"
+    ],
+    "ipa": "/lant/",
+    "pronunciationHint": "like 'lunt'; a 'd' at the end of a word is said as 't'",
+    "exampleDe": "Deutschland ist ein Land in Europa.",
+    "exampleEn": "Germany is a country in Europe.",
+    "introducedOnDay": 4
+  },
+  {
+    "id": "w-easy-017",
+    "level": "EASY",
+    "theme": "numbers",
+    "lemma": "eins",
+    "article": null,
+    "partOfSpeech": "NUMBER",
+    "plural": null,
+    "forms": [
+      "eins"
+    ],
+    "translation": "one",
+    "altTranslations": [],
+    "ipa": "/aɪ̯ns/",
+    "pronunciationHint": "like 'ines' in 'pines' without the 'p'",
+    "exampleDe": "Eins, zwei, drei – los!",
+    "exampleEn": "One, two, three – go!",
+    "introducedOnDay": 5
+  },
+  {
+    "id": "w-easy-018",
+    "level": "EASY",
+    "theme": "numbers",
+    "lemma": "zwei",
+    "article": null,
+    "partOfSpeech": "NUMBER",
+    "plural": null,
+    "forms": [
+      "zwei"
+    ],
+    "translation": "two",
+    "altTranslations": [],
+    "ipa": "/tsvaɪ̯/",
+    "pronunciationHint": "'tsvai': German 'z' is 'ts' as in 'cats', and 'w' is 'v'",
+    "exampleDe": "Zwei plus zwei ist vier.",
+    "exampleEn": "Two plus two is four.",
+    "introducedOnDay": 5
+  },
+  {
+    "id": "w-easy-019",
+    "level": "EASY",
+    "theme": "numbers",
+    "lemma": "zählen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "zählen",
+      "zähle",
+      "zählst",
+      "zählt",
+      "zählte",
+      "gezählt"
+    ],
+    "translation": "to count",
+    "altTranslations": [],
+    "ipa": "/ˈtsɛːlən/",
+    "pronunciationHint": "TSAY-len; 'z' = 'ts', and 'ä' is like the 'ai' in 'air', but long",
+    "exampleDe": "Das Kind zählt bis zehn.",
+    "exampleEn": "The child counts to ten.",
+    "introducedOnDay": 5
+  },
+  {
+    "id": "w-easy-020",
+    "level": "EASY",
+    "theme": "numbers",
+    "lemma": "Jahr",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Jahre",
+    "forms": [
+      "Jahr",
+      "Jahre",
+      "Jahren"
+    ],
+    "translation": "year",
+    "altTranslations": [],
+    "ipa": "/jaːɐ̯/",
+    "pronunciationHint": "like 'yahr'; German 'j' is an English 'y', and the 'r' is barely heard",
+    "exampleDe": "Ich bin zwanzig Jahre alt.",
+    "exampleEn": "I am twenty years old.",
+    "introducedOnDay": 5
+  },
+  {
+    "id": "w-easy-021",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "Familie",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Familien",
+    "forms": [
+      "Familie",
+      "Familien"
+    ],
+    "translation": "family",
+    "altTranslations": [],
+    "ipa": "/faˈmiːli̯ə/",
+    "pronunciationHint": "fa-MEE-lee-uh; stress on the second syllable",
+    "exampleDe": "Meine Familie wohnt in Hamburg.",
+    "exampleEn": "My family lives in Hamburg.",
+    "introducedOnDay": 6
+  },
+  {
+    "id": "w-easy-022",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "Mutter",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Mütter",
+    "forms": [
+      "Mutter",
+      "Mütter",
+      "Müttern"
+    ],
+    "translation": "mother",
+    "altTranslations": [
+      "mum",
+      "mom"
+    ],
+    "ipa": "/ˈmʊtɐ/",
+    "pronunciationHint": "MOOT-uh; short 'u' as in 'put', the final '-er' is a light 'uh'",
+    "exampleDe": "Meine Mutter heißt Sabine.",
+    "exampleEn": "My mother is called Sabine.",
+    "introducedOnDay": 6
+  },
+  {
+    "id": "w-easy-023",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "Vater",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Väter",
+    "forms": [
+      "Vater",
+      "Väter",
+      "Vätern"
+    ],
+    "translation": "father",
+    "altTranslations": [
+      "dad"
+    ],
+    "ipa": "/ˈfaːtɐ/",
+    "pronunciationHint": "FAH-tuh; 'v' sounds like 'f'",
+    "exampleDe": "Mein Vater kommt aus der Türkei.",
+    "exampleEn": "My father comes from Turkey.",
+    "introducedOnDay": 6
+  },
+  {
+    "id": "w-easy-024",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "haben",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "haben",
+      "habe",
+      "hast",
+      "hat",
+      "habt",
+      "hatte",
+      "gehabt"
+    ],
+    "translation": "to have",
+    "altTranslations": [],
+    "ipa": "/ˈhaːbn̩/",
+    "pronunciationHint": "HAH-ben; long 'a' as in 'father'",
+    "exampleDe": "Ich habe eine Schwester.",
+    "exampleEn": "I have a sister.",
+    "introducedOnDay": 6
+  },
+  {
+    "id": "w-easy-025",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "Bruder",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Brüder",
+    "forms": [
+      "Bruder",
+      "Brüder",
+      "Brüdern"
+    ],
+    "translation": "brother",
+    "altTranslations": [],
+    "ipa": "/ˈbruːdɐ/",
+    "pronunciationHint": "BROO-duh; the 'r' is a light gargle at the back of the throat",
+    "exampleDe": "Mein Bruder ist zehn Jahre alt.",
+    "exampleEn": "My brother is ten years old.",
+    "introducedOnDay": 7
+  },
+  {
+    "id": "w-easy-026",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "Schwester",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Schwestern",
+    "forms": [
+      "Schwester",
+      "Schwestern"
+    ],
+    "translation": "sister",
+    "altTranslations": [],
+    "ipa": "/ˈʃvɛstɐ/",
+    "pronunciationHint": "SHVES-tuh; 'sch' = 'sh' and 'w' = 'v'",
+    "exampleDe": "Meine Schwester wohnt in Wien.",
+    "exampleEn": "My sister lives in Vienna.",
+    "introducedOnDay": 7
+  },
+  {
+    "id": "w-easy-027",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "Kind",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kinder",
+    "forms": [
+      "Kind",
+      "Kinder",
+      "Kindern"
+    ],
+    "translation": "child",
+    "altTranslations": [
+      "kid"
+    ],
+    "ipa": "/kɪnt/",
+    "pronunciationHint": "like 'kint'; the final 'd' is said as 't'",
+    "exampleDe": "Wir haben zwei Kinder.",
+    "exampleEn": "We have two children.",
+    "introducedOnDay": 7
+  },
+  {
+    "id": "w-easy-028",
+    "level": "EASY",
+    "theme": "family",
+    "lemma": "mein",
+    "article": null,
+    "partOfSpeech": "PRONOUN",
+    "plural": null,
+    "forms": [
+      "mein",
+      "meine",
+      "meinen",
+      "meinem",
+      "meiner",
+      "meines"
+    ],
+    "translation": "my",
+    "altTranslations": [],
+    "ipa": "/maɪ̯n/",
+    "pronunciationHint": "like English 'mine'",
+    "exampleDe": "Das ist mein Vater.",
+    "exampleEn": "This is my father.",
+    "introducedOnDay": 7
+  },
+  {
+    "id": "w-easy-029",
+    "level": "EASY",
+    "theme": "food",
+    "lemma": "essen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "essen",
+      "esse",
+      "isst",
+      "esst",
+      "aß",
+      "gegessen"
+    ],
+    "translation": "to eat",
+    "altTranslations": [],
+    "ipa": "/ˈɛsn̩/",
+    "pronunciationHint": "ESS-en; short 'e' as in 'bed'",
+    "exampleDe": "Wir essen um zwölf Uhr.",
+    "exampleEn": "We eat at twelve o'clock.",
+    "introducedOnDay": 8
+  },
+  {
+    "id": "w-easy-030",
+    "level": "EASY",
+    "theme": "food",
+    "lemma": "trinken",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "trinken",
+      "trinke",
+      "trinkst",
+      "trinkt",
+      "trank",
+      "getrunken"
+    ],
+    "translation": "to drink",
+    "altTranslations": [],
+    "ipa": "/ˈtrɪŋkn̩/",
+    "pronunciationHint": "TRINK-en, like English 'drink' with a 't'",
+    "exampleDe": "Ich trinke Wasser.",
+    "exampleEn": "I drink water.",
+    "introducedOnDay": 8
+  },
+  {
+    "id": "w-easy-031",
+    "level": "EASY",
+    "theme": "food",
+    "lemma": "Wasser",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Wasser"
+    ],
+    "translation": "water",
+    "altTranslations": [],
+    "ipa": "/ˈvasɐ/",
+    "pronunciationHint": "VAH-suh; 'w' = 'v', and the final '-er' is a light 'uh'",
+    "exampleDe": "Ein Glas Wasser, bitte.",
+    "exampleEn": "A glass of water, please.",
+    "introducedOnDay": 8
+  },
+  {
+    "id": "w-easy-032",
+    "level": "EASY",
+    "theme": "food",
+    "lemma": "Brot",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Brote",
+    "forms": [
+      "Brot",
+      "Brote",
+      "Broten",
+      "Brötchen"
+    ],
+    "translation": "bread",
+    "altTranslations": [
+      "loaf"
+    ],
+    "ipa": "/broːt/",
+    "pronunciationHint": "like 'broht' with a long, pure 'o'",
+    "exampleDe": "Das Brot ist frisch.",
+    "exampleEn": "The bread is fresh.",
+    "introducedOnDay": 8
+  },
+  {
+    "id": "w-easy-033",
+    "level": "EASY",
+    "theme": "cafe",
+    "lemma": "Kaffee",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kaffees",
+    "forms": [
+      "Kaffee",
+      "Kaffees"
+    ],
+    "translation": "coffee",
+    "altTranslations": [],
+    "ipa": "/ˈkafe/",
+    "pronunciationHint": "KAF-feh; in Germany the stress is on the first syllable",
+    "exampleDe": "Ich trinke Kaffee mit Milch.",
+    "exampleEn": "I drink coffee with milk.",
+    "introducedOnDay": 9
+  },
+  {
+    "id": "w-easy-034",
+    "level": "EASY",
+    "theme": "cafe",
+    "lemma": "Tee",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Tees",
+    "forms": [
+      "Tee",
+      "Tees"
+    ],
+    "translation": "tea",
+    "altTranslations": [],
+    "ipa": "/teː/",
+    "pronunciationHint": "like 'tay' without the glide at the end",
+    "exampleDe": "Der Tee ist heiß.",
+    "exampleEn": "The tea is hot.",
+    "introducedOnDay": 9
+  },
+  {
+    "id": "w-easy-035",
+    "level": "EASY",
+    "theme": "cafe",
+    "lemma": "Milch",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Milch"
+    ],
+    "translation": "milk",
+    "altTranslations": [],
+    "ipa": "/mɪlç/",
+    "pronunciationHint": "almost 'milsh', but the 'ch' is the soft hiss of the 'h' in 'huge'",
+    "exampleDe": "Die Milch ist kalt.",
+    "exampleEn": "The milk is cold.",
+    "introducedOnDay": 9
+  },
+  {
+    "id": "w-easy-036",
+    "level": "EASY",
+    "theme": "cafe",
+    "lemma": "gern",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "gern",
+      "gerne"
+    ],
+    "translation": "gladly (like doing)",
+    "altTranslations": [
+      "with pleasure",
+      "like to"
+    ],
+    "ipa": "/ɡɛrn/",
+    "pronunciationHint": "like 'gairn'; 'Ich trinke gern Tee' means 'I like drinking tea'",
+    "exampleDe": "Ich trinke gern Tee.",
+    "exampleEn": "I like drinking tea.",
+    "introducedOnDay": 9
+  },
+  {
+    "id": "w-easy-037",
+    "level": "EASY",
+    "theme": "shopping",
+    "lemma": "Apfel",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Äpfel",
+    "forms": [
+      "Apfel",
+      "Äpfel",
+      "Äpfeln"
+    ],
+    "translation": "apple",
+    "altTranslations": [],
+    "ipa": "/ˈapfl̩/",
+    "pronunciationHint": "AP-fel; say 'p' and 'f' together, like the 'pf' in 'cupful'",
+    "exampleDe": "Ich esse einen Apfel.",
+    "exampleEn": "I am eating an apple.",
+    "introducedOnDay": 10
+  },
+  {
+    "id": "w-easy-038",
+    "level": "EASY",
+    "theme": "shopping",
+    "lemma": "kaufen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "kaufen",
+      "kaufe",
+      "kaufst",
+      "kauft",
+      "kaufte",
+      "gekauft"
+    ],
+    "translation": "to buy",
+    "altTranslations": [],
+    "ipa": "/ˈkaʊ̯fn̩/",
+    "pronunciationHint": "KOW-fen; 'au' as in 'cow'",
+    "exampleDe": "Wir kaufen Brot und Milch.",
+    "exampleEn": "We are buying bread and milk.",
+    "introducedOnDay": 10
+  },
+  {
+    "id": "w-easy-039",
+    "level": "EASY",
+    "theme": "shopping",
+    "lemma": "nicht",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "nicht"
+    ],
+    "translation": "not",
+    "altTranslations": [],
+    "ipa": "/nɪçt/",
+    "pronunciationHint": "almost 'nisht', but with the soft 'h' of 'huge' instead of 'sh'",
+    "exampleDe": "Ich wohne nicht in Berlin.",
+    "exampleEn": "I don't live in Berlin.",
+    "introducedOnDay": 10
+  },
+  {
+    "id": "w-easy-040",
+    "level": "EASY",
+    "theme": "shopping",
+    "lemma": "kein",
+    "article": null,
+    "partOfSpeech": "OTHER",
+    "plural": null,
+    "forms": [
+      "kein",
+      "keine",
+      "keinen",
+      "keinem",
+      "keiner",
+      "keines"
+    ],
+    "translation": "no, not a",
+    "altTranslations": [
+      "not any",
+      "none"
+    ],
+    "ipa": "/kaɪ̯n/",
+    "pronunciationHint": "like 'kine' (rhymes with 'mine')",
+    "exampleDe": "Ich habe keine Milch.",
+    "exampleEn": "I have no milk.",
+    "introducedOnDay": 10
+  },
+  {
+    "id": "w-easy-041",
+    "level": "EASY",
+    "theme": "home",
+    "lemma": "Haus",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Häuser",
+    "forms": [
+      "Haus",
+      "Häuser",
+      "Häusern",
+      "Hause"
+    ],
+    "translation": "house",
+    "altTranslations": [
+      "home",
+      "building"
+    ],
+    "ipa": "/haʊ̯s/",
+    "pronunciationHint": "like English 'house', but a little shorter",
+    "exampleDe": "Das Haus ist sehr groß.",
+    "exampleEn": "The house is very big.",
+    "introducedOnDay": 11
+  },
+  {
+    "id": "w-easy-042",
+    "level": "EASY",
+    "theme": "home",
+    "lemma": "Wohnung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Wohnungen",
+    "forms": [
+      "Wohnung",
+      "Wohnungen"
+    ],
+    "translation": "flat, apartment",
+    "altTranslations": [
+      "apartment",
+      "flat"
+    ],
+    "ipa": "/ˈvoːnʊŋ/",
+    "pronunciationHint": "VOH-noong; 'ng' as in 'sing', with no hard 'g' after it",
+    "exampleDe": "Wir haben eine Wohnung in Köln.",
+    "exampleEn": "We have a flat in Cologne.",
+    "introducedOnDay": 11
+  },
+  {
+    "id": "w-easy-043",
+    "level": "EASY",
+    "theme": "home",
+    "lemma": "groß",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "groß",
+      "große",
+      "großen",
+      "großer",
+      "großes",
+      "großem",
+      "größer",
+      "größte"
+    ],
+    "translation": "big, tall",
+    "altTranslations": [
+      "large",
+      "tall",
+      "great"
+    ],
+    "ipa": "/ɡroːs/",
+    "pronunciationHint": "like 'grohs' with a long 'o'; ß is a sharp 's'",
+    "exampleDe": "Mein Bruder ist groß.",
+    "exampleEn": "My brother is tall.",
+    "introducedOnDay": 11
+  },
+  {
+    "id": "w-easy-044",
+    "level": "EASY",
+    "theme": "home",
+    "lemma": "Zimmer",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Zimmer",
+    "forms": [
+      "Zimmer",
+      "Zimmern"
+    ],
+    "translation": "room",
+    "altTranslations": [],
+    "ipa": "/ˈtsɪmɐ/",
+    "pronunciationHint": "TSIM-muh; 'z' is always 'ts'",
+    "exampleDe": "Mein Zimmer ist klein.",
+    "exampleEn": "My room is small.",
+    "introducedOnDay": 12
+  },
+  {
+    "id": "w-easy-045",
+    "level": "EASY",
+    "theme": "home",
+    "lemma": "Küche",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Küchen",
+    "forms": [
+      "Küche",
+      "Küchen"
+    ],
+    "translation": "kitchen",
+    "altTranslations": [
+      "cuisine"
+    ],
+    "ipa": "/ˈkʏçə/",
+    "pronunciationHint": "KÜ-khuh; round your lips for 'ü', and 'ch' is the soft hiss from 'huge'",
+    "exampleDe": "Wir essen in der Küche.",
+    "exampleEn": "We eat in the kitchen.",
+    "introducedOnDay": 12
+  },
+  {
+    "id": "w-easy-046",
+    "level": "EASY",
+    "theme": "home",
+    "lemma": "klein",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "klein",
+      "kleine",
+      "kleinen",
+      "kleiner",
+      "kleines",
+      "kleinem",
+      "kleinste"
+    ],
+    "translation": "small, little",
+    "altTranslations": [
+      "little",
+      "short"
+    ],
+    "ipa": "/klaɪ̯n/",
+    "pronunciationHint": "like 'kline' (rhymes with 'line')",
+    "exampleDe": "Das Kind ist noch klein.",
+    "exampleEn": "The child is still small.",
+    "introducedOnDay": 12
+  },
+  {
+    "id": "w-easy-047",
+    "level": "EASY",
+    "theme": "furniture",
+    "lemma": "Tisch",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Tische",
+    "forms": [
+      "Tisch",
+      "Tische",
+      "Tischen"
+    ],
+    "translation": "table",
+    "altTranslations": [
+      "desk"
+    ],
+    "ipa": "/tɪʃ/",
+    "pronunciationHint": "like 'tish'",
+    "exampleDe": "Der Tisch ist in der Küche.",
+    "exampleEn": "The table is in the kitchen.",
+    "introducedOnDay": 13
+  },
+  {
+    "id": "w-easy-048",
+    "level": "EASY",
+    "theme": "furniture",
+    "lemma": "Bett",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Betten",
+    "forms": [
+      "Bett",
+      "Betten"
+    ],
+    "translation": "bed",
+    "altTranslations": [],
+    "ipa": "/bɛt/",
+    "pronunciationHint": "just like English 'bet'",
+    "exampleDe": "Das Bett ist sehr groß.",
+    "exampleEn": "The bed is very big.",
+    "introducedOnDay": 13
+  },
+  {
+    "id": "w-easy-049",
+    "level": "EASY",
+    "theme": "furniture",
+    "lemma": "Stuhl",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Stühle",
+    "forms": [
+      "Stuhl",
+      "Stühle",
+      "Stühlen"
+    ],
+    "translation": "chair",
+    "altTranslations": [],
+    "ipa": "/ʃtuːl/",
+    "pronunciationHint": "'shtool': 'st' at the start of a word is 'sht', and the 'u' is long",
+    "exampleDe": "Ich kaufe einen Stuhl.",
+    "exampleEn": "I am buying a chair.",
+    "introducedOnDay": 13
+  },
+  {
+    "id": "w-easy-050",
+    "level": "EASY",
+    "theme": "colors",
+    "lemma": "Farbe",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Farben",
+    "forms": [
+      "Farbe",
+      "Farben"
+    ],
+    "translation": "colour",
+    "altTranslations": [
+      "color",
+      "paint"
+    ],
+    "ipa": "/ˈfarbə/",
+    "pronunciationHint": "FAR-buh; a soft 'r', and the final 'e' is 'uh'",
+    "exampleDe": "Rot ist eine schöne Farbe.",
+    "exampleEn": "Red is a nice colour.",
+    "introducedOnDay": 14
+  },
+  {
+    "id": "w-easy-051",
+    "level": "EASY",
+    "theme": "colors",
+    "lemma": "rot",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "rot",
+      "rote",
+      "roten",
+      "roter",
+      "rotes",
+      "rotem"
+    ],
+    "translation": "red",
+    "altTranslations": [],
+    "ipa": "/roːt/",
+    "pronunciationHint": "like 'roht' with a long 'o'",
+    "exampleDe": "Der Apfel ist rot.",
+    "exampleEn": "The apple is red.",
+    "introducedOnDay": 14
+  },
+  {
+    "id": "w-easy-052",
+    "level": "EASY",
+    "theme": "colors",
+    "lemma": "blau",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "blau",
+      "blaue",
+      "blauen",
+      "blauer",
+      "blaues",
+      "blauem"
+    ],
+    "translation": "blue",
+    "altTranslations": [],
+    "ipa": "/blaʊ̯/",
+    "pronunciationHint": "rhymes with 'now'",
+    "exampleDe": "Der Himmel ist blau.",
+    "exampleEn": "The sky is blue.",
+    "introducedOnDay": 14
+  },
+  {
+    "id": "w-easy-053",
+    "level": "EASY",
+    "theme": "week",
+    "lemma": "Tag",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Tage",
+    "forms": [
+      "Tag",
+      "Tage",
+      "Tagen"
+    ],
+    "translation": "day",
+    "altTranslations": [],
+    "ipa": "/taːk/",
+    "pronunciationHint": "like 'tahk'; a final 'g' is said as 'k'",
+    "exampleDe": "Guten Tag, Frau Schmidt!",
+    "exampleEn": "Good day, Ms Schmidt!",
+    "introducedOnDay": 15
+  },
+  {
+    "id": "w-easy-054",
+    "level": "EASY",
+    "theme": "week",
+    "lemma": "Woche",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Wochen",
+    "forms": [
+      "Woche",
+      "Wochen"
+    ],
+    "translation": "week",
+    "altTranslations": [],
+    "ipa": "/ˈvɔxə/",
+    "pronunciationHint": "VOKH-uh; 'ch' after 'o' is the throaty sound in Scottish 'loch'",
+    "exampleDe": "Die Woche hat sieben Tage.",
+    "exampleEn": "The week has seven days.",
+    "introducedOnDay": 15
+  },
+  {
+    "id": "w-easy-055",
+    "level": "EASY",
+    "theme": "week",
+    "lemma": "heute",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "heute"
+    ],
+    "translation": "today",
+    "altTranslations": [],
+    "ipa": "/ˈhɔʏ̯tə/",
+    "pronunciationHint": "HOY-tuh; 'eu' sounds like the 'oy' in 'boy'",
+    "exampleDe": "Heute ist Montag.",
+    "exampleEn": "Today is Monday.",
+    "introducedOnDay": 15
+  },
+  {
+    "id": "w-easy-056",
+    "level": "EASY",
+    "theme": "time",
+    "lemma": "Uhr",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Uhren",
+    "forms": [
+      "Uhr",
+      "Uhren"
+    ],
+    "translation": "clock, watch; o'clock",
+    "altTranslations": [
+      "watch",
+      "o'clock"
+    ],
+    "ipa": "/uːɐ̯/",
+    "pronunciationHint": "like 'oo-uh'; the 'h' is silent",
+    "exampleDe": "Es ist acht Uhr.",
+    "exampleEn": "It is eight o'clock.",
+    "introducedOnDay": 16
+  },
+  {
+    "id": "w-easy-057",
+    "level": "EASY",
+    "theme": "time",
+    "lemma": "Zeit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Zeiten",
+    "forms": [
+      "Zeit",
+      "Zeiten"
+    ],
+    "translation": "time",
+    "altTranslations": [],
+    "ipa": "/tsaɪ̯t/",
+    "pronunciationHint": "'tsite': 'z' = 'ts', and 'ei' = 'eye'",
+    "exampleDe": "Hast du heute Zeit?",
+    "exampleEn": "Do you have time today?",
+    "introducedOnDay": 16
+  },
+  {
+    "id": "w-easy-058",
+    "level": "EASY",
+    "theme": "time",
+    "lemma": "spät",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "spät",
+      "späte",
+      "späten",
+      "später",
+      "spätes",
+      "spätem"
+    ],
+    "translation": "late",
+    "altTranslations": [],
+    "ipa": "/ʃpɛːt/",
+    "pronunciationHint": "'shpait': 'sp' at the start of a word is 'shp'",
+    "exampleDe": "Wie spät ist es?",
+    "exampleEn": "What time is it?",
+    "introducedOnDay": 16
+  },
+  {
+    "id": "w-easy-059",
+    "level": "EASY",
+    "theme": "routine",
+    "lemma": "Morgen",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Morgen",
+    "forms": [
+      "Morgen"
+    ],
+    "translation": "morning",
+    "altTranslations": [],
+    "ipa": "/ˈmɔrɡn̩/",
+    "pronunciationHint": "MOR-gen; hard 'g' as in 'go'",
+    "exampleDe": "Am Morgen trinke ich Kaffee.",
+    "exampleEn": "In the morning I drink coffee.",
+    "introducedOnDay": 17
+  },
+  {
+    "id": "w-easy-060",
+    "level": "EASY",
+    "theme": "routine",
+    "lemma": "Abend",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Abende",
+    "forms": [
+      "Abend",
+      "Abende",
+      "Abenden"
+    ],
+    "translation": "evening",
+    "altTranslations": [],
+    "ipa": "/ˈaːbn̩t/",
+    "pronunciationHint": "AH-bent; the final 'd' is a 't'",
+    "exampleDe": "Am Abend essen wir zusammen.",
+    "exampleEn": "In the evening we eat together.",
+    "introducedOnDay": 17
+  },
+  {
+    "id": "w-easy-061",
+    "level": "EASY",
+    "theme": "routine",
+    "lemma": "schlafen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "schlafen",
+      "schlafe",
+      "schläfst",
+      "schläft",
+      "schlaft",
+      "schlief",
+      "geschlafen"
+    ],
+    "translation": "to sleep",
+    "altTranslations": [],
+    "ipa": "/ˈʃlaːfn̩/",
+    "pronunciationHint": "SHLAH-fen; 'sch' = 'sh', long 'a'",
+    "exampleDe": "Das Kind schläft schon.",
+    "exampleEn": "The child is already asleep.",
+    "introducedOnDay": 17
+  },
+  {
+    "id": "w-easy-062",
+    "level": "EASY",
+    "theme": "activities",
+    "lemma": "machen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "machen",
+      "mache",
+      "machst",
+      "macht",
+      "machte",
+      "gemacht"
+    ],
+    "translation": "to do, to make",
+    "altTranslations": [
+      "to do",
+      "to make"
+    ],
+    "ipa": "/ˈmaxn̩/",
+    "pronunciationHint": "MAKH-en; 'ch' after 'a' is the throaty sound in Scottish 'loch'",
+    "exampleDe": "Was machst du heute?",
+    "exampleEn": "What are you doing today?",
+    "introducedOnDay": 18
+  },
+  {
+    "id": "w-easy-063",
+    "level": "EASY",
+    "theme": "activities",
+    "lemma": "gehen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "gehen",
+      "gehe",
+      "gehst",
+      "geht",
+      "ging",
+      "gegangen"
+    ],
+    "translation": "to go, to walk",
+    "altTranslations": [
+      "to go",
+      "to walk"
+    ],
+    "ipa": "/ˈɡeːən/",
+    "pronunciationHint": "GAY-en; the 'h' is silent",
+    "exampleDe": "Ich gehe nach Hause.",
+    "exampleEn": "I am going home.",
+    "introducedOnDay": 18
+  },
+  {
+    "id": "w-easy-064",
+    "level": "EASY",
+    "theme": "activities",
+    "lemma": "arbeiten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "arbeiten",
+      "arbeite",
+      "arbeitest",
+      "arbeitet",
+      "arbeitete",
+      "gearbeitet"
+    ],
+    "translation": "to work",
+    "altTranslations": [],
+    "ipa": "/ˈarbaɪ̯tn̩/",
+    "pronunciationHint": "AR-bye-ten; stress on the first syllable",
+    "exampleDe": "Meine Mutter arbeitet in einer Bank.",
+    "exampleEn": "My mother works in a bank.",
+    "introducedOnDay": 18
+  },
+  {
+    "id": "w-easy-065",
+    "level": "EASY",
+    "theme": "body",
+    "lemma": "Kopf",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Köpfe",
+    "forms": [
+      "Kopf",
+      "Köpfe",
+      "Köpfen"
+    ],
+    "translation": "head",
+    "altTranslations": [],
+    "ipa": "/kɔpf/",
+    "pronunciationHint": "'kopf': say 'p' and 'f' together, as in 'cupful'",
+    "exampleDe": "Mein Kopf ist heiß.",
+    "exampleEn": "My head is hot.",
+    "introducedOnDay": 19
+  },
+  {
+    "id": "w-easy-066",
+    "level": "EASY",
+    "theme": "body",
+    "lemma": "Hand",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Hände",
+    "forms": [
+      "Hand",
+      "Hände",
+      "Händen"
+    ],
+    "translation": "hand",
+    "altTranslations": [],
+    "ipa": "/hant/",
+    "pronunciationHint": "like 'hunt'; the final 'd' is a 't'",
+    "exampleDe": "Meine Hand ist kalt.",
+    "exampleEn": "My hand is cold.",
+    "introducedOnDay": 19
+  },
+  {
+    "id": "w-easy-067",
+    "level": "EASY",
+    "theme": "body",
+    "lemma": "Auge",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Augen",
+    "forms": [
+      "Auge",
+      "Augen"
+    ],
+    "translation": "eye",
+    "altTranslations": [],
+    "ipa": "/ˈaʊ̯ɡə/",
+    "pronunciationHint": "OW-guh; 'au' as in 'cow'",
+    "exampleDe": "Mein Bruder hat blaue Augen.",
+    "exampleEn": "My brother has blue eyes.",
+    "introducedOnDay": 19
+  },
+  {
+    "id": "w-easy-068",
+    "level": "EASY",
+    "theme": "weather",
+    "lemma": "Wetter",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Wetter"
+    ],
+    "translation": "weather",
+    "altTranslations": [],
+    "ipa": "/ˈvɛtɐ/",
+    "pronunciationHint": "VET-tuh; 'w' = 'v'",
+    "exampleDe": "Wie ist das Wetter heute?",
+    "exampleEn": "What is the weather like today?",
+    "introducedOnDay": 20
+  },
+  {
+    "id": "w-easy-069",
+    "level": "EASY",
+    "theme": "weather",
+    "lemma": "Sonne",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Sonne"
+    ],
+    "translation": "sun",
+    "altTranslations": [],
+    "ipa": "/ˈzɔnə/",
+    "pronunciationHint": "ZON-nuh; 's' before a vowel is a 'z' sound",
+    "exampleDe": "Die Sonne scheint.",
+    "exampleEn": "The sun is shining.",
+    "introducedOnDay": 20
+  },
+  {
+    "id": "w-easy-070",
+    "level": "EASY",
+    "theme": "weather",
+    "lemma": "kalt",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "kalt",
+      "kalte",
+      "kalten",
+      "kalter",
+      "kaltes",
+      "kaltem",
+      "kälter"
+    ],
+    "translation": "cold",
+    "altTranslations": [],
+    "ipa": "/kalt/",
+    "pronunciationHint": "like 'kult', with a short 'a'",
+    "exampleDe": "Im Winter ist es kalt.",
+    "exampleEn": "It is cold in winter.",
+    "introducedOnDay": 20
+  },
+  {
+    "id": "w-easy-071",
+    "level": "EASY",
+    "theme": "seasons",
+    "lemma": "warm",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "warm",
+      "warme",
+      "warmen",
+      "warmer",
+      "warmes",
+      "warmem",
+      "wärmer"
+    ],
+    "translation": "warm",
+    "altTranslations": [],
+    "ipa": "/varm/",
+    "pronunciationHint": "'varm': 'w' = 'v'",
+    "exampleDe": "Im Sommer ist es warm.",
+    "exampleEn": "It is warm in summer.",
+    "introducedOnDay": 21
+  },
+  {
+    "id": "w-easy-072",
+    "level": "EASY",
+    "theme": "seasons",
+    "lemma": "regnen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "regnen",
+      "regnet",
+      "regnete",
+      "geregnet"
+    ],
+    "translation": "to rain",
+    "altTranslations": [],
+    "ipa": "/ˈreːɡnən/",
+    "pronunciationHint": "RAYG-nen; say the 'g' clearly before the 'n'",
+    "exampleDe": "Heute regnet es.",
+    "exampleEn": "It is raining today.",
+    "introducedOnDay": 21
+  },
+  {
+    "id": "w-easy-073",
+    "level": "EASY",
+    "theme": "seasons",
+    "lemma": "Sommer",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Sommer",
+    "forms": [
+      "Sommer",
+      "Sommern"
+    ],
+    "translation": "summer",
+    "altTranslations": [],
+    "ipa": "/ˈzɔmɐ/",
+    "pronunciationHint": "ZOM-muh; an 's' at the start is a 'z' sound",
+    "exampleDe": "Der Sommer in Berlin ist warm.",
+    "exampleEn": "Summer in Berlin is warm.",
+    "introducedOnDay": 21
+  },
+  {
+    "id": "w-easy-074",
+    "level": "EASY",
+    "theme": "questions",
+    "lemma": "wer",
+    "article": null,
+    "partOfSpeech": "PRONOUN",
+    "plural": null,
+    "forms": [
+      "wer",
+      "wen",
+      "wem"
+    ],
+    "translation": "who",
+    "altTranslations": [],
+    "ipa": "/veːɐ̯/",
+    "pronunciationHint": "like 'vair'; careful: 'wer' = who, 'wo' = where",
+    "exampleDe": "Wer ist das?",
+    "exampleEn": "Who is that?",
+    "introducedOnDay": 22
+  },
+  {
+    "id": "w-easy-075",
+    "level": "EASY",
+    "theme": "questions",
+    "lemma": "was",
+    "article": null,
+    "partOfSpeech": "PRONOUN",
+    "plural": null,
+    "forms": [
+      "was"
+    ],
+    "translation": "what",
+    "altTranslations": [],
+    "ipa": "/vas/",
+    "pronunciationHint": "like 'vuss', with a short 'a'",
+    "exampleDe": "Was trinkst du?",
+    "exampleEn": "What are you drinking?",
+    "introducedOnDay": 22
+  },
+  {
+    "id": "w-easy-076",
+    "level": "EASY",
+    "theme": "questions",
+    "lemma": "fragen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "fragen",
+      "frage",
+      "fragst",
+      "fragt",
+      "fragte",
+      "gefragt"
+    ],
+    "translation": "to ask",
+    "altTranslations": [],
+    "ipa": "/ˈfraːɡn̩/",
+    "pronunciationHint": "FRAH-gen; long 'a'",
+    "exampleDe": "Ich frage meine Mutter.",
+    "exampleEn": "I ask my mother.",
+    "introducedOnDay": 22
+  },
+  {
+    "id": "w-easy-077",
+    "level": "EASY",
+    "theme": "prepositions",
+    "lemma": "in",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "in",
+      "im",
+      "ins"
+    ],
+    "translation": "in, into",
+    "altTranslations": [
+      "into",
+      "at"
+    ],
+    "ipa": "/ɪn/",
+    "pronunciationHint": "like English 'in'",
+    "exampleDe": "Ich wohne in Köln.",
+    "exampleEn": "I live in Cologne.",
+    "introducedOnDay": 23
+  },
+  {
+    "id": "w-easy-078",
+    "level": "EASY",
+    "theme": "prepositions",
+    "lemma": "mit",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "mit"
+    ],
+    "translation": "with",
+    "altTranslations": [
+      "by (transport)"
+    ],
+    "ipa": "/mɪt/",
+    "pronunciationHint": "like English 'mitt'",
+    "exampleDe": "Ich trinke Tee mit Milch.",
+    "exampleEn": "I drink tea with milk.",
+    "introducedOnDay": 23
+  },
+  {
+    "id": "w-easy-079",
+    "level": "EASY",
+    "theme": "prepositions",
+    "lemma": "für",
+    "article": null,
+    "partOfSpeech": "PREPOSITION",
+    "plural": null,
+    "forms": [
+      "für"
+    ],
+    "translation": "for",
+    "altTranslations": [],
+    "ipa": "/fyːɐ̯/",
+    "pronunciationHint": "'fyür': say 'ee' with rounded lips, then a soft 'r'",
+    "exampleDe": "Der Kaffee ist für Anna.",
+    "exampleEn": "The coffee is for Anna.",
+    "introducedOnDay": 23
+  },
+  {
+    "id": "w-easy-080",
+    "level": "EASY",
+    "theme": "describing",
+    "lemma": "gut",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "gut",
+      "gute",
+      "guten",
+      "guter",
+      "gutes",
+      "gutem",
+      "besser",
+      "beste",
+      "besten"
+    ],
+    "translation": "good, well",
+    "altTranslations": [
+      "well",
+      "fine"
+    ],
+    "ipa": "/ɡuːt/",
+    "pronunciationHint": "like 'goot' with a long 'oo'",
+    "exampleDe": "Mir geht es gut.",
+    "exampleEn": "I am fine.",
+    "introducedOnDay": 24
+  },
+  {
+    "id": "w-easy-081",
+    "level": "EASY",
+    "theme": "describing",
+    "lemma": "schön",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "schön",
+      "schöne",
+      "schönen",
+      "schöner",
+      "schönes",
+      "schönem"
+    ],
+    "translation": "beautiful, nice",
+    "altTranslations": [
+      "nice",
+      "lovely",
+      "pretty"
+    ],
+    "ipa": "/ʃøːn/",
+    "pronunciationHint": "'shön': say 'ay' with rounded lips, close to the 'u' in British 'burn'",
+    "exampleDe": "Das Wetter ist schön.",
+    "exampleEn": "The weather is nice.",
+    "introducedOnDay": 24
+  },
+  {
+    "id": "w-easy-082",
+    "level": "EASY",
+    "theme": "describing",
+    "lemma": "müde",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "müde",
+      "müden",
+      "müder",
+      "müdes",
+      "müdem"
+    ],
+    "translation": "tired",
+    "altTranslations": [
+      "sleepy"
+    ],
+    "ipa": "/ˈmyːdə/",
+    "pronunciationHint": "MÜ-duh; say 'ee' with rounded lips",
+    "exampleDe": "Am Abend bin ich müde.",
+    "exampleEn": "In the evening I am tired.",
+    "introducedOnDay": 24
+  },
+  {
+    "id": "w-easy-083",
+    "level": "EASY",
+    "theme": "friends",
+    "lemma": "Freund",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Freunde",
+    "forms": [
+      "Freund",
+      "Freunde",
+      "Freunden",
+      "Freundin",
+      "Freundinnen"
+    ],
+    "translation": "friend (male); boyfriend",
+    "altTranslations": [
+      "boyfriend"
+    ],
+    "ipa": "/frɔʏ̯nt/",
+    "pronunciationHint": "'froynt': 'eu' as in 'boy', and the final 'd' is a 't'",
+    "exampleDe": "Mein Freund heißt Jonas.",
+    "exampleEn": "My friend is called Jonas.",
+    "introducedOnDay": 25
+  },
+  {
+    "id": "w-easy-084",
+    "level": "EASY",
+    "theme": "friends",
+    "lemma": "Buch",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Bücher",
+    "forms": [
+      "Buch",
+      "Bücher",
+      "Büchern"
+    ],
+    "translation": "book",
+    "altTranslations": [],
+    "ipa": "/buːx/",
+    "pronunciationHint": "'bookh': long 'u', then the throaty 'ch' of Scottish 'loch'",
+    "exampleDe": "Das Buch ist sehr gut.",
+    "exampleEn": "The book is very good.",
+    "introducedOnDay": 25
+  },
+  {
+    "id": "w-easy-085",
+    "level": "EASY",
+    "theme": "friends",
+    "lemma": "spielen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "spielen",
+      "spiele",
+      "spielst",
+      "spielt",
+      "spielte",
+      "gespielt"
+    ],
+    "translation": "to play",
+    "altTranslations": [],
+    "ipa": "/ˈʃpiːlən/",
+    "pronunciationHint": "SHPEE-len; 'sp' at the start of a word is 'shp'",
+    "exampleDe": "Die Kinder spielen zusammen.",
+    "exampleEn": "The children are playing together.",
+    "introducedOnDay": 25
+  },
+  {
+    "id": "w-easy-086",
+    "level": "EASY",
+    "theme": "hobbies",
+    "lemma": "Musik",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Musik"
+    ],
+    "translation": "music",
+    "altTranslations": [],
+    "ipa": "/muˈziːk/",
+    "pronunciationHint": "moo-ZEEK; stress on the second syllable",
+    "exampleDe": "Ich höre gern Musik.",
+    "exampleEn": "I like listening to music.",
+    "introducedOnDay": 26
+  },
+  {
+    "id": "w-easy-087",
+    "level": "EASY",
+    "theme": "hobbies",
+    "lemma": "lesen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "lesen",
+      "lese",
+      "liest",
+      "lest",
+      "las",
+      "gelesen"
+    ],
+    "translation": "to read",
+    "altTranslations": [],
+    "ipa": "/ˈleːzn̩/",
+    "pronunciationHint": "LAY-zen; an 's' between vowels is a 'z'",
+    "exampleDe": "Am Abend lese ich ein Buch.",
+    "exampleEn": "In the evening I read a book.",
+    "introducedOnDay": 26
+  },
+  {
+    "id": "w-easy-088",
+    "level": "EASY",
+    "theme": "hobbies",
+    "lemma": "hören",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "hören",
+      "höre",
+      "hörst",
+      "hört",
+      "hörte",
+      "gehört"
+    ],
+    "translation": "to hear, to listen to",
+    "altTranslations": [
+      "to listen (to)"
+    ],
+    "ipa": "/ˈhøːrən/",
+    "pronunciationHint": "HÖ-ren; 'ö' is 'ay' said with rounded lips",
+    "exampleDe": "Hörst du das?",
+    "exampleEn": "Do you hear that?",
+    "introducedOnDay": 26
+  },
+  {
+    "id": "w-easy-089",
+    "level": "EASY",
+    "theme": "breakfast",
+    "lemma": "Frühstück",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Frühstücke",
+    "forms": [
+      "Frühstück",
+      "Frühstücke",
+      "Frühstücken"
+    ],
+    "translation": "breakfast",
+    "altTranslations": [],
+    "ipa": "/ˈfryːʃtʏk/",
+    "pronunciationHint": "FRÜ-shtük; both 'ü' sounds need rounded lips",
+    "exampleDe": "Zum Frühstück esse ich Brot.",
+    "exampleEn": "For breakfast I eat bread.",
+    "introducedOnDay": 27
+  },
+  {
+    "id": "w-easy-090",
+    "level": "EASY",
+    "theme": "breakfast",
+    "lemma": "kochen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "kochen",
+      "koche",
+      "kochst",
+      "kocht",
+      "kochte",
+      "gekocht"
+    ],
+    "translation": "to cook",
+    "altTranslations": [
+      "to boil"
+    ],
+    "ipa": "/ˈkɔxn̩/",
+    "pronunciationHint": "KOKH-en; the 'ch' is the throaty sound of 'loch'",
+    "exampleDe": "Mein Vater kocht heute.",
+    "exampleEn": "My father is cooking today.",
+    "introducedOnDay": 27
+  },
+  {
+    "id": "w-easy-091",
+    "level": "EASY",
+    "theme": "breakfast",
+    "lemma": "lecker",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "lecker",
+      "leckere",
+      "leckeren",
+      "leckerer",
+      "leckeres",
+      "leckerem"
+    ],
+    "translation": "tasty, delicious",
+    "altTranslations": [
+      "yummy",
+      "delicious"
+    ],
+    "ipa": "/ˈlɛkɐ/",
+    "pronunciationHint": "LEK-kuh; the final '-er' is a light 'uh'",
+    "exampleDe": "Die Suppe ist sehr lecker.",
+    "exampleEn": "The soup is very tasty.",
+    "introducedOnDay": 27
+  },
+  {
+    "id": "w-easy-092",
+    "level": "EASY",
+    "theme": "restaurant",
+    "lemma": "möchten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "möchten",
+      "möchte",
+      "möchtest",
+      "möchtet"
+    ],
+    "translation": "would like (to)",
+    "altTranslations": [
+      "to want"
+    ],
+    "ipa": "/ˈmœçtn̩/",
+    "pronunciationHint": "MÖKH-ten with the soft 'ch' of 'huge'; 'ö' is short",
+    "exampleDe": "Ich möchte einen Kaffee, bitte.",
+    "exampleEn": "I would like a coffee, please.",
+    "introducedOnDay": 28
+  },
+  {
+    "id": "w-easy-093",
+    "level": "EASY",
+    "theme": "restaurant",
+    "lemma": "bezahlen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "bezahlen",
+      "bezahle",
+      "bezahlst",
+      "bezahlt",
+      "bezahlte"
+    ],
+    "translation": "to pay",
+    "altTranslations": [],
+    "ipa": "/bəˈtsaːlən/",
+    "pronunciationHint": "buh-TSAH-len; the stress is on 'zah'",
+    "exampleDe": "Ich möchte bitte bezahlen.",
+    "exampleEn": "I would like to pay, please.",
+    "introducedOnDay": 28
+  },
+  {
+    "id": "w-easy-094",
+    "level": "EASY",
+    "theme": "restaurant",
+    "lemma": "teuer",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "teuer",
+      "teure",
+      "teuren",
+      "teurer",
+      "teures",
+      "teurem"
+    ],
+    "translation": "expensive",
+    "altTranslations": [],
+    "ipa": "/ˈtɔʏ̯ɐ/",
+    "pronunciationHint": "TOY-uh; 'eu' as in 'boy'",
+    "exampleDe": "Das Restaurant ist teuer.",
+    "exampleEn": "The restaurant is expensive.",
+    "introducedOnDay": 28
+  },
+  {
+    "id": "w-easy-095",
+    "level": "EASY",
+    "theme": "school",
+    "lemma": "Schule",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Schulen",
+    "forms": [
+      "Schule",
+      "Schulen"
+    ],
+    "translation": "school",
+    "altTranslations": [],
+    "ipa": "/ˈʃuːlə/",
+    "pronunciationHint": "SHOO-luh; 'sch' = 'sh', long 'u'",
+    "exampleDe": "Meine Schwester geht in die Schule.",
+    "exampleEn": "My sister goes to school.",
+    "introducedOnDay": 29
+  },
+  {
+    "id": "w-easy-096",
+    "level": "EASY",
+    "theme": "school",
+    "lemma": "lernen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "lernen",
+      "lerne",
+      "lernst",
+      "lernt",
+      "lernte",
+      "gelernt"
+    ],
+    "translation": "to learn, to study",
+    "altTranslations": [
+      "to study"
+    ],
+    "ipa": "/ˈlɛrnən/",
+    "pronunciationHint": "LAIR-nen; a soft 'r'",
+    "exampleDe": "Ich lerne jeden Tag Deutsch.",
+    "exampleEn": "I learn German every day.",
+    "introducedOnDay": 29
+  },
+  {
+    "id": "w-easy-097",
+    "level": "EASY",
+    "theme": "school",
+    "lemma": "neu",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "neu",
+      "neue",
+      "neuen",
+      "neuer",
+      "neues",
+      "neuem"
+    ],
+    "translation": "new",
+    "altTranslations": [],
+    "ipa": "/nɔʏ̯/",
+    "pronunciationHint": "like 'noy'; 'eu' as in 'boy'",
+    "exampleDe": "Die Küche ist neu.",
+    "exampleEn": "The kitchen is new.",
+    "introducedOnDay": 29
+  },
+  {
+    "id": "w-easy-098",
+    "level": "EASY",
+    "theme": "town",
+    "lemma": "Auto",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Autos",
+    "forms": [
+      "Auto",
+      "Autos"
+    ],
+    "translation": "car",
+    "altTranslations": [],
+    "ipa": "/ˈaʊ̯to/",
+    "pronunciationHint": "OW-toh; 'au' as in 'cow'",
+    "exampleDe": "Unser Auto ist blau.",
+    "exampleEn": "Our car is blue.",
+    "introducedOnDay": 30
+  },
+  {
+    "id": "w-easy-099",
+    "level": "EASY",
+    "theme": "town",
+    "lemma": "Stadt",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Städte",
+    "forms": [
+      "Stadt",
+      "Städte",
+      "Städten"
+    ],
+    "translation": "town, city",
+    "altTranslations": [
+      "city",
+      "town"
+    ],
+    "ipa": "/ʃtat/",
+    "pronunciationHint": "'shtut': 'st' at the start is 'sht', and 'dt' is just a 't'",
+    "exampleDe": "Köln ist eine schöne Stadt.",
+    "exampleEn": "Cologne is a beautiful city.",
+    "introducedOnDay": 30
+  },
+  {
+    "id": "w-easy-100",
+    "level": "EASY",
+    "theme": "town",
+    "lemma": "fahren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "fahren",
+      "fahre",
+      "fährst",
+      "fährt",
+      "fahrt",
+      "fuhr",
+      "gefahren"
+    ],
+    "translation": "to go (by vehicle), to drive",
+    "altTranslations": [
+      "to drive",
+      "to ride",
+      "to travel"
+    ],
+    "ipa": "/ˈfaːrən/",
+    "pronunciationHint": "FAH-ren; the 'h' is silent and makes the 'a' long",
+    "exampleDe": "Wir fahren mit dem Bus in die Stadt.",
+    "exampleEn": "We go into town by bus.",
+    "introducedOnDay": 30
+  }
+]

@@ -1,0 +1,1750 @@
+[
+  {
+    "id": "rd-easy-01",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Der erste Tag im Kurs",
+    "topic": "greetings",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-002",
+      "w-easy-003",
+      "w-easy-004"
+    ],
+    "reading": {
+      "passageDe": "Heute ist der erste Tag im Deutschkurs. Die Lehrerin sagt: „Hallo! Ich heiße Frau Becker. Wie heißen Sie?“ Ein Mann antwortet: „Ich heiße Mehmet Yılmaz.“ Dann fragt eine Frau ihren Nachbarn: „Hallo, wie heißt du?“ Er sagt: „Ich heiße Luca. Und wie heißt du?“ Sie antwortet: „Ich heiße Priya.“ Der Kurs ist von neun bis zwölf Uhr. Um zwölf Uhr sagt Frau Becker: „Tschüss, bis morgen!“ Alle sagen: „Tschüss, Frau Becker!“",
+      "passageEn": "Today is the first day of the German course. The teacher says: \"Hello! My name is Ms Becker. What are your names?\" A man answers: \"My name is Mehmet Yılmaz.\" Then a woman asks her neighbour: \"Hi, what's your name?\" He says: \"My name is Luca. And what's your name?\" She answers: \"My name is Priya.\" The course is from nine to twelve o'clock. At twelve o'clock Ms Becker says: \"Bye, see you tomorrow!\" Everyone says: \"Bye, Ms Becker!\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie heißt die Lehrerin?",
+          "options": [
+            "Frau Becker",
+            "Frau Schmidt",
+            "Priya",
+            "Frau Müller"
+          ],
+          "answerIndex": 0,
+          "explanation": "The teacher says: \"Ich heiße Frau Becker.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Der Mann heißt Mehmet.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "A man answers: \"Ich heiße Mehmet Yılmaz.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie heißt die Frau?",
+          "options": [
+            "Luca",
+            "Priya",
+            "Frau Becker",
+            "Mehmet"
+          ],
+          "answerIndex": 1,
+          "explanation": "She answers: \"Ich heiße Priya.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Der Kurs ist am Abend.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "The text says: \"Der Kurs ist von neun bis zwölf Uhr.\" That is in the morning."
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was sagt Frau Becker um zwölf Uhr?",
+          "options": [
+            "„Guten Morgen!“",
+            "„Wie heißen Sie?“",
+            "„Tschüss, bis morgen!“",
+            "„Ich heiße Luca.“"
+          ],
+          "answerIndex": 2,
+          "explanation": "At twelve: \"Um zwölf Uhr sagt Frau Becker: „Tschüss, bis morgen!“\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-02",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Neu im Kurs",
+    "topic": "introductions",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-006",
+      "w-easy-007",
+      "w-easy-008"
+    ],
+    "reading": {
+      "passageDe": "Das ist Fatima. Fatima ist neu im Deutschkurs. Sie ist zwanzig Jahre alt und kommt aus Marokko. Ein Mann fragt: „Hallo, bist du neu hier?“ Fatima antwortet: „Ja, ich bin neu. Mein Name ist Fatima. Und wer bist du?“ – „Ich bin Jonas. Das ist Anna, und das ist Tom.“ Anna sagt: „Hallo, Fatima! Ich bin auch neu. Ich bin seit Montag hier.“ Tom ist nicht neu. Er ist schon ein Jahr im Kurs. Fatima ist froh, denn der Kurs ist sehr nett.",
+      "passageEn": "This is Fatima. Fatima is new in the German course. She is twenty years old and comes from Morocco. A man asks: \"Hi, are you new here?\" Fatima answers: \"Yes, I'm new. My name is Fatima. And who are you?\" – \"I'm Jonas. This is Anna, and this is Tom.\" Anna says: \"Hi, Fatima! I'm new too. I've been here since Monday.\" Tom is not new. He has already been in the course for a year. Fatima is happy, because the course is very nice.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Fatima ist neu im Kurs.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Fatima ist neu im Deutschkurs.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wie alt ist Fatima?",
+          "options": [
+            "zwölf Jahre",
+            "zweiundzwanzig Jahre",
+            "dreißig Jahre",
+            "zwanzig Jahre"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Sie ist zwanzig Jahre alt.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wer ist auch neu?",
+          "options": [
+            "Tom",
+            "Jonas",
+            "Anna",
+            "Niemand"
+          ],
+          "answerIndex": 2,
+          "explanation": "Anna says: \"Ich bin auch neu. Ich bin seit Montag hier.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Tom ist seit Montag im Kurs.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Tom ist nicht neu. Er ist schon ein Jahr im Kurs.\" It is Anna who has been there since Monday."
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Woher kommt Fatima?",
+          "options": [
+            "aus Spanien",
+            "aus Indien",
+            "aus der Türkei",
+            "aus Marokko"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Sie ... kommt aus Marokko.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-03",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Viele Sprachen",
+    "topic": "languages",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-013",
+      "w-easy-014",
+      "w-easy-015"
+    ],
+    "reading": {
+      "passageDe": "Luca wohnt in Zürich. Er kommt aus Italien und spricht Italienisch, Englisch und ein bisschen Deutsch. In Zürich sprechen die Menschen Schweizerdeutsch. Das ist schwer! Luca versteht nicht alles. Seine Kollegin Sara kommt aus Spanien. Sie spricht Spanisch, Französisch und sehr gut Deutsch. Sara fragt: „Verstehst du die Leute hier?“ Luca lacht: „Nein, nicht immer. Aber ich lerne jeden Tag Deutsch.“ Sara sagt: „Das ist normal. Ich verstehe auch nicht alles.“",
+      "passageEn": "Luca lives in Zurich. He comes from Italy and speaks Italian, English and a little German. In Zurich people speak Swiss German. That is difficult! Luca doesn't understand everything. His colleague Sara comes from Spain. She speaks Spanish, French and very good German. Sara asks: \"Do you understand the people here?\" Luca laughs: \"No, not always. But I learn German every day.\" Sara says: \"That's normal. I don't understand everything either.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wo wohnt Luca?",
+          "options": [
+            "in Italien",
+            "in Zürich",
+            "in Spanien",
+            "in Berlin"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Luca wohnt in Zürich.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Luca spricht sehr gut Deutsch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Luca speaks \"ein bisschen Deutsch\" (a little German). Sara speaks \"sehr gut Deutsch\"."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Woher kommt Sara?",
+          "options": [
+            "aus Spanien",
+            "aus Italien",
+            "aus der Schweiz",
+            "aus Frankreich"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Seine Kollegin Sara kommt aus Spanien.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "In Zürich sprechen die Menschen Schweizerdeutsch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"In Zürich sprechen die Menschen Schweizerdeutsch.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was sagt Sara am Ende?",
+          "options": [
+            "„Ich spreche kein Deutsch.“",
+            "„Ich wohne in Italien.“",
+            "„Ich verstehe alles.“",
+            "„Ich verstehe auch nicht alles.“"
+          ],
+          "answerIndex": 3,
+          "explanation": "Sara says: \"Das ist normal. Ich verstehe auch nicht alles.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-04",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Emeka zählt",
+    "topic": "numbers",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-017",
+      "w-easy-018",
+      "w-easy-019",
+      "w-easy-020"
+    ],
+    "reading": {
+      "passageDe": "Familie Okafor wohnt in Hamburg. Das sind Chidi und Ada. Chidi ist neunzehn Jahre alt, Ada ist sechzehn. Ihr Bruder Emeka ist klein: Er ist erst vier Jahre alt. Emeka zählt gern. Er zählt: „Eins, zwei, drei, vier, fünf!“ Dann fragt er: „Ada, wie alt bist du?“ Ada sagt: „Ich bin sechzehn. Das ist zehn plus sechs.“ Emeka zählt lange. Dann sagt er: „Das ist viel!“ Und wie alt ist die Mutter? Das sagt sie nicht!",
+      "passageEn": "The Okafor family lives in Hamburg. These are Chidi and Ada. Chidi is nineteen years old, Ada is sixteen. Their brother Emeka is small: he is only four years old. Emeka likes counting. He counts: \"One, two, three, four, five!\" Then he asks: \"Ada, how old are you?\" Ada says: \"I'm sixteen. That's ten plus six.\" Emeka counts for a long time. Then he says: \"That's a lot!\" And how old is the mother? She doesn't say!",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie alt ist Chidi?",
+          "options": [
+            "sechzehn",
+            "vier",
+            "neunzehn",
+            "neun"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Chidi ist neunzehn Jahre alt.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Emeka ist der Bruder von Chidi und Ada.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ihr Bruder Emeka ist klein.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was macht Emeka gern?",
+          "options": [
+            "Er zählt.",
+            "Er liest.",
+            "Er schläft.",
+            "Er kocht."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Emeka zählt gern.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ada ist sechs Jahre alt.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ada says: \"Ich bin sechzehn. Das ist zehn plus sechs.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wo wohnt die Familie?",
+          "options": [
+            "in Berlin",
+            "in Hamburg",
+            "in München",
+            "in Köln"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Familie Okafor wohnt in Hamburg.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-05",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Janas Familie",
+    "topic": "family",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-022",
+      "w-easy-023",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-026",
+      "w-easy-028"
+    ],
+    "reading": {
+      "passageDe": "Hallo, ich bin Jana. Ich bin achtzehn Jahre alt und wohne in Leipzig. Meine Familie ist groß. Mein Vater heißt Peter, meine Mutter heißt Olga. Sie kommt aus der Ukraine. Ich habe einen Bruder und eine Schwester. Mein Bruder Max ist zwölf, meine Schwester Lisa ist sechs. Max spielt gern Fußball, Lisa malt gern. Meine Oma wohnt auch bei uns. Sie kocht sehr gut. Und wir haben einen Hund. Er heißt Bruno.",
+      "passageEn": "Hi, I'm Jana. I'm eighteen years old and live in Leipzig. My family is big. My father is called Peter, my mother is called Olga. She comes from Ukraine. I have a brother and a sister. My brother Max is twelve, my sister Lisa is six. Max likes playing football, Lisa likes painting. My grandma lives with us too. She cooks very well. And we have a dog. He is called Bruno.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie heißt Janas Mutter?",
+          "options": [
+            "Lisa",
+            "Sabine",
+            "Olga",
+            "Peter"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Meine Mutter heißt Olga.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Jana hat zwei Brüder.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Jana says: \"Ich habe einen Bruder und eine Schwester.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie alt ist Max?",
+          "options": [
+            "zwölf",
+            "sechs",
+            "achtzehn",
+            "zwei"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Mein Bruder Max ist zwölf.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Oma wohnt bei der Familie.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Meine Oma wohnt auch bei uns.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wer ist Bruno?",
+          "options": [
+            "der Bruder",
+            "der Hund",
+            "der Vater",
+            "der Opa"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Wir haben einen Hund. Er heißt Bruno.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-06",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Mittagessen im Büro",
+    "topic": "food",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-029",
+      "w-easy-030",
+      "w-easy-031",
+      "w-easy-032"
+    ],
+    "reading": {
+      "passageDe": "Mehmet und Priya arbeiten zusammen in einem Büro. Um zwölf Uhr essen sie zusammen. Mehmet isst Brot mit Käse und einen Salat. Er trinkt Wasser. Priya isst Reis mit Gemüse. Sie trinkt Tee. Mehmet fragt: „Isst du kein Fleisch?“ Priya antwortet: „Nein, ich bin Vegetarierin. Aber ich esse gern Käse.“ Dann essen beide noch einen Apfel. Um ein Uhr arbeiten sie wieder.",
+      "passageEn": "Mehmet and Priya work together in an office. At twelve o'clock they eat together. Mehmet eats bread with cheese and a salad. He drinks water. Priya eats rice with vegetables. She drinks tea. Mehmet asks: \"Don't you eat meat?\" Priya answers: \"No, I'm a vegetarian. But I like eating cheese.\" Then they both eat an apple. At one o'clock they work again.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Mehmet und Priya essen um zwölf Uhr.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Um zwölf Uhr essen sie zusammen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Was trinkt Mehmet?",
+          "options": [
+            "Tee",
+            "Kaffee",
+            "Milch",
+            "Wasser"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Er trinkt Wasser.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was isst Priya?",
+          "options": [
+            "Brot mit Käse",
+            "Fleisch mit Reis",
+            "Fisch mit Gemüse",
+            "Reis mit Gemüse"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Priya isst Reis mit Gemüse.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Priya isst gern Fleisch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Priya says: \"Nein, ich bin Vegetarierin.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wann arbeiten sie wieder?",
+          "options": [
+            "um ein Uhr",
+            "um zwölf Uhr",
+            "um zwei Uhr",
+            "am Abend"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Um ein Uhr arbeiten sie wieder.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-07",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Keine Milch!",
+    "topic": "shopping",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-032",
+      "w-easy-035",
+      "w-easy-037",
+      "w-easy-038",
+      "w-easy-039",
+      "w-easy-040"
+    ],
+    "reading": {
+      "passageDe": "Anna und ihr Sohn Ben kaufen ein. Anna hat eine Liste: Brot, Milch, Äpfel und Käse. Im Supermarkt gibt es Brot und Käse. Aber es gibt keine Milch mehr! Anna sagt: „Kein Problem. Wir kaufen die Milch morgen.“ Die Äpfel sind nicht schön, sie sind klein und alt. Anna kauft keine Äpfel, sie kauft Bananen. Ben möchte Schokolade. Anna sagt: „Nein, heute nicht.“ Ben ist nicht froh. An der Kasse bezahlt Anna zwölf Euro.",
+      "passageEn": "Anna and her son Ben are going shopping. Anna has a list: bread, milk, apples and cheese. In the supermarket there is bread and cheese. But there is no milk left! Anna says: \"No problem. We'll buy the milk tomorrow.\" The apples are not nice, they are small and old. Anna doesn't buy apples, she buys bananas. Ben wants chocolate. Anna says: \"No, not today.\" Ben is not happy. At the checkout Anna pays twelve euros.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Was gibt es im Supermarkt nicht mehr?",
+          "options": [
+            "Brot",
+            "Milch",
+            "Käse",
+            "Bananen"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Aber es gibt keine Milch mehr!\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Anna kauft Äpfel.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Anna kauft keine Äpfel, sie kauft Bananen.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie sind die Äpfel?",
+          "options": [
+            "groß und rot",
+            "schön und frisch",
+            "klein und alt",
+            "grün und neu"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Die Äpfel sind nicht schön, sie sind klein und alt.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Ben bekommt heute keine Schokolade.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ben wants chocolate, but Anna says: \"Nein, heute nicht.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wie viel bezahlt Anna?",
+          "options": [
+            "zwölf Euro",
+            "zwei Euro",
+            "zwanzig Euro",
+            "zehn Euro"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"An der Kasse bezahlt Anna zwölf Euro.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-08",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Die neue Wohnung",
+    "topic": "home",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-041",
+      "w-easy-042",
+      "w-easy-043"
+    ],
+    "reading": {
+      "passageDe": "Familie Schulz hat eine neue Wohnung in Köln. Die Wohnung ist groß: Sie hat vier Zimmer, eine Küche, ein Bad und einen Balkon. Das Haus ist alt, aber sehr schön. Die Wohnung ist im dritten Stock. Es gibt keinen Aufzug. Herr Schulz sagt: „Das ist gut für die Gesundheit!“ Frau Schulz lacht. Die Kinder, Mia und Paul, haben jetzt zwei Zimmer. Mia ist froh: „Endlich habe ich ein Zimmer für mich!“",
+      "passageEn": "The Schulz family has a new flat in Cologne. The flat is big: it has four rooms, a kitchen, a bathroom and a balcony. The building is old, but very beautiful. The flat is on the third floor. There is no lift. Mr Schulz says: \"That's good for your health!\" Ms Schulz laughs. The children, Mia and Paul, now have two rooms. Mia is happy: \"Finally I have a room for myself!\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Wohnung ist klein.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Die Wohnung ist groß.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wie viele Zimmer hat die Wohnung?",
+          "options": [
+            "zwei",
+            "drei",
+            "vier",
+            "fünf"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Sie hat vier Zimmer, eine Küche, ein Bad und einen Balkon.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie ist das Haus?",
+          "options": [
+            "neu und groß",
+            "alt, aber schön",
+            "klein und modern",
+            "neu, aber hässlich"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Das Haus ist alt, aber sehr schön.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Im Haus gibt es keinen Aufzug.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Es gibt keinen Aufzug.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Warum ist Mia froh?",
+          "options": [
+            "Die Wohnung hat einen Balkon.",
+            "Das Haus hat einen Aufzug.",
+            "Paul hat kein Zimmer.",
+            "Sie hat ein Zimmer für sich."
+          ],
+          "answerIndex": 3,
+          "explanation": "Mia says: \"Endlich habe ich ein Zimmer für mich!\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-09",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Ein Bett für Tom",
+    "topic": "furniture",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-024",
+      "w-easy-038",
+      "w-easy-042",
+      "w-easy-044",
+      "w-easy-045",
+      "w-easy-046",
+      "w-easy-047",
+      "w-easy-048",
+      "w-easy-049"
+    ],
+    "reading": {
+      "passageDe": "Tom wohnt seit Montag in Bremen. Seine Wohnung ist klein und hat nur ein Zimmer und eine Küche. Aber es gibt noch keine Möbel. Tom braucht ein Bett, einen Tisch und zwei Stühle. Am Samstag fährt er mit seiner Freundin Lea zu einem Möbelhaus. Ein Bett ist schön, aber teuer: 400 Euro. Tom kauft ein Bett für 250 Euro. Den Tisch und die Stühle kauft er im Internet. Sie sind gebraucht und kosten nur 60 Euro. Am Abend schläft Tom zum ersten Mal in seinem Bett.",
+      "passageEn": "Tom has been living in Bremen since Monday. His flat is small and has only one room and a kitchen. But there is no furniture yet. Tom needs a bed, a table and two chairs. On Saturday he goes to a furniture store with his girlfriend Lea. One bed is beautiful, but expensive: 400 euros. Tom buys a bed for 250 euros. He buys the table and the chairs online. They are second-hand and cost only 60 euros. In the evening Tom sleeps in his bed for the first time.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wo wohnt Tom?",
+          "options": [
+            "in Berlin",
+            "in Hamburg",
+            "in Bremen",
+            "in Bonn"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Tom wohnt seit Montag in Bremen.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Wohnung hat zwei Zimmer.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "It has \"nur ein Zimmer und eine Küche\"."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie viele Stühle braucht Tom?",
+          "options": [
+            "einen",
+            "drei",
+            "vier",
+            "zwei"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Tom braucht ein Bett, einen Tisch und zwei Stühle.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Wie viel kostet Toms Bett?",
+          "options": [
+            "250 Euro",
+            "400 Euro",
+            "60 Euro",
+            "200 Euro"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Tom kauft ein Bett für 250 Euro.\" The 400-euro bed was too expensive."
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Tom kauft den Tisch im Internet.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Den Tisch und die Stühle kauft er im Internet.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-10",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Ein Bild für Oma",
+    "topic": "colors",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-041",
+      "w-easy-050",
+      "w-easy-051",
+      "w-easy-052"
+    ],
+    "reading": {
+      "passageDe": "Lina malt ein Bild für ihre Oma. Auf dem Bild sind ein Haus, ein Baum und eine Sonne. Das Haus ist rot, der Baum ist grün, und die Sonne ist gelb. Der Himmel ist blau. Linas Bruder Ali fragt: „Und welche Farbe hat die Katze?“ Lina sagt: „Die Katze ist schwarz und weiß, wie unsere Katze Mimi.“ Ali findet das Bild sehr schön. Am Sonntag bekommt die Oma das Bild. Sie ist sehr froh und sagt: „Rot ist meine Lieblingsfarbe!“",
+      "passageEn": "Lina is painting a picture for her grandma. In the picture there are a house, a tree and a sun. The house is red, the tree is green and the sun is yellow. The sky is blue. Lina's brother Ali asks: \"And what colour is the cat?\" Lina says: \"The cat is black and white, like our cat Mimi.\" Ali thinks the picture is very nice. On Sunday grandma gets the picture. She is very happy and says: \"Red is my favourite colour!\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Für wen malt Lina das Bild?",
+          "options": [
+            "für Ali",
+            "für ihre Oma",
+            "für ihre Mutter",
+            "für die Katze"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Lina malt ein Bild für ihre Oma.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Das Haus auf dem Bild ist blau.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Das Haus ist rot.\" The sky is blue."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Welche Farbe hat der Baum?",
+          "options": [
+            "gelb",
+            "rot",
+            "blau",
+            "grün"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Der Baum ist grün.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Katze ist schwarz und weiß.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Die Katze ist schwarz und weiß, wie unsere Katze Mimi.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was ist Omas Lieblingsfarbe?",
+          "options": [
+            "Blau",
+            "Rot",
+            "Grün",
+            "Gelb"
+          ],
+          "answerIndex": 1,
+          "explanation": "Grandma says: \"Rot ist meine Lieblingsfarbe!\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-11",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Kemals voller Tag",
+    "topic": "time",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-029",
+      "w-easy-053",
+      "w-easy-055",
+      "w-easy-056",
+      "w-easy-057",
+      "w-easy-058"
+    ],
+    "reading": {
+      "passageDe": "Kemal ist Student in Frankfurt. Sein Tag ist voll. Um acht Uhr hat er Deutschkurs. Der Kurs ist bis halb elf. Um zwölf Uhr isst er mit Freunden in der Mensa. Am Nachmittag arbeitet er in einem Café, von zwei bis sechs Uhr. Um sieben Uhr spielt er Fußball. Heute fragt seine Freundin Sara: „Hast du heute Abend Zeit? Um acht Uhr gibt es ein Konzert.“ Kemal sagt: „Ja, aber ich komme vielleicht ein bisschen zu spät. Fußball ist bis Viertel vor acht.“",
+      "passageEn": "Kemal is a student in Frankfurt. His day is full. At eight o'clock he has his German course. The course lasts until half past ten. At twelve o'clock he eats with friends in the canteen. In the afternoon he works in a café, from two to six o'clock. At seven o'clock he plays football. Today his girlfriend Sara asks: \"Do you have time this evening? There is a concert at eight o'clock.\" Kemal says: \"Yes, but I might be a bit late. Football goes on until a quarter to eight.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wann beginnt der Deutschkurs?",
+          "options": [
+            "um acht Uhr",
+            "um halb elf",
+            "um zwölf Uhr",
+            "um sieben Uhr"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Um acht Uhr hat er Deutschkurs.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Kemal arbeitet am Nachmittag in einem Café.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Nachmittag arbeitet er in einem Café.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wann arbeitet Kemal?",
+          "options": [
+            "von acht bis halb elf",
+            "von zwölf bis zwei Uhr",
+            "von zwei bis sechs Uhr",
+            "von sieben bis acht Uhr"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"... in einem Café, von zwei bis sechs Uhr.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Das Konzert ist um sieben Uhr.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sara says: \"Um acht Uhr gibt es ein Konzert.\" At seven Kemal plays football."
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Warum kommt Kemal vielleicht zu spät?",
+          "options": [
+            "Er arbeitet bis acht Uhr.",
+            "Der Kurs ist am Abend.",
+            "Fußball ist bis Viertel vor acht.",
+            "Er hat keine Zeit."
+          ],
+          "answerIndex": 2,
+          "explanation": "Kemal says: \"Fußball ist bis Viertel vor acht.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-12",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Morgenmensch, Abendmensch",
+    "topic": "routine",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-025",
+      "w-easy-030",
+      "w-easy-033",
+      "w-easy-034",
+      "w-easy-056",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-061"
+    ],
+    "reading": {
+      "passageDe": "Lea und ihr Bruder Finn sind sehr verschieden. Lea steht jeden Morgen um sechs Uhr auf. Am Morgen ist sie fit: Sie macht Sport, trinkt Tee und liest die Zeitung. Am Abend ist sie schnell müde. Sie schläft schon um zehn Uhr. Finn schläft am Morgen lange, oft bis neun Uhr. Er trinkt dann schnell einen Kaffee. Am Abend ist Finn fit. Er spielt Gitarre oder kocht für Freunde. Er schläft erst um eins. Lea sagt: „Finn ist ein Abendmensch.“",
+      "passageEn": "Lea and her brother Finn are very different. Lea gets up at six o'clock every morning. In the morning she is full of energy: she does sport, drinks tea and reads the newspaper. In the evening she gets tired quickly. She is already asleep at ten o'clock. Finn sleeps late in the morning, often until nine o'clock. Then he quickly drinks a coffee. In the evening Finn is full of energy. He plays the guitar or cooks for friends. He doesn't go to sleep until one. Lea says: \"Finn is a night owl.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wann steht Lea auf?",
+          "options": [
+            "um sechs Uhr",
+            "um neun Uhr",
+            "um zehn Uhr",
+            "um ein Uhr"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Lea steht jeden Morgen um sechs Uhr auf.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Lea ist am Abend schnell müde.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Abend ist sie schnell müde.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was trinkt Finn am Morgen?",
+          "options": [
+            "einen Tee",
+            "Wasser",
+            "Milch",
+            "einen Kaffee"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Er trinkt dann schnell einen Kaffee.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Finn schläft um zehn Uhr.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Er schläft erst um eins.\" It is Lea who sleeps at ten."
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was macht Finn am Abend?",
+          "options": [
+            "Er macht Sport.",
+            "Er spielt Gitarre oder kocht.",
+            "Er liest die Zeitung.",
+            "Er schläft."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Er spielt Gitarre oder kocht für Freunde.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-13",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Zwei Monster",
+    "topic": "body",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-027",
+      "w-easy-029",
+      "w-easy-036",
+      "w-easy-037",
+      "w-easy-043",
+      "w-easy-046",
+      "w-easy-065",
+      "w-easy-066",
+      "w-easy-067"
+    ],
+    "reading": {
+      "passageDe": "Die Kinder in der Klasse 2b malen ein Monster. Das Monster von Emil ist sehr groß. Es hat einen Kopf, aber drei Augen! Die Augen sind grün. Es hat vier Hände und zwei Füße. Das Monster von Aylin ist klein und rund. Es hat zwei Köpfe und nur ein Auge. Die Lehrerin fragt: „Wie heißen die Monster?“ Emil sagt: „Mein Monster heißt Grolli.“ Aylin sagt: „Mein Monster heißt Mimi. Es ist nett und isst gern Äpfel.“",
+      "passageEn": "The children in class 2b are drawing a monster. Emil's monster is very big. It has one head, but three eyes! The eyes are green. It has four hands and two feet. Aylin's monster is small and round. It has two heads and only one eye. The teacher asks: \"What are the monsters called?\" Emil says: \"My monster is called Grolli.\" Aylin says: \"My monster is called Mimi. It is nice and likes eating apples.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie viele Augen hat Emils Monster?",
+          "options": [
+            "zwei",
+            "eins",
+            "drei",
+            "vier"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Es hat einen Kopf, aber drei Augen!\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Aylins Monster ist groß.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Das Monster von Aylin ist klein und rund.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie viele Hände hat Emils Monster?",
+          "options": [
+            "vier",
+            "zwei",
+            "drei",
+            "eine"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Es hat vier Hände und zwei Füße.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Aylins Monster hat zwei Köpfe.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Es hat zwei Köpfe und nur ein Auge.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was isst Mimi gern?",
+          "options": [
+            "Brot",
+            "Käse",
+            "Schokolade",
+            "Äpfel"
+          ],
+          "answerIndex": 3,
+          "explanation": "Aylin says: \"Es ist nett und isst gern Äpfel.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-14",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Eine Postkarte aus Hamburg",
+    "topic": "weather",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-062",
+      "w-easy-068",
+      "w-easy-069",
+      "w-easy-070"
+    ],
+    "reading": {
+      "passageDe": "Liebe Oma, viele Grüße aus Hamburg! Hier ist das Wetter nicht so schön. Am Montag und am Dienstag regnet es. Heute ist es kalt, nur zehn Grad, und es ist sehr windig. Aber am Nachmittag scheint eine Stunde die Sonne! Wir machen dann einen Spaziergang am Hafen. Morgen fahren wir nach München. Dort ist es warm, zwanzig Grad. Und wie ist das Wetter bei dir in Wien? Viele Grüße, deine Sofia",
+      "passageEn": "Dear Grandma, greetings from Hamburg! The weather here is not so nice. On Monday and Tuesday it rains. Today it is cold, only ten degrees, and it is very windy. But in the afternoon the sun shines for an hour! Then we go for a walk at the harbour. Tomorrow we are going to Munich. It is warm there, twenty degrees. And what is the weather like where you are in Vienna? Best wishes, your Sofia",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wo ist Sofia?",
+          "options": [
+            "in Wien",
+            "in Hamburg",
+            "in München",
+            "in Berlin"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Viele Grüße aus Hamburg!\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Heute ist es warm in Hamburg.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Heute ist es kalt, nur zehn Grad.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie viele Grad sind es heute in Hamburg?",
+          "options": [
+            "zwanzig",
+            "zwei",
+            "zehn",
+            "zwölf"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Heute ist es kalt, nur zehn Grad.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Am Nachmittag scheint eine Stunde die Sonne.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Aber am Nachmittag scheint eine Stunde die Sonne!\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wo wohnt die Oma?",
+          "options": [
+            "in Wien",
+            "in Hamburg",
+            "in München",
+            "in Köln"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sofia asks: \"Und wie ist das Wetter bei dir in Wien?\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-15",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Ein Interview mit Frau Wolf",
+    "topic": "questions",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-062",
+      "w-easy-074",
+      "w-easy-075",
+      "w-easy-076"
+    ],
+    "reading": {
+      "passageDe": "Die Schülerzeitung macht ein Interview mit der neuen Lehrerin. Malik fragt: „Wie heißen Sie?“ – „Ich heiße Katrin Wolf.“ – „Woher kommen Sie?“ – „Ich komme aus Graz in Österreich.“ – „Was unterrichten Sie?“ – „Englisch und Sport.“ – „Wer ist Ihre Lieblingsautorin?“ – „Cornelia Funke.“ – „Was machen Sie gern am Wochenende?“ – „Ich fahre gern Fahrrad und ich koche gern.“ Malik fragt noch: „Wann haben Sie Geburtstag?“ Frau Wolf lacht: „Das ist geheim!“",
+      "passageEn": "The school newspaper does an interview with the new teacher. Malik asks: \"What is your name?\" – \"My name is Katrin Wolf.\" – \"Where are you from?\" – \"I come from Graz in Austria.\" – \"What do you teach?\" – \"English and sport.\" – \"Who is your favourite author?\" – \"Cornelia Funke.\" – \"What do you like doing at the weekend?\" – \"I like cycling and I like cooking.\" Malik also asks: \"When is your birthday?\" Ms Wolf laughs: \"That's a secret!\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie heißt die Lehrerin?",
+          "options": [
+            "Katrin Funke",
+            "Katrin Wolf",
+            "Cornelia Wolf",
+            "Malik Wolf"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Ich heiße Katrin Wolf.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Frau Wolf kommt aus Österreich.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich komme aus Graz in Österreich.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was unterrichtet Frau Wolf?",
+          "options": [
+            "Deutsch und Musik",
+            "Englisch und Musik",
+            "Sport und Deutsch",
+            "Englisch und Sport"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Was unterrichten Sie?\" – \"Englisch und Sport.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was macht Frau Wolf gern am Wochenende?",
+          "options": [
+            "Fahrrad fahren und kochen",
+            "lesen und schlafen",
+            "Fußball spielen",
+            "Musik hören und tanzen"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich fahre gern Fahrrad und ich koche gern.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Frau Wolf sagt, wann sie Geburtstag hat.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "She laughs: \"Das ist geheim!\" (That's a secret!)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-16",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Ein Geschenk für Papa",
+    "topic": "prepositions",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-024",
+      "w-easy-025",
+      "w-easy-030",
+      "w-easy-053",
+      "w-easy-059",
+      "w-easy-077",
+      "w-easy-078",
+      "w-easy-079"
+    ],
+    "reading": {
+      "passageDe": "Morgen hat Papa Geburtstag. Mia und ihr Bruder Jonas fahren mit dem Bus in die Stadt. Sie suchen ein Geschenk für Papa. In einem Geschäft gibt es schöne Tassen. Aber Papa hat schon viele Tassen. Dann finden sie ein Buch über Fahrräder. Papa fährt jeden Tag mit dem Fahrrad zur Arbeit. Das Buch ist perfekt! Es kostet 18 Euro. Mia bezahlt zehn Euro, Jonas bezahlt acht Euro. Dann trinken sie in einem Café noch einen Kakao mit Sahne.",
+      "passageEn": "Tomorrow is Dad's birthday. Mia and her brother Jonas go into town by bus. They are looking for a present for Dad. In a shop there are nice cups. But Dad already has a lot of cups. Then they find a book about bicycles. Dad cycles to work every day. The book is perfect! It costs 18 euros. Mia pays ten euros, Jonas pays eight euros. Then they have a hot chocolate with cream in a café.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wie fahren Mia und Jonas in die Stadt?",
+          "options": [
+            "mit dem Auto",
+            "mit dem Fahrrad",
+            "mit der U-Bahn",
+            "mit dem Bus"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Mia und ihr Bruder Jonas fahren mit dem Bus in die Stadt.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Die Kinder kaufen eine Tasse für Papa.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Aber Papa hat schon viele Tassen.\" They buy a book."
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was kaufen die Kinder?",
+          "options": [
+            "eine Tasse",
+            "ein Fahrrad",
+            "ein Buch über Fahrräder",
+            "einen Kakao für Papa"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Dann finden sie ein Buch über Fahrräder ... Das Buch ist perfekt!\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Papa fährt mit dem Fahrrad zur Arbeit.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Papa fährt jeden Tag mit dem Fahrrad zur Arbeit.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wie viel bezahlt Jonas?",
+          "options": [
+            "zehn Euro",
+            "acht Euro",
+            "18 Euro",
+            "zwölf Euro"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Jonas bezahlt acht Euro.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-17",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Beste Freundinnen",
+    "topic": "friends",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-023",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-041",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-080",
+      "w-easy-083",
+      "w-easy-084",
+      "w-easy-085"
+    ],
+    "reading": {
+      "passageDe": "Amira und Lotte sind beste Freundinnen. Sie sind beide vierzehn und gehen in die gleiche Klasse. Amira spielt gern Basketball, Lotte liest gern Bücher. Aber sie haben auch ein gemeinsames Hobby: Sie spielen zusammen Schach. Jeden Freitag spielen sie bei Lotte zu Hause. Lottes Vater macht dann Pizza. Am Wochenende sehen sie oft zusammen einen Film. Amira sagt: „Lotte ist meine beste Freundin. Sie ist lustig und immer ehrlich.“",
+      "passageEn": "Amira and Lotte are best friends. They are both fourteen and are in the same class. Amira likes playing basketball, Lotte likes reading books. But they also have a hobby in common: they play chess together. Every Friday they play at Lotte's home. Lotte's father makes pizza then. At the weekend they often watch a film together. Amira says: \"Lotte is my best friend. She is funny and always honest.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Amira und Lotte gehen in die gleiche Klasse.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Sie sind beide vierzehn und gehen in die gleiche Klasse.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Was macht Amira gern?",
+          "options": [
+            "Bücher lesen",
+            "Pizza machen",
+            "tanzen",
+            "Basketball spielen"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Amira spielt gern Basketball.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was spielen die zwei Freundinnen zusammen?",
+          "options": [
+            "Basketball",
+            "Schach",
+            "Fußball",
+            "Gitarre"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Sie spielen zusammen Schach.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Sie spielen jeden Freitag bei Amira.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Jeden Freitag spielen sie bei Lotte zu Hause.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wer macht am Freitag Pizza?",
+          "options": [
+            "Amira",
+            "Lotte",
+            "Lottes Vater",
+            "Amiras Mutter"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Lottes Vater macht dann Pizza.\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-18",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Raj sucht Leser",
+    "topic": "hobbies",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-014",
+      "w-easy-015",
+      "w-easy-020",
+      "w-easy-036",
+      "w-easy-053",
+      "w-easy-062",
+      "w-easy-084",
+      "w-easy-085",
+      "w-easy-086",
+      "w-easy-087",
+      "w-easy-088"
+    ],
+    "reading": {
+      "passageDe": "Hallo, ich bin Raj, 25 Jahre alt, und ich wohne seit einem Jahr in Stuttgart. Meine Hobbys sind Musik und Bücher. Ich höre jeden Tag Musik, am liebsten Jazz. Am Wochenende spiele ich Klavier. Ich lese auch viel, vor allem Krimis. Im Moment lese ich einen Krimi auf Deutsch. Das ist schwer, aber ich verstehe schon viel! Wer liest auch gern und möchte einen Buchclub machen? Wir können uns einmal im Monat in einem Café treffen.",
+      "passageEn": "Hi, I'm Raj, 25 years old, and I have been living in Stuttgart for a year. My hobbies are music and books. I listen to music every day, jazz most of all. At the weekend I play the piano. I also read a lot, especially crime novels. At the moment I am reading a crime novel in German. It is difficult, but I already understand a lot! Who else likes reading and would like to start a book club? We could meet in a café once a month.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Wo wohnt Raj?",
+          "options": [
+            "in Stuttgart",
+            "in Frankfurt",
+            "in Hamburg",
+            "in Wien"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich wohne seit einem Jahr in Stuttgart.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Raj hört am liebsten Jazz.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Ich höre jeden Tag Musik, am liebsten Jazz.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was macht Raj am Wochenende?",
+          "options": [
+            "Er spielt Klavier.",
+            "Er spielt Gitarre.",
+            "Er geht ins Kino.",
+            "Er arbeitet im Café."
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Am Wochenende spiele ich Klavier.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Raj liest im Moment ein Buch auf Englisch.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Im Moment lese ich einen Krimi auf Deutsch.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Was möchte Raj machen?",
+          "options": [
+            "einen Deutschkurs",
+            "eine Band",
+            "einen Sportclub",
+            "einen Buchclub"
+          ],
+          "answerIndex": 3,
+          "explanation": "\"Wer liest auch gern und möchte einen Buchclub machen?\""
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-19",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Im Restaurant „Zur Linde“",
+    "topic": "restaurant",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-029",
+      "w-easy-030",
+      "w-easy-031",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-076",
+      "w-easy-091",
+      "w-easy-092",
+      "w-easy-093",
+      "w-easy-094"
+    ],
+    "reading": {
+      "passageDe": "Herr und Frau Novak sind im Restaurant „Zur Linde“. Der Kellner fragt: „Was möchten Sie trinken?“ Frau Novak möchte einen Apfelsaft, Herr Novak ein Wasser. Dann bestellen sie das Essen. Frau Novak nimmt Fisch mit Kartoffeln. Herr Novak möchte eine Pizza, aber es gibt heute keine Pizza. Er nimmt eine Gemüsesuppe. Das Essen ist sehr lecker. Am Ende sagt Herr Novak: „Wir möchten bitte bezahlen.“ Das Essen kostet 43 Euro. Das ist nicht teuer. Herr Novak gibt dem Kellner 46 Euro.",
+      "passageEn": "Mr and Ms Novak are in the restaurant \"Zur Linde\". The waiter asks: \"What would you like to drink?\" Ms Novak would like an apple juice, Mr Novak a water. Then they order the food. Ms Novak has fish with potatoes. Mr Novak would like a pizza, but there is no pizza today. He has a vegetable soup. The food is very tasty. At the end Mr Novak says: \"We would like to pay, please.\" The meal costs 43 euros. That is not expensive. Mr Novak gives the waiter 46 euros.",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "prompt": "Was trinkt Frau Novak?",
+          "options": [
+            "ein Wasser",
+            "einen Kaffee",
+            "einen Apfelsaft",
+            "einen Tee"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Frau Novak möchte einen Apfelsaft.\""
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "prompt": "Herr Novak isst eine Pizza.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"... aber es gibt heute keine Pizza. Er nimmt eine Gemüsesuppe.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Was isst Frau Novak?",
+          "options": [
+            "eine Gemüsesuppe",
+            "Fisch mit Kartoffeln",
+            "eine Pizza",
+            "Fleisch mit Reis"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Frau Novak nimmt Fisch mit Kartoffeln.\""
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "prompt": "Das Essen ist lecker.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Das Essen ist sehr lecker.\""
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "prompt": "Wie viel Trinkgeld gibt Herr Novak?",
+          "options": [
+            "43 Euro",
+            "drei Euro",
+            "46 Euro",
+            "sechs Euro"
+          ],
+          "answerIndex": 1,
+          "explanation": "The meal costs 43 euros and he gives \"46 Euro\", so the tip is three euros."
+        }
+      ]
+    }
+  },
+  {
+    "id": "rd-easy-20",
+    "type": "READING",
+    "level": "EASY",
+    "title": "Samis erster Schultag",
+    "topic": "school",
+    "instructions": "Read the text and answer the questions.",
+    "estimatedMinutes": 6,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-014",
+      "w-easy-015",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-022",
+      "w-easy-027",
+      "w-easy-036",
+      "w-easy-053",
+      "w-easy-055",
+      "w-easy-059",
+      "w-easy-063",
+      "w-easy-085",
+      "w-easy-095",
+      "w-easy-096",
+      "w-easy-097"
+    ],
+    "reading": {
+      "passageDe": "Sami ist zehn Jahre alt. Seine Familie kommt aus Polen und wohnt jetzt in Hannover. Heute ist sein erster Tag in der neuen Schule. Sami ist nervös. Seine Lehrerin heißt Frau Braun. Sie ist sehr nett. In der Klasse sind 24 Kinder. Ein Junge, Leon, sitzt neben Sami. In der Pause spielen sie zusammen Fußball. Sami lernt erst seit acht Monaten Deutsch, aber er versteht schon viel. Am Nachmittag sagt er zu seiner Mutter: „Die Schule ist toll! Morgen gehe ich gern wieder hin.“",
+      "passageEn": "Sami is ten years old. His family comes from Poland and now lives in Hanover. Today is his first day at the new school. Sami is nervous. His teacher is called Ms Braun. She is very nice. There are 24 children in the class. A boy, Leon, sits next to Sami. At break they play football together. Sami has only been learning German for eight months, but he already understands a lot. In the afternoon he says to his mother: \"School is great! I'm happy to go back tomorrow.\"",
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "prompt": "Heute ist Samis erster Tag in der neuen Schule.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Heute ist sein erster Tag in der neuen Schule.\""
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "prompt": "Wie heißt Samis Lehrerin?",
+          "options": [
+            "Frau Leon",
+            "Frau Wolf",
+            "Frau Braun",
+            "Frau Becker"
+          ],
+          "answerIndex": 2,
+          "explanation": "\"Seine Lehrerin heißt Frau Braun.\""
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "prompt": "Wie viele Kinder sind in der Klasse?",
+          "options": [
+            "24",
+            "20",
+            "10",
+            "42"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"In der Klasse sind 24 Kinder.\""
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "prompt": "Was machen Sami und Leon in der Pause?",
+          "options": [
+            "Sie lesen.",
+            "Sie essen Pizza.",
+            "Sie lernen Deutsch.",
+            "Sie spielen Fußball."
+          ],
+          "answerIndex": 3,
+          "explanation": "\"In der Pause spielen sie zusammen Fußball.\""
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "prompt": "Sami findet die Schule nicht gut.",
+          "options": [
+            "Richtig",
+            "Falsch"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sami says: \"Die Schule ist toll!\""
+        }
+      ]
+    }
+  }
+]

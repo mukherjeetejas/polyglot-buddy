@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "day-031",
+    "day": 31,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Wie komme ich zum Bahnhof?",
+    "theme": "city",
+    "objectives": [
+      "Ask for directions",
+      "Give directions with the imperative"
+    ],
+    "newWordIds": [
+      "w-medium-001",
+      "w-medium-002",
+      "w-medium-003",
+      "w-medium-004",
+      "w-medium-005"
+    ],
+    "exerciseIds": [
+      "rd-medium-01",
+      "ls-medium-01"
+    ],
+    "grammarNote": {
+      "title": "The imperative (Sie and du)",
+      "bodyMarkdown": "Use the **imperative** to give directions, instructions and advice.\n\n**Sie-form** (formal): verb first, then *Sie*:\n- *Gehen **Sie** geradeaus!* – Go straight on!\n- *Nehmen **Sie** die zweite Straße links.*\n\n**du-form** (informal): take the *du*-form, drop **-st** and leave out *du*:\n- du gehst → ***Geh*** geradeaus!\n- du nimmst → ***Nimm*** den Bus!\n- du fährst → ***Fahr*** rechts! (no umlaut in the imperative)\n\nUseful direction words: **links** (left), **rechts** (right), **geradeaus** (straight on), **an der Ampel** (at the traffic lights), **an der Kreuzung** (at the crossroads).\n\nTo be polite, add **bitte**: *Gehen Sie bitte links.*",
+      "examples": [
+        {
+          "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+          "en": "Excuse me, how do I get to the station?"
+        },
+        {
+          "de": "Gehen Sie hier links und dann geradeaus.",
+          "en": "Go left here and then straight on."
+        },
+        {
+          "de": "Nimm die zweite Straße rechts!",
+          "en": "Take the second street on the right!"
+        }
+      ]
+    },
+    "culturalTip": "Many German cities have a \"Hauptbahnhof\" (main station), abbreviated \"Hbf\" on signs. It is usually central and a good landmark when you ask for directions.",
+    "review": null
+  },
+  {
+    "id": "day-032",
+    "day": 32,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Mit Bus und Bahn",
+    "theme": "transport",
+    "objectives": [
+      "Talk about means of transport",
+      "Use mit + dative"
+    ],
+    "newWordIds": [
+      "w-medium-006",
+      "w-medium-007",
+      "w-medium-008",
+      "w-medium-009",
+      "w-medium-010"
+    ],
+    "exerciseIds": [
+      "wr-medium-01",
+      "rd-medium-02"
+    ],
+    "grammarNote": {
+      "title": "mit + dative",
+      "bodyMarkdown": "The preposition **mit** always takes the **dative case**. The articles change like this:\n\n| | nominative | dative (after mit) |\n|---|---|---|\n| masculine | der Bus | mit **dem** Bus |\n| feminine | die U-Bahn | mit **der** U-Bahn |\n| neuter | das Fahrrad | mit **dem** Fahrrad |\n| plural | die Freunde | mit **den** Freunde**n** |\n\nNotice the extra **-n** on plural nouns in the dative (*mit den Kindern*), unless the plural already ends in *-n* or *-s*.\n\nThe indefinite article works the same way: *mit **einem** Freund, mit **einer** Freundin*.\n\nUse *mit* for transport (*mit dem Zug fahren*) and for people (*mit meiner Schwester*).",
+      "examples": [
+        {
+          "de": "Ich fahre mit dem Zug nach Köln.",
+          "en": "I am going to Cologne by train."
+        },
+        {
+          "de": "Fährst du mit dem Fahrrad zur Arbeit?",
+          "en": "Do you cycle to work?"
+        },
+        {
+          "de": "Sie wartet mit den Kindern an der Haltestelle.",
+          "en": "She is waiting at the stop with the children."
+        }
+      ]
+    },
+    "culturalTip": "Buy your ticket before you get on: in many cities you must also stamp (entwerten) it in a small machine. Ticket inspectors check without warning, and the fine is around 60 euros.",
+    "review": null
+  },
+  {
+    "id": "day-033",
+    "day": 33,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Der Zug hat Verspätung",
+    "theme": "transport",
+    "objectives": [
+      "Understand train announcements",
+      "Use separable verbs"
+    ],
+    "newWordIds": [
+      "w-medium-011",
+      "w-medium-012",
+      "w-medium-013",
+      "w-medium-014",
+      "w-medium-015"
+    ],
+    "exerciseIds": [
+      "ls-medium-02",
+      "wr-medium-02"
+    ],
+    "grammarNote": {
+      "title": "Separable verbs",
+      "bodyMarkdown": "Many German verbs have a **prefix** that separates in the present tense. The prefix goes to the **end** of the sentence:\n\n- **ab**fahren → *Der Zug **fährt** um acht Uhr **ab**.*\n- **an**kommen → *Wir **kommen** um zehn Uhr in Berlin **an**.*\n- **um**steigen → *Sie **steigen** in Köln **um**.*\n\nThe stress is always on the prefix: **AB**fahren, **AN**kommen, **UM**steigen.\n\nIn questions, the prefix also goes to the end:\n*Wann **kommt** der Zug **an**?*\n\nThe infinitive stays together after modal verbs: *Ich muss in Köln **umsteigen**.*\n\nCommon separable prefixes: *ab-, an-, auf-, aus-, ein-, mit-, um-, zu-, fern-*.",
+      "examples": [
+        {
+          "de": "Der Zug nach München fährt von Gleis 5 ab.",
+          "en": "The train to Munich departs from platform 5."
+        },
+        {
+          "de": "Wann kommen wir in Hamburg an?",
+          "en": "When do we arrive in Hamburg?"
+        },
+        {
+          "de": "Sie müssen in Hannover umsteigen.",
+          "en": "You have to change in Hanover."
+        }
+      ]
+    },
+    "culturalTip": "Deutsche Bahn trains are often late. If your train is more than 60 minutes late, you can get part of the ticket price back. The DB Navigator app shows delays in real time.",
+    "review": null
+  },
+  {
+    "id": "day-034",
+    "day": 34,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Mein Alltag",
+    "theme": "daily routine",
+    "objectives": [
+      "Describe your daily routine",
+      "Use separable verbs with times"
+    ],
+    "newWordIds": [
+      "w-medium-016",
+      "w-medium-017",
+      "w-medium-018",
+      "w-medium-019",
+      "w-medium-020"
+    ],
+    "exerciseIds": [
+      "rd-medium-03",
+      "ls-medium-03"
+    ],
+    "grammarNote": {
+      "title": "Separable verbs in everyday sentences",
+      "bodyMarkdown": "Separable verbs are everywhere in daily routines:\n\n| infinitive | sentence |\n|---|---|\n| **auf**stehen | *Ich stehe um sechs Uhr **auf**.* |\n| **an**rufen | *Ich rufe meine Mutter **an**.* |\n| **ein**kaufen | *Am Samstag kaufen wir **ein**.* |\n| **fern**sehen | *Am Abend sehe ich **fern**.* |\n\nWhen the sentence starts with a time, the verb is still in position 2 and the prefix still goes to the end:\n*Um sieben Uhr **rufe** ich dich **an**.*\n\nWith a **modal verb** (können, müssen, wollen ...), the separable verb is an infinitive at the end and stays in one piece:\n*Ich muss morgen früh **aufstehen**.*\n*Kannst du mich heute **anrufen**?*",
+      "examples": [
+        {
+          "de": "Ich stehe jeden Tag um halb sieben auf.",
+          "en": "I get up at half past six every day."
+        },
+        {
+          "de": "Am Abend sehen die Kinder fern.",
+          "en": "In the evening the children watch TV."
+        },
+        {
+          "de": "Morgen muss ich früh aufstehen.",
+          "en": "Tomorrow I have to get up early."
+        }
+      ]
+    },
+    "culturalTip": "Many German supermarkets close at 8 p.m. and all are closed on Sundays, so people plan their weekly shopping (Wocheneinkauf) for Saturday.",
+    "review": null
+  },
+  {
+    "id": "day-035",
+    "day": 35,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Was kannst du? Was musst du?",
+    "theme": "rules & abilities",
+    "objectives": [
+      "Talk about abilities, wishes and rules",
+      "Use the six modal verbs"
+    ],
+    "newWordIds": [
+      "w-medium-021",
+      "w-medium-022",
+      "w-medium-023",
+      "w-medium-024",
+      "w-medium-025"
+    ],
+    "exerciseIds": [
+      "wr-medium-03",
+      "rd-medium-04"
+    ],
+    "grammarNote": {
+      "title": "Modal verbs",
+      "bodyMarkdown": "Modal verbs express ability, obligation, wishes and permission:\n\n| | können | müssen | wollen | dürfen | sollen |\n|---|---|---|---|---|---|\n| ich | kann | muss | will | darf | soll |\n| du | kannst | musst | willst | darfst | sollst |\n| er/sie/es | kann | muss | will | darf | soll |\n| wir/sie/Sie | können | müssen | wollen | dürfen | sollen |\n\nNote: *ich* and *er/sie/es* have the **same form** and no ending.\n\nThe modal verb is in **position 2**; the main verb goes to the **end** as an infinitive:\n*Ich **kann** gut **schwimmen**. Hier **darf** man nicht **parken**.*\n\nMeanings: *können* = can, *müssen* = must, *wollen* = want to, *dürfen* = may/be allowed, *sollen* = should (someone else's advice or rule).",
+      "examples": [
+        {
+          "de": "Kannst du Auto fahren?",
+          "en": "Can you drive a car?"
+        },
+        {
+          "de": "Ich muss heute bis 18 Uhr arbeiten.",
+          "en": "I have to work until 6 p.m. today."
+        },
+        {
+          "de": "Hier darf man nicht rauchen.",
+          "en": "You're not allowed to smoke here."
+        }
+      ]
+    },
+    "culturalTip": "Smoking is banned in most restaurants, train stations and public buildings in Germany. Look for the marked smoking areas (Raucherbereich) at stations.",
+    "review": null
+  },
+  {
+    "id": "day-036",
+    "day": 36,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Was kostet das?",
+    "theme": "shopping",
+    "objectives": [
+      "Ask about prices",
+      "Compare prices with the comparative"
+    ],
+    "newWordIds": [
+      "w-medium-026",
+      "w-medium-027",
+      "w-medium-028",
+      "w-medium-029",
+      "w-medium-030"
+    ],
+    "exerciseIds": [
+      "ls-medium-04",
+      "wr-medium-04"
+    ],
+    "grammarNote": {
+      "title": "The comparative",
+      "bodyMarkdown": "To compare two things, add **-er** to the adjective and use **als** (than):\n\n- billig → billig**er**: *Der Markt ist billiger **als** der Supermarkt.*\n- schön → schön**er**: *Die Jacke ist schöner als der Mantel.*\n\nMany short adjectives add an **umlaut**:\n- alt → **ä**lter, groß → gr**ö**ßer, warm → w**ä**rmer, jung → j**ü**nger\n\nSome are irregular:\n- gut → **besser**\n- viel → **mehr**\n- gern → **lieber**\n- teuer → **teurer** (the *e* disappears)\n\nTo say two things are equal, use **so ... wie**: *Das Brot ist **so** teuer **wie** gestern.* Be careful: after a comparative, use **als**, never *wie*.",
+      "examples": [
+        {
+          "de": "Wie viel kostet das Hemd? – 30 Euro.",
+          "en": "How much is the shirt? – 30 euros."
+        },
+        {
+          "de": "Online ist es oft billiger als im Geschäft.",
+          "en": "Online it is often cheaper than in the shop."
+        },
+        {
+          "de": "Dieses Handy ist besser, aber auch teurer.",
+          "en": "This mobile is better, but also more expensive."
+        }
+      ]
+    },
+    "culturalTip": "Cash is still popular in Germany. Small bakeries and market stalls sometimes don't accept cards, so it is useful to carry some coins and notes.",
+    "review": null
+  },
+  {
+    "id": "day-037",
+    "day": 37,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Auf dem Markt",
+    "theme": "groceries",
+    "objectives": [
+      "Buy food in quantities",
+      "Use measurement words"
+    ],
+    "newWordIds": [
+      "w-medium-031",
+      "w-medium-032",
+      "w-medium-033",
+      "w-medium-034",
+      "w-medium-035"
+    ],
+    "exerciseIds": [
+      "rd-medium-05",
+      "ls-medium-05"
+    ],
+    "grammarNote": {
+      "title": "Quantities",
+      "bodyMarkdown": "After a word for an amount, German uses **no preposition** (unlike English \"of\"):\n\n- *ein Kilo Äpfel* – a kilo of apples\n- *eine Flasche Wasser* – a bottle of water\n- *ein Liter Milch* – a litre of milk\n- *hundert Gramm Käse* – 100 grams of cheese\n- *eine Packung Reis* – a packet of rice\n\nMeasurement words like **Kilo, Gramm, Liter** usually stay singular after numbers: *zwei Kilo Kartoffeln, drei Liter Milch*.\nBut *Flasche* and *Packung* take a plural: *zwei Flasche**n** Wasser*.\n\nTo ask: **Wie viel** (how much) for things you can't count, **wie viele** (how many) for things you can count:\n*Wie viel Fleisch brauchen wir? Wie viele Eier brauchst du?*",
+      "examples": [
+        {
+          "de": "Ich hätte gern ein Kilo Tomaten.",
+          "en": "I would like a kilo of tomatoes."
+        },
+        {
+          "de": "Wir brauchen noch zwei Flaschen Wasser.",
+          "en": "We still need two bottles of water."
+        },
+        {
+          "de": "Wie viel Obst kaufst du?",
+          "en": "How much fruit are you buying?"
+        }
+      ]
+    },
+    "culturalTip": "Plastic and glass bottles in Germany often have a deposit (Pfand) of 8 to 25 cents. Take them back to the machine in the supermarket and you get a voucher.",
+    "review": null
+  },
+  {
+    "id": "day-038",
+    "day": 38,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Kleidung kaufen",
+    "theme": "clothing",
+    "objectives": [
+      "Describe clothes",
+      "Use adjective endings after ein/kein"
+    ],
+    "newWordIds": [
+      "w-medium-036",
+      "w-medium-037",
+      "w-medium-038",
+      "w-medium-039",
+      "w-medium-040"
+    ],
+    "exerciseIds": [
+      "wr-medium-05",
+      "rd-medium-06"
+    ],
+    "grammarNote": {
+      "title": "Adjective endings after ein, kein, mein (accusative)",
+      "bodyMarkdown": "When an adjective stands **before a noun**, it gets an ending. After *ein, kein, mein* in the **accusative**:\n\n| | ending | example |\n|---|---|---|\n| masculine | **-en** | Ich kaufe ein**en** blau**en** Pullover. |\n| feminine | **-e** | Ich kaufe ein**e** schwarz**e** Jacke. |\n| neuter | **-es** | Ich kaufe ein schön**es** Hemd. |\n| plural | **-en** (after keine/meine) | Ich habe keine neu**en** Schuhe. |\n\nTip: in the neuter, the article *ein* has no ending, so the adjective \"shows\" the gender with **-es**.\n\nRemember: after *sein*, the adjective has **no** ending: *Die Jacke ist schwarz.*\n\n**tragen** (to wear) changes **a → ä**: *du trägst, er trägt*.",
+      "examples": [
+        {
+          "de": "Ich suche eine warme Jacke.",
+          "en": "I am looking for a warm jacket."
+        },
+        {
+          "de": "Er trägt heute ein weißes Hemd.",
+          "en": "He is wearing a white shirt today."
+        },
+        {
+          "de": "Hast du keinen schwarzen Rock?",
+          "en": "Don't you have a black skirt?"
+        }
+      ]
+    },
+    "culturalTip": "German sizes differ from UK, US and Indian sizes: a women's UK size 10 is usually a German 38. Shoe sizes use the European system (e.g. 42).",
+    "review": null
+  },
+  {
+    "id": "day-039",
+    "day": 39,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Passt die Hose?",
+    "theme": "clothing",
+    "objectives": [
+      "Try on clothes in a shop",
+      "Use verbs with the dative"
+    ],
+    "newWordIds": [
+      "w-medium-041",
+      "w-medium-042",
+      "w-medium-043",
+      "w-medium-044",
+      "w-medium-045"
+    ],
+    "exerciseIds": [
+      "ls-medium-06",
+      "wr-medium-06"
+    ],
+    "grammarNote": {
+      "title": "Verbs with the dative: gefallen, passen, stehen",
+      "bodyMarkdown": "Some verbs take a **dative** object. The person is in the dative:\n\n| nominative | dative |\n|---|---|\n| ich | **mir** |\n| du | **dir** |\n| er / es | **ihm** |\n| sie | **ihr** |\n| Sie | **Ihnen** |\n\n- **gefallen** (to please): *Die Jacke **gefällt mir**.* = I like the jacket. (Literally: the jacket pleases me.)\n- **passen** (to fit): *Die Schuhe **passen mir** nicht.* = The shoes don't fit me.\n- **stehen** (to suit): *Das Hemd **steht dir** gut.* = The shirt suits you.\n\nNote that the **thing** is the subject, so the verb agrees with it: *Die Schuhe gefall**en** mir.*\n\nAsk in a shop: *Kann ich das **anprobieren**? Haben Sie das in Größe 40?*",
+      "examples": [
+        {
+          "de": "Gefällt dir das Kleid?",
+          "en": "Do you like the dress?"
+        },
+        {
+          "de": "Die Hose passt mir leider nicht.",
+          "en": "Unfortunately the trousers don't fit me."
+        },
+        {
+          "de": "Kann ich die Schuhe anprobieren?",
+          "en": "Can I try the shoes on?"
+        }
+      ]
+    },
+    "culturalTip": "In most German shops you can return clothes within 14 days if you keep the receipt (Kassenbon), but this is a shop policy, not a law. Online orders can always be returned within 14 days.",
+    "review": null
+  },
+  {
+    "id": "day-040",
+    "day": 40,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Ich bin krank",
+    "theme": "health",
+    "objectives": [
+      "Say you are ill",
+      "Give advice with the imperative"
+    ],
+    "newWordIds": [
+      "w-medium-046",
+      "w-medium-047",
+      "w-medium-048",
+      "w-medium-049",
+      "w-medium-050"
+    ],
+    "exerciseIds": [
+      "rd-medium-07",
+      "ls-medium-07"
+    ],
+    "grammarNote": {
+      "title": "Imperative du/ihr for advice",
+      "bodyMarkdown": "When you give advice to friends, use the **du-** or **ihr-imperative**.\n\n**du**: the *du*-form without *-st* and without *du*:\n- du trinkst → ***Trink** viel Tee!*\n- du gehst → ***Geh** zum Arzt!*\n- du schläfst → ***Schlaf** viel!* (no umlaut)\n- du nimmst → ***Nimm** eine Tablette!* (e → i stays)\n\n**ihr**: the *ihr*-form without *ihr*:\n- ihr bleibt → ***Bleibt** zu Hause!*\n\nSpecial: **sein** → *Sei vorsichtig! Seid leise!*\n\nUseful phrases: *Ich bin krank. Ich habe Fieber. Ich habe Schmerzen. Gute Besserung!* (Get well soon!)\n\nWith *Sie*, the advice is formal: *Bleiben Sie im Bett! Trinken Sie viel Wasser!*",
+      "examples": [
+        {
+          "de": "Du hast Fieber? Bleib heute im Bett!",
+          "en": "You have a temperature? Stay in bed today!"
+        },
+        {
+          "de": "Trink viel Wasser und schlaf viel.",
+          "en": "Drink lots of water and sleep a lot."
+        },
+        {
+          "de": "Gute Besserung!",
+          "en": "Get well soon!"
+        }
+      ]
+    },
+    "culturalTip": "Pharmacies (Apotheke, marked with a red \"A\") sell even simple medicines like painkillers. At night and on Sundays, one pharmacy in each area is open for emergencies (Notdienst).",
+    "review": null
+  },
+  {
+    "id": "day-041",
+    "day": 41,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Beim Arzt",
+    "theme": "health",
+    "objectives": [
+      "Describe pain at the doctor's",
+      "Use mir/dir with wehtun"
+    ],
+    "newWordIds": [
+      "w-medium-051",
+      "w-medium-052",
+      "w-medium-053",
+      "w-medium-054",
+      "w-medium-055"
+    ],
+    "exerciseIds": [
+      "wr-medium-07",
+      "rd-medium-08"
+    ],
+    "grammarNote": {
+      "title": "Mir tut ... weh",
+      "bodyMarkdown": "To say something hurts, use **wehtun** with the **dative**:\n\n- *Mir tut der Kopf weh.* – My head hurts.\n- *Mir tun die Füße weh.* – My feet hurt. (plural → **tun**)\n- *Tut dir der Rücken weh?* – Does your back hurt?\n\nThe body part is the subject, so the verb agrees with it: **tut** (singular), **tun** (plural). *wehtun* is separable: *weh* goes to the end.\n\nAlternative: **Ich habe ...schmerzen**: *Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen, Zahnschmerzen.*\n\nThe doctor may ask: *Was fehlt Ihnen?* (What's wrong?) or *Wo tut es weh?* (Where does it hurt?)\nAnd may say: *Nehmen Sie dieses Medikament dreimal am Tag.*",
+      "examples": [
+        {
+          "de": "Mir tut der Bauch weh.",
+          "en": "My stomach hurts."
+        },
+        {
+          "de": "Ich habe seit gestern Zahnschmerzen.",
+          "en": "I have had toothache since yesterday."
+        },
+        {
+          "de": "Wo tut es weh? – Hier, am Rücken.",
+          "en": "Where does it hurt? – Here, in my back."
+        }
+      ]
+    },
+    "culturalTip": "Bring your health insurance card (Versichertenkarte) to every doctor's appointment. You usually make an appointment by phone or online, except in emergencies.",
+    "review": null
+  },
+  {
+    "id": "day-042",
+    "day": 42,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Mein Wochenende",
+    "theme": "weekend",
+    "objectives": [
+      "Talk about the past weekend",
+      "Form the Perfekt with haben"
+    ],
+    "newWordIds": [
+      "w-medium-056",
+      "w-medium-057",
+      "w-medium-058",
+      "w-medium-059",
+      "w-medium-060"
+    ],
+    "exerciseIds": [
+      "ls-medium-08",
+      "wr-medium-08"
+    ],
+    "grammarNote": {
+      "title": "Perfekt with haben",
+      "bodyMarkdown": "In spoken German, the past is usually expressed with the **Perfekt**:\n**haben** (position 2) + **past participle** (at the end).\n\nRegular verbs: **ge-** + stem + **-t**\n- machen → *Ich **habe** Sport **gemacht**.*\n- kaufen → *Wir **haben** Brot **gekauft**.*\n- spielen → *Er **hat** Fußball **gespielt**.*\n\nIrregular verbs: **ge-** + (often changed) stem + **-en**\n- treffen → *Ich habe Freunde **getroffen**.*\n- essen → *Wir haben Pizza **gegessen**.*\n- lesen → *Sie hat ein Buch **gelesen**.*\n\nVerbs starting with **be-** have **no ge-**: besuchen → *Ich habe meine Oma **besucht**.*\n\nMost verbs use *haben*. Tomorrow you'll learn the verbs that use *sein*.",
+      "examples": [
+        {
+          "de": "Was hast du am Wochenende gemacht?",
+          "en": "What did you do at the weekend?"
+        },
+        {
+          "de": "Gestern habe ich meine Eltern besucht.",
+          "en": "Yesterday I visited my parents."
+        },
+        {
+          "de": "Wir haben auf der Party viel getanzt.",
+          "en": "We danced a lot at the party."
+        }
+      ]
+    },
+    "culturalTip": "On Monday morning, colleagues often ask \"Wie war dein Wochenende?\". A short answer in the Perfekt is perfect small talk.",
+    "review": null
+  },
+  {
+    "id": "day-043",
+    "day": 43,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Urlaub am Meer",
+    "theme": "travel",
+    "objectives": [
+      "Talk about a past trip",
+      "Form the Perfekt with sein"
+    ],
+    "newWordIds": [
+      "w-medium-061",
+      "w-medium-062",
+      "w-medium-063",
+      "w-medium-064",
+      "w-medium-065"
+    ],
+    "exerciseIds": [
+      "rd-medium-09",
+      "ls-medium-09"
+    ],
+    "grammarNote": {
+      "title": "Perfekt with sein",
+      "bodyMarkdown": "Some verbs form the Perfekt with **sein** instead of *haben*. They are mostly verbs of:\n\n1. **movement from A to B**: gehen, fahren, fliegen, kommen, reisen, laufen\n2. **change of state**: aufstehen, einschlafen, werden\n3. plus **sein** and **bleiben**\n\n| infinitive | Perfekt |\n|---|---|\n| fahren | ich **bin** gefahren |\n| fliegen | ich **bin** geflogen |\n| reisen | ich **bin** gereist |\n| kommen | ich **bin** gekommen |\n| sein | ich **bin** gewesen |\n| bleiben | ich **bin** geblieben |\n\n*Wir **sind** nach Spanien **geflogen**. Wir **sind** zwei Wochen **geblieben**.*\n\nTip: if the verb has an accusative object, it uses *haben*: *Ich **habe** das Auto gefahren.* (rare)",
+      "examples": [
+        {
+          "de": "Letzten Sommer sind wir nach Italien gefahren.",
+          "en": "Last summer we went to Italy."
+        },
+        {
+          "de": "Bist du schon einmal nach Indien geflogen?",
+          "en": "Have you ever flown to India?"
+        },
+        {
+          "de": "Wir sind zwei Wochen am Meer geblieben.",
+          "en": "We stayed at the seaside for two weeks."
+        }
+      ]
+    },
+    "culturalTip": "Germans love to travel: the Baltic Sea (Ostsee), the North Sea (Nordsee) and the Alps are popular, and so are Spain, Italy and Turkey.",
+    "review": null
+  },
+  {
+    "id": "day-044",
+    "day": 44,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Hotel und Koffer",
+    "theme": "travel",
+    "objectives": [
+      "Talk about booking and packing",
+      "Form participles without ge-"
+    ],
+    "newWordIds": [
+      "w-medium-066",
+      "w-medium-067",
+      "w-medium-068",
+      "w-medium-069",
+      "w-medium-070"
+    ],
+    "exerciseIds": [
+      "wr-medium-09",
+      "rd-medium-10"
+    ],
+    "grammarNote": {
+      "title": "Participles without ge-",
+      "bodyMarkdown": "Two groups of verbs form the past participle **without ge-**:\n\n**1. Verbs ending in -ieren** (stress on *-ie-*): participle ends in **-t**\n- telefonieren → *telefoniert*\n- reservieren → *reserviert*\n- probieren → *probiert*\n\n**2. Verbs with an inseparable prefix** (**be-, ver-, er-, ent-, emp-, ge-, zer-**):\n- besuchen → *besucht*\n- bezahlen → *bezahlt*\n- verstehen → *verstanden*\n- vergessen → *vergessen*\n\nCompare **separable** verbs, where **-ge-** goes between prefix and stem:\n- einkaufen → ein**ge**kauft\n- anrufen → an**ge**rufen\n\nNormal verbs keep *ge-*: buchen → **ge**bucht, packen → **ge**packt.\n\nTest: if the stress is on the first syllable of the stem (*BUchen*), you need *ge-*. If the stress is later (*beZAHlen, reserVIEren*), there is no *ge-*.",
+      "examples": [
+        {
+          "de": "Ich habe das Hotel online gebucht.",
+          "en": "I booked the hotel online."
+        },
+        {
+          "de": "Hast du schon bezahlt?",
+          "en": "Have you paid already?"
+        },
+        {
+          "de": "Wir haben einen Tisch am Strand reserviert.",
+          "en": "We reserved a table on the beach."
+        }
+      ]
+    },
+    "culturalTip": "Holiday flats (Ferienwohnungen) are very popular in German-speaking countries. Guests often have to clean the flat or pay a cleaning fee (Endreinigung) at the end.",
+    "review": null
+  },
+  {
+    "id": "day-045",
+    "day": 45,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Arbeit und Beruf",
+    "theme": "work",
+    "objectives": [
+      "Talk about jobs and workplaces",
+      "Use war and hatte"
+    ],
+    "newWordIds": [
+      "w-medium-071",
+      "w-medium-072",
+      "w-medium-073",
+      "w-medium-074",
+      "w-medium-075"
+    ],
+    "exerciseIds": [
+      "ls-medium-10",
+      "wr-medium-10"
+    ],
+    "grammarNote": {
+      "title": "Präteritum of sein and haben",
+      "bodyMarkdown": "For **sein** and **haben**, Germans prefer the simple past (**Präteritum**) even when speaking:\n\n| | sein | haben |\n|---|---|---|\n| ich | **war** | **hatte** |\n| du | warst | hattest |\n| er / sie / es | **war** | **hatte** |\n| wir | waren | hatten |\n| ihr | wart | hattet |\n| sie / Sie | waren | hatten |\n\n*Ich **war** gestern im Büro. Wir **hatten** viel Arbeit.*\n\nSaying *Ich bin gewesen* or *Ich habe gehabt* is correct, but *war* and *hatte* sound more natural.\n\nTo talk about jobs: *Was sind Sie von Beruf? – Ich bin Krankenpfleger.* (no article before the job!) For women, add **-in**: *Ich bin Krankenpflegerin.*",
+      "examples": [
+        {
+          "de": "Was sind Sie von Beruf? – Ich bin Ingenieurin.",
+          "en": "What do you do? – I am an engineer."
+        },
+        {
+          "de": "Früher war ich Lehrer in Delhi.",
+          "en": "I used to be a teacher in Delhi."
+        },
+        {
+          "de": "Gestern hatte ich keine Zeit.",
+          "en": "Yesterday I didn't have time."
+        }
+      ]
+    },
+    "culturalTip": "In German offices people usually use \"Sie\" with colleagues at first. In many companies, especially start-ups, \"du\" is normal from day one. Follow what others do.",
+    "review": null
+  },
+  {
+    "id": "day-046",
+    "day": 46,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Im Büro",
+    "theme": "office",
+    "objectives": [
+      "Talk about office routines",
+      "Use time prepositions"
+    ],
+    "newWordIds": [
+      "w-medium-076",
+      "w-medium-077",
+      "w-medium-078",
+      "w-medium-079",
+      "w-medium-080"
+    ],
+    "exerciseIds": [
+      "rd-medium-11",
+      "ls-medium-11"
+    ],
+    "grammarNote": {
+      "title": "Time prepositions: am, um, im, von ... bis",
+      "bodyMarkdown": "German uses different prepositions for different kinds of time:\n\n| preposition | used for | example |\n|---|---|---|\n| **um** | clock times | *um 9 Uhr* |\n| **am** | days, parts of the day, dates | *am Montag, am Abend, am 3. Mai* |\n| **im** | months, seasons | *im Juli, im Winter* |\n| **von ... bis** | from ... to | *von 9 bis 17 Uhr* |\n| **ab** | from ... on | *ab Montag* |\n| **in** | in (future) | *in zehn Minuten* |\n\nException: **in der Nacht** (at night).\n\nNote: *am* = *an dem*, *im* = *in dem*.\n\nIn emails: *Die Besprechung ist **am** Dienstag **um** 10 Uhr.*",
+      "examples": [
+        {
+          "de": "Die Besprechung ist am Donnerstag um 14 Uhr.",
+          "en": "The meeting is on Thursday at 2 p.m."
+        },
+        {
+          "de": "Ich arbeite von neun bis fünf.",
+          "en": "I work from nine to five."
+        },
+        {
+          "de": "Im August arbeite ich, aber im September mache ich Urlaub.",
+          "en": "In August I work, but in September I go on holiday."
+        }
+      ]
+    },
+    "culturalTip": "In German work emails, \"Sehr geehrte Frau ...\" is very formal; \"Liebe Frau ...\" or \"Hallo Frau ...\" is common among colleagues. End with \"Viele Grüße\" or \"Beste Grüße\".",
+    "review": null
+  },
+  {
+    "id": "day-047",
+    "day": 47,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Die Prüfung",
+    "theme": "school",
+    "objectives": [
+      "Talk about courses and exams",
+      "Learn irregular past participles"
+    ],
+    "newWordIds": [
+      "w-medium-081",
+      "w-medium-082",
+      "w-medium-083",
+      "w-medium-084",
+      "w-medium-085"
+    ],
+    "exerciseIds": [
+      "wr-medium-11",
+      "rd-medium-12"
+    ],
+    "grammarNote": {
+      "title": "Irregular past participles",
+      "bodyMarkdown": "Irregular verbs form the participle with **ge- ... -en**, and the stem vowel often changes. Learn them in groups:\n\n| vowel change | infinitive | participle |\n|---|---|---|\n| ei → ie | schreiben | geschr**ie**ben |\n| ei → i | schneiden | geschn**i**tten |\n| e → o | sprechen | gespr**o**chen |\n| i → u | trinken | getr**u**nken |\n| ie → o | fliegen | gefl**o**gen |\n| no change | lesen, sehen, essen | gelesen, gesehen, gegessen |\n\nSome important ones: *nehmen → genommen, helfen → geholfen, finden → gefunden, verstehen → verstanden, gehen → gegangen*.\n\n*Ich **habe** die Hausaufgaben **geschrieben**. Hast du die Aufgabe **verstanden**?*\n\nTip: learn every new irregular verb with three forms, e.g. *schreiben – schreibt – geschrieben*.",
+      "examples": [
+        {
+          "de": "Ich habe gestern zwei Stunden für die Prüfung gelernt.",
+          "en": "Yesterday I studied for the exam for two hours."
+        },
+        {
+          "de": "Hast du die Hausaufgabe schon geschrieben?",
+          "en": "Have you written the homework yet?"
+        },
+        {
+          "de": "Der Lehrer hat sehr langsam gesprochen.",
+          "en": "The teacher spoke very slowly."
+        }
+      ]
+    },
+    "culturalTip": "German courses for adults are often offered at the \"Volkshochschule\" (VHS), a public adult education centre. Courses are affordable and lead to recognised exams.",
+    "review": null
+  },
+  {
+    "id": "day-048",
+    "day": 48,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Warum? Weil ...",
+    "theme": "reasons",
+    "objectives": [
+      "Give reasons",
+      "Use weil, denn and deshalb correctly"
+    ],
+    "newWordIds": [
+      "w-medium-086",
+      "w-medium-087",
+      "w-medium-088",
+      "w-medium-089",
+      "w-medium-090"
+    ],
+    "exerciseIds": [
+      "ls-medium-12",
+      "wr-medium-12"
+    ],
+    "grammarNote": {
+      "title": "weil, denn, deshalb",
+      "bodyMarkdown": "Three ways to give a reason, with **three different word orders**:\n\n**weil** (because) starts a subordinate clause: the verb goes to the **end**.\n*Ich lerne Deutsch, **weil** ich in Berlin **arbeite**.*\n\n**denn** (because) connects two main clauses: normal word order, verb in **position 2**.\n*Ich lerne Deutsch, **denn** ich **arbeite** in Berlin.*\n\n**deshalb** (that's why) is an adverb in **position 1**, so the verb comes **directly after** it.\n*Ich arbeite in Berlin, **deshalb lerne** ich Deutsch.*\n\nThere is always a **comma** before *weil*, *denn* and *deshalb*.\n\nIn spoken answers, *weil* can stand alone: *Warum bist du müde? – Weil ich schlecht geschlafen habe.*",
+      "examples": [
+        {
+          "de": "Ich komme nicht, weil ich krank bin.",
+          "en": "I'm not coming because I'm ill."
+        },
+        {
+          "de": "Ich nehme den Bus, denn mein Fahrrad ist kaputt.",
+          "en": "I am taking the bus, because my bike is broken."
+        },
+        {
+          "de": "Es regnet, deshalb bleiben wir zu Hause.",
+          "en": "It's raining, so we are staying at home."
+        }
+      ]
+    },
+    "culturalTip": "Germans often expect a reason when you cancel plans. A short, honest explanation (\"weil ich krank bin\") is considered polite.",
+    "review": null
+  },
+  {
+    "id": "day-049",
+    "day": 49,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Sport und Hobbys",
+    "theme": "hobbies",
+    "objectives": [
+      "Talk about sports and preferences",
+      "Use gern, lieber, am liebsten"
+    ],
+    "newWordIds": [
+      "w-medium-091",
+      "w-medium-092",
+      "w-medium-093",
+      "w-medium-094",
+      "w-medium-095"
+    ],
+    "exerciseIds": [
+      "rd-medium-13",
+      "ls-medium-13"
+    ],
+    "grammarNote": {
+      "title": "gern – lieber – am liebsten",
+      "bodyMarkdown": "**gern** has an irregular comparison:\n\n| | form | meaning |\n|---|---|---|\n| positive | **gern** | like (doing) |\n| comparative | **lieber** | prefer |\n| superlative | **am liebsten** | like most of all |\n\n*Ich schwimme **gern**. Ich tanze **lieber**. Am **liebsten** spiele ich Fußball.*\n\nWord order: *gern / lieber* come after the conjugated verb (and the pronoun). *Am liebsten* is often put in **position 1** for emphasis, so the verb follows directly:\n*Am liebsten **spiele** ich Tennis.*\n\nTo ask: *Was machst du lieber: schwimmen oder tanzen?*\n\nThe same pattern works with nouns: *Ich trinke lieber Tee als Kaffee.*",
+      "examples": [
+        {
+          "de": "Ich schwimme gern, aber ich tanze lieber.",
+          "en": "I like swimming, but I prefer dancing."
+        },
+        {
+          "de": "Am liebsten spielt Mehmet Fußball.",
+          "en": "Most of all, Mehmet likes playing football."
+        },
+        {
+          "de": "Was ist dein Hobby? – Ich mache gern Sport.",
+          "en": "What is your hobby? – I like doing sport."
+        }
+      ]
+    },
+    "culturalTip": "Germany has about 90,000 sports clubs (Sportvereine). Joining one is cheap and a great way to meet people and practise German.",
+    "review": null
+  },
+  {
+    "id": "day-050",
+    "day": 50,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Hast du Lust?",
+    "theme": "going out",
+    "objectives": [
+      "Invite someone",
+      "Accept or decline an invitation"
+    ],
+    "newWordIds": [
+      "w-medium-096",
+      "w-medium-097",
+      "w-medium-098",
+      "w-medium-099",
+      "w-medium-100"
+    ],
+    "exerciseIds": [
+      "wr-medium-13",
+      "rd-medium-14"
+    ],
+    "grammarNote": {
+      "title": "Making, accepting and declining invitations",
+      "bodyMarkdown": "**Inviting:**\n- *Hast du **Lust**, ins Kino zu gehen?* (Do you feel like ...?)\n- *Hast du Lust **auf** einen Kaffee?*\n- ***Wollen wir** am Samstag tanzen gehen?*\n- *Ich **lade** dich zum Essen **ein**.* (I invite you / it's on me.)\n\n**Accepting:**\n- *Ja, gern! Gute Idee! Super, ich komme gern.*\n\n**Declining politely:**\n- *Tut mir leid, ich kann leider nicht. Ich muss arbeiten.*\n- *Am Samstag habe ich keine Zeit. Vielleicht nächste Woche?*\n\nGrammar note: *einladen* is separable and changes **a → ä**: *du lädst ein, er lädt ein*. Perfekt: *Er hat mich **eingeladen**.*",
+      "examples": [
+        {
+          "de": "Hast du Lust, heute Abend ins Konzert zu gehen?",
+          "en": "Do you feel like going to the concert tonight?"
+        },
+        {
+          "de": "Wollen wir am Freitag einen Film sehen?",
+          "en": "Shall we watch a film on Friday?"
+        },
+        {
+          "de": "Tut mir leid, am Freitag kann ich leider nicht.",
+          "en": "Sorry, unfortunately I can't on Friday."
+        }
+      ]
+    },
+    "culturalTip": "If someone says \"Ich lade dich ein\", they mean they will pay. Otherwise, groups in Germany often pay separately (getrennt) in restaurants.",
+    "review": null
+  },
+  {
+    "id": "day-051",
+    "day": 51,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Gefühle",
+    "theme": "feelings",
+    "objectives": [
+      "Talk about feelings",
+      "Use accusative personal pronouns"
+    ],
+    "newWordIds": [
+      "w-medium-101",
+      "w-medium-102",
+      "w-medium-103",
+      "w-medium-104",
+      "w-medium-105"
+    ],
+    "exerciseIds": [
+      "ls-medium-14",
+      "wr-medium-14"
+    ],
+    "grammarNote": {
+      "title": "Personal pronouns in the accusative",
+      "bodyMarkdown": "When a pronoun is the **direct object**, it is in the accusative:\n\n| nominative | accusative |\n|---|---|\n| ich | **mich** |\n| du | **dich** |\n| er | **ihn** |\n| sie | sie |\n| es | es |\n| wir | **uns** |\n| ihr | **euch** |\n| sie / Sie | sie / Sie |\n\nOnly *ich, du, er, wir, ihr* change.\n\n- *Der Film macht **mich** traurig.*\n- *Ich verstehe **dich**.*\n- *Kennst du Tom? – Ja, ich finde **ihn** nett.*\n\nAdjectives for feelings: **glücklich, froh, traurig, nervös, müde, wütend**. Use them with *sein*: *Ich bin nervös.* Fear: *Ich habe Angst **vor** ...* (+ dative), for example *Ich habe Angst vor Hunden.*",
+      "examples": [
+        {
+          "de": "Die Musik macht mich glücklich.",
+          "en": "The music makes me happy."
+        },
+        {
+          "de": "Warum lachst du? – Der Film ist so lustig!",
+          "en": "Why are you laughing? – The film is so funny!"
+        },
+        {
+          "de": "Hast du Angst vor der Prüfung?",
+          "en": "Are you afraid of the exam?"
+        }
+      ]
+    },
+    "culturalTip": "Germans are often more reserved about showing feelings in public than people from many other cultures, but among friends they talk openly about how they feel.",
+    "review": null
+  },
+  {
+    "id": "day-052",
+    "day": 52,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Ich glaube, dass ...",
+    "theme": "opinions",
+    "objectives": [
+      "Express opinions and hopes",
+      "Use dass-clauses"
+    ],
+    "newWordIds": [
+      "w-medium-106",
+      "w-medium-107",
+      "w-medium-108",
+      "w-medium-109",
+      "w-medium-110"
+    ],
+    "exerciseIds": [
+      "rd-medium-15",
+      "ls-medium-15"
+    ],
+    "grammarNote": {
+      "title": "dass-clauses",
+      "bodyMarkdown": "**dass** (that) introduces a subordinate clause. In a subordinate clause, the conjugated verb goes to the **end**:\n\n*Ich glaube, **dass** der Film gut **ist**.*\n*Ich hoffe, **dass** du bald **kommst**.*\n*Ich weiß, **dass** er heute **arbeiten muss**.* (modal verb at the very end)\n\nSeparable verbs join together again at the end: *Ich weiß, dass der Zug um acht **ankommt**.*\n\nThere is always a **comma** before *dass*.\n\nTypical verbs before *dass*: **glauben, denken, hoffen, wissen, finden, sagen**, and expressions like *Ich bin sicher, dass ...*\n\nIn speech, *dass* is often dropped; then the word order is normal: *Ich glaube, der Film **ist** gut.*",
+      "examples": [
+        {
+          "de": "Ich hoffe, dass das Wetter morgen schön ist.",
+          "en": "I hope that the weather is nice tomorrow."
+        },
+        {
+          "de": "Weißt du, dass Priya umzieht?",
+          "en": "Do you know that Priya is moving?"
+        },
+        {
+          "de": "Ich bin sicher, dass du die Prüfung schaffst.",
+          "en": "I'm sure that you will pass the exam."
+        }
+      ]
+    },
+    "culturalTip": "\"Ich glaube\" is used very often in German to soften an opinion. It makes you sound less direct, which helps in discussions.",
+    "review": null
+  },
+  {
+    "id": "day-053",
+    "day": 53,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "In der Natur",
+    "theme": "nature",
+    "objectives": [
+      "Talk about outdoor activities",
+      "Say where you are going (Wohin?)"
+    ],
+    "newWordIds": [
+      "w-medium-111",
+      "w-medium-112",
+      "w-medium-113",
+      "w-medium-114",
+      "w-medium-115"
+    ],
+    "exerciseIds": [
+      "wr-medium-15",
+      "rd-medium-16"
+    ],
+    "grammarNote": {
+      "title": "Two-way prepositions: Wohin? → accusative",
+      "bodyMarkdown": "Nine prepositions can take **accusative or dative**: *in, an, auf, über, unter, vor, hinter, neben, zwischen*.\n\n**Wohin?** (where to? movement towards a place) → **accusative**:\n- *Wir gehen **in den** Wald.* (der Wald)\n- *Wir fahren **an den** See.* (der See)\n- *Wir wandern **auf den** Berg.* (der Berg)\n- *Ich gehe **in die** Natur.*\n\n**Wo?** (where? location) → **dative** (more on day 58):\n- *Wir sind **im** Wald / **am** See / **auf dem** Berg.*\n\nContractions: *in das → ins, an das → ans, in dem → im, an dem → am*.\n\n**wandern** uses *sein* in the Perfekt: *Wir **sind** gewandert.*",
+      "examples": [
+        {
+          "de": "Am Sonntag fahren wir an den See.",
+          "en": "On Sunday we are going to the lake."
+        },
+        {
+          "de": "Wir sind auf den Berg gewandert.",
+          "en": "We hiked up the mountain."
+        },
+        {
+          "de": "Gehen wir in den Wald?",
+          "en": "Shall we go into the forest?"
+        }
+      ]
+    },
+    "culturalTip": "Hiking (Wandern) is a national hobby in Germany, Austria and Switzerland. Trails are well marked, and mountain huts (Hütten) serve simple food along the way.",
+    "review": null
+  },
+  {
+    "id": "day-054",
+    "day": 54,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Wie oft?",
+    "theme": "habits",
+    "objectives": [
+      "Talk about habits and frequency",
+      "Use wenn-clauses"
+    ],
+    "newWordIds": [
+      "w-medium-116",
+      "w-medium-117",
+      "w-medium-118",
+      "w-medium-119",
+      "w-medium-120"
+    ],
+    "exerciseIds": [
+      "ls-medium-16",
+      "wr-medium-16"
+    ],
+    "grammarNote": {
+      "title": "wenn-clauses",
+      "bodyMarkdown": "**wenn** means \"if\" or \"whenever\". Like *weil* and *dass*, it sends the verb to the **end** of its clause:\n*Ich gehe spazieren, **wenn** das Wetter schön **ist**.*\n\nIf the *wenn*-clause comes **first**, the main clause starts with the **verb** (verb – comma – verb):\n***Wenn** das Wetter schön **ist**, **gehe** ich spazieren.*\n\nFrequency words:\n**immer** (always) – **oft** (often) – **manchmal** (sometimes) – **selten** (rarely) – **nie** (never)\n\nThey usually come after the verb and subject: *Ich trinke **oft** Kaffee. Er kommt **immer** zu spät.*\n\nDon't confuse *wenn* with **wann** (when? – question word): *Wann kommst du?*",
+      "examples": [
+        {
+          "de": "Wenn ich Zeit habe, lese ich ein Buch.",
+          "en": "When I have time, I read a book."
+        },
+        {
+          "de": "Manchmal fahre ich mit dem Fahrrad, wenn es nicht regnet.",
+          "en": "Sometimes I cycle if it isn't raining."
+        },
+        {
+          "de": "Ich komme bald zurück.",
+          "en": "I'll be back soon."
+        }
+      ]
+    },
+    "culturalTip": "Germans plan their free time a lot. Friends often agree on meetings days or even weeks in advance, so don't be surprised if someone checks their calendar.",
+    "review": null
+  },
+  {
+    "id": "day-055",
+    "day": 55,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Umziehen",
+    "theme": "moving house",
+    "objectives": [
+      "Talk about moving to a new flat",
+      "Use the superlative"
+    ],
+    "newWordIds": [
+      "w-medium-121",
+      "w-medium-122",
+      "w-medium-123",
+      "w-medium-124",
+      "w-medium-125"
+    ],
+    "exerciseIds": [
+      "rd-medium-17",
+      "ls-medium-17"
+    ],
+    "grammarNote": {
+      "title": "The superlative",
+      "bodyMarkdown": "The superlative has two forms.\n\n**1. am ...sten** (after a verb, like *sein*):\n- hell → *Das Zimmer ist **am hellsten**.*\n- billig → *Diese Wohnung ist **am billigsten**.*\n\n**2. der/die/das ...ste** (before a noun):\n- *Das ist **die hellste** Wohnung.*\n- *Er hat **das größte** Zimmer.*\n\nAdjectives ending in **-d, -t, -s, -ß, -z** add **-e-**: *am ältesten, am heißesten*.\n\nIrregular forms:\n- gut → besser → **am besten**\n- viel → mehr → **am meisten**\n- gern → lieber → **am liebsten**\n- groß → größer → **am größten**\n- hoch → höher → **am höchsten**\n\nThe superlative before a noun takes the normal adjective endings: *der hellste Raum, in der hellsten Wohnung*.",
+      "examples": [
+        {
+          "de": "Von allen Wohnungen ist diese am hellsten.",
+          "en": "Of all the flats, this one is the brightest."
+        },
+        {
+          "de": "Die Miete ist hier am höchsten.",
+          "en": "The rent is highest here."
+        },
+        {
+          "de": "Unser Nachbar hat den schönsten Balkon.",
+          "en": "Our neighbour has the nicest balcony."
+        }
+      ]
+    },
+    "culturalTip": "When you move in Germany, you must register your new address at the local registration office (Bürgeramt) within two weeks.",
+    "review": null
+  },
+  {
+    "id": "day-056",
+    "day": 56,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Hausarbeit",
+    "theme": "chores",
+    "objectives": [
+      "Talk about household chores",
+      "Use the pronoun man"
+    ],
+    "newWordIds": [
+      "w-medium-126",
+      "w-medium-127",
+      "w-medium-128",
+      "w-medium-129",
+      "w-medium-130"
+    ],
+    "exerciseIds": [
+      "wr-medium-17",
+      "rd-medium-18"
+    ],
+    "grammarNote": {
+      "title": "man (one, you, people)",
+      "bodyMarkdown": "**man** is a general subject: it means \"one\", \"you\" or \"people\". It always takes the **er/sie/es-form** of the verb:\n\n- *Hier **darf man** nicht parken.*\n- *Wie **schreibt man** das?*\n- *In Deutschland **trennt man** den Müll.*\n\n*man* is very common in rules and instructions. In the accusative it becomes **einen**, in the dative **einem**, but the nominative is by far the most important.\n\nDon't confuse **man** (one) with **der Mann** (the man).\n\nChores vocabulary: *putzen, waschen, aufräumen, kochen, einkaufen, den Müll rausbringen, staubsaugen*. *aufräumen* is separable: *Ich **räume** mein Zimmer **auf**.*",
+      "examples": [
+        {
+          "de": "Wie oft putzt man die Fenster?",
+          "en": "How often do you clean the windows?"
+        },
+        {
+          "de": "Am Samstag räumen wir die Wohnung auf.",
+          "en": "On Saturday we tidy up the flat."
+        },
+        {
+          "de": "In Deutschland trennt man den Müll.",
+          "en": "In Germany people separate their rubbish."
+        }
+      ]
+    },
+    "culturalTip": "Many shared flats (WGs) and apartment buildings have a cleaning plan (Putzplan). Taking your turn to clean the stairs or the kitchen is taken seriously.",
+    "review": null
+  },
+  {
+    "id": "day-057",
+    "day": 57,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Erledigungen",
+    "theme": "errands",
+    "objectives": [
+      "Talk about errands",
+      "Use the dative prepositions"
+    ],
+    "newWordIds": [
+      "w-medium-131",
+      "w-medium-132",
+      "w-medium-133",
+      "w-medium-134",
+      "w-medium-135"
+    ],
+    "exerciseIds": [
+      "ls-medium-18",
+      "wr-medium-18"
+    ],
+    "grammarNote": {
+      "title": "Prepositions with the dative",
+      "bodyMarkdown": "These prepositions **always** take the dative: **aus, bei, mit, nach, seit, von, zu** (and *gegenüber*).\n\n| | der | die | das | plural |\n|---|---|---|---|---|\n| dative | **dem** | **der** | **dem** | **den** + -n |\n\n- *Ich gehe **zum** Arzt.* (zu + dem)\n- *Ich gehe **zur** Post.* (zu + der)\n- *Ich komme gerade **vom** Bäcker.* (von + dem)\n- *Ich bin **beim** Friseur.* (bei + dem)\n- *Ich wohne **seit** einem Jahr hier.*\n- ***Nach** der Arbeit gehe ich einkaufen.*\n\nSpecial: **nach Hause** (going home) and **zu Hause** (at home). For cities and countries: **nach** Berlin, **nach** Spanien.",
+      "examples": [
+        {
+          "de": "Nach der Arbeit gehe ich zur Post.",
+          "en": "After work I go to the post office."
+        },
+        {
+          "de": "Ich komme gerade vom Arzt.",
+          "en": "I have just come from the doctor."
+        },
+        {
+          "de": "Seit einem Monat wohne ich bei meiner Tante.",
+          "en": "I have been living with my aunt for a month."
+        }
+      ]
+    },
+    "culturalTip": "Post offices in Germany are often inside other shops, such as a supermarket or stationery shop. Parcels can also be picked up at \"Packstationen\", lockers open 24 hours.",
+    "review": null
+  },
+  {
+    "id": "day-058",
+    "day": 58,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Wo ist mein Schlüssel?",
+    "theme": "at home",
+    "objectives": [
+      "Say where things are",
+      "Use two-way prepositions with the dative"
+    ],
+    "newWordIds": [
+      "w-medium-136",
+      "w-medium-137",
+      "w-medium-138",
+      "w-medium-139",
+      "w-medium-140"
+    ],
+    "exerciseIds": [
+      "rd-medium-19",
+      "ls-medium-19"
+    ],
+    "grammarNote": {
+      "title": "Two-way prepositions: Wo? → dative",
+      "bodyMarkdown": "With **Wo?** (location, no movement) the two-way prepositions take the **dative**:\n\n- *Das Buch liegt **auf dem** Tisch.*\n- *Die Lampe steht **neben dem** Bett.*\n- *Das Fahrrad steht **hinter dem** Haus.*\n- *Die Katze sitzt **zwischen den** Stühlen.*\n- *Der Schlüssel ist **unter der** Zeitung.*\n\nGerman uses specific verbs for position:\n- **liegen** (lying flat): *Das Handy **liegt** auf dem Sofa.*\n- **stehen** (standing upright): *Die Flasche **steht** im Kühlschrank.*\n- **hängen** (hanging): *Das Bild **hängt** an der Wand.*\n\nCompare: *Ich lege das Buch **auf den** Tisch* (Wohin? → accusative) vs. *Das Buch liegt **auf dem** Tisch* (Wo? → dative).",
+      "examples": [
+        {
+          "de": "Dein Handy liegt neben dem Computer.",
+          "en": "Your mobile is next to the computer."
+        },
+        {
+          "de": "Das Auto steht hinter dem Haus.",
+          "en": "The car is behind the house."
+        },
+        {
+          "de": "Der Supermarkt ist zwischen der Bank und der Post.",
+          "en": "The supermarket is between the bank and the post office."
+        }
+      ]
+    },
+    "culturalTip": "Germans often say exactly where something is, using \"liegen\" and \"stehen\". Using the wrong one is understood, but sounds funny: a bottle \"liegt\" only if it has fallen over!",
+    "review": null
+  },
+  {
+    "id": "day-059",
+    "day": 59,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Wir feiern!",
+    "theme": "celebrations",
+    "objectives": [
+      "Talk about birthdays and parties",
+      "Use verbs with two objects"
+    ],
+    "newWordIds": [
+      "w-medium-141",
+      "w-medium-142",
+      "w-medium-143",
+      "w-medium-144",
+      "w-medium-145"
+    ],
+    "exerciseIds": [
+      "wr-medium-19",
+      "rd-medium-20"
+    ],
+    "grammarNote": {
+      "title": "Dative and accusative objects",
+      "bodyMarkdown": "Some verbs have **two** objects: a **person** (dative) and a **thing** (accusative):\n\n*Ich **schenke** **meiner Mutter** (Dat.) **eine Blume** (Akk.).*\n\nCommon verbs: **schenken, geben, schicken, zeigen, erklären, bringen, kaufen**.\n\nWord order rule: if both objects are **nouns**, the dative comes first:\n*Ich gebe **dem Kind** **den Ball**.*\n\nIf the accusative object is a **pronoun**, it comes first:\n*Ich gebe **ihn** **dem Kind**.*\n\nDative pronouns: *mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen*.\n*Was schenkst du **ihr**? – Ich schenke **ihr** ein Buch.*",
+      "examples": [
+        {
+          "de": "Was schenkst du deinem Bruder zum Geburtstag?",
+          "en": "What are you giving your brother for his birthday?"
+        },
+        {
+          "de": "Ich schenke ihm ein Buch.",
+          "en": "I am giving him a book."
+        },
+        {
+          "de": "Die Gäste bringen uns Kuchen mit.",
+          "en": "The guests are bringing us cake."
+        }
+      ]
+    },
+    "culturalTip": "In Germany it is considered bad luck to wish someone a happy birthday before the actual day. Also, the person with the birthday often brings the cake to work!",
+    "review": null
+  },
+  {
+    "id": "day-060",
+    "day": 60,
+    "level": "MEDIUM",
+    "kind": "LEARN",
+    "title": "Nachrichten schreiben",
+    "theme": "messages",
+    "objectives": [
+      "Write and answer short messages",
+      "Connect sentences with und, aber, oder, sondern"
+    ],
+    "newWordIds": [
+      "w-medium-146",
+      "w-medium-147",
+      "w-medium-148",
+      "w-medium-149",
+      "w-medium-150"
+    ],
+    "exerciseIds": [
+      "ls-medium-20",
+      "wr-medium-20"
+    ],
+    "grammarNote": {
+      "title": "Connectors: und, aber, oder, sondern",
+      "bodyMarkdown": "These four connectors join two main clauses **without changing the word order**. They stand in \"position 0\", so the verb stays in position 2:\n\n- **und** (and): *Ich schreibe dir, **und** du antwortest mir.*\n- **aber** (but): *Ich möchte kommen, **aber** ich habe leider keine Zeit.*\n- **oder** (or): *Rufst du mich an, **oder** schickst du eine Nachricht?*\n- **sondern** (but rather) after a negation: *Ich komme nicht heute, **sondern** morgen.*\n\nUse a comma before *aber* and *sondern*. Before *und* and *oder* a comma is optional.\n\nCompare with *deshalb* (position 1, verb follows) and *weil* (verb at the end). Mixing these is a typical A2 test point!",
+      "examples": [
+        {
+          "de": "Ich habe dir geschrieben, aber du hast nicht geantwortet.",
+          "en": "I wrote to you, but you didn't answer."
+        },
+        {
+          "de": "Schickst du mir die Adresse oder rufst du mich an?",
+          "en": "Will you send me the address or call me?"
+        },
+        {
+          "de": "Das ist nicht mein Handy, sondern deins.",
+          "en": "That's not my mobile, it's yours."
+        }
+      ]
+    },
+    "culturalTip": "WhatsApp and Signal voice messages are very common in Germany. Many people answer messages within the day, and a quick \"Danke für die Nachricht!\" is polite.",
+    "review": null
+  }
+]

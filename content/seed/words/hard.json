@@ -1,0 +1,4580 @@
+[
+  {
+    "id": "w-hard-001",
+    "level": "HARD",
+    "theme": "opinions",
+    "lemma": "Meinung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Meinungen",
+    "forms": [
+      "Meinung",
+      "Meinungen"
+    ],
+    "translation": "opinion",
+    "altTranslations": [
+      "view"
+    ],
+    "ipa": "/ˈmaɪ̯nʊŋ/",
+    "pronunciationHint": "MY-noong; 'ei' = 'eye'",
+    "exampleDe": "Meiner Meinung nach ist Homeoffice sehr praktisch.",
+    "exampleEn": "In my opinion, working from home is very practical.",
+    "introducedOnDay": 61
+  },
+  {
+    "id": "w-hard-002",
+    "level": "HARD",
+    "theme": "opinions",
+    "lemma": "Vorteil",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Vorteile",
+    "forms": [
+      "Vorteil",
+      "Vorteile",
+      "Vorteilen"
+    ],
+    "translation": "advantage",
+    "altTranslations": [
+      "benefit"
+    ],
+    "ipa": "/ˈfoːɐ̯ˌtaɪ̯l/",
+    "pronunciationHint": "FOR-tile; 'v' sounds like 'f'",
+    "exampleDe": "Ein großer Vorteil der Stadt ist der gute Nahverkehr.",
+    "exampleEn": "A big advantage of the city is the good public transport.",
+    "introducedOnDay": 61
+  },
+  {
+    "id": "w-hard-003",
+    "level": "HARD",
+    "theme": "opinions",
+    "lemma": "Nachteil",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Nachteile",
+    "forms": [
+      "Nachteil",
+      "Nachteile",
+      "Nachteilen"
+    ],
+    "translation": "disadvantage",
+    "altTranslations": [
+      "drawback"
+    ],
+    "ipa": "/ˈnaːxˌtaɪ̯l/",
+    "pronunciationHint": "NAHKH-tile, with the throaty 'ch' of 'loch'",
+    "exampleDe": "Der Nachteil ist, dass die Mieten sehr hoch sind.",
+    "exampleEn": "The disadvantage is that rents are very high.",
+    "introducedOnDay": 61
+  },
+  {
+    "id": "w-hard-004",
+    "level": "HARD",
+    "theme": "opinions",
+    "lemma": "Argument",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Argumente",
+    "forms": [
+      "Argument",
+      "Argumente",
+      "Argumenten"
+    ],
+    "translation": "argument (a reason in a discussion)",
+    "altTranslations": [
+      "point",
+      "reason"
+    ],
+    "ipa": "/arɡuˈmɛnt/",
+    "pronunciationHint": "ar-goo-MENT; stress on the last syllable. It means a reason, not a quarrel",
+    "exampleDe": "Das ist ein gutes Argument, aber ich sehe das anders.",
+    "exampleEn": "That's a good argument, but I see it differently.",
+    "introducedOnDay": 61
+  },
+  {
+    "id": "w-hard-005",
+    "level": "HARD",
+    "theme": "opinions",
+    "lemma": "zustimmen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "zustimmen",
+      "stimmt zu",
+      "stimme zu",
+      "stimmst zu",
+      "stimmen zu",
+      "zugestimmt",
+      "stimmte zu",
+      "zuzustimmen",
+      "stimme",
+      "stimmst"
+    ],
+    "translation": "to agree (with)",
+    "altTranslations": [],
+    "ipa": "/ˈtsuːˌʃtɪmən/",
+    "pronunciationHint": "TSOO-shtim-men; stress on 'zu'",
+    "exampleDe": "Da stimme ich dir völlig zu.",
+    "exampleEn": "I completely agree with you there.",
+    "introducedOnDay": 61
+  },
+  {
+    "id": "w-hard-006",
+    "level": "HARD",
+    "theme": "opinions",
+    "lemma": "überzeugen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "überzeugen",
+      "überzeuge",
+      "überzeugst",
+      "überzeugt",
+      "überzeugte"
+    ],
+    "translation": "to convince",
+    "altTranslations": [
+      "to persuade"
+    ],
+    "ipa": "/yːbɐˈtsɔʏ̯ɡn̩/",
+    "pronunciationHint": "ü-buh-TSOY-gen; stress on 'zeu'",
+    "exampleDe": "Dein Argument hat mich überzeugt.",
+    "exampleEn": "Your argument convinced me.",
+    "introducedOnDay": 61
+  },
+  {
+    "id": "w-hard-007",
+    "level": "HARD",
+    "theme": "opinions",
+    "lemma": "eigentlich",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "eigentlich"
+    ],
+    "translation": "actually, really",
+    "altTranslations": [
+      "in fact"
+    ],
+    "ipa": "/ˈaɪ̯ɡn̩tlɪç/",
+    "pronunciationHint": "EYE-gent-lish, ending in the soft 'ch' of 'huge'",
+    "exampleDe": "Eigentlich wollte ich heute zu Hause bleiben.",
+    "exampleEn": "Actually, I wanted to stay at home today.",
+    "introducedOnDay": 61
+  },
+  {
+    "id": "w-hard-008",
+    "level": "HARD",
+    "theme": "discussion",
+    "lemma": "Diskussion",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Diskussionen",
+    "forms": [
+      "Diskussion",
+      "Diskussionen"
+    ],
+    "translation": "discussion",
+    "altTranslations": [
+      "debate"
+    ],
+    "ipa": "/dɪskʊˈsi̯oːn/",
+    "pronunciationHint": "dis-koo-SYOHN; stress on the last syllable",
+    "exampleDe": "Nach dem Film gab es eine lange Diskussion.",
+    "exampleEn": "After the film there was a long discussion.",
+    "introducedOnDay": 62
+  },
+  {
+    "id": "w-hard-009",
+    "level": "HARD",
+    "theme": "discussion",
+    "lemma": "Thema",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Themen",
+    "forms": [
+      "Thema",
+      "Themen"
+    ],
+    "translation": "topic, subject",
+    "altTranslations": [
+      "theme",
+      "issue"
+    ],
+    "ipa": "/ˈteːma/",
+    "pronunciationHint": "TAY-ma; the 'h' is silent",
+    "exampleDe": "Lass uns bitte das Thema wechseln.",
+    "exampleEn": "Let's change the subject, please.",
+    "introducedOnDay": 62
+  },
+  {
+    "id": "w-hard-010",
+    "level": "HARD",
+    "theme": "discussion",
+    "lemma": "diskutieren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "diskutieren",
+      "diskutiere",
+      "diskutierst",
+      "diskutiert",
+      "diskutierte",
+      "diskutierten"
+    ],
+    "translation": "to discuss",
+    "altTranslations": [
+      "to debate"
+    ],
+    "ipa": "/dɪskuˈtiːrən/",
+    "pronunciationHint": "dis-koo-TEE-ren; stress on 'tie'",
+    "exampleDe": "Wir haben lange über das Problem diskutiert.",
+    "exampleEn": "We discussed the problem for a long time.",
+    "introducedOnDay": 62
+  },
+  {
+    "id": "w-hard-011",
+    "level": "HARD",
+    "theme": "discussion",
+    "lemma": "behaupten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "behaupten",
+      "behaupte",
+      "behauptest",
+      "behauptet",
+      "behauptete"
+    ],
+    "translation": "to claim",
+    "altTranslations": [
+      "to assert",
+      "to maintain"
+    ],
+    "ipa": "/bəˈhaʊ̯ptn̩/",
+    "pronunciationHint": "buh-HOWP-ten; stress on 'haup'",
+    "exampleDe": "Er behauptet, dass er nie Fehler macht.",
+    "exampleEn": "He claims that he never makes mistakes.",
+    "introducedOnDay": 62
+  },
+  {
+    "id": "w-hard-012",
+    "level": "HARD",
+    "theme": "discussion",
+    "lemma": "widersprechen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "widersprechen",
+      "widerspreche",
+      "widersprichst",
+      "widerspricht",
+      "widersprach",
+      "widersprochen"
+    ],
+    "translation": "to contradict, to disagree",
+    "altTranslations": [
+      "to object"
+    ],
+    "ipa": "/viːdɐˈʃprɛçn̩/",
+    "pronunciationHint": "vee-duh-SHPREH-khen; stress on 'spre'",
+    "exampleDe": "Darf ich Ihnen kurz widersprechen?",
+    "exampleEn": "May I briefly disagree with you?",
+    "introducedOnDay": 62
+  },
+  {
+    "id": "w-hard-013",
+    "level": "HARD",
+    "theme": "discussion",
+    "lemma": "außerdem",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "außerdem"
+    ],
+    "translation": "besides, in addition",
+    "altTranslations": [
+      "moreover",
+      "also"
+    ],
+    "ipa": "/ˈaʊ̯sɐdeːm/",
+    "pronunciationHint": "OW-suh-daym",
+    "exampleDe": "Die Wohnung ist zu teuer. Außerdem ist sie sehr laut.",
+    "exampleEn": "The flat is too expensive. Besides, it is very noisy.",
+    "introducedOnDay": 62
+  },
+  {
+    "id": "w-hard-014",
+    "level": "HARD",
+    "theme": "discussion",
+    "lemma": "trotzdem",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "trotzdem"
+    ],
+    "translation": "nevertheless, anyway",
+    "altTranslations": [
+      "still",
+      "even so"
+    ],
+    "ipa": "/ˈtrɔtsdeːm/",
+    "pronunciationHint": "TROTS-daym",
+    "exampleDe": "Es hat geregnet, trotzdem sind wir spazieren gegangen.",
+    "exampleEn": "It rained; we went for a walk anyway.",
+    "introducedOnDay": 62
+  },
+  {
+    "id": "w-hard-015",
+    "level": "HARD",
+    "theme": "media",
+    "lemma": "Zeitung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Zeitungen",
+    "forms": [
+      "Zeitung",
+      "Zeitungen"
+    ],
+    "translation": "newspaper",
+    "altTranslations": [
+      "paper"
+    ],
+    "ipa": "/ˈtsaɪ̯tʊŋ/",
+    "pronunciationHint": "TSY-toong; 'z' = 'ts'",
+    "exampleDe": "Mein Vater liest jeden Morgen die Zeitung.",
+    "exampleEn": "My father reads the newspaper every morning.",
+    "introducedOnDay": 63
+  },
+  {
+    "id": "w-hard-016",
+    "level": "HARD",
+    "theme": "media",
+    "lemma": "Artikel",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Artikel",
+    "forms": [
+      "Artikel",
+      "Artikeln"
+    ],
+    "translation": "article",
+    "altTranslations": [
+      "item"
+    ],
+    "ipa": "/arˈtiːkl̩/",
+    "pronunciationHint": "ar-TEE-kel; stress on 'ti'",
+    "exampleDe": "Hast du den Artikel über die neue Brücke gelesen?",
+    "exampleEn": "Have you read the article about the new bridge?",
+    "introducedOnDay": 63
+  },
+  {
+    "id": "w-hard-017",
+    "level": "HARD",
+    "theme": "media",
+    "lemma": "Sendung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Sendungen",
+    "forms": [
+      "Sendung",
+      "Sendungen"
+    ],
+    "translation": "programme, broadcast; shipment",
+    "altTranslations": [
+      "show",
+      "broadcast"
+    ],
+    "ipa": "/ˈzɛndʊŋ/",
+    "pronunciationHint": "ZEN-doong; the 's' is a 'z' sound",
+    "exampleDe": "Die Sendung läuft jeden Sonntag um 20 Uhr.",
+    "exampleEn": "The programme is on every Sunday at 8 p.m.",
+    "introducedOnDay": 63
+  },
+  {
+    "id": "w-hard-018",
+    "level": "HARD",
+    "theme": "media",
+    "lemma": "Werbung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Werbung"
+    ],
+    "translation": "advertising, advertisement",
+    "altTranslations": [
+      "ads",
+      "commercials"
+    ],
+    "ipa": "/ˈvɛrbʊŋ/",
+    "pronunciationHint": "VAIR-boong; 'w' = 'v'",
+    "exampleDe": "Im Fernsehen gibt es zu viel Werbung.",
+    "exampleEn": "There is too much advertising on TV.",
+    "introducedOnDay": 63
+  },
+  {
+    "id": "w-hard-019",
+    "level": "HARD",
+    "theme": "media",
+    "lemma": "Internet",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Internet"
+    ],
+    "translation": "internet",
+    "altTranslations": [],
+    "ipa": "/ˈɪntɐnɛt/",
+    "pronunciationHint": "IN-tuh-net, stress on the first syllable",
+    "exampleDe": "Ich lese die Nachrichten meistens im Internet.",
+    "exampleEn": "I mostly read the news online.",
+    "introducedOnDay": 63
+  },
+  {
+    "id": "w-hard-020",
+    "level": "HARD",
+    "theme": "media",
+    "lemma": "informieren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "informieren",
+      "informiere",
+      "informierst",
+      "informiert",
+      "informierte"
+    ],
+    "translation": "to inform",
+    "altTranslations": [
+      "to let know"
+    ],
+    "ipa": "/ɪnfɔrˈmiːrən/",
+    "pronunciationHint": "in-for-MEE-ren; stress on 'mie'",
+    "exampleDe": "Bitte informieren Sie uns, wenn sich Ihre Adresse ändert.",
+    "exampleEn": "Please inform us if your address changes.",
+    "introducedOnDay": 63
+  },
+  {
+    "id": "w-hard-021",
+    "level": "HARD",
+    "theme": "media",
+    "lemma": "veröffentlichen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "veröffentlichen",
+      "veröffentliche",
+      "veröffentlichst",
+      "veröffentlicht",
+      "veröffentlichte"
+    ],
+    "translation": "to publish",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈʔœfn̩tlɪçn̩/",
+    "pronunciationHint": "fair-ÖF-fent-lish-en; stress on 'öf'",
+    "exampleDe": "Die Zeitung hat den Artikel gestern veröffentlicht.",
+    "exampleEn": "The newspaper published the article yesterday.",
+    "introducedOnDay": 63
+  },
+  {
+    "id": "w-hard-022",
+    "level": "HARD",
+    "theme": "digital life",
+    "lemma": "Bildschirm",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Bildschirme",
+    "forms": [
+      "Bildschirm",
+      "Bildschirme",
+      "Bildschirmen"
+    ],
+    "translation": "screen",
+    "altTranslations": [
+      "monitor",
+      "display"
+    ],
+    "ipa": "/ˈbɪltˌʃɪrm/",
+    "pronunciationHint": "BILT-shirm; the 'd' is said as 't'",
+    "exampleDe": "Ich sitze jeden Tag zu viele Stunden vor dem Bildschirm.",
+    "exampleEn": "I sit in front of the screen for too many hours every day.",
+    "introducedOnDay": 64
+  },
+  {
+    "id": "w-hard-023",
+    "level": "HARD",
+    "theme": "digital life",
+    "lemma": "Nutzer",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Nutzer",
+    "forms": [
+      "Nutzer",
+      "Nutzern",
+      "Nutzerin",
+      "Nutzerinnen"
+    ],
+    "translation": "user",
+    "altTranslations": [],
+    "ipa": "/ˈnʊtsɐ/",
+    "pronunciationHint": "NOOT-suh; 'tz' = 'ts'",
+    "exampleDe": "Die App hat schon eine Million Nutzer.",
+    "exampleEn": "The app already has a million users.",
+    "introducedOnDay": 64
+  },
+  {
+    "id": "w-hard-024",
+    "level": "HARD",
+    "theme": "digital life",
+    "lemma": "Passwort",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Passwörter",
+    "forms": [
+      "Passwort",
+      "Passwörter",
+      "Passwörtern"
+    ],
+    "translation": "password",
+    "altTranslations": [],
+    "ipa": "/ˈpasˌvɔrt/",
+    "pronunciationHint": "PASS-vort; 'w' = 'v'",
+    "exampleDe": "Ich habe mein Passwort schon wieder vergessen.",
+    "exampleEn": "I have forgotten my password again.",
+    "introducedOnDay": 64
+  },
+  {
+    "id": "w-hard-025",
+    "level": "HARD",
+    "theme": "digital life",
+    "lemma": "Gerät",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Geräte",
+    "forms": [
+      "Gerät",
+      "Geräte",
+      "Geräten"
+    ],
+    "translation": "device, appliance",
+    "altTranslations": [
+      "gadget"
+    ],
+    "ipa": "/ɡəˈrɛːt/",
+    "pronunciationHint": "guh-RAIT; stress on the second syllable",
+    "exampleDe": "Bitte schalten Sie alle elektronischen Geräte aus.",
+    "exampleEn": "Please switch off all electronic devices.",
+    "introducedOnDay": 64
+  },
+  {
+    "id": "w-hard-026",
+    "level": "HARD",
+    "theme": "digital life",
+    "lemma": "herunterladen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "herunterladen",
+      "lädt herunter",
+      "lade herunter",
+      "lädst herunter",
+      "laden herunter",
+      "heruntergeladen",
+      "lud herunter",
+      "herunterzuladen",
+      "lade",
+      "lädst",
+      "lädt"
+    ],
+    "translation": "to download",
+    "altTranslations": [],
+    "ipa": "/hɛˈrʊntɐˌlaːdn̩/",
+    "pronunciationHint": "heh-ROON-tuh-lah-den; stress on 'run'",
+    "exampleDe": "Du kannst die App kostenlos herunterladen.",
+    "exampleEn": "You can download the app for free.",
+    "introducedOnDay": 64
+  },
+  {
+    "id": "w-hard-027",
+    "level": "HARD",
+    "theme": "digital life",
+    "lemma": "online",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "online"
+    ],
+    "translation": "online",
+    "altTranslations": [],
+    "ipa": "/ˈɔnlaɪ̯n/",
+    "pronunciationHint": "as in English",
+    "exampleDe": "Heute kaufen viele Menschen ihre Kleidung online.",
+    "exampleEn": "Today many people buy their clothes online.",
+    "introducedOnDay": 64
+  },
+  {
+    "id": "w-hard-028",
+    "level": "HARD",
+    "theme": "digital life",
+    "lemma": "aktuell",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "aktuell",
+      "aktuelle",
+      "aktuellen",
+      "aktueller",
+      "aktuelles",
+      "aktuellem"
+    ],
+    "translation": "current, up to date",
+    "altTranslations": [
+      "latest",
+      "topical"
+    ],
+    "ipa": "/akˈtu̯ɛl/",
+    "pronunciationHint": "ak-TOO-el. Careful: it means 'current', not 'actual'",
+    "exampleDe": "Hier finden Sie die aktuellen Nachrichten.",
+    "exampleEn": "Here you can find the latest news.",
+    "introducedOnDay": 64
+  },
+  {
+    "id": "w-hard-029",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "Umwelt",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Umwelt"
+    ],
+    "translation": "environment",
+    "altTranslations": [],
+    "ipa": "/ˈʊmˌvɛlt/",
+    "pronunciationHint": "OOM-velt; 'w' = 'v'",
+    "exampleDe": "Wir müssen die Umwelt besser schützen.",
+    "exampleEn": "We must protect the environment better.",
+    "introducedOnDay": 65
+  },
+  {
+    "id": "w-hard-030",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "Klima",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Klimata",
+    "forms": [
+      "Klima",
+      "Klimata",
+      "Klimatan",
+      "Klimas"
+    ],
+    "translation": "climate",
+    "altTranslations": [],
+    "ipa": "/ˈkliːma/",
+    "pronunciationHint": "KLEE-ma",
+    "exampleDe": "Das Klima verändert sich schneller als früher.",
+    "exampleEn": "The climate is changing faster than before.",
+    "introducedOnDay": 65
+  },
+  {
+    "id": "w-hard-031",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "Energie",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Energien",
+    "forms": [
+      "Energie",
+      "Energien"
+    ],
+    "translation": "energy",
+    "altTranslations": [
+      "power"
+    ],
+    "ipa": "/enɛrˈɡiː/",
+    "pronunciationHint": "en-air-GEE with a hard 'g'; stress on the last syllable",
+    "exampleDe": "Wir sparen Energie, wenn wir das Licht ausmachen.",
+    "exampleEn": "We save energy when we switch off the light.",
+    "introducedOnDay": 65
+  },
+  {
+    "id": "w-hard-032",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "Plastik",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Plastik"
+    ],
+    "translation": "plastic",
+    "altTranslations": [],
+    "ipa": "/ˈplastɪk/",
+    "pronunciationHint": "PLAS-tik",
+    "exampleDe": "Im Meer schwimmt immer mehr Plastik.",
+    "exampleEn": "More and more plastic is floating in the sea.",
+    "introducedOnDay": 65
+  },
+  {
+    "id": "w-hard-033",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "schützen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "schützen",
+      "schütze",
+      "schützt",
+      "schützte",
+      "geschützt"
+    ],
+    "translation": "to protect",
+    "altTranslations": [],
+    "ipa": "/ˈʃʏtsn̩/",
+    "pronunciationHint": "SHÜT-sen; short 'ü'",
+    "exampleDe": "Bäume schützen die Stadt vor Hitze.",
+    "exampleEn": "Trees protect the city from heat.",
+    "introducedOnDay": 65
+  },
+  {
+    "id": "w-hard-034",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "verschwenden",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verschwenden",
+      "verschwende",
+      "verschwendest",
+      "verschwendet",
+      "verschwendete"
+    ],
+    "translation": "to waste",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈʃvɛndn̩/",
+    "pronunciationHint": "fair-SHVEN-den; stress on 'schwen'",
+    "exampleDe": "Wir sollten kein Essen verschwenden.",
+    "exampleEn": "We should not waste any food.",
+    "introducedOnDay": 65
+  },
+  {
+    "id": "w-hard-035",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "nachhaltig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "nachhaltig",
+      "nachhaltige",
+      "nachhaltigen",
+      "nachhaltiger",
+      "nachhaltiges",
+      "nachhaltigem"
+    ],
+    "translation": "sustainable",
+    "altTranslations": [],
+    "ipa": "/ˈnaːxˌhaltɪç/",
+    "pronunciationHint": "NAHKH-hal-tish",
+    "exampleDe": "Die Firma produziert ihre Kleidung nachhaltig.",
+    "exampleEn": "The company produces its clothes sustainably.",
+    "introducedOnDay": 65
+  },
+  {
+    "id": "w-hard-036",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "Verkehr",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Verkehr"
+    ],
+    "translation": "traffic",
+    "altTranslations": [
+      "transport"
+    ],
+    "ipa": "/fɛɐ̯ˈkeːɐ̯/",
+    "pronunciationHint": "fair-KAIR; 'v' = 'f'",
+    "exampleDe": "Morgens gibt es in der Stadt sehr viel Verkehr.",
+    "exampleEn": "In the mornings there is a lot of traffic in the city.",
+    "introducedOnDay": 66
+  },
+  {
+    "id": "w-hard-037",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "Luft",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Lüfte",
+    "forms": [
+      "Luft",
+      "Lüfte",
+      "Lüften"
+    ],
+    "translation": "air",
+    "altTranslations": [],
+    "ipa": "/lʊft/",
+    "pronunciationHint": "'looft' with a short 'u'",
+    "exampleDe": "Auf dem Land ist die Luft sauberer.",
+    "exampleEn": "The air is cleaner in the countryside.",
+    "introducedOnDay": 66
+  },
+  {
+    "id": "w-hard-038",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "Verpackung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Verpackungen",
+    "forms": [
+      "Verpackung",
+      "Verpackungen"
+    ],
+    "translation": "packaging",
+    "altTranslations": [
+      "wrapping"
+    ],
+    "ipa": "/fɛɐ̯ˈpakʊŋ/",
+    "pronunciationHint": "fair-PAK-koong",
+    "exampleDe": "Viele Produkte haben zu viel Verpackung.",
+    "exampleEn": "Many products have too much packaging.",
+    "introducedOnDay": 66
+  },
+  {
+    "id": "w-hard-039",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "trennen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "trennen",
+      "trenne",
+      "trennst",
+      "trennt",
+      "trennte",
+      "getrennt"
+    ],
+    "translation": "to separate; to sort (waste)",
+    "altTranslations": [
+      "to split"
+    ],
+    "ipa": "/ˈtrɛnən/",
+    "pronunciationHint": "TREN-nen",
+    "exampleDe": "In Deutschland wird der Müll getrennt.",
+    "exampleEn": "In Germany rubbish is sorted.",
+    "introducedOnDay": 66
+  },
+  {
+    "id": "w-hard-040",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "sparen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "sparen",
+      "spare",
+      "sparst",
+      "spart",
+      "sparte",
+      "gespart"
+    ],
+    "translation": "to save (money, energy)",
+    "altTranslations": [],
+    "ipa": "/ˈʃpaːrən/",
+    "pronunciationHint": "SHPAH-ren; 'sp' at the start is 'shp'",
+    "exampleDe": "Wir sparen Geld für eine Reise nach Japan.",
+    "exampleEn": "We are saving money for a trip to Japan.",
+    "introducedOnDay": 66
+  },
+  {
+    "id": "w-hard-041",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "vermeiden",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "vermeiden",
+      "vermeide",
+      "vermeidest",
+      "vermeidet",
+      "vermied",
+      "vermieden"
+    ],
+    "translation": "to avoid",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈmaɪ̯dn̩/",
+    "pronunciationHint": "fair-MY-den; stress on 'mei'",
+    "exampleDe": "Ich versuche, Plastiktüten zu vermeiden.",
+    "exampleEn": "I try to avoid plastic bags.",
+    "introducedOnDay": 66
+  },
+  {
+    "id": "w-hard-042",
+    "level": "HARD",
+    "theme": "environment",
+    "lemma": "umweltfreundlich",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "umweltfreundlich",
+      "umweltfreundliche",
+      "umweltfreundlichen",
+      "umweltfreundlicher",
+      "umweltfreundliches",
+      "umweltfreundlichem"
+    ],
+    "translation": "environmentally friendly",
+    "altTranslations": [
+      "eco-friendly",
+      "green"
+    ],
+    "ipa": "/ˈʊmvɛltˌfrɔʏ̯ntlɪç/",
+    "pronunciationHint": "OOM-velt-froynt-lish",
+    "exampleDe": "Das Fahrrad ist ein sehr umweltfreundliches Verkehrsmittel.",
+    "exampleEn": "The bicycle is a very environmentally friendly means of transport.",
+    "introducedOnDay": 66
+  },
+  {
+    "id": "w-hard-043",
+    "level": "HARD",
+    "theme": "wellbeing",
+    "lemma": "Stress",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Stress"
+    ],
+    "translation": "stress",
+    "altTranslations": [
+      "pressure"
+    ],
+    "ipa": "/ʃtrɛs/",
+    "pronunciationHint": "'shtress': 'st' at the start of a word is 'sht'",
+    "exampleDe": "Vor den Prüfungen habe ich immer viel Stress.",
+    "exampleEn": "Before exams I am always very stressed.",
+    "introducedOnDay": 67
+  },
+  {
+    "id": "w-hard-044",
+    "level": "HARD",
+    "theme": "wellbeing",
+    "lemma": "sich fühlen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "fühlen",
+      "fühle",
+      "fühlst",
+      "fühlt",
+      "fühlte",
+      "gefühlt"
+    ],
+    "translation": "to feel",
+    "altTranslations": [],
+    "ipa": "/zɪç ˈfyːlən/",
+    "pronunciationHint": "zish FÜ-len; long 'ü'",
+    "exampleDe": "Ich fühle mich heute nicht so gut.",
+    "exampleEn": "I don't feel so well today.",
+    "introducedOnDay": 67
+  },
+  {
+    "id": "w-hard-045",
+    "level": "HARD",
+    "theme": "wellbeing",
+    "lemma": "sich erholen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "erholen",
+      "erhole",
+      "erholst",
+      "erholt",
+      "erholte"
+    ],
+    "translation": "to recover, to rest",
+    "altTranslations": [
+      "to relax"
+    ],
+    "ipa": "/zɪç ɛɐ̯ˈhoːlən/",
+    "pronunciationHint": "zish air-HOH-len; stress on 'ho'",
+    "exampleDe": "Im Urlaub habe ich mich gut erholt.",
+    "exampleEn": "I had a good rest on holiday.",
+    "introducedOnDay": 67
+  },
+  {
+    "id": "w-hard-046",
+    "level": "HARD",
+    "theme": "wellbeing",
+    "lemma": "sich beeilen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "beeilen",
+      "beeile",
+      "beeilst",
+      "beeilt",
+      "beeilte",
+      "beeil"
+    ],
+    "translation": "to hurry",
+    "altTranslations": [],
+    "ipa": "/zɪç bəˈʔaɪ̯lən/",
+    "pronunciationHint": "zish buh-EYE-len; say 'be' and 'eilen' separately",
+    "exampleDe": "Beeil dich, der Zug fährt gleich ab!",
+    "exampleEn": "Hurry up, the train is about to leave!",
+    "introducedOnDay": 67
+  },
+  {
+    "id": "w-hard-047",
+    "level": "HARD",
+    "theme": "wellbeing",
+    "lemma": "sich entspannen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "entspannen",
+      "entspanne",
+      "entspannst",
+      "entspannt",
+      "entspannte"
+    ],
+    "translation": "to relax",
+    "altTranslations": [],
+    "ipa": "/zɪç ɛntˈʃpanən/",
+    "pronunciationHint": "zish ent-SHPAN-nen; stress on 'span'",
+    "exampleDe": "Am Wochenende entspanne ich mich im Garten.",
+    "exampleEn": "At the weekend I relax in the garden.",
+    "introducedOnDay": 67
+  },
+  {
+    "id": "w-hard-048",
+    "level": "HARD",
+    "theme": "wellbeing",
+    "lemma": "sich ärgern",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "ärgern",
+      "ärgere",
+      "ärgerst",
+      "ärgert",
+      "ärgerte",
+      "geärgert"
+    ],
+    "translation": "to be annoyed",
+    "altTranslations": [
+      "to get angry"
+    ],
+    "ipa": "/zɪç ˈɛrɡɐn/",
+    "pronunciationHint": "zish AIR-gern",
+    "exampleDe": "Ich ärgere mich, weil der Bus schon wieder zu spät ist.",
+    "exampleEn": "I am annoyed because the bus is late again.",
+    "introducedOnDay": 67
+  },
+  {
+    "id": "w-hard-049",
+    "level": "HARD",
+    "theme": "wellbeing",
+    "lemma": "sich verabreden",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verabreden",
+      "verabrede",
+      "verabredest",
+      "verabredet",
+      "verabredete"
+    ],
+    "translation": "to arrange to meet",
+    "altTranslations": [
+      "to make a date"
+    ],
+    "ipa": "/zɪç fɛɐ̯ˈʔapˌreːdn̩/",
+    "pronunciationHint": "zish fair-AP-ray-den; stress on 'ab'",
+    "exampleDe": "Ich habe mich mit Lisa zum Kaffee verabredet.",
+    "exampleEn": "I have arranged to meet Lisa for coffee.",
+    "introducedOnDay": 67
+  },
+  {
+    "id": "w-hard-050",
+    "level": "HARD",
+    "theme": "plans & feelings",
+    "lemma": "sich freuen auf",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "sich freuen",
+      "freuen",
+      "freue",
+      "freust",
+      "freut",
+      "freute",
+      "gefreut"
+    ],
+    "translation": "to look forward to",
+    "altTranslations": [
+      "to be excited about"
+    ],
+    "ipa": "/zɪç ˈfrɔʏ̯ən aʊ̯f/",
+    "pronunciationHint": "zish FROY-en owf; 'eu' as in 'boy'",
+    "exampleDe": "Ich freue mich schon auf den Urlaub.",
+    "exampleEn": "I am already looking forward to the holiday.",
+    "introducedOnDay": 68
+  },
+  {
+    "id": "w-hard-051",
+    "level": "HARD",
+    "theme": "plans & feelings",
+    "lemma": "warten auf",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "warten",
+      "warte",
+      "wartest",
+      "wartet",
+      "wartete",
+      "gewartet"
+    ],
+    "translation": "to wait for",
+    "altTranslations": [],
+    "ipa": "/ˈvartn̩ aʊ̯f/",
+    "pronunciationHint": "VAR-ten owf; 'w' = 'v'",
+    "exampleDe": "Wir warten seit zwanzig Minuten auf den Bus.",
+    "exampleEn": "We have been waiting for the bus for twenty minutes.",
+    "introducedOnDay": 68
+  },
+  {
+    "id": "w-hard-052",
+    "level": "HARD",
+    "theme": "plans & feelings",
+    "lemma": "sich interessieren für",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "interessieren",
+      "interessiere",
+      "interessierst",
+      "interessiert",
+      "interessierte"
+    ],
+    "translation": "to be interested in",
+    "altTranslations": [],
+    "ipa": "/zɪç ɪntərɛˈsiːrən fyːɐ̯/",
+    "pronunciationHint": "zish in-teh-reh-SEE-ren für",
+    "exampleDe": "Interessierst du dich für Kunst?",
+    "exampleEn": "Are you interested in art?",
+    "introducedOnDay": 68
+  },
+  {
+    "id": "w-hard-053",
+    "level": "HARD",
+    "theme": "plans & feelings",
+    "lemma": "denken an",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "denken",
+      "denke",
+      "denkst",
+      "denkt",
+      "dachte",
+      "gedacht"
+    ],
+    "translation": "to think of",
+    "altTranslations": [
+      "to remember"
+    ],
+    "ipa": "/ˈdɛŋkn̩ an/",
+    "pronunciationHint": "DENK-en un",
+    "exampleDe": "Ich denke oft an meine Familie in Indien.",
+    "exampleEn": "I often think of my family in India.",
+    "introducedOnDay": 68
+  },
+  {
+    "id": "w-hard-054",
+    "level": "HARD",
+    "theme": "plans & feelings",
+    "lemma": "sich erinnern an",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "erinnern",
+      "erinnere",
+      "erinnerst",
+      "erinnert",
+      "erinnerte"
+    ],
+    "translation": "to remember",
+    "altTranslations": [
+      "to recall"
+    ],
+    "ipa": "/zɪç ɛɐ̯ˈʔɪnɐn an/",
+    "pronunciationHint": "zish air-IN-nern un; stress on 'in'",
+    "exampleDe": "Erinnerst du dich an unseren ersten Urlaub?",
+    "exampleEn": "Do you remember our first holiday?",
+    "introducedOnDay": 68
+  },
+  {
+    "id": "w-hard-055",
+    "level": "HARD",
+    "theme": "plans & feelings",
+    "lemma": "träumen von",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "träumen",
+      "träume",
+      "träumst",
+      "träumt",
+      "träumte",
+      "geträumt"
+    ],
+    "translation": "to dream of",
+    "altTranslations": [],
+    "ipa": "/ˈtrɔʏ̯mən fɔn/",
+    "pronunciationHint": "TROY-men fon; 'äu' sounds like 'oy'",
+    "exampleDe": "Er träumt von einem Haus am Meer.",
+    "exampleEn": "He dreams of a house by the sea.",
+    "introducedOnDay": 68
+  },
+  {
+    "id": "w-hard-056",
+    "level": "HARD",
+    "theme": "plans & feelings",
+    "lemma": "Geduld",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Geduld"
+    ],
+    "translation": "patience",
+    "altTranslations": [],
+    "ipa": "/ɡəˈdʊlt/",
+    "pronunciationHint": "guh-DOOLT; the final 'd' is a 't'",
+    "exampleDe": "Beim Sprachenlernen braucht man viel Geduld.",
+    "exampleEn": "You need a lot of patience when learning languages.",
+    "introducedOnDay": 68
+  },
+  {
+    "id": "w-hard-057",
+    "level": "HARD",
+    "theme": "job search",
+    "lemma": "Bewerbung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Bewerbungen",
+    "forms": [
+      "Bewerbung",
+      "Bewerbungen"
+    ],
+    "translation": "application (for a job)",
+    "altTranslations": [],
+    "ipa": "/bəˈvɛrbʊŋ/",
+    "pronunciationHint": "buh-VAIR-boong; 'w' = 'v'",
+    "exampleDe": "Ich habe meine Bewerbung gestern abgeschickt.",
+    "exampleEn": "I sent off my application yesterday.",
+    "introducedOnDay": 69
+  },
+  {
+    "id": "w-hard-058",
+    "level": "HARD",
+    "theme": "job search",
+    "lemma": "Stelle",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Stellen",
+    "forms": [
+      "Stelle",
+      "Stellen"
+    ],
+    "translation": "job, position; place",
+    "altTranslations": [
+      "position",
+      "post"
+    ],
+    "ipa": "/ˈʃtɛlə/",
+    "pronunciationHint": "SHTEL-luh",
+    "exampleDe": "Ich suche eine Stelle als Krankenpflegerin.",
+    "exampleEn": "I am looking for a job as a nurse.",
+    "introducedOnDay": 69
+  },
+  {
+    "id": "w-hard-059",
+    "level": "HARD",
+    "theme": "job search",
+    "lemma": "Lebenslauf",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Lebensläufe",
+    "forms": [
+      "Lebenslauf",
+      "Lebensläufe",
+      "Lebensläufen"
+    ],
+    "translation": "CV, résumé",
+    "altTranslations": [
+      "résumé"
+    ],
+    "ipa": "/ˈleːbn̩sˌlaʊ̯f/",
+    "pronunciationHint": "LAY-bens-lowf",
+    "exampleDe": "Bitte schicken Sie uns Ihren Lebenslauf.",
+    "exampleEn": "Please send us your CV.",
+    "introducedOnDay": 69
+  },
+  {
+    "id": "w-hard-060",
+    "level": "HARD",
+    "theme": "job search",
+    "lemma": "Erfahrung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Erfahrungen",
+    "forms": [
+      "Erfahrung",
+      "Erfahrungen"
+    ],
+    "translation": "experience",
+    "altTranslations": [],
+    "ipa": "/ɛɐ̯ˈfaːrʊŋ/",
+    "pronunciationHint": "air-FAH-roong; stress on 'fah'",
+    "exampleDe": "Ich habe fünf Jahre Erfahrung im Verkauf.",
+    "exampleEn": "I have five years of experience in sales.",
+    "introducedOnDay": 69
+  },
+  {
+    "id": "w-hard-061",
+    "level": "HARD",
+    "theme": "job search",
+    "lemma": "Gehalt",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Gehälter",
+    "forms": [
+      "Gehalt",
+      "Gehälter",
+      "Gehältern"
+    ],
+    "translation": "salary",
+    "altTranslations": [
+      "pay"
+    ],
+    "ipa": "/ɡəˈhalt/",
+    "pronunciationHint": "guh-HALT",
+    "exampleDe": "Das Gehalt ist gut, aber die Arbeitstage sind lang.",
+    "exampleEn": "The salary is good, but the working days are long.",
+    "introducedOnDay": 69
+  },
+  {
+    "id": "w-hard-062",
+    "level": "HARD",
+    "theme": "job search",
+    "lemma": "Vorstellungsgespräch",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Vorstellungsgespräche",
+    "forms": [
+      "Vorstellungsgespräch",
+      "Vorstellungsgespräche",
+      "Vorstellungsgesprächen"
+    ],
+    "translation": "job interview",
+    "altTranslations": [
+      "interview"
+    ],
+    "ipa": "/ˈfoːɐ̯ʃtɛlʊŋsɡəˌʃprɛːç/",
+    "pronunciationHint": "FOR-shtel-loongs-guh-shpraykh; stress on 'Vor'",
+    "exampleDe": "Morgen habe ich ein Vorstellungsgespräch bei einer Bank.",
+    "exampleEn": "Tomorrow I have a job interview at a bank.",
+    "introducedOnDay": 69
+  },
+  {
+    "id": "w-hard-063",
+    "level": "HARD",
+    "theme": "job search",
+    "lemma": "sich bewerben",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "bewerben",
+      "bewerbe",
+      "bewirbst",
+      "bewirbt",
+      "bewarb",
+      "beworben"
+    ],
+    "translation": "to apply (for a job)",
+    "altTranslations": [],
+    "ipa": "/zɪç bəˈvɛrbn̩/",
+    "pronunciationHint": "zish buh-VAIR-ben",
+    "exampleDe": "Sie bewirbt sich um eine Stelle in Berlin.",
+    "exampleEn": "She is applying for a job in Berlin.",
+    "introducedOnDay": 69
+  },
+  {
+    "id": "w-hard-064",
+    "level": "HARD",
+    "theme": "workplace",
+    "lemma": "Kunde",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kunden",
+    "forms": [
+      "Kunde",
+      "Kunden",
+      "Kundin",
+      "Kundinnen"
+    ],
+    "translation": "customer, client",
+    "altTranslations": [
+      "client"
+    ],
+    "ipa": "/ˈkʊndə/",
+    "pronunciationHint": "KOON-duh",
+    "exampleDe": "Der Kunde ist mit dem Service sehr zufrieden.",
+    "exampleEn": "The customer is very satisfied with the service.",
+    "introducedOnDay": 70
+  },
+  {
+    "id": "w-hard-065",
+    "level": "HARD",
+    "theme": "workplace",
+    "lemma": "Vertrag",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Verträge",
+    "forms": [
+      "Vertrag",
+      "Verträge",
+      "Verträgen"
+    ],
+    "translation": "contract",
+    "altTranslations": [
+      "agreement"
+    ],
+    "ipa": "/fɛɐ̯ˈtraːk/",
+    "pronunciationHint": "fair-TRAHK; the final 'g' is a 'k'",
+    "exampleDe": "Ich habe den Vertrag gestern unterschrieben.",
+    "exampleEn": "I signed the contract yesterday.",
+    "introducedOnDay": 70
+  },
+  {
+    "id": "w-hard-066",
+    "level": "HARD",
+    "theme": "workplace",
+    "lemma": "Verantwortung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Verantwortung"
+    ],
+    "translation": "responsibility",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈʔantvɔrtʊŋ/",
+    "pronunciationHint": "fair-ANT-vor-toong; stress on 'ant'",
+    "exampleDe": "Als Teamleiterin habe ich viel Verantwortung.",
+    "exampleEn": "As team leader I have a lot of responsibility.",
+    "introducedOnDay": 70
+  },
+  {
+    "id": "w-hard-067",
+    "level": "HARD",
+    "theme": "workplace",
+    "lemma": "Aufgabe",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Aufgaben",
+    "forms": [
+      "Aufgabe",
+      "Aufgaben"
+    ],
+    "translation": "task, job; exercise",
+    "altTranslations": [
+      "duty"
+    ],
+    "ipa": "/ˈaʊ̯fˌɡaːbə/",
+    "pronunciationHint": "OWF-gah-buh",
+    "exampleDe": "Meine wichtigste Aufgabe ist die Planung der Projekte.",
+    "exampleEn": "My most important task is planning the projects.",
+    "introducedOnDay": 70
+  },
+  {
+    "id": "w-hard-068",
+    "level": "HARD",
+    "theme": "workplace",
+    "lemma": "Team",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Teams",
+    "forms": [
+      "Team",
+      "Teams"
+    ],
+    "translation": "team",
+    "altTranslations": [],
+    "ipa": "/tiːm/",
+    "pronunciationHint": "as in English",
+    "exampleDe": "Unser Team besteht aus sechs Personen.",
+    "exampleEn": "Our team consists of six people.",
+    "introducedOnDay": 70
+  },
+  {
+    "id": "w-hard-069",
+    "level": "HARD",
+    "theme": "workplace",
+    "lemma": "verdienen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verdienen",
+      "verdiene",
+      "verdienst",
+      "verdient",
+      "verdiente"
+    ],
+    "translation": "to earn",
+    "altTranslations": [
+      "to deserve"
+    ],
+    "ipa": "/fɛɐ̯ˈdiːnən/",
+    "pronunciationHint": "fair-DEE-nen; stress on 'die'",
+    "exampleDe": "In diesem Beruf verdient man nicht sehr viel.",
+    "exampleEn": "In this profession you don't earn very much.",
+    "introducedOnDay": 70
+  },
+  {
+    "id": "w-hard-070",
+    "level": "HARD",
+    "theme": "workplace",
+    "lemma": "selbstständig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "selbstständig",
+      "selbstständige",
+      "selbstständigen",
+      "selbstständiger",
+      "selbstständiges",
+      "selbstständigem"
+    ],
+    "translation": "self-employed; independent",
+    "altTranslations": [
+      "independent",
+      "freelance"
+    ],
+    "ipa": "/ˈzɛlpstˌʃtɛndɪç/",
+    "pronunciationHint": "ZELPST-shten-dish",
+    "exampleDe": "Seit zwei Jahren arbeitet sie selbstständig als Fotografin.",
+    "exampleEn": "She has been working as a self-employed photographer for two years.",
+    "introducedOnDay": 70
+  },
+  {
+    "id": "w-hard-071",
+    "level": "HARD",
+    "theme": "connecting ideas",
+    "lemma": "obwohl",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "obwohl"
+    ],
+    "translation": "although",
+    "altTranslations": [
+      "even though"
+    ],
+    "ipa": "/ɔpˈvoːl/",
+    "pronunciationHint": "op-VOHL; stress on 'wohl'",
+    "exampleDe": "Obwohl es regnet, gehen wir spazieren.",
+    "exampleEn": "Although it is raining, we are going for a walk.",
+    "introducedOnDay": 71
+  },
+  {
+    "id": "w-hard-072",
+    "level": "HARD",
+    "theme": "connecting ideas",
+    "lemma": "damit",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "damit"
+    ],
+    "translation": "so that",
+    "altTranslations": [
+      "in order that"
+    ],
+    "ipa": "/daˈmɪt/",
+    "pronunciationHint": "da-MIT; stress on 'mit'",
+    "exampleDe": "Ich spreche langsam, damit alle mich verstehen.",
+    "exampleEn": "I speak slowly so that everyone understands me.",
+    "introducedOnDay": 71
+  },
+  {
+    "id": "w-hard-073",
+    "level": "HARD",
+    "theme": "connecting ideas",
+    "lemma": "nachdem",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "nachdem"
+    ],
+    "translation": "after (conjunction)",
+    "altTranslations": [],
+    "ipa": "/naːxˈdeːm/",
+    "pronunciationHint": "nahkh-DAYM; stress on 'dem'",
+    "exampleDe": "Nachdem ich gegessen hatte, bin ich spazieren gegangen.",
+    "exampleEn": "After I had eaten, I went for a walk.",
+    "introducedOnDay": 71
+  },
+  {
+    "id": "w-hard-074",
+    "level": "HARD",
+    "theme": "connecting ideas",
+    "lemma": "bevor",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "bevor"
+    ],
+    "translation": "before (conjunction)",
+    "altTranslations": [],
+    "ipa": "/bəˈfoːɐ̯/",
+    "pronunciationHint": "buh-FOR; 'v' = 'f'",
+    "exampleDe": "Bevor du gehst, mach bitte das Licht aus.",
+    "exampleEn": "Before you go, please switch off the light.",
+    "introducedOnDay": 71
+  },
+  {
+    "id": "w-hard-075",
+    "level": "HARD",
+    "theme": "connecting ideas",
+    "lemma": "während",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "während"
+    ],
+    "translation": "while; during",
+    "altTranslations": [
+      "whereas"
+    ],
+    "ipa": "/ˈvɛːrənt/",
+    "pronunciationHint": "VAIR-rent; the final 'd' is a 't'",
+    "exampleDe": "Während ich koche, hört mein Mann Musik.",
+    "exampleEn": "While I cook, my husband listens to music.",
+    "introducedOnDay": 71
+  },
+  {
+    "id": "w-hard-076",
+    "level": "HARD",
+    "theme": "connecting ideas",
+    "lemma": "ob",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "ob"
+    ],
+    "translation": "whether, if",
+    "altTranslations": [],
+    "ipa": "/ɔp/",
+    "pronunciationHint": "'op'; the 'b' at the end is a 'p'",
+    "exampleDe": "Weißt du, ob der Laden heute geöffnet ist?",
+    "exampleEn": "Do you know whether the shop is open today?",
+    "introducedOnDay": 71
+  },
+  {
+    "id": "w-hard-077",
+    "level": "HARD",
+    "theme": "connecting ideas",
+    "lemma": "falls",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "falls"
+    ],
+    "translation": "in case, if",
+    "altTranslations": [],
+    "ipa": "/fals/",
+    "pronunciationHint": "like 'fulls' with a short 'a'",
+    "exampleDe": "Falls es regnet, bleiben wir zu Hause.",
+    "exampleEn": "In case it rains, we will stay at home.",
+    "introducedOnDay": 71
+  },
+  {
+    "id": "w-hard-078",
+    "level": "HARD",
+    "theme": "life story",
+    "lemma": "Kindheit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Kindheit"
+    ],
+    "translation": "childhood",
+    "altTranslations": [],
+    "ipa": "/ˈkɪnthaɪ̯t/",
+    "pronunciationHint": "KINT-hite",
+    "exampleDe": "In meiner Kindheit habe ich viel draußen gespielt.",
+    "exampleEn": "In my childhood I played outside a lot.",
+    "introducedOnDay": 72
+  },
+  {
+    "id": "w-hard-079",
+    "level": "HARD",
+    "theme": "life story",
+    "lemma": "Erinnerung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Erinnerungen",
+    "forms": [
+      "Erinnerung",
+      "Erinnerungen"
+    ],
+    "translation": "memory",
+    "altTranslations": [
+      "reminder"
+    ],
+    "ipa": "/ɛɐ̯ˈʔɪnərʊŋ/",
+    "pronunciationHint": "air-IN-neh-roong; stress on 'in'",
+    "exampleDe": "An diesen Sommer habe ich schöne Erinnerungen.",
+    "exampleEn": "I have lovely memories of that summer.",
+    "introducedOnDay": 72
+  },
+  {
+    "id": "w-hard-080",
+    "level": "HARD",
+    "theme": "life story",
+    "lemma": "Jugend",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Jugend"
+    ],
+    "translation": "youth",
+    "altTranslations": [],
+    "ipa": "/ˈjuːɡn̩t/",
+    "pronunciationHint": "YOO-gent; the final 'd' is a 't'",
+    "exampleDe": "In meiner Jugend habe ich in einer Band gespielt.",
+    "exampleEn": "In my youth I played in a band.",
+    "introducedOnDay": 72
+  },
+  {
+    "id": "w-hard-081",
+    "level": "HARD",
+    "theme": "life story",
+    "lemma": "Heimat",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Heimat"
+    ],
+    "translation": "home, homeland",
+    "altTranslations": [
+      "home country"
+    ],
+    "ipa": "/ˈhaɪ̯maːt/",
+    "pronunciationHint": "HIGH-maht",
+    "exampleDe": "Meine Heimat ist Kerala, aber jetzt lebe ich in Köln.",
+    "exampleEn": "My home is Kerala, but now I live in Cologne.",
+    "introducedOnDay": 72
+  },
+  {
+    "id": "w-hard-082",
+    "level": "HARD",
+    "theme": "life story",
+    "lemma": "aufwachsen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "aufwachsen",
+      "wächst auf",
+      "wachse auf",
+      "wachsen auf",
+      "aufgewachsen",
+      "wuchs auf",
+      "aufzuwachsen",
+      "wachse",
+      "wächst"
+    ],
+    "translation": "to grow up",
+    "altTranslations": [],
+    "ipa": "/ˈaʊ̯fˌvaksn̩/",
+    "pronunciationHint": "OWF-vak-sen; 'chs' sounds like 'ks'",
+    "exampleDe": "Ich bin in einem kleinen Dorf aufgewachsen.",
+    "exampleEn": "I grew up in a small village.",
+    "introducedOnDay": 72
+  },
+  {
+    "id": "w-hard-083",
+    "level": "HARD",
+    "theme": "life story",
+    "lemma": "damals",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "damals"
+    ],
+    "translation": "back then, at that time",
+    "altTranslations": [
+      "then"
+    ],
+    "ipa": "/ˈdaːmaːls/",
+    "pronunciationHint": "DAH-mahls",
+    "exampleDe": "Damals gab es noch keine Handys.",
+    "exampleEn": "Back then there were no mobile phones yet.",
+    "introducedOnDay": 72
+  },
+  {
+    "id": "w-hard-084",
+    "level": "HARD",
+    "theme": "life story",
+    "lemma": "als",
+    "article": null,
+    "partOfSpeech": "CONJUNCTION",
+    "plural": null,
+    "forms": [
+      "als"
+    ],
+    "translation": "when (one event in the past); than; as",
+    "altTranslations": [
+      "than",
+      "as"
+    ],
+    "ipa": "/als/",
+    "pronunciationHint": "'uls' with a short 'a'",
+    "exampleDe": "Als ich zehn war, sind wir nach Berlin gezogen.",
+    "exampleEn": "When I was ten, we moved to Berlin.",
+    "introducedOnDay": 72
+  },
+  {
+    "id": "w-hard-085",
+    "level": "HARD",
+    "theme": "relationships",
+    "lemma": "Beziehung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Beziehungen",
+    "forms": [
+      "Beziehung",
+      "Beziehungen"
+    ],
+    "translation": "relationship",
+    "altTranslations": [],
+    "ipa": "/bəˈtsiːʊŋ/",
+    "pronunciationHint": "buh-TSEE-oong; 'z' = 'ts'",
+    "exampleDe": "Eine gute Beziehung braucht Zeit und Vertrauen.",
+    "exampleEn": "A good relationship needs time and trust.",
+    "introducedOnDay": 73
+  },
+  {
+    "id": "w-hard-086",
+    "level": "HARD",
+    "theme": "relationships",
+    "lemma": "Partner",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Partner",
+    "forms": [
+      "Partner",
+      "Partnern",
+      "Partnerin",
+      "Partnerinnen"
+    ],
+    "translation": "partner",
+    "altTranslations": [],
+    "ipa": "/ˈpartnɐ/",
+    "pronunciationHint": "PART-nuh",
+    "exampleDe": "Mein Partner und ich wohnen seit drei Jahren zusammen.",
+    "exampleEn": "My partner and I have been living together for three years.",
+    "introducedOnDay": 73
+  },
+  {
+    "id": "w-hard-087",
+    "level": "HARD",
+    "theme": "relationships",
+    "lemma": "Hochzeit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Hochzeiten",
+    "forms": [
+      "Hochzeit",
+      "Hochzeiten"
+    ],
+    "translation": "wedding",
+    "altTranslations": [],
+    "ipa": "/ˈhɔxˌtsaɪ̯t/",
+    "pronunciationHint": "HOKH-tsite; it means a wedding, not 'high time'",
+    "exampleDe": "Die Hochzeit war in einem Schloss am See.",
+    "exampleEn": "The wedding was in a castle by the lake.",
+    "introducedOnDay": 73
+  },
+  {
+    "id": "w-hard-088",
+    "level": "HARD",
+    "theme": "relationships",
+    "lemma": "Vertrauen",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Vertrauen"
+    ],
+    "translation": "trust",
+    "altTranslations": [
+      "confidence"
+    ],
+    "ipa": "/fɛɐ̯ˈtraʊ̯ən/",
+    "pronunciationHint": "fair-TROW-en; stress on 'trau'",
+    "exampleDe": "Ohne Vertrauen funktioniert keine Freundschaft.",
+    "exampleEn": "No friendship works without trust.",
+    "introducedOnDay": 73
+  },
+  {
+    "id": "w-hard-089",
+    "level": "HARD",
+    "theme": "relationships",
+    "lemma": "heiraten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "heiraten",
+      "heirate",
+      "heiratest",
+      "heiratet",
+      "heiratete",
+      "geheiratet"
+    ],
+    "translation": "to marry, to get married",
+    "altTranslations": [],
+    "ipa": "/ˈhaɪ̯raːtn̩/",
+    "pronunciationHint": "HIGH-rah-ten",
+    "exampleDe": "Meine Schwester heiratet im Mai.",
+    "exampleEn": "My sister is getting married in May.",
+    "introducedOnDay": 73
+  },
+  {
+    "id": "w-hard-090",
+    "level": "HARD",
+    "theme": "relationships",
+    "lemma": "sich verlieben",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verlieben",
+      "verliebe",
+      "verliebst",
+      "verliebt",
+      "verliebte"
+    ],
+    "translation": "to fall in love",
+    "altTranslations": [],
+    "ipa": "/zɪç fɛɐ̯ˈliːbn̩/",
+    "pronunciationHint": "zish fair-LEE-ben",
+    "exampleDe": "Sie haben sich im Urlaub verliebt.",
+    "exampleEn": "They fell in love on holiday.",
+    "introducedOnDay": 73
+  },
+  {
+    "id": "w-hard-091",
+    "level": "HARD",
+    "theme": "relationships",
+    "lemma": "sich streiten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "streiten",
+      "streite",
+      "streitest",
+      "streitet",
+      "stritt",
+      "stritten",
+      "gestritten"
+    ],
+    "translation": "to argue, to quarrel",
+    "altTranslations": [
+      "to fight"
+    ],
+    "ipa": "/zɪç ˈʃtraɪ̯tn̩/",
+    "pronunciationHint": "zish SHTRY-ten",
+    "exampleDe": "Die Geschwister streiten sich oft um das Bad.",
+    "exampleEn": "The siblings often argue about the bathroom.",
+    "introducedOnDay": 73
+  },
+  {
+    "id": "w-hard-092",
+    "level": "HARD",
+    "theme": "conflict",
+    "lemma": "Streit",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Streitigkeiten",
+    "forms": [
+      "Streit",
+      "Streitigkeiten"
+    ],
+    "translation": "argument, quarrel",
+    "altTranslations": [
+      "fight",
+      "dispute"
+    ],
+    "ipa": "/ʃtraɪ̯t/",
+    "pronunciationHint": "'shtrite'",
+    "exampleDe": "Nach dem Streit haben wir lange nicht miteinander gesprochen.",
+    "exampleEn": "After the argument we didn't talk to each other for a long time.",
+    "introducedOnDay": 74
+  },
+  {
+    "id": "w-hard-093",
+    "level": "HARD",
+    "theme": "conflict",
+    "lemma": "Missverständnis",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Missverständnisse",
+    "forms": [
+      "Missverständnis",
+      "Missverständnisse",
+      "Missverständnissen"
+    ],
+    "translation": "misunderstanding",
+    "altTranslations": [],
+    "ipa": "/ˈmɪsfɛɐ̯ˌʃtɛntnɪs/",
+    "pronunciationHint": "MISS-fair-shtent-nis; stress on 'Miss'",
+    "exampleDe": "Das war nur ein Missverständnis.",
+    "exampleEn": "That was just a misunderstanding.",
+    "introducedOnDay": 74
+  },
+  {
+    "id": "w-hard-094",
+    "level": "HARD",
+    "theme": "conflict",
+    "lemma": "Kompromiss",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kompromisse",
+    "forms": [
+      "Kompromiss",
+      "Kompromisse",
+      "Kompromissen"
+    ],
+    "translation": "compromise",
+    "altTranslations": [],
+    "ipa": "/kɔmproˈmɪs/",
+    "pronunciationHint": "kom-pro-MISS; stress on the last syllable",
+    "exampleDe": "Wir haben endlich einen Kompromiss gefunden.",
+    "exampleEn": "We have finally found a compromise.",
+    "introducedOnDay": 74
+  },
+  {
+    "id": "w-hard-095",
+    "level": "HARD",
+    "theme": "conflict",
+    "lemma": "sich entschuldigen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "entschuldigen",
+      "entschuldige",
+      "entschuldigst",
+      "entschuldigt",
+      "entschuldigte"
+    ],
+    "translation": "to apologise",
+    "altTranslations": [
+      "to excuse oneself"
+    ],
+    "ipa": "/zɪç ɛntˈʃʊldɪɡn̩/",
+    "pronunciationHint": "zish ent-SHOOL-di-gen; stress on 'schul'",
+    "exampleDe": "Ich möchte mich für mein Verhalten entschuldigen.",
+    "exampleEn": "I would like to apologise for my behaviour.",
+    "introducedOnDay": 74
+  },
+  {
+    "id": "w-hard-096",
+    "level": "HARD",
+    "theme": "conflict",
+    "lemma": "verzeihen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verzeihen",
+      "verzeihe",
+      "verzeihst",
+      "verzeiht",
+      "verzieh",
+      "verziehen"
+    ],
+    "translation": "to forgive",
+    "altTranslations": [
+      "to pardon"
+    ],
+    "ipa": "/fɛɐ̯ˈtsaɪ̯ən/",
+    "pronunciationHint": "fair-TSY-en; 'z' = 'ts'",
+    "exampleDe": "Kannst du mir verzeihen?",
+    "exampleEn": "Can you forgive me?",
+    "introducedOnDay": 74
+  },
+  {
+    "id": "w-hard-097",
+    "level": "HARD",
+    "theme": "conflict",
+    "lemma": "ehrlich",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "ehrlich",
+      "ehrliche",
+      "ehrlichen",
+      "ehrlicher",
+      "ehrliches",
+      "ehrlichem"
+    ],
+    "translation": "honest",
+    "altTranslations": [
+      "sincere",
+      "honestly"
+    ],
+    "ipa": "/ˈeːɐ̯lɪç/",
+    "pronunciationHint": "AIR-lish; the 'h' is silent",
+    "exampleDe": "Ehrlich gesagt finde ich die Idee nicht gut.",
+    "exampleEn": "To be honest, I don't think the idea is good.",
+    "introducedOnDay": 74
+  },
+  {
+    "id": "w-hard-098",
+    "level": "HARD",
+    "theme": "conflict",
+    "lemma": "enttäuscht",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "enttäuscht",
+      "enttäuschte",
+      "enttäuschten",
+      "enttäuschter",
+      "enttäuschtes",
+      "enttäuschtem"
+    ],
+    "translation": "disappointed",
+    "altTranslations": [],
+    "ipa": "/ɛntˈtɔʏ̯ʃt/",
+    "pronunciationHint": "ent-TOYSHT; 'äu' sounds like 'oy'",
+    "exampleDe": "Ich bin enttäuscht, dass du nicht gekommen bist.",
+    "exampleEn": "I'm disappointed that you didn't come.",
+    "introducedOnDay": 74
+  },
+  {
+    "id": "w-hard-099",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Termin",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Termine",
+    "forms": [
+      "Termin",
+      "Termine",
+      "Terminen"
+    ],
+    "translation": "appointment",
+    "altTranslations": [
+      "date",
+      "deadline"
+    ],
+    "ipa": "/tɛrˈmiːn/",
+    "pronunciationHint": "tair-MEEN; stress on the second syllable",
+    "exampleDe": "Ich habe morgen einen Termin beim Bürgeramt.",
+    "exampleEn": "Tomorrow I have an appointment at the citizens' office.",
+    "introducedOnDay": 75
+  },
+  {
+    "id": "w-hard-100",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Antrag",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Anträge",
+    "forms": [
+      "Antrag",
+      "Anträge",
+      "Anträgen"
+    ],
+    "translation": "application (form), request",
+    "altTranslations": [],
+    "ipa": "/ˈanˌtraːk/",
+    "pronunciationHint": "AN-trahk; the final 'g' is a 'k'",
+    "exampleDe": "Den Antrag können Sie auch online stellen.",
+    "exampleEn": "You can also submit the application online.",
+    "introducedOnDay": 75
+  },
+  {
+    "id": "w-hard-101",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Anmeldung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Anmeldungen",
+    "forms": [
+      "Anmeldung",
+      "Anmeldungen"
+    ],
+    "translation": "registration",
+    "altTranslations": [
+      "sign-up"
+    ],
+    "ipa": "/ˈanˌmɛldʊŋ/",
+    "pronunciationHint": "AN-mel-doong; stress on 'an'",
+    "exampleDe": "Für die Anmeldung brauchen Sie Ihren Pass und den Mietvertrag.",
+    "exampleEn": "For the registration you need your passport and the tenancy agreement.",
+    "introducedOnDay": 75
+  },
+  {
+    "id": "w-hard-102",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Formular",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Formulare",
+    "forms": [
+      "Formular",
+      "Formulare",
+      "Formularen"
+    ],
+    "translation": "form",
+    "altTranslations": [],
+    "ipa": "/fɔrmuˈlaːɐ̯/",
+    "pronunciationHint": "for-moo-LAHR; stress on the last syllable",
+    "exampleDe": "Bitte füllen Sie dieses Formular aus.",
+    "exampleEn": "Please fill in this form.",
+    "introducedOnDay": 75
+  },
+  {
+    "id": "w-hard-103",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Behörde",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Behörden",
+    "forms": [
+      "Behörde",
+      "Behörden"
+    ],
+    "translation": "authority, government office",
+    "altTranslations": [
+      "agency"
+    ],
+    "ipa": "/bəˈhøːɐ̯də/",
+    "pronunciationHint": "buh-HÖR-duh",
+    "exampleDe": "Bei der Behörde muss man oft lange warten.",
+    "exampleEn": "At the authorities you often have to wait a long time.",
+    "introducedOnDay": 75
+  },
+  {
+    "id": "w-hard-104",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Unterschrift",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Unterschriften",
+    "forms": [
+      "Unterschrift",
+      "Unterschriften"
+    ],
+    "translation": "signature",
+    "altTranslations": [],
+    "ipa": "/ˈʊntɐˌʃrɪft/",
+    "pronunciationHint": "OON-tuh-shrift",
+    "exampleDe": "Hier fehlt noch Ihre Unterschrift.",
+    "exampleEn": "Your signature is still missing here.",
+    "introducedOnDay": 75
+  },
+  {
+    "id": "w-hard-105",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "ausfüllen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "ausfüllen",
+      "füllt aus",
+      "fülle aus",
+      "füllst aus",
+      "füllen aus",
+      "ausgefüllt",
+      "füllte aus",
+      "auszufüllen",
+      "fülle",
+      "füllst",
+      "füllt"
+    ],
+    "translation": "to fill in (a form)",
+    "altTranslations": [
+      "to fill out",
+      "to complete"
+    ],
+    "ipa": "/ˈaʊ̯sˌfʏlən/",
+    "pronunciationHint": "OWS-fül-len; stress on 'aus'",
+    "exampleDe": "Haben Sie das Formular schon ausgefüllt?",
+    "exampleEn": "Have you already filled in the form?",
+    "introducedOnDay": 75
+  },
+  {
+    "id": "w-hard-106",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Ausweis",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ausweise",
+    "forms": [
+      "Ausweis",
+      "Ausweise",
+      "Ausweisen"
+    ],
+    "translation": "ID card",
+    "altTranslations": [
+      "identity card",
+      "pass"
+    ],
+    "ipa": "/ˈaʊ̯sˌvaɪ̯s/",
+    "pronunciationHint": "OWS-vice; 'w' = 'v'",
+    "exampleDe": "Bitte zeigen Sie mir Ihren Ausweis.",
+    "exampleEn": "Please show me your ID card.",
+    "introducedOnDay": 76
+  },
+  {
+    "id": "w-hard-107",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Gebühr",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Gebühren",
+    "forms": [
+      "Gebühr",
+      "Gebühren"
+    ],
+    "translation": "fee, charge",
+    "altTranslations": [],
+    "ipa": "/ɡəˈbyːɐ̯/",
+    "pronunciationHint": "guh-BÜR; stress on 'bühr'",
+    "exampleDe": "Die Gebühr für den neuen Pass beträgt 70 Euro.",
+    "exampleEn": "The fee for the new passport is 70 euros.",
+    "introducedOnDay": 76
+  },
+  {
+    "id": "w-hard-108",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Frist",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Fristen",
+    "forms": [
+      "Frist",
+      "Fristen"
+    ],
+    "translation": "deadline, time limit",
+    "altTranslations": [
+      "period"
+    ],
+    "ipa": "/frɪst/",
+    "pronunciationHint": "'frist'",
+    "exampleDe": "Die Frist für die Anmeldung endet am Freitag.",
+    "exampleEn": "The deadline for registration ends on Friday.",
+    "introducedOnDay": 76
+  },
+  {
+    "id": "w-hard-109",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "Bescheinigung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Bescheinigungen",
+    "forms": [
+      "Bescheinigung",
+      "Bescheinigungen"
+    ],
+    "translation": "certificate, written confirmation",
+    "altTranslations": [
+      "confirmation"
+    ],
+    "ipa": "/bəˈʃaɪ̯nɪɡʊŋ/",
+    "pronunciationHint": "buh-SHY-ni-goong; stress on 'schei'",
+    "exampleDe": "Ich brauche eine Bescheinigung über meine Adresse.",
+    "exampleEn": "I need a written confirmation of my address.",
+    "introducedOnDay": 76
+  },
+  {
+    "id": "w-hard-110",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "beantragen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "beantragen",
+      "beantrage",
+      "beantragst",
+      "beantragt",
+      "beantragte"
+    ],
+    "translation": "to apply for",
+    "altTranslations": [],
+    "ipa": "/bəˈʔanˌtraːɡn̩/",
+    "pronunciationHint": "buh-AN-trah-gen; stress on 'an'",
+    "exampleDe": "Ich muss einen neuen Reisepass beantragen.",
+    "exampleEn": "I have to apply for a new passport.",
+    "introducedOnDay": 76
+  },
+  {
+    "id": "w-hard-111",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "verlängern",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verlängern",
+      "verlängere",
+      "verlängerst",
+      "verlängert",
+      "verlängerte"
+    ],
+    "translation": "to extend, to renew",
+    "altTranslations": [
+      "to prolong"
+    ],
+    "ipa": "/fɛɐ̯ˈlɛŋɐn/",
+    "pronunciationHint": "fair-LENG-ern; 'ng' as in 'sing'",
+    "exampleDe": "Ich möchte mein Visum verlängern.",
+    "exampleEn": "I would like to extend my visa.",
+    "introducedOnDay": 76
+  },
+  {
+    "id": "w-hard-112",
+    "level": "HARD",
+    "theme": "bureaucracy",
+    "lemma": "zuständig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "zuständig",
+      "zuständige",
+      "zuständigen",
+      "zuständiger",
+      "zuständiges",
+      "zuständigem"
+    ],
+    "translation": "responsible (in charge of)",
+    "altTranslations": [
+      "in charge"
+    ],
+    "ipa": "/ˈtsuːˌʃtɛndɪç/",
+    "pronunciationHint": "TSOO-shten-dish",
+    "exampleDe": "Welches Amt ist für meinen Antrag zuständig?",
+    "exampleEn": "Which office is responsible for my application?",
+    "introducedOnDay": 76
+  },
+  {
+    "id": "w-hard-113",
+    "level": "HARD",
+    "theme": "wishes",
+    "lemma": "Wunsch",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Wünsche",
+    "forms": [
+      "Wunsch",
+      "Wünsche",
+      "Wünschen"
+    ],
+    "translation": "wish",
+    "altTranslations": [
+      "desire"
+    ],
+    "ipa": "/vʊnʃ/",
+    "pronunciationHint": "'voonsh'; 'w' = 'v'",
+    "exampleDe": "Mein größter Wunsch ist eine Reise nach Japan.",
+    "exampleEn": "My biggest wish is a trip to Japan.",
+    "introducedOnDay": 77
+  },
+  {
+    "id": "w-hard-114",
+    "level": "HARD",
+    "theme": "wishes",
+    "lemma": "Traum",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Träume",
+    "forms": [
+      "Traum",
+      "Träume",
+      "Träumen"
+    ],
+    "translation": "dream",
+    "altTranslations": [],
+    "ipa": "/traʊ̯m/",
+    "pronunciationHint": "'trowm', with 'au' as in 'cow'",
+    "exampleDe": "Ein eigenes Café ist mein Traum.",
+    "exampleEn": "My own café is my dream.",
+    "introducedOnDay": 77
+  },
+  {
+    "id": "w-hard-115",
+    "level": "HARD",
+    "theme": "wishes",
+    "lemma": "Möglichkeit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Möglichkeiten",
+    "forms": [
+      "Möglichkeit",
+      "Möglichkeiten"
+    ],
+    "translation": "possibility, opportunity",
+    "altTranslations": [
+      "chance",
+      "option"
+    ],
+    "ipa": "/ˈmøːklɪçkaɪ̯t/",
+    "pronunciationHint": "MÖK-lish-kite; long 'ö'",
+    "exampleDe": "In Berlin gibt es viele Möglichkeiten, Deutsch zu lernen.",
+    "exampleEn": "In Berlin there are many opportunities to learn German.",
+    "introducedOnDay": 77
+  },
+  {
+    "id": "w-hard-116",
+    "level": "HARD",
+    "theme": "wishes",
+    "lemma": "werden",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "werden",
+      "werde",
+      "wirst",
+      "wird",
+      "werdet",
+      "wurde",
+      "wurden",
+      "geworden",
+      "würde",
+      "würdest",
+      "würden"
+    ],
+    "translation": "to become; will (future), would (with würde)",
+    "altTranslations": [
+      "to get"
+    ],
+    "ipa": "/ˈveːɐ̯dn̩/",
+    "pronunciationHint": "VAIR-den; 'w' = 'v'",
+    "exampleDe": "Ich würde gern im Ausland arbeiten.",
+    "exampleEn": "I would like to work abroad.",
+    "introducedOnDay": 77
+  },
+  {
+    "id": "w-hard-117",
+    "level": "HARD",
+    "theme": "wishes",
+    "lemma": "gewinnen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "gewinnen",
+      "gewinne",
+      "gewinnst",
+      "gewinnt",
+      "gewann",
+      "gewonnen"
+    ],
+    "translation": "to win",
+    "altTranslations": [],
+    "ipa": "/ɡəˈvɪnən/",
+    "pronunciationHint": "guh-VIN-nen; stress on 'win'",
+    "exampleDe": "Wenn ich im Lotto gewinnen würde, würde ich ein Haus kaufen.",
+    "exampleEn": "If I won the lottery, I would buy a house.",
+    "introducedOnDay": 77
+  },
+  {
+    "id": "w-hard-118",
+    "level": "HARD",
+    "theme": "wishes",
+    "lemma": "lieber",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "lieber"
+    ],
+    "translation": "rather, preferably",
+    "altTranslations": [
+      "prefer"
+    ],
+    "ipa": "/ˈliːbɐ/",
+    "pronunciationHint": "LEE-buh",
+    "exampleDe": "Ich hätte lieber einen Tee als einen Kaffee.",
+    "exampleEn": "I would rather have a tea than a coffee.",
+    "introducedOnDay": 77
+  },
+  {
+    "id": "w-hard-119",
+    "level": "HARD",
+    "theme": "wishes",
+    "lemma": "unbedingt",
+    "article": null,
+    "partOfSpeech": "ADVERB",
+    "plural": null,
+    "forms": [
+      "unbedingt"
+    ],
+    "translation": "absolutely, definitely",
+    "altTranslations": [
+      "by all means"
+    ],
+    "ipa": "/ˈʊnbədɪŋt/",
+    "pronunciationHint": "OON-buh-dinkt",
+    "exampleDe": "Diesen Film musst du unbedingt sehen!",
+    "exampleEn": "You absolutely must see this film!",
+    "introducedOnDay": 77
+  },
+  {
+    "id": "w-hard-120",
+    "level": "HARD",
+    "theme": "advice",
+    "lemma": "Ratschlag",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ratschläge",
+    "forms": [
+      "Ratschlag",
+      "Ratschläge",
+      "Ratschlägen"
+    ],
+    "translation": "piece of advice",
+    "altTranslations": [
+      "tip"
+    ],
+    "ipa": "/ˈraːtˌʃlaːk/",
+    "pronunciationHint": "RAHT-shlahk",
+    "exampleDe": "Danke für deinen Ratschlag!",
+    "exampleEn": "Thanks for your advice!",
+    "introducedOnDay": 78
+  },
+  {
+    "id": "w-hard-121",
+    "level": "HARD",
+    "theme": "advice",
+    "lemma": "Vorschlag",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Vorschläge",
+    "forms": [
+      "Vorschlag",
+      "Vorschläge",
+      "Vorschlägen"
+    ],
+    "translation": "suggestion, proposal",
+    "altTranslations": [],
+    "ipa": "/ˈfoːɐ̯ˌʃlaːk/",
+    "pronunciationHint": "FOR-shlahk; 'v' = 'f'",
+    "exampleDe": "Hast du einen besseren Vorschlag?",
+    "exampleEn": "Do you have a better suggestion?",
+    "introducedOnDay": 78
+  },
+  {
+    "id": "w-hard-122",
+    "level": "HARD",
+    "theme": "advice",
+    "lemma": "Entscheidung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Entscheidungen",
+    "forms": [
+      "Entscheidung",
+      "Entscheidungen"
+    ],
+    "translation": "decision",
+    "altTranslations": [],
+    "ipa": "/ɛntˈʃaɪ̯dʊŋ/",
+    "pronunciationHint": "ent-SHY-doong; stress on 'schei'",
+    "exampleDe": "Das war die richtige Entscheidung.",
+    "exampleEn": "That was the right decision.",
+    "introducedOnDay": 78
+  },
+  {
+    "id": "w-hard-123",
+    "level": "HARD",
+    "theme": "advice",
+    "lemma": "empfehlen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "empfehlen",
+      "empfehle",
+      "empfiehlst",
+      "empfiehlt",
+      "empfahl",
+      "empfohlen"
+    ],
+    "translation": "to recommend",
+    "altTranslations": [],
+    "ipa": "/ɛmˈpfeːlən/",
+    "pronunciationHint": "em-PFAY-len; say the 'pf' together",
+    "exampleDe": "Können Sie mir ein gutes Restaurant empfehlen?",
+    "exampleEn": "Can you recommend a good restaurant?",
+    "introducedOnDay": 78
+  },
+  {
+    "id": "w-hard-124",
+    "level": "HARD",
+    "theme": "advice",
+    "lemma": "vorschlagen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "vorschlagen",
+      "schlägt vor",
+      "schlage vor",
+      "schlägst vor",
+      "schlagen vor",
+      "vorgeschlagen",
+      "schlug vor",
+      "vorzuschlagen",
+      "schlage",
+      "schlägst",
+      "schlägt"
+    ],
+    "translation": "to suggest, to propose",
+    "altTranslations": [],
+    "ipa": "/ˈfoːɐ̯ˌʃlaːɡn̩/",
+    "pronunciationHint": "FOR-shlah-gen; stress on 'vor'",
+    "exampleDe": "Ich schlage vor, dass wir morgen weitermachen.",
+    "exampleEn": "I suggest that we continue tomorrow.",
+    "introducedOnDay": 78
+  },
+  {
+    "id": "w-hard-125",
+    "level": "HARD",
+    "theme": "advice",
+    "lemma": "sich entscheiden",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "entscheiden",
+      "entscheide",
+      "entscheidest",
+      "entscheidet",
+      "entschied",
+      "entschieden"
+    ],
+    "translation": "to decide",
+    "altTranslations": [
+      "to make up one's mind"
+    ],
+    "ipa": "/zɪç ɛntˈʃaɪ̯dn̩/",
+    "pronunciationHint": "zish ent-SHY-den",
+    "exampleDe": "Ich kann mich nicht entscheiden: Pizza oder Pasta?",
+    "exampleEn": "I can't decide: pizza or pasta?",
+    "introducedOnDay": 78
+  },
+  {
+    "id": "w-hard-126",
+    "level": "HARD",
+    "theme": "advice",
+    "lemma": "an deiner Stelle",
+    "article": null,
+    "partOfSpeech": "PHRASE",
+    "plural": null,
+    "forms": [
+      "an deiner Stelle",
+      "an Ihrer Stelle",
+      "an seiner Stelle",
+      "an ihrer Stelle"
+    ],
+    "translation": "if I were you (literally: in your place)",
+    "altTranslations": [
+      "in your place"
+    ],
+    "ipa": "/an ˈdaɪ̯nɐ ˈʃtɛlə/",
+    "pronunciationHint": "un DY-nuh SHTEL-luh",
+    "exampleDe": "An deiner Stelle würde ich den Job annehmen.",
+    "exampleEn": "If I were you, I would take the job.",
+    "introducedOnDay": 78
+  },
+  {
+    "id": "w-hard-127",
+    "level": "HARD",
+    "theme": "personality",
+    "lemma": "Eigenschaft",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Eigenschaften",
+    "forms": [
+      "Eigenschaft",
+      "Eigenschaften"
+    ],
+    "translation": "quality, characteristic",
+    "altTranslations": [
+      "trait"
+    ],
+    "ipa": "/ˈaɪ̯ɡn̩ʃaft/",
+    "pronunciationHint": "EYE-gen-shaft",
+    "exampleDe": "Welche Eigenschaften sind für dich in einer Freundschaft wichtig?",
+    "exampleEn": "Which qualities are important to you in a friendship?",
+    "introducedOnDay": 79
+  },
+  {
+    "id": "w-hard-128",
+    "level": "HARD",
+    "theme": "personality",
+    "lemma": "Persönlichkeit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Persönlichkeiten",
+    "forms": [
+      "Persönlichkeit",
+      "Persönlichkeiten"
+    ],
+    "translation": "personality",
+    "altTranslations": [],
+    "ipa": "/pɛrˈzøːnlɪçkaɪ̯t/",
+    "pronunciationHint": "pair-ZÖN-lish-kite; stress on 'sön'",
+    "exampleDe": "Sie hat eine starke Persönlichkeit.",
+    "exampleEn": "She has a strong personality.",
+    "introducedOnDay": 79
+  },
+  {
+    "id": "w-hard-129",
+    "level": "HARD",
+    "theme": "personality",
+    "lemma": "Charakter",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Charaktere",
+    "forms": [
+      "Charakter",
+      "Charaktere",
+      "Charakteren"
+    ],
+    "translation": "character",
+    "altTranslations": [
+      "nature"
+    ],
+    "ipa": "/kaˈraktɐ/",
+    "pronunciationHint": "ka-RAK-tuh; here 'ch' sounds like 'k'",
+    "exampleDe": "Mein Bruder hat einen ruhigen Charakter.",
+    "exampleEn": "My brother has a calm character.",
+    "introducedOnDay": 79
+  },
+  {
+    "id": "w-hard-130",
+    "level": "HARD",
+    "theme": "personality",
+    "lemma": "zuverlässig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "zuverlässig",
+      "zuverlässige",
+      "zuverlässigen",
+      "zuverlässiger",
+      "zuverlässiges",
+      "zuverlässigem"
+    ],
+    "translation": "reliable",
+    "altTranslations": [
+      "dependable"
+    ],
+    "ipa": "/ˈtsuːfɛɐ̯ˌlɛsɪç/",
+    "pronunciationHint": "TSOO-fair-les-sish",
+    "exampleDe": "Wir suchen einen zuverlässigen Babysitter.",
+    "exampleEn": "We are looking for a reliable babysitter.",
+    "introducedOnDay": 79
+  },
+  {
+    "id": "w-hard-131",
+    "level": "HARD",
+    "theme": "personality",
+    "lemma": "neugierig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "neugierig",
+      "neugierige",
+      "neugierigen",
+      "neugieriger",
+      "neugieriges",
+      "neugierigem"
+    ],
+    "translation": "curious",
+    "altTranslations": [
+      "nosy"
+    ],
+    "ipa": "/ˈnɔʏ̯ˌɡiːrɪç/",
+    "pronunciationHint": "NOY-gee-rish; 'eu' as in 'boy'",
+    "exampleDe": "Kinder sind von Natur aus neugierig.",
+    "exampleEn": "Children are curious by nature.",
+    "introducedOnDay": 79
+  },
+  {
+    "id": "w-hard-132",
+    "level": "HARD",
+    "theme": "personality",
+    "lemma": "geduldig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "geduldig",
+      "geduldige",
+      "geduldigen",
+      "geduldiger",
+      "geduldiges",
+      "geduldigem"
+    ],
+    "translation": "patient",
+    "altTranslations": [],
+    "ipa": "/ɡəˈdʊldɪç/",
+    "pronunciationHint": "guh-DOOL-dish",
+    "exampleDe": "Unsere Lehrerin ist sehr geduldig.",
+    "exampleEn": "Our teacher is very patient.",
+    "introducedOnDay": 79
+  },
+  {
+    "id": "w-hard-133",
+    "level": "HARD",
+    "theme": "personality",
+    "lemma": "höflich",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "höflich",
+      "höfliche",
+      "höflichen",
+      "höflicher",
+      "höfliches",
+      "höflichem"
+    ],
+    "translation": "polite",
+    "altTranslations": [
+      "courteous"
+    ],
+    "ipa": "/ˈhøːflɪç/",
+    "pronunciationHint": "HÖF-lish; long 'ö'",
+    "exampleDe": "Am Telefon ist er immer sehr höflich.",
+    "exampleEn": "He is always very polite on the phone.",
+    "introducedOnDay": 79
+  },
+  {
+    "id": "w-hard-134",
+    "level": "HARD",
+    "theme": "education",
+    "lemma": "Ausbildung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ausbildungen",
+    "forms": [
+      "Ausbildung",
+      "Ausbildungen"
+    ],
+    "translation": "vocational training, apprenticeship",
+    "altTranslations": [
+      "training",
+      "education"
+    ],
+    "ipa": "/ˈaʊ̯sˌbɪldʊŋ/",
+    "pronunciationHint": "OWS-bil-doong",
+    "exampleDe": "Er macht eine Ausbildung als Elektriker.",
+    "exampleEn": "He is doing an apprenticeship as an electrician.",
+    "introducedOnDay": 80
+  },
+  {
+    "id": "w-hard-135",
+    "level": "HARD",
+    "theme": "education",
+    "lemma": "Studium",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Studien",
+    "forms": [
+      "Studium",
+      "Studien"
+    ],
+    "translation": "university studies, degree course",
+    "altTranslations": [
+      "studies"
+    ],
+    "ipa": "/ˈʃtuːdi̯ʊm/",
+    "pronunciationHint": "SHTOO-dee-oom",
+    "exampleDe": "Nach dem Studium möchte ich im Ausland arbeiten.",
+    "exampleEn": "After my degree I would like to work abroad.",
+    "introducedOnDay": 80
+  },
+  {
+    "id": "w-hard-136",
+    "level": "HARD",
+    "theme": "education",
+    "lemma": "Weiterbildung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Weiterbildungen",
+    "forms": [
+      "Weiterbildung",
+      "Weiterbildungen"
+    ],
+    "translation": "further training",
+    "altTranslations": [
+      "professional development"
+    ],
+    "ipa": "/ˈvaɪ̯tɐˌbɪldʊŋ/",
+    "pronunciationHint": "VY-tuh-bil-doong",
+    "exampleDe": "Die Firma bezahlt meine Weiterbildung.",
+    "exampleEn": "The company pays for my further training.",
+    "introducedOnDay": 80
+  },
+  {
+    "id": "w-hard-137",
+    "level": "HARD",
+    "theme": "education",
+    "lemma": "Abschluss",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Abschlüsse",
+    "forms": [
+      "Abschluss",
+      "Abschlüsse",
+      "Abschlüssen"
+    ],
+    "translation": "degree, qualification; completion",
+    "altTranslations": [
+      "diploma"
+    ],
+    "ipa": "/ˈapˌʃlʊs/",
+    "pronunciationHint": "AP-shlooss; stress on 'ab'",
+    "exampleDe": "Welchen Abschluss haben Sie?",
+    "exampleEn": "What qualification do you have?",
+    "introducedOnDay": 80
+  },
+  {
+    "id": "w-hard-138",
+    "level": "HARD",
+    "theme": "education",
+    "lemma": "Zeugnis",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Zeugnisse",
+    "forms": [
+      "Zeugnis",
+      "Zeugnisse",
+      "Zeugnissen"
+    ],
+    "translation": "certificate; school report; job reference",
+    "altTranslations": [
+      "report card",
+      "reference"
+    ],
+    "ipa": "/ˈtsɔʏ̯knɪs/",
+    "pronunciationHint": "TSOYK-nis; 'eu' as in 'boy'",
+    "exampleDe": "Bitte schicken Sie Ihre Zeugnisse mit der Bewerbung.",
+    "exampleEn": "Please send your certificates with the application.",
+    "introducedOnDay": 80
+  },
+  {
+    "id": "w-hard-139",
+    "level": "HARD",
+    "theme": "education",
+    "lemma": "studieren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "studieren",
+      "studiere",
+      "studierst",
+      "studiert",
+      "studierte"
+    ],
+    "translation": "to study (at university)",
+    "altTranslations": [],
+    "ipa": "/ʃtuˈdiːrən/",
+    "pronunciationHint": "shtoo-DEE-ren",
+    "exampleDe": "Meine Schwester studiert Medizin in Wien.",
+    "exampleEn": "My sister is studying medicine in Vienna.",
+    "introducedOnDay": 80
+  },
+  {
+    "id": "w-hard-140",
+    "level": "HARD",
+    "theme": "education",
+    "lemma": "sich vorbereiten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "vorbereiten",
+      "bereitet vor",
+      "bereite vor",
+      "bereitest vor",
+      "bereiten vor",
+      "vorbereitet",
+      "bereitete vor",
+      "vorzubereiten",
+      "bereite",
+      "bereitest",
+      "bereitet"
+    ],
+    "translation": "to prepare (oneself)",
+    "altTranslations": [
+      "to get ready"
+    ],
+    "ipa": "/zɪç ˈfoːɐ̯bəˌraɪ̯tn̩/",
+    "pronunciationHint": "zish FOR-buh-ry-ten; stress on 'vor'",
+    "exampleDe": "Ich bereite mich auf die Prüfung vor.",
+    "exampleEn": "I am preparing for the exam.",
+    "introducedOnDay": 80
+  },
+  {
+    "id": "w-hard-141",
+    "level": "HARD",
+    "theme": "flat hunting",
+    "lemma": "Vermieter",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Vermieter",
+    "forms": [
+      "Vermieter",
+      "Vermietern",
+      "Vermieterin",
+      "Vermieterinnen"
+    ],
+    "translation": "landlord",
+    "altTranslations": [
+      "landlady"
+    ],
+    "ipa": "/fɛɐ̯ˈmiːtɐ/",
+    "pronunciationHint": "fair-MEE-tuh",
+    "exampleDe": "Der Vermieter hat die Heizung repariert.",
+    "exampleEn": "The landlord repaired the heating.",
+    "introducedOnDay": 81
+  },
+  {
+    "id": "w-hard-142",
+    "level": "HARD",
+    "theme": "flat hunting",
+    "lemma": "Kaution",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kautionen",
+    "forms": [
+      "Kaution",
+      "Kautionen"
+    ],
+    "translation": "deposit",
+    "altTranslations": [
+      "security deposit"
+    ],
+    "ipa": "/kaʊ̯ˈtsi̯oːn/",
+    "pronunciationHint": "kow-TSYOHN; stress on the last syllable",
+    "exampleDe": "Die Kaution beträgt drei Monatsmieten.",
+    "exampleEn": "The deposit is three months' rent.",
+    "introducedOnDay": 81
+  },
+  {
+    "id": "w-hard-143",
+    "level": "HARD",
+    "theme": "flat hunting",
+    "lemma": "Anzeige",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Anzeigen",
+    "forms": [
+      "Anzeige",
+      "Anzeigen"
+    ],
+    "translation": "advertisement (classified ad)",
+    "altTranslations": [
+      "ad",
+      "listing"
+    ],
+    "ipa": "/ˈanˌtsaɪ̯ɡə/",
+    "pronunciationHint": "AN-tsy-guh",
+    "exampleDe": "Ich habe die Wohnung über eine Anzeige im Internet gefunden.",
+    "exampleEn": "I found the flat through an ad on the internet.",
+    "introducedOnDay": 81
+  },
+  {
+    "id": "w-hard-144",
+    "level": "HARD",
+    "theme": "flat hunting",
+    "lemma": "Lage",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Lagen",
+    "forms": [
+      "Lage",
+      "Lagen"
+    ],
+    "translation": "location; situation",
+    "altTranslations": [
+      "position"
+    ],
+    "ipa": "/ˈlaːɡə/",
+    "pronunciationHint": "LAH-guh",
+    "exampleDe": "Die Wohnung ist klein, aber die Lage ist perfekt.",
+    "exampleEn": "The flat is small, but the location is perfect.",
+    "introducedOnDay": 81
+  },
+  {
+    "id": "w-hard-145",
+    "level": "HARD",
+    "theme": "flat hunting",
+    "lemma": "besichtigen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "besichtigen",
+      "besichtige",
+      "besichtigst",
+      "besichtigt",
+      "besichtigte"
+    ],
+    "translation": "to view, to visit (a place)",
+    "altTranslations": [
+      "to inspect"
+    ],
+    "ipa": "/bəˈzɪçtɪɡn̩/",
+    "pronunciationHint": "buh-ZISH-ti-gen",
+    "exampleDe": "Können wir die Wohnung am Samstag besichtigen?",
+    "exampleEn": "Can we view the flat on Saturday?",
+    "introducedOnDay": 81
+  },
+  {
+    "id": "w-hard-146",
+    "level": "HARD",
+    "theme": "flat hunting",
+    "lemma": "möbliert",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "möbliert",
+      "möblierte",
+      "möblierten",
+      "möblierter",
+      "möbliertes",
+      "möbliertem"
+    ],
+    "translation": "furnished",
+    "altTranslations": [],
+    "ipa": "/møˈbliːɐ̯t/",
+    "pronunciationHint": "mö-BLEERT",
+    "exampleDe": "Ich suche ein möbliertes Zimmer für sechs Monate.",
+    "exampleEn": "I am looking for a furnished room for six months.",
+    "introducedOnDay": 81
+  },
+  {
+    "id": "w-hard-147",
+    "level": "HARD",
+    "theme": "healthy living",
+    "lemma": "Gesundheit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Gesundheit"
+    ],
+    "translation": "health",
+    "altTranslations": [],
+    "ipa": "/ɡəˈzʊnthaɪ̯t/",
+    "pronunciationHint": "guh-ZOONT-hite",
+    "exampleDe": "Schlaf ist wichtig für die Gesundheit.",
+    "exampleEn": "Sleep is important for your health.",
+    "introducedOnDay": 82
+  },
+  {
+    "id": "w-hard-148",
+    "level": "HARD",
+    "theme": "healthy living",
+    "lemma": "Ernährung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Ernährung"
+    ],
+    "translation": "diet, nutrition",
+    "altTranslations": [
+      "food"
+    ],
+    "ipa": "/ɛɐ̯ˈnɛːrʊŋ/",
+    "pronunciationHint": "air-NAIR-oong",
+    "exampleDe": "Eine gesunde Ernährung hat viel Gemüse.",
+    "exampleEn": "A healthy diet has lots of vegetables.",
+    "introducedOnDay": 82
+  },
+  {
+    "id": "w-hard-149",
+    "level": "HARD",
+    "theme": "healthy living",
+    "lemma": "Gewohnheit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Gewohnheiten",
+    "forms": [
+      "Gewohnheit",
+      "Gewohnheiten"
+    ],
+    "translation": "habit",
+    "altTranslations": [
+      "custom"
+    ],
+    "ipa": "/ɡəˈvoːnhaɪ̯t/",
+    "pronunciationHint": "guh-VOHN-hite; 'w' = 'v'",
+    "exampleDe": "Jeden Morgen zu joggen ist eine gute Gewohnheit.",
+    "exampleEn": "Jogging every morning is a good habit.",
+    "introducedOnDay": 82
+  },
+  {
+    "id": "w-hard-150",
+    "level": "HARD",
+    "theme": "healthy living",
+    "lemma": "sich bewegen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "bewegen",
+      "bewege",
+      "bewegst",
+      "bewegt",
+      "bewegte"
+    ],
+    "translation": "to move, to exercise",
+    "altTranslations": [
+      "to be active"
+    ],
+    "ipa": "/zɪç bəˈveːɡn̩/",
+    "pronunciationHint": "zish buh-VAY-gen",
+    "exampleDe": "Ich versuche, mich jeden Tag eine Stunde zu bewegen.",
+    "exampleEn": "I try to be active for an hour every day.",
+    "introducedOnDay": 82
+  },
+  {
+    "id": "w-hard-151",
+    "level": "HARD",
+    "theme": "healthy living",
+    "lemma": "verzichten auf",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "verzichten",
+      "verzichte",
+      "verzichtest",
+      "verzichtet",
+      "verzichtete"
+    ],
+    "translation": "to do without, to give up",
+    "altTranslations": [
+      "to renounce"
+    ],
+    "ipa": "/fɛɐ̯ˈtsɪçtn̩ aʊ̯f/",
+    "pronunciationHint": "fair-TSISH-ten owf",
+    "exampleDe": "Im Januar verzichte ich auf Süßigkeiten.",
+    "exampleEn": "In January I give up sweets.",
+    "introducedOnDay": 82
+  },
+  {
+    "id": "w-hard-152",
+    "level": "HARD",
+    "theme": "healthy living",
+    "lemma": "regelmäßig",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "regelmäßig",
+      "regelmäßige",
+      "regelmäßigen",
+      "regelmäßiger",
+      "regelmäßiges",
+      "regelmäßigem"
+    ],
+    "translation": "regular, regularly",
+    "altTranslations": [],
+    "ipa": "/ˈreːɡl̩ˌmɛːsɪç/",
+    "pronunciationHint": "RAY-gel-may-sish",
+    "exampleDe": "Sie geht regelmäßig schwimmen.",
+    "exampleEn": "She goes swimming regularly.",
+    "introducedOnDay": 82
+  },
+  {
+    "id": "w-hard-153",
+    "level": "HARD",
+    "theme": "volunteering",
+    "lemma": "Gesellschaft",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Gesellschaften",
+    "forms": [
+      "Gesellschaft",
+      "Gesellschaften"
+    ],
+    "translation": "society; company (firm)",
+    "altTranslations": [
+      "community"
+    ],
+    "ipa": "/ɡəˈzɛlʃaft/",
+    "pronunciationHint": "guh-ZEL-shaft",
+    "exampleDe": "Ehrenamt ist wichtig für die Gesellschaft.",
+    "exampleEn": "Volunteering is important for society.",
+    "introducedOnDay": 83
+  },
+  {
+    "id": "w-hard-154",
+    "level": "HARD",
+    "theme": "volunteering",
+    "lemma": "Ehrenamt",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ehrenämter",
+    "forms": [
+      "Ehrenamt",
+      "Ehrenämter",
+      "Ehrenämtern"
+    ],
+    "translation": "voluntary work, volunteer role",
+    "altTranslations": [
+      "volunteering"
+    ],
+    "ipa": "/ˈeːrənˌʔamt/",
+    "pronunciationHint": "AIR-en-amt",
+    "exampleDe": "Sie arbeitet im Ehrenamt bei der Tafel.",
+    "exampleEn": "She volunteers at the food bank.",
+    "introducedOnDay": 83
+  },
+  {
+    "id": "w-hard-155",
+    "level": "HARD",
+    "theme": "volunteering",
+    "lemma": "Verein",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Vereine",
+    "forms": [
+      "Verein",
+      "Vereine",
+      "Vereinen"
+    ],
+    "translation": "club, association",
+    "altTranslations": [
+      "society"
+    ],
+    "ipa": "/fɛɐ̯ˈʔaɪ̯n/",
+    "pronunciationHint": "fair-INE; 'v' = 'f'",
+    "exampleDe": "Mein Sohn spielt Fußball in einem Verein.",
+    "exampleEn": "My son plays football in a club.",
+    "introducedOnDay": 83
+  },
+  {
+    "id": "w-hard-156",
+    "level": "HARD",
+    "theme": "volunteering",
+    "lemma": "Mitglied",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Mitglieder",
+    "forms": [
+      "Mitglied",
+      "Mitglieder",
+      "Mitgliedern"
+    ],
+    "translation": "member",
+    "altTranslations": [],
+    "ipa": "/ˈmɪtˌɡliːt/",
+    "pronunciationHint": "MIT-gleet",
+    "exampleDe": "Der Verein hat über hundert Mitglieder.",
+    "exampleEn": "The club has over a hundred members.",
+    "introducedOnDay": 83
+  },
+  {
+    "id": "w-hard-157",
+    "level": "HARD",
+    "theme": "volunteering",
+    "lemma": "sich engagieren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "engagieren",
+      "engagiere",
+      "engagierst",
+      "engagiert",
+      "engagierte"
+    ],
+    "translation": "to get involved, to be committed",
+    "altTranslations": [
+      "to volunteer"
+    ],
+    "ipa": "/zɪç ɑ̃ɡaˈʒiːrən/",
+    "pronunciationHint": "zish ahn-gah-ZHEE-ren; soft 'g' as in 'measure'",
+    "exampleDe": "Viele Jugendliche engagieren sich für die Umwelt.",
+    "exampleEn": "Many young people get involved in protecting the environment.",
+    "introducedOnDay": 83
+  },
+  {
+    "id": "w-hard-158",
+    "level": "HARD",
+    "theme": "volunteering",
+    "lemma": "unterstützen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "unterstützen",
+      "unterstütze",
+      "unterstützt",
+      "unterstützte"
+    ],
+    "translation": "to support",
+    "altTranslations": [
+      "to help"
+    ],
+    "ipa": "/ʊntɐˈʃtʏtsn̩/",
+    "pronunciationHint": "oon-tuh-SHTÜT-sen; stress on 'stüt'",
+    "exampleDe": "Meine Eltern unterstützen mich bei meinem Studium.",
+    "exampleEn": "My parents support me in my studies.",
+    "introducedOnDay": 83
+  },
+  {
+    "id": "w-hard-159",
+    "level": "HARD",
+    "theme": "complaints",
+    "lemma": "Beschwerde",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Beschwerden",
+    "forms": [
+      "Beschwerde",
+      "Beschwerden"
+    ],
+    "translation": "complaint",
+    "altTranslations": [],
+    "ipa": "/bəˈʃveːɐ̯də/",
+    "pronunciationHint": "buh-SHVAIR-duh",
+    "exampleDe": "Ich möchte eine Beschwerde schreiben.",
+    "exampleEn": "I would like to write a complaint.",
+    "introducedOnDay": 84
+  },
+  {
+    "id": "w-hard-160",
+    "level": "HARD",
+    "theme": "complaints",
+    "lemma": "Lieferung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Lieferungen",
+    "forms": [
+      "Lieferung",
+      "Lieferungen"
+    ],
+    "translation": "delivery",
+    "altTranslations": [
+      "shipment"
+    ],
+    "ipa": "/ˈliːfərʊŋ/",
+    "pronunciationHint": "LEE-fuh-roong",
+    "exampleDe": "Die Lieferung ist zwei Wochen zu spät gekommen.",
+    "exampleEn": "The delivery came two weeks late.",
+    "introducedOnDay": 84
+  },
+  {
+    "id": "w-hard-161",
+    "level": "HARD",
+    "theme": "complaints",
+    "lemma": "Schaden",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Schäden",
+    "forms": [
+      "Schaden",
+      "Schäden"
+    ],
+    "translation": "damage",
+    "altTranslations": [
+      "harm"
+    ],
+    "ipa": "/ˈʃaːdn̩/",
+    "pronunciationHint": "SHAH-den",
+    "exampleDe": "Der Schaden am Auto war nicht groß.",
+    "exampleEn": "The damage to the car was not big.",
+    "introducedOnDay": 84
+  },
+  {
+    "id": "w-hard-162",
+    "level": "HARD",
+    "theme": "complaints",
+    "lemma": "Ersatz",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Ersatz"
+    ],
+    "translation": "replacement, compensation",
+    "altTranslations": [
+      "substitute"
+    ],
+    "ipa": "/ɛɐ̯ˈzats/",
+    "pronunciationHint": "air-ZATS",
+    "exampleDe": "Ich hätte gern Ersatz für das kaputte Gerät.",
+    "exampleEn": "I would like a replacement for the broken device.",
+    "introducedOnDay": 84
+  },
+  {
+    "id": "w-hard-163",
+    "level": "HARD",
+    "theme": "complaints",
+    "lemma": "sich beschweren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "beschweren",
+      "beschwere",
+      "beschwerst",
+      "beschwert",
+      "beschwerte"
+    ],
+    "translation": "to complain",
+    "altTranslations": [],
+    "ipa": "/zɪç bəˈʃveːrən/",
+    "pronunciationHint": "zish buh-SHVAIR-en",
+    "exampleDe": "Die Nachbarn haben sich über den Lärm beschwert.",
+    "exampleEn": "The neighbours complained about the noise.",
+    "introducedOnDay": 84
+  },
+  {
+    "id": "w-hard-164",
+    "level": "HARD",
+    "theme": "complaints",
+    "lemma": "reklamieren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "reklamieren",
+      "reklamiere",
+      "reklamierst",
+      "reklamiert",
+      "reklamierte"
+    ],
+    "translation": "to make a complaint about (a product), to return as faulty",
+    "altTranslations": [],
+    "ipa": "/reklaˈmiːrən/",
+    "pronunciationHint": "reh-klah-MEE-ren",
+    "exampleDe": "Ich möchte diese Jacke reklamieren, weil der Reißverschluss kaputt ist.",
+    "exampleEn": "I want to return this jacket because the zip is broken.",
+    "introducedOnDay": 84
+  },
+  {
+    "id": "w-hard-165",
+    "level": "HARD",
+    "theme": "technology",
+    "lemma": "Entwicklung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Entwicklungen",
+    "forms": [
+      "Entwicklung",
+      "Entwicklungen"
+    ],
+    "translation": "development",
+    "altTranslations": [
+      "progress"
+    ],
+    "ipa": "/ɛntˈvɪklʊŋ/",
+    "pronunciationHint": "ent-VIK-loong",
+    "exampleDe": "Die Entwicklung des Smartphones hat alles verändert.",
+    "exampleEn": "The development of the smartphone changed everything.",
+    "introducedOnDay": 85
+  },
+  {
+    "id": "w-hard-166",
+    "level": "HARD",
+    "theme": "technology",
+    "lemma": "Erfindung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Erfindungen",
+    "forms": [
+      "Erfindung",
+      "Erfindungen"
+    ],
+    "translation": "invention",
+    "altTranslations": [],
+    "ipa": "/ɛɐ̯ˈfɪndʊŋ/",
+    "pronunciationHint": "air-FIN-doong",
+    "exampleDe": "Der Buchdruck war eine wichtige Erfindung.",
+    "exampleEn": "Printing was an important invention.",
+    "introducedOnDay": 85
+  },
+  {
+    "id": "w-hard-167",
+    "level": "HARD",
+    "theme": "technology",
+    "lemma": "Technik",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Techniken",
+    "forms": [
+      "Technik",
+      "Techniken"
+    ],
+    "translation": "technology; technique",
+    "altTranslations": [
+      "engineering"
+    ],
+    "ipa": "/ˈtɛçnɪk/",
+    "pronunciationHint": "TECH-nik; soft 'ch' as in 'ich'",
+    "exampleDe": "Mein Opa interessiert sich sehr für Technik.",
+    "exampleEn": "My grandpa is very interested in technology.",
+    "introducedOnDay": 85
+  },
+  {
+    "id": "w-hard-168",
+    "level": "HARD",
+    "theme": "technology",
+    "lemma": "Fortschritt",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "die Fortschritte",
+    "forms": [
+      "Fortschritt",
+      "Fortschritte",
+      "Fortschritten"
+    ],
+    "translation": "progress",
+    "altTranslations": [
+      "advance"
+    ],
+    "ipa": "/ˈfɔrtˌʃrɪt/",
+    "pronunciationHint": "FORT-shrit",
+    "exampleDe": "Du machst große Fortschritte im Deutschen.",
+    "exampleEn": "You are making great progress in German.",
+    "introducedOnDay": 85
+  },
+  {
+    "id": "w-hard-169",
+    "level": "HARD",
+    "theme": "technology",
+    "lemma": "entwickeln",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "entwickeln",
+      "entwickle",
+      "entwickelst",
+      "entwickelt",
+      "entwickelte"
+    ],
+    "translation": "to develop",
+    "altTranslations": [],
+    "ipa": "/ɛntˈvɪkl̩n/",
+    "pronunciationHint": "ent-VIK-eln",
+    "exampleDe": "Das Team entwickelt eine neue App.",
+    "exampleEn": "The team is developing a new app.",
+    "introducedOnDay": 85
+  },
+  {
+    "id": "w-hard-170",
+    "level": "HARD",
+    "theme": "technology",
+    "lemma": "erfinden",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "erfinden",
+      "erfinde",
+      "erfindest",
+      "erfindet",
+      "erfand",
+      "erfunden"
+    ],
+    "translation": "to invent",
+    "altTranslations": [
+      "to make up"
+    ],
+    "ipa": "/ɛɐ̯ˈfɪndn̩/",
+    "pronunciationHint": "air-FIN-den",
+    "exampleDe": "Wer hat das Fahrrad erfunden?",
+    "exampleEn": "Who invented the bicycle?",
+    "introducedOnDay": 85
+  },
+  {
+    "id": "w-hard-171",
+    "level": "HARD",
+    "theme": "culture",
+    "lemma": "Ausstellung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ausstellungen",
+    "forms": [
+      "Ausstellung",
+      "Ausstellungen"
+    ],
+    "translation": "exhibition",
+    "altTranslations": [
+      "show"
+    ],
+    "ipa": "/ˈaʊ̯sˌʃtɛlʊŋ/",
+    "pronunciationHint": "OWS-shtel-loong",
+    "exampleDe": "Die Ausstellung im Museum ist bis Mai geöffnet.",
+    "exampleEn": "The exhibition in the museum is open until May.",
+    "introducedOnDay": 86
+  },
+  {
+    "id": "w-hard-172",
+    "level": "HARD",
+    "theme": "culture",
+    "lemma": "Veranstaltung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Veranstaltungen",
+    "forms": [
+      "Veranstaltung",
+      "Veranstaltungen"
+    ],
+    "translation": "event",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈʔanʃtaltʊŋ/",
+    "pronunciationHint": "fair-AN-shtal-toong",
+    "exampleDe": "Die Veranstaltung beginnt um 19 Uhr.",
+    "exampleEn": "The event starts at 7 pm.",
+    "introducedOnDay": 86
+  },
+  {
+    "id": "w-hard-173",
+    "level": "HARD",
+    "theme": "culture",
+    "lemma": "Kultur",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Kulturen",
+    "forms": [
+      "Kultur",
+      "Kulturen"
+    ],
+    "translation": "culture",
+    "altTranslations": [],
+    "ipa": "/kʊlˈtuːɐ̯/",
+    "pronunciationHint": "kool-TOOR; stress on the last syllable",
+    "exampleDe": "Ich interessiere mich für die Kultur anderer Länder.",
+    "exampleEn": "I am interested in the culture of other countries.",
+    "introducedOnDay": 86
+  },
+  {
+    "id": "w-hard-174",
+    "level": "HARD",
+    "theme": "culture",
+    "lemma": "Eintritt",
+    "article": "der",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Eintritt"
+    ],
+    "translation": "admission, entrance fee",
+    "altTranslations": [
+      "entry"
+    ],
+    "ipa": "/ˈaɪ̯nˌtrɪt/",
+    "pronunciationHint": "INE-trit",
+    "exampleDe": "Der Eintritt ist für Kinder frei.",
+    "exampleEn": "Admission is free for children.",
+    "introducedOnDay": 86
+  },
+  {
+    "id": "w-hard-175",
+    "level": "HARD",
+    "theme": "culture",
+    "lemma": "Publikum",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Publikum"
+    ],
+    "translation": "audience",
+    "altTranslations": [
+      "public"
+    ],
+    "ipa": "/ˈpuːblikʊm/",
+    "pronunciationHint": "POO-blee-koom",
+    "exampleDe": "Das Publikum hat lange applaudiert.",
+    "exampleEn": "The audience applauded for a long time.",
+    "introducedOnDay": 86
+  },
+  {
+    "id": "w-hard-176",
+    "level": "HARD",
+    "theme": "culture",
+    "lemma": "beeindruckend",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "beeindruckend",
+      "beeindruckende",
+      "beeindruckenden",
+      "beeindruckender",
+      "beeindruckendes",
+      "beeindruckendem"
+    ],
+    "translation": "impressive",
+    "altTranslations": [],
+    "ipa": "/bəˈʔaɪ̯nˌdrʊkn̩t/",
+    "pronunciationHint": "buh-INE-drook-ent",
+    "exampleDe": "Die Aussicht vom Turm ist beeindruckend.",
+    "exampleEn": "The view from the tower is impressive.",
+    "introducedOnDay": 86
+  },
+  {
+    "id": "w-hard-177",
+    "level": "HARD",
+    "theme": "money",
+    "lemma": "Konto",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Konten",
+    "forms": [
+      "Konto",
+      "Konten"
+    ],
+    "translation": "bank account",
+    "altTranslations": [
+      "account"
+    ],
+    "ipa": "/ˈkɔnto/",
+    "pronunciationHint": "KON-toh",
+    "exampleDe": "Ich möchte ein Konto eröffnen.",
+    "exampleEn": "I would like to open an account.",
+    "introducedOnDay": 87
+  },
+  {
+    "id": "w-hard-178",
+    "level": "HARD",
+    "theme": "money",
+    "lemma": "Rechnung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Rechnungen",
+    "forms": [
+      "Rechnung",
+      "Rechnungen"
+    ],
+    "translation": "bill, invoice",
+    "altTranslations": [
+      "check"
+    ],
+    "ipa": "/ˈrɛçnʊŋ/",
+    "pronunciationHint": "RECH-noong; soft 'ch' as in 'ich'",
+    "exampleDe": "Die Rechnung kommt per E-Mail.",
+    "exampleEn": "The bill comes by email.",
+    "introducedOnDay": 87
+  },
+  {
+    "id": "w-hard-179",
+    "level": "HARD",
+    "theme": "money",
+    "lemma": "Versicherung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Versicherungen",
+    "forms": [
+      "Versicherung",
+      "Versicherungen"
+    ],
+    "translation": "insurance",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈzɪçərʊŋ/",
+    "pronunciationHint": "fair-ZISH-uh-roong",
+    "exampleDe": "Brauche ich eine Versicherung für mein Fahrrad?",
+    "exampleEn": "Do I need insurance for my bike?",
+    "introducedOnDay": 87
+  },
+  {
+    "id": "w-hard-180",
+    "level": "HARD",
+    "theme": "money",
+    "lemma": "überweisen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "überweisen",
+      "überweise",
+      "überweist",
+      "überwies",
+      "überwiesen"
+    ],
+    "translation": "to transfer (money)",
+    "altTranslations": [
+      "to wire"
+    ],
+    "ipa": "/yːbɐˈvaɪ̯zn̩/",
+    "pronunciationHint": "ü-buh-VY-zen; stress on 'wei'",
+    "exampleDe": "Ich überweise die Miete immer am Monatsanfang.",
+    "exampleEn": "I always transfer the rent at the start of the month.",
+    "introducedOnDay": 87
+  },
+  {
+    "id": "w-hard-181",
+    "level": "HARD",
+    "theme": "money",
+    "lemma": "sich leisten",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "leisten",
+      "leiste",
+      "leistest",
+      "leistet",
+      "leistete",
+      "geleistet"
+    ],
+    "translation": "to afford",
+    "altTranslations": [],
+    "ipa": "/zɪç ˈlaɪ̯stn̩/",
+    "pronunciationHint": "zish LYE-sten",
+    "exampleDe": "Ein neues Auto können wir uns nicht leisten.",
+    "exampleEn": "We can't afford a new car.",
+    "introducedOnDay": 87
+  },
+  {
+    "id": "w-hard-182",
+    "level": "HARD",
+    "theme": "money",
+    "lemma": "monatlich",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "monatlich",
+      "monatliche",
+      "monatlichen",
+      "monatlicher",
+      "monatliches",
+      "monatlichem"
+    ],
+    "translation": "monthly",
+    "altTranslations": [],
+    "ipa": "/ˈmoːnatlɪç/",
+    "pronunciationHint": "MOH-nut-lish",
+    "exampleDe": "Die monatlichen Kosten sind ziemlich hoch.",
+    "exampleEn": "The monthly costs are quite high.",
+    "introducedOnDay": 87
+  },
+  {
+    "id": "w-hard-183",
+    "level": "HARD",
+    "theme": "problem solving",
+    "lemma": "Ursache",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ursachen",
+    "forms": [
+      "Ursache",
+      "Ursachen"
+    ],
+    "translation": "cause, reason",
+    "altTranslations": [
+      "origin"
+    ],
+    "ipa": "/ˈuːɐ̯ˌzaxə/",
+    "pronunciationHint": "OOR-zah-khuh; 'ch' as in Scottish 'loch'",
+    "exampleDe": "Was war die Ursache für den Unfall?",
+    "exampleEn": "What was the cause of the accident?",
+    "introducedOnDay": 88
+  },
+  {
+    "id": "w-hard-184",
+    "level": "HARD",
+    "theme": "problem solving",
+    "lemma": "Folge",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Folgen",
+    "forms": [
+      "Folge",
+      "Folgen"
+    ],
+    "translation": "consequence; episode",
+    "altTranslations": [
+      "result"
+    ],
+    "ipa": "/ˈfɔlɡə/",
+    "pronunciationHint": "FOL-guh",
+    "exampleDe": "Zu wenig Schlaf hat negative Folgen.",
+    "exampleEn": "Too little sleep has negative consequences.",
+    "introducedOnDay": 88
+  },
+  {
+    "id": "w-hard-185",
+    "level": "HARD",
+    "theme": "problem solving",
+    "lemma": "Ergebnis",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ergebnisse",
+    "forms": [
+      "Ergebnis",
+      "Ergebnisse",
+      "Ergebnissen"
+    ],
+    "translation": "result, outcome",
+    "altTranslations": [
+      "score"
+    ],
+    "ipa": "/ɛɐ̯ˈɡeːpnɪs/",
+    "pronunciationHint": "air-GAYP-nis",
+    "exampleDe": "Das Ergebnis der Prüfung kommt nächste Woche.",
+    "exampleEn": "The exam result comes next week.",
+    "introducedOnDay": 88
+  },
+  {
+    "id": "w-hard-186",
+    "level": "HARD",
+    "theme": "problem solving",
+    "lemma": "Lösung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Lösungen",
+    "forms": [
+      "Lösung",
+      "Lösungen"
+    ],
+    "translation": "solution",
+    "altTranslations": [
+      "answer"
+    ],
+    "ipa": "/ˈløːzʊŋ/",
+    "pronunciationHint": "LÖ-zoong; long 'ö'",
+    "exampleDe": "Wir finden bestimmt eine Lösung.",
+    "exampleEn": "We will surely find a solution.",
+    "introducedOnDay": 88
+  },
+  {
+    "id": "w-hard-187",
+    "level": "HARD",
+    "theme": "problem solving",
+    "lemma": "Ziel",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "die Ziele",
+    "forms": [
+      "Ziel",
+      "Ziele",
+      "Zielen"
+    ],
+    "translation": "goal, aim; destination",
+    "altTranslations": [
+      "target"
+    ],
+    "ipa": "/tsiːl/",
+    "pronunciationHint": "'tseel'",
+    "exampleDe": "Mein Ziel ist das B1-Zertifikat.",
+    "exampleEn": "My goal is the B1 certificate.",
+    "introducedOnDay": 88
+  },
+  {
+    "id": "w-hard-188",
+    "level": "HARD",
+    "theme": "problem solving",
+    "lemma": "erreichen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "erreichen",
+      "erreiche",
+      "erreichst",
+      "erreicht",
+      "erreichte"
+    ],
+    "translation": "to reach, to achieve",
+    "altTranslations": [
+      "to get hold of"
+    ],
+    "ipa": "/ɛɐ̯ˈraɪ̯çn̩/",
+    "pronunciationHint": "air-RYE-shen",
+    "exampleDe": "Mit viel Übung kannst du dein Ziel erreichen.",
+    "exampleEn": "With lots of practice you can reach your goal.",
+    "introducedOnDay": 88
+  },
+  {
+    "id": "w-hard-189",
+    "level": "HARD",
+    "theme": "work-life balance",
+    "lemma": "Homeoffice",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Homeoffice"
+    ],
+    "translation": "working from home, home office",
+    "altTranslations": [
+      "remote work"
+    ],
+    "ipa": "/ˈhoːmˌʔɔfɪs/",
+    "pronunciationHint": "HOHM-off-iss (from English)",
+    "exampleDe": "Zweimal pro Woche arbeite ich im Homeoffice.",
+    "exampleEn": "Twice a week I work from home.",
+    "introducedOnDay": 89
+  },
+  {
+    "id": "w-hard-190",
+    "level": "HARD",
+    "theme": "work-life balance",
+    "lemma": "Arbeitszeit",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Arbeitszeiten",
+    "forms": [
+      "Arbeitszeit",
+      "Arbeitszeiten"
+    ],
+    "translation": "working hours",
+    "altTranslations": [
+      "working time"
+    ],
+    "ipa": "/ˈarbaɪ̯tsˌtsaɪ̯t/",
+    "pronunciationHint": "AR-bites-tsite",
+    "exampleDe": "Meine Arbeitszeit beginnt um acht Uhr.",
+    "exampleEn": "My working hours start at eight o'clock.",
+    "introducedOnDay": 89
+  },
+  {
+    "id": "w-hard-191",
+    "level": "HARD",
+    "theme": "work-life balance",
+    "lemma": "Gleichgewicht",
+    "article": "das",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Gleichgewicht"
+    ],
+    "translation": "balance",
+    "altTranslations": [
+      "equilibrium"
+    ],
+    "ipa": "/ˈɡlaɪ̯çɡəˌvɪçt/",
+    "pronunciationHint": "GLYSH-guh-visht",
+    "exampleDe": "Ein gutes Gleichgewicht zwischen Arbeit und Freizeit ist wichtig.",
+    "exampleEn": "A good balance between work and free time is important.",
+    "introducedOnDay": 89
+  },
+  {
+    "id": "w-hard-192",
+    "level": "HARD",
+    "theme": "work-life balance",
+    "lemma": "Überstunde",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Überstunden",
+    "forms": [
+      "Überstunde",
+      "Überstunden"
+    ],
+    "translation": "overtime hour",
+    "altTranslations": [
+      "overtime"
+    ],
+    "ipa": "/ˈyːbɐˌʃtʊndə/",
+    "pronunciationHint": "Ü-buh-shtoon-duh",
+    "exampleDe": "Diese Woche habe ich zehn Überstunden gemacht.",
+    "exampleEn": "This week I worked ten hours of overtime.",
+    "introducedOnDay": 89
+  },
+  {
+    "id": "w-hard-193",
+    "level": "HARD",
+    "theme": "work-life balance",
+    "lemma": "flexibel",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "flexibel",
+      "flexible",
+      "flexiblen",
+      "flexibler",
+      "flexibles",
+      "flexiblem"
+    ],
+    "translation": "flexible",
+    "altTranslations": [],
+    "ipa": "/flɛˈksiːbl̩/",
+    "pronunciationHint": "flek-SEE-bel",
+    "exampleDe": "Ich habe flexible Arbeitszeiten.",
+    "exampleEn": "I have flexible working hours.",
+    "introducedOnDay": 89
+  },
+  {
+    "id": "w-hard-194",
+    "level": "HARD",
+    "theme": "work-life balance",
+    "lemma": "sich konzentrieren",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "konzentrieren",
+      "konzentriere",
+      "konzentrierst",
+      "konzentriert",
+      "konzentrierte"
+    ],
+    "translation": "to concentrate",
+    "altTranslations": [
+      "to focus"
+    ],
+    "ipa": "/zɪç kɔntsɛnˈtriːrən/",
+    "pronunciationHint": "zish kon-tsen-TREE-ren",
+    "exampleDe": "Im Büro kann ich mich besser konzentrieren.",
+    "exampleEn": "I can concentrate better in the office.",
+    "introducedOnDay": 89
+  },
+  {
+    "id": "w-hard-195",
+    "level": "HARD",
+    "theme": "future",
+    "lemma": "Zukunft",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "—",
+    "forms": [
+      "Zukunft"
+    ],
+    "translation": "future",
+    "altTranslations": [],
+    "ipa": "/ˈtsuːˌkʊnft/",
+    "pronunciationHint": "TSOO-koonft",
+    "exampleDe": "In Zukunft werde ich mehr Deutsch sprechen.",
+    "exampleEn": "In future I will speak more German.",
+    "introducedOnDay": 90
+  },
+  {
+    "id": "w-hard-196",
+    "level": "HARD",
+    "theme": "future",
+    "lemma": "Herausforderung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Herausforderungen",
+    "forms": [
+      "Herausforderung",
+      "Herausforderungen"
+    ],
+    "translation": "challenge",
+    "altTranslations": [],
+    "ipa": "/hɛˈraʊ̯sˌfɔrdərʊŋ/",
+    "pronunciationHint": "heh-ROWS-for-duh-roong",
+    "exampleDe": "Eine neue Sprache zu lernen ist eine Herausforderung.",
+    "exampleEn": "Learning a new language is a challenge.",
+    "introducedOnDay": 90
+  },
+  {
+    "id": "w-hard-197",
+    "level": "HARD",
+    "theme": "future",
+    "lemma": "Veränderung",
+    "article": "die",
+    "partOfSpeech": "NOUN",
+    "plural": "die Veränderungen",
+    "forms": [
+      "Veränderung",
+      "Veränderungen"
+    ],
+    "translation": "change",
+    "altTranslations": [],
+    "ipa": "/fɛɐ̯ˈʔɛndərʊŋ/",
+    "pronunciationHint": "fair-EN-duh-roong",
+    "exampleDe": "Der Umzug war eine große Veränderung für uns.",
+    "exampleEn": "The move was a big change for us.",
+    "introducedOnDay": 90
+  },
+  {
+    "id": "w-hard-198",
+    "level": "HARD",
+    "theme": "future",
+    "lemma": "planen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "planen",
+      "plane",
+      "planst",
+      "plant",
+      "plante",
+      "geplant"
+    ],
+    "translation": "to plan",
+    "altTranslations": [],
+    "ipa": "/ˈplaːnən/",
+    "pronunciationHint": "PLAH-nen",
+    "exampleDe": "Wir planen eine Reise nach Hamburg.",
+    "exampleEn": "We are planning a trip to Hamburg.",
+    "introducedOnDay": 90
+  },
+  {
+    "id": "w-hard-199",
+    "level": "HARD",
+    "theme": "future",
+    "lemma": "schaffen",
+    "article": null,
+    "partOfSpeech": "VERB",
+    "plural": null,
+    "forms": [
+      "schaffen",
+      "schaffe",
+      "schaffst",
+      "schafft",
+      "schaffte",
+      "geschafft"
+    ],
+    "translation": "to manage, to make it",
+    "altTranslations": [
+      "to achieve"
+    ],
+    "ipa": "/ˈʃafn̩/",
+    "pronunciationHint": "SHAF-fen",
+    "exampleDe": "Du schaffst das!",
+    "exampleEn": "You can do it!",
+    "introducedOnDay": 90
+  },
+  {
+    "id": "w-hard-200",
+    "level": "HARD",
+    "theme": "future",
+    "lemma": "optimistisch",
+    "article": null,
+    "partOfSpeech": "ADJECTIVE",
+    "plural": null,
+    "forms": [
+      "optimistisch",
+      "optimistische",
+      "optimistischen",
+      "optimistischer",
+      "optimistisches",
+      "optimistischem"
+    ],
+    "translation": "optimistic",
+    "altTranslations": [],
+    "ipa": "/ɔptiˈmɪstɪʃ/",
+    "pronunciationHint": "op-tee-MIS-tish",
+    "exampleDe": "Ich bin optimistisch, dass ich die Prüfung bestehe.",
+    "exampleEn": "I am optimistic that I will pass the exam.",
+    "introducedOnDay": 90
+  }
+]

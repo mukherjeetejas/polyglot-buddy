@@ -1,0 +1,1342 @@
+[
+  {
+    "id": "day-061",
+    "day": 61,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Meiner Meinung nach ...",
+    "theme": "opinions",
+    "objectives": [
+      "Give and justify your opinion",
+      "Agree and disagree politely"
+    ],
+    "newWordIds": [
+      "w-hard-001",
+      "w-hard-002",
+      "w-hard-003",
+      "w-hard-004",
+      "w-hard-005",
+      "w-hard-006",
+      "w-hard-007"
+    ],
+    "exerciseIds": [
+      "rd-hard-01",
+      "ls-hard-01"
+    ],
+    "grammarNote": {
+      "title": "Giving opinions",
+      "bodyMarkdown": "There are several fixed ways to give an opinion in German. Watch the word order after each one.\n\n| phrase | word order | example |\n|---|---|---|\n| **Ich finde, dass ...** | verb at the end | *Ich finde, dass Homeoffice praktisch **ist**.* |\n| **Ich glaube, ...** | normal main clause | *Ich glaube, das **ist** richtig.* |\n| **Meiner Meinung nach** | verb directly after it | *Meiner Meinung nach **ist** das falsch.* |\n| **Ich bin der Meinung, dass ...** | verb at the end | *Ich bin der Meinung, dass wir mehr Zeit **brauchen**.* |\n\nTo agree: *Da hast du recht. Ich stimme dir zu.*\nTo disagree politely: *Das sehe ich anders. Ich bin nicht sicher, ob das stimmt.*\n\nTip: **zustimmen** takes the dative: *Ich stimme **dir** / **Ihnen** zu.*",
+      "examples": [
+        {
+          "de": "Meiner Meinung nach hat das Stadtleben viele Vorteile.",
+          "en": "In my opinion city life has many advantages."
+        },
+        {
+          "de": "Ich finde, dass dein Argument überzeugt.",
+          "en": "I think that your argument is convincing."
+        },
+        {
+          "de": "Da stimme ich dir nicht ganz zu.",
+          "en": "I don't completely agree with you there."
+        }
+      ]
+    },
+    "culturalTip": "Germans often state disagreement quite directly (\"Das sehe ich anders.\"). In a discussion this is not rude; it is a sign that the other person takes your argument seriously.",
+    "review": null
+  },
+  {
+    "id": "day-062",
+    "day": 62,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Wir diskutieren",
+    "theme": "discussion",
+    "objectives": [
+      "Take part in a discussion",
+      "Add and contrast arguments with außerdem and trotzdem"
+    ],
+    "newWordIds": [
+      "w-hard-008",
+      "w-hard-009",
+      "w-hard-010",
+      "w-hard-011",
+      "w-hard-012",
+      "w-hard-013",
+      "w-hard-014"
+    ],
+    "exerciseIds": [
+      "wr-hard-01",
+      "rd-hard-02"
+    ],
+    "grammarNote": {
+      "title": "außerdem and trotzdem",
+      "bodyMarkdown": "**außerdem** (besides, in addition) adds another argument. **trotzdem** (nevertheless, still) shows a contrast: something happens although there is a reason against it.\n\nBoth are **adverbs**, not conjunctions. When they stand in **position 1**, the verb comes **directly after** them, then the subject:\n\n*Das Fahrrad ist billig. **Außerdem ist** es gesund.*\n*Es regnet. **Trotzdem fahre** ich mit dem Fahrrad.*\n\nThey can also stand in the middle of the sentence, after the verb:\n\n*Ich fahre **trotzdem** mit dem Fahrrad.*\n*Es ist **außerdem** gesund.*\n\nCompare with *aber*, which is a conjunction and does not change the word order:\n*Es regnet, **aber ich fahre** mit dem Fahrrad.*\n\nA common mistake is *\"Trotzdem ich fahre ...\"*. Remember: one element before the verb, never two.",
+      "examples": [
+        {
+          "de": "Das Thema ist schwierig. Trotzdem diskutieren wir gern darüber.",
+          "en": "The topic is difficult. Still, we like discussing it."
+        },
+        {
+          "de": "Die Wohnung ist groß. Außerdem ist sie hell.",
+          "en": "The flat is big. Besides, it is bright."
+        },
+        {
+          "de": "Er behauptet, dass er recht hat, aber ich widerspreche ihm.",
+          "en": "He claims that he is right, but I contradict him."
+        }
+      ]
+    },
+    "culturalTip": "In German talk shows and meetings people often say \"Darf ich kurz etwas dazu sagen?\" (May I briefly add something?) before they join a discussion.",
+    "review": null
+  },
+  {
+    "id": "day-063",
+    "day": 63,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Zeitung und Fernsehen",
+    "theme": "media",
+    "objectives": [
+      "Talk about news and media",
+      "Form the Präteritum of regular verbs"
+    ],
+    "newWordIds": [
+      "w-hard-015",
+      "w-hard-016",
+      "w-hard-017",
+      "w-hard-018",
+      "w-hard-019",
+      "w-hard-020",
+      "w-hard-021"
+    ],
+    "exerciseIds": [
+      "ls-hard-02",
+      "wr-hard-02"
+    ],
+    "grammarNote": {
+      "title": "Präteritum: regular verbs",
+      "bodyMarkdown": "In written texts such as newspaper articles and stories, German usually uses the **Präteritum** (simple past). Regular verbs add **-te** to the stem, plus an ending:\n\n| person | machen | informieren |\n|---|---|---|\n| ich | mach**te** | informier**te** |\n| du | mach**test** | informier**test** |\n| er/sie/es | mach**te** | informier**te** |\n| wir | mach**ten** | informier**ten** |\n| ihr | mach**tet** | informier**tet** |\n| sie/Sie | mach**ten** | informier**ten** |\n\nNote that **ich** and **er/sie/es** have the same form, without an extra ending.\n\nIf the stem ends in **-t** or **-d**, add an **e**: *arbeiten → arbeit**ete**, reden → red**ete***.\n\nIn speaking, people mostly use the Perfekt, but you will read the Präteritum every day in the news: *Die Zeitung veröffentlich**te** gestern einen Artikel.*",
+      "examples": [
+        {
+          "de": "Die Zeitung veröffentlichte einen langen Artikel über das Thema.",
+          "en": "The newspaper published a long article on the topic."
+        },
+        {
+          "de": "Früher informierten sich viele Menschen nur im Fernsehen.",
+          "en": "In the past many people got their information only from television."
+        },
+        {
+          "de": "Die Sendung dauerte zwei Stunden.",
+          "en": "The programme lasted two hours."
+        }
+      ]
+    },
+    "culturalTip": "Public broadcasters in Germany (ARD, ZDF) are financed by a monthly household fee, the \"Rundfunkbeitrag\". Their main evening news, the \"Tagesschau\", starts at 8 pm.",
+    "review": null
+  },
+  {
+    "id": "day-064",
+    "day": 64,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Digitales Leben",
+    "theme": "digital life",
+    "objectives": [
+      "Talk about devices and the internet",
+      "Use the Präteritum of irregular and modal verbs"
+    ],
+    "newWordIds": [
+      "w-hard-022",
+      "w-hard-023",
+      "w-hard-024",
+      "w-hard-025",
+      "w-hard-026",
+      "w-hard-027",
+      "w-hard-028"
+    ],
+    "exerciseIds": [
+      "rd-hard-03",
+      "ls-hard-03"
+    ],
+    "grammarNote": {
+      "title": "Präteritum: irregular and modal verbs",
+      "bodyMarkdown": "**Irregular verbs** change their stem vowel in the Präteritum and take **no -te**. The ich and er/sie/es forms have **no ending**:\n\n| infinitive | ich / er, sie, es | wir / sie |\n|---|---|---|\n| gehen | ging | gingen |\n| kommen | kam | kamen |\n| finden | fand | fanden |\n| geben | gab | gaben |\n| sein | war | waren |\n| haben | hatte | hatten |\n\n**Modal verbs** use **-te** like regular verbs but **lose the umlaut**:\n\n| infinitive | Präteritum |\n|---|---|\n| können | konnte |\n| müssen | musste |\n| dürfen | durfte |\n| wollen | wollte |\n\nEven in spoken German, people normally use the Präteritum of **sein, haben** and the **modal verbs**: *Ich **konnte** mein Passwort nicht finden. Das **war** ärgerlich.*",
+      "examples": [
+        {
+          "de": "Gestern konnte ich die App nicht herunterladen.",
+          "en": "Yesterday I couldn't download the app."
+        },
+        {
+          "de": "Das Gerät war alt, aber es funktionierte noch.",
+          "en": "The device was old, but it still worked."
+        },
+        {
+          "de": "Wir mussten ein neues Passwort wählen.",
+          "en": "We had to choose a new password."
+        }
+      ]
+    },
+    "culturalTip": "Data protection (\"Datenschutz\") is taken very seriously in Germany. Many people are careful about sharing photos of others online and always ask first.",
+    "review": null
+  },
+  {
+    "id": "day-065",
+    "day": 65,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Unsere Umwelt",
+    "theme": "environment",
+    "objectives": [
+      "Talk about the environment",
+      "Use zu + infinitive after expressions"
+    ],
+    "newWordIds": [
+      "w-hard-029",
+      "w-hard-030",
+      "w-hard-031",
+      "w-hard-032",
+      "w-hard-033",
+      "w-hard-034",
+      "w-hard-035"
+    ],
+    "exerciseIds": [
+      "wr-hard-03",
+      "rd-hard-04"
+    ],
+    "grammarNote": {
+      "title": "zu + infinitive",
+      "bodyMarkdown": "After many expressions, German uses **zu + infinitive** at the **end** of the sentence:\n\n*Es ist wichtig, die Umwelt **zu schützen**.*\n*Es ist nicht leicht, weniger Plastik **zu kaufen**.*\n*Ich habe keine Zeit, jeden Tag **zu kochen**.*\n*Hast du Lust, mit dem Fahrrad **zu fahren**?*\n\nTypical expressions: *Es ist wichtig / schwer / leicht / gut ..., Ich habe Lust / Zeit / keine Lust ..., Ich versuche ..., Ich vergesse oft ...*\n\nWith **separable verbs**, *zu* goes **between** the prefix and the verb:\n*Es ist sinnvoll, das Licht **auszumachen**.*\n\nDo **not** use *zu* after modal verbs: *Ich muss Energie sparen* (not *zu sparen*).\n\nThere is usually a comma before the infinitive group: *Es ist wichtig**,** Energie zu sparen.*",
+      "examples": [
+        {
+          "de": "Es ist wichtig, keine Energie zu verschwenden.",
+          "en": "It is important not to waste energy."
+        },
+        {
+          "de": "Ich versuche, weniger Plastik zu benutzen.",
+          "en": "I try to use less plastic."
+        },
+        {
+          "de": "Es ist nicht schwer, nachhaltig einzukaufen.",
+          "en": "It is not hard to shop sustainably."
+        }
+      ]
+    },
+    "culturalTip": "Many German supermarkets have a deposit system (\"Pfand\") for bottles and cans. You get 8 to 25 cents back when you return them to a machine in the shop.",
+    "review": null
+  },
+  {
+    "id": "day-066",
+    "day": 66,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Weniger Müll",
+    "theme": "environment",
+    "objectives": [
+      "Describe recycling and processes",
+      "Form the passive voice in the present"
+    ],
+    "newWordIds": [
+      "w-hard-036",
+      "w-hard-037",
+      "w-hard-038",
+      "w-hard-039",
+      "w-hard-040",
+      "w-hard-041",
+      "w-hard-042"
+    ],
+    "exerciseIds": [
+      "ls-hard-04",
+      "wr-hard-04"
+    ],
+    "grammarNote": {
+      "title": "Passive voice: present",
+      "bodyMarkdown": "The passive puts the **action** in focus, not the person who does it. It is formed with **werden + past participle** (at the end):\n\n| active | passive |\n|---|---|\n| Man trennt den Müll. | Der Müll **wird getrennt**. |\n| Man sammelt die Flaschen. | Die Flaschen **werden gesammelt**. |\n\nForms of *werden*: ich werde, du wirst, er/sie/es **wird**, wir werden, ihr werdet, sie **werden**.\n\nIf you want to say **who** does it, use **von + dative**:\n*Der Müll wird **von der Stadt** abgeholt.*\n\nThe passive is very common in instructions, rules and descriptions of processes:\n*Hier wird nicht geraucht. Das Papier wird recycelt.*\n\nDo not confuse it with the future (*werden + infinitive*): *Er **wird kommen*** (future) vs. *Er **wird abgeholt*** (passive).",
+      "examples": [
+        {
+          "de": "In Deutschland wird der Müll getrennt.",
+          "en": "In Germany the rubbish is separated."
+        },
+        {
+          "de": "Plastikverpackungen werden in die gelbe Tonne geworfen.",
+          "en": "Plastic packaging is thrown into the yellow bin."
+        },
+        {
+          "de": "Hier wird viel Energie gespart.",
+          "en": "A lot of energy is saved here."
+        }
+      ]
+    },
+    "culturalTip": "German households sort waste into several bins: paper (blue), packaging (yellow), organic waste (brown) and residual waste (black or grey). Glass goes to public containers sorted by colour.",
+    "review": null
+  },
+  {
+    "id": "day-067",
+    "day": 67,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Stress und Erholung",
+    "theme": "wellbeing",
+    "objectives": [
+      "Talk about feelings and relaxation",
+      "Use reflexive verbs"
+    ],
+    "newWordIds": [
+      "w-hard-043",
+      "w-hard-044",
+      "w-hard-045",
+      "w-hard-046",
+      "w-hard-047",
+      "w-hard-048",
+      "w-hard-049"
+    ],
+    "exerciseIds": [
+      "rd-hard-05",
+      "ls-hard-05"
+    ],
+    "grammarNote": {
+      "title": "Reflexive verbs (accusative)",
+      "bodyMarkdown": "Reflexive verbs need a **reflexive pronoun** that refers back to the subject:\n\n| person | pronoun | example |\n|---|---|---|\n| ich | **mich** | Ich fühle **mich** gut. |\n| du | **dich** | Du beeilst **dich**. |\n| er/sie/es | **sich** | Sie entspannt **sich**. |\n| wir | **uns** | Wir erholen **uns**. |\n| ihr | **euch** | Ärgert ihr **euch**? |\n| sie/Sie | **sich** | Sie verabreden **sich**. |\n\nThe pronoun normally stands **directly after the conjugated verb**. In questions and after position 1 it follows the subject if the subject is a pronoun: *Heute **erhole ich mich**.*\n\nIn the Perfekt, reflexive verbs use **haben**: *Ich habe **mich** im Urlaub gut erholt.*\n\nMany reflexive verbs in German are not reflexive in English: *sich beeilen* (to hurry), *sich ärgern* (to be annoyed).",
+      "examples": [
+        {
+          "de": "Am Wochenende erhole ich mich im Garten.",
+          "en": "At the weekend I relax in the garden."
+        },
+        {
+          "de": "Beeil dich, der Zug fährt gleich!",
+          "en": "Hurry up, the train is about to leave!"
+        },
+        {
+          "de": "Wir haben uns für Freitag verabredet.",
+          "en": "We have arranged to meet on Friday."
+        }
+      ]
+    },
+    "culturalTip": "Sunday is a quiet day in Germany (\"Ruhetag\"). Most shops are closed, and loud activities like drilling or mowing the lawn are not allowed.",
+    "review": null
+  },
+  {
+    "id": "day-068",
+    "day": 68,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Ich freue mich darauf!",
+    "theme": "plans & feelings",
+    "objectives": [
+      "Talk about hopes and memories",
+      "Use verbs with prepositions and da-/wo- words"
+    ],
+    "newWordIds": [
+      "w-hard-050",
+      "w-hard-051",
+      "w-hard-052",
+      "w-hard-053",
+      "w-hard-054",
+      "w-hard-055",
+      "w-hard-056"
+    ],
+    "exerciseIds": [
+      "wr-hard-05",
+      "rd-hard-06"
+    ],
+    "grammarNote": {
+      "title": "Verbs with prepositions",
+      "bodyMarkdown": "Many German verbs are used with a **fixed preposition**. Learn them together, with the case:\n\n| verb | preposition + case |\n|---|---|\n| sich freuen **auf** | + accusative (future) |\n| warten **auf** | + accusative |\n| sich interessieren **für** | + accusative |\n| denken **an** | + accusative |\n| sich erinnern **an** | + accusative |\n| träumen **von** | + dative |\n\nTo ask about a **thing**, use **wo(r) + preposition**: *Worauf wartest du? Wofür interessierst du dich?*\nFor a **person**, use the preposition + question word: *Auf wen wartest du?*\n\nTo refer back to a thing, use **da(r) + preposition**: *Ich freue mich auf den Urlaub. – Ich freue mich auch **darauf**.*\n\nThe *r* is added before a vowel: wo**r**an, da**r**auf.",
+      "examples": [
+        {
+          "de": "Ich freue mich sehr auf das Wochenende.",
+          "en": "I am really looking forward to the weekend."
+        },
+        {
+          "de": "Woran denkst du gerade?",
+          "en": "What are you thinking about right now?"
+        },
+        {
+          "de": "Erinnerst du dich an unseren ersten Deutschkurs?",
+          "en": "Do you remember our first German course?"
+        }
+      ]
+    },
+    "culturalTip": "Advent calendars are a much-loved German tradition. From 1 to 24 December, children open one little door each day while they wait for Christmas.",
+    "review": null
+  },
+  {
+    "id": "day-069",
+    "day": 69,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Die Bewerbung",
+    "theme": "job search",
+    "objectives": [
+      "Write a job application",
+      "Use formal letter phrases"
+    ],
+    "newWordIds": [
+      "w-hard-057",
+      "w-hard-058",
+      "w-hard-059",
+      "w-hard-060",
+      "w-hard-061",
+      "w-hard-062",
+      "w-hard-063"
+    ],
+    "exerciseIds": [
+      "ls-hard-06",
+      "wr-hard-06"
+    ],
+    "grammarNote": {
+      "title": "Formal letters and sich bewerben",
+      "bodyMarkdown": "A German formal letter or email follows fixed conventions:\n\n| part | example |\n|---|---|\n| greeting | *Sehr geehrte Frau Weber, / Sehr geehrter Herr Klein,* |\n| unknown reader | *Sehr geehrte Damen und Herren,* |\n| first line | starts with a **small letter** after the comma |\n| closing | *Mit freundlichen Grüßen* (no comma after it) |\n\nUse **Sie / Ihr / Ihnen** (always capitalised).\n\nThe verb **sich bewerben** (to apply) is irregular: *ich bewerbe mich, du bewirbst dich, er bewirbt sich; Perfekt: ich habe mich beworben.*\n\nIt has two prepositions:\n- **um + accusative** for the job: *Ich bewerbe mich **um die Stelle** als Koch.*\n- **bei + dative** for the company: *Ich bewerbe mich **bei der Firma** Müller.*\n\nUseful sentence: *Über eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen.*",
+      "examples": [
+        {
+          "de": "Hiermit bewerbe ich mich um die Stelle als Verkäuferin.",
+          "en": "I hereby apply for the position as a sales assistant."
+        },
+        {
+          "de": "Ich habe drei Jahre Erfahrung in der Gastronomie.",
+          "en": "I have three years of experience in the restaurant business."
+        },
+        {
+          "de": "Meinen Lebenslauf finden Sie im Anhang.",
+          "en": "You will find my CV attached."
+        }
+      ]
+    },
+    "culturalTip": "German CVs (\"Lebenslauf\") are usually in table form and in reverse chronological order. A photo is no longer required, but many applicants still add one.",
+    "review": null
+  },
+  {
+    "id": "day-070",
+    "day": 70,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Im Job",
+    "theme": "workplace",
+    "objectives": [
+      "Describe tasks and responsibilities",
+      "Use the genitive with des and der"
+    ],
+    "newWordIds": [
+      "w-hard-064",
+      "w-hard-065",
+      "w-hard-066",
+      "w-hard-067",
+      "w-hard-068",
+      "w-hard-069",
+      "w-hard-070"
+    ],
+    "exerciseIds": [
+      "rd-hard-07",
+      "ls-hard-07"
+    ],
+    "grammarNote": {
+      "title": "The genitive",
+      "bodyMarkdown": "The **genitive** shows possession or belonging, like English *of* or *'s*.\n\n| gender | article | noun ending |\n|---|---|---|\n| masculine | **des** / eines | + **-(e)s**: des Vertrag**s** |\n| neuter | **des** / eines | + **-(e)s**: des Team**s** |\n| feminine | **der** / einer | no ending: der Firma |\n| plural | **der** | no ending: der Kunden |\n\nPossessive articles work the same: *die Aufgabe mein**es** Chef**s**, das Büro mein**er** Kollegin.*\n\nSome masculine nouns take **-n** instead: *der Kunde → des Kunde**n***.\n\nThe genitive comes **after** the noun it describes: *die Verantwortung **des Teams*** (the team's responsibility).\n\nWith names, just add **-s** (no apostrophe): *Lenas Vertrag*.\n\nIn spoken German, people often use **von + dative** instead: *der Vertrag **von dem** Kunden*.",
+      "examples": [
+        {
+          "de": "Die Wünsche des Kunden sind sehr wichtig.",
+          "en": "The customer's wishes are very important."
+        },
+        {
+          "de": "Das ist die Aufgabe des ganzen Teams.",
+          "en": "That is the task of the whole team."
+        },
+        {
+          "de": "Die Dauer des Vertrags ist ein Jahr.",
+          "en": "The duration of the contract is one year."
+        }
+      ]
+    },
+    "culturalTip": "In Germany, many employees get at least 20 working days of paid holiday by law, and 25 to 30 days are common. Taking your full holiday is normal and expected.",
+    "review": null
+  },
+  {
+    "id": "day-071",
+    "day": 71,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Sätze verbinden",
+    "theme": "connecting ideas",
+    "objectives": [
+      "Connect ideas in complex sentences",
+      "Use subordinating conjunctions"
+    ],
+    "newWordIds": [
+      "w-hard-071",
+      "w-hard-072",
+      "w-hard-073",
+      "w-hard-074",
+      "w-hard-075",
+      "w-hard-076",
+      "w-hard-077"
+    ],
+    "exerciseIds": [
+      "wr-hard-07",
+      "rd-hard-08"
+    ],
+    "grammarNote": {
+      "title": "Subordinate clauses",
+      "bodyMarkdown": "These conjunctions start a **subordinate clause**. The conjugated verb goes to the **end**:\n\n| conjunction | meaning | example |\n|---|---|---|\n| **obwohl** | although | *obwohl es **regnet*** |\n| **damit** | so that | *damit du pünktlich **bist*** |\n| **nachdem** | after | *nachdem ich gegessen **habe*** |\n| **bevor** | before | *bevor der Film **beginnt*** |\n| **während** | while | *während er **kocht*** |\n| **ob** | whether, if | *ob sie **kommt*** |\n| **falls** | in case, if | *falls es **regnet*** |\n\nIf the subordinate clause comes **first**, it counts as position 1, so the main clause **starts with the verb**:\n\n*Obwohl ich müde bin, **gehe** ich ins Kino.*\n\nAlways put a **comma** between the two clauses.\n\nNote: **ob** is used for yes/no questions in indirect speech: *Ich weiß nicht, **ob** er Zeit hat.*",
+      "examples": [
+        {
+          "de": "Obwohl ich wenig Zeit habe, lerne ich jeden Tag Deutsch.",
+          "en": "Although I have little time, I learn German every day."
+        },
+        {
+          "de": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+          "en": "After we had eaten, we went for a walk."
+        },
+        {
+          "de": "Nimm einen Schirm mit, falls es regnet.",
+          "en": "Take an umbrella in case it rains."
+        }
+      ]
+    },
+    "culturalTip": "Germans value punctuality. If you are going to be more than five minutes late for an appointment, it is polite to call or send a message.",
+    "review": null
+  },
+  {
+    "id": "day-072",
+    "day": 72,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Als ich klein war",
+    "theme": "life story",
+    "objectives": [
+      "Tell a story about your childhood",
+      "Choose between als and wenn"
+    ],
+    "newWordIds": [
+      "w-hard-078",
+      "w-hard-079",
+      "w-hard-080",
+      "w-hard-081",
+      "w-hard-082",
+      "w-hard-083",
+      "w-hard-084"
+    ],
+    "exerciseIds": [
+      "ls-hard-08",
+      "wr-hard-08"
+    ],
+    "grammarNote": {
+      "title": "als vs. wenn",
+      "bodyMarkdown": "Both *als* and *wenn* can mean **when**, and both send the verb to the end. The difference:\n\n| word | use | example |\n|---|---|---|\n| **als** | a **single** event or period in the **past** | *Als ich zehn **war**, zogen wir um.* |\n| **wenn** | **repeated** events in the past (*whenever*) | ***Wenn** wir Oma besuchten, backte sie Kuchen.* |\n| **wenn** | present and future | ***Wenn** ich Zeit habe, rufe ich dich an.* |\n\nA helpful test: if you can say **every time / whenever**, use *wenn*. If it happened **once**, use *als*.\n\nStories about the past are often told in the **Präteritum**: *Damals **wohnten** wir in einem kleinen Dorf. Ich **ging** jeden Tag zu Fuß zur Schule.*\n\nDon't confuse *als* (when) with *wann* (when, as a question word): ***Wann** bist du aufgewachsen?*",
+      "examples": [
+        {
+          "de": "Als ich ein Kind war, wohnten wir in Hamburg.",
+          "en": "When I was a child, we lived in Hamburg."
+        },
+        {
+          "de": "Immer wenn es schneite, bauten wir einen Schneemann.",
+          "en": "Whenever it snowed, we built a snowman."
+        },
+        {
+          "de": "Ich habe schöne Erinnerungen an meine Kindheit.",
+          "en": "I have nice memories of my childhood."
+        }
+      ]
+    },
+    "culturalTip": "On the first school day, German children get a \"Schultüte\", a big decorated paper cone filled with sweets and school supplies.",
+    "review": null
+  },
+  {
+    "id": "day-073",
+    "day": 73,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Liebe und Beziehungen",
+    "theme": "relationships",
+    "objectives": [
+      "Talk about relationships",
+      "Use the Plusquamperfekt"
+    ],
+    "newWordIds": [
+      "w-hard-085",
+      "w-hard-086",
+      "w-hard-087",
+      "w-hard-088",
+      "w-hard-089",
+      "w-hard-090",
+      "w-hard-091"
+    ],
+    "exerciseIds": [
+      "rd-hard-09",
+      "ls-hard-09"
+    ],
+    "grammarNote": {
+      "title": "Plusquamperfekt",
+      "bodyMarkdown": "The **Plusquamperfekt** (past perfect) describes something that happened **before** another event in the past. English: *had done*.\n\nIt is formed like the Perfekt, but with the **Präteritum** of *haben* or *sein*:\n\n| Perfekt | Plusquamperfekt |\n|---|---|\n| Ich **habe** ihn **kennengelernt**. | Ich **hatte** ihn **kennengelernt**. |\n| Sie **ist** nach Berlin **gezogen**. | Sie **war** nach Berlin **gezogen**. |\n\nThe choice of *hatte* or *war* follows the same rules as in the Perfekt: verbs of movement and change take **sein**.\n\nIt is often used with **nachdem**:\n*Nachdem sie sich **verliebt hatten**, heirateten sie schnell.*\n\nTypical pattern: the earlier action is in the Plusquamperfekt, the later one in the Präteritum or Perfekt.\n\n*Wir **hatten** uns schon zweimal **gestritten**, bevor wir uns endlich **verstanden**.*",
+      "examples": [
+        {
+          "de": "Sie hatten sich im Urlaub kennengelernt.",
+          "en": "They had met on holiday."
+        },
+        {
+          "de": "Nachdem er sich verliebt hatte, war er immer gut gelaunt.",
+          "en": "After he had fallen in love, he was always in a good mood."
+        },
+        {
+          "de": "Wir waren schon fünf Jahre zusammen, als wir heirateten.",
+          "en": "We had already been together for five years when we got married."
+        }
+      ]
+    },
+    "culturalTip": "In Germany, only a wedding at the registry office (\"Standesamt\") is legally valid. Many couples have a small civil ceremony and a bigger celebration later.",
+    "review": null
+  },
+  {
+    "id": "day-074",
+    "day": 74,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Streit und Versöhnung",
+    "theme": "conflict",
+    "objectives": [
+      "Talk about conflicts and apologise",
+      "Use adjective endings after der, die, das"
+    ],
+    "newWordIds": [
+      "w-hard-092",
+      "w-hard-093",
+      "w-hard-094",
+      "w-hard-095",
+      "w-hard-096",
+      "w-hard-097",
+      "w-hard-098"
+    ],
+    "exerciseIds": [
+      "wr-hard-09",
+      "rd-hard-10"
+    ],
+    "grammarNote": {
+      "title": "Adjective endings after the definite article",
+      "bodyMarkdown": "After **der, die, das** (and *dieser, jeder, welcher*), adjectives have only two endings: **-e** or **-en**.\n\n| case | masculine | neuter | feminine | plural |\n|---|---|---|---|---|\n| nominative | der alt**e** Streit | das klein**e** Problem | die ehrlich**e** Antwort | die neu**en** Freunde |\n| accusative | den alt**en** Streit | das klein**e** Problem | die ehrlich**e** Antwort | die neu**en** Freunde |\n| dative | dem alt**en** Streit | dem klein**en** Problem | der ehrlich**en** Antwort | den neu**en** Freunden |\n\nEasy rule: **-e** in the five \"basic\" forms (nominative singular, and accusative feminine and neuter). **-en** everywhere else.\n\n*Ich danke dir für **die ehrliche** Antwort.*\n*Wir sprechen mit **dem enttäuschten** Kollegen.*",
+      "examples": [
+        {
+          "de": "Der kleine Streit war schnell vergessen.",
+          "en": "The small argument was quickly forgotten."
+        },
+        {
+          "de": "Wir haben einen guten Kompromiss gefunden.",
+          "en": "We found a good compromise."
+        },
+        {
+          "de": "Ich möchte mich für das dumme Missverständnis entschuldigen.",
+          "en": "I would like to apologise for the silly misunderstanding."
+        }
+      ]
+    },
+    "culturalTip": "A common way to apologise in German is \"Es tut mir leid.\" For small things, a quick \"Entschuldigung!\" or \"Sorry!\" is enough.",
+    "review": null
+  },
+  {
+    "id": "day-075",
+    "day": 75,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Auf dem Amt",
+    "theme": "bureaucracy",
+    "objectives": [
+      "Deal with forms and offices",
+      "Use the passive with modal verbs"
+    ],
+    "newWordIds": [
+      "w-hard-099",
+      "w-hard-100",
+      "w-hard-101",
+      "w-hard-102",
+      "w-hard-103",
+      "w-hard-104",
+      "w-hard-105"
+    ],
+    "exerciseIds": [
+      "ls-hard-10",
+      "wr-hard-10"
+    ],
+    "grammarNote": {
+      "title": "Passive with modal verbs",
+      "bodyMarkdown": "Official rules often use the **passive with a modal verb**. The modal verb is conjugated in position 2, and **participle + werden** go to the **end**:\n\n| active (with man) | passive with modal |\n|---|---|\n| Man muss das Formular ausfüllen. | Das Formular **muss ausgefüllt werden**. |\n| Man kann den Antrag online stellen. | Der Antrag **kann online gestellt werden**. |\n| Man darf hier nicht parken. | Hier **darf** nicht **geparkt werden**. |\n\nIn a subordinate clause, the modal verb moves to the very end:\n*Ich weiß nicht, ob das Formular **unterschrieben werden muss**.*\n\nTypical sentences on official forms:\n*Die Anmeldung **muss** innerhalb von 14 Tagen **gemacht werden**.*\n*Der Termin **kann** online **vereinbart werden**.*\n\nRemember: *werden* stays in the infinitive because the modal verb is already conjugated.",
+      "examples": [
+        {
+          "de": "Das Formular muss mit einem Kuli ausgefüllt werden.",
+          "en": "The form must be filled in with a pen."
+        },
+        {
+          "de": "Der Antrag kann auch online gestellt werden.",
+          "en": "The application can also be submitted online."
+        },
+        {
+          "de": "Ohne Unterschrift kann der Antrag nicht bearbeitet werden.",
+          "en": "Without a signature the application cannot be processed."
+        }
+      ]
+    },
+    "culturalTip": "When you move to a new flat in Germany, you have to register your address (\"Anmeldung\") at the local citizens' office within two weeks. You need a confirmation from your landlord.",
+    "review": null
+  },
+  {
+    "id": "day-076",
+    "day": 76,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Können Sie mir sagen, ...?",
+    "theme": "bureaucracy",
+    "objectives": [
+      "Ask for information at an office",
+      "Form polite indirect questions"
+    ],
+    "newWordIds": [
+      "w-hard-106",
+      "w-hard-107",
+      "w-hard-108",
+      "w-hard-109",
+      "w-hard-110",
+      "w-hard-111",
+      "w-hard-112"
+    ],
+    "exerciseIds": [
+      "rd-hard-11",
+      "ls-hard-11"
+    ],
+    "grammarNote": {
+      "title": "Indirect questions",
+      "bodyMarkdown": "Indirect questions sound **more polite** than direct ones. They start with a phrase like *Können Sie mir sagen, ...* or *Wissen Sie, ...*, and the verb goes to the **end**.\n\n**W-questions** keep the question word:\n\n| direct | indirect |\n|---|---|\n| Wo **ist** das Bürgeramt? | Können Sie mir sagen, wo das Bürgeramt **ist**? |\n| Wie lange **dauert** das? | Wissen Sie, wie lange das **dauert**? |\n\n**Yes/no questions** use **ob**:\n\n| direct | indirect |\n|---|---|\n| **Muss** ich eine Gebühr bezahlen? | Können Sie mir sagen, **ob** ich eine Gebühr bezahlen **muss**? |\n\nIf the introduction is a statement (*Ich weiß nicht, ...*, *Ich möchte wissen, ...*), the sentence ends with a **full stop**, not a question mark:\n\n*Ich möchte wissen, wer für meinen Antrag zuständig **ist**.*",
+      "examples": [
+        {
+          "de": "Können Sie mir sagen, wo ich meinen Ausweis verlängern kann?",
+          "en": "Can you tell me where I can renew my ID card?"
+        },
+        {
+          "de": "Wissen Sie, ob die Bescheinigung etwas kostet?",
+          "en": "Do you know whether the certificate costs anything?"
+        },
+        {
+          "de": "Ich möchte wissen, wann die Frist endet.",
+          "en": "I would like to know when the deadline ends."
+        }
+      ]
+    },
+    "culturalTip": "Many German offices only work with appointments (\"Termin\"), which you book online. Bring all original documents and copies; missing papers often mean a second visit.",
+    "review": null
+  },
+  {
+    "id": "day-077",
+    "day": 77,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Wenn ich reich wäre ...",
+    "theme": "wishes",
+    "objectives": [
+      "Talk about wishes and dreams",
+      "Use Konjunktiv II: hätte, wäre, würde"
+    ],
+    "newWordIds": [
+      "w-hard-113",
+      "w-hard-114",
+      "w-hard-115",
+      "w-hard-116",
+      "w-hard-117",
+      "w-hard-118",
+      "w-hard-119"
+    ],
+    "exerciseIds": [
+      "wr-hard-11",
+      "rd-hard-12"
+    ],
+    "grammarNote": {
+      "title": "Konjunktiv II: hätte, wäre, würde",
+      "bodyMarkdown": "**Konjunktiv II** expresses wishes, dreams and unreal situations (English: *would*, *could*, *if I were*).\n\n| | haben | sein | würde + infinitive |\n|---|---|---|---|\n| ich | hätte | wäre | würde ... machen |\n| du | hättest | wärst | würdest ... machen |\n| er/sie/es | hätte | wäre | würde ... machen |\n| wir | hätten | wären | würden ... machen |\n| ihr | hättet | wärt | würdet ... machen |\n| sie/Sie | hätten | wären | würden ... machen |\n\nFor most verbs, use **würde + infinitive** at the end: *Ich **würde** gern um die Welt **reisen**.*\n\nFor *haben* and *sein*, use **hätte** and **wäre**: *Ich **hätte** gern mehr Zeit. Das **wäre** schön!*\n\nUnreal conditions use **wenn**:\n*Wenn ich mehr Geld **hätte**, **würde** ich ein Haus **kaufen**.*\n\nTo express a wish: ***Wenn** ich doch nur mehr Zeit **hätte**!*",
+      "examples": [
+        {
+          "de": "Wenn ich im Lotto gewinnen würde, würde ich zuerst reisen.",
+          "en": "If I won the lottery, I would travel first."
+        },
+        {
+          "de": "Ich wäre lieber am Meer als im Büro.",
+          "en": "I would rather be at the sea than in the office."
+        },
+        {
+          "de": "Hättest du Lust, mit mir ins Kino zu gehen?",
+          "en": "Would you like to go to the cinema with me?"
+        }
+      ]
+    },
+    "culturalTip": "Lotto is popular in Germany: \"6 aus 49\" has existed since 1955. The odds of winning the jackpot are about 1 in 140 million.",
+    "review": null
+  },
+  {
+    "id": "day-078",
+    "day": 78,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Guter Rat",
+    "theme": "advice",
+    "objectives": [
+      "Give and ask for advice",
+      "Use sollte and könnte"
+    ],
+    "newWordIds": [
+      "w-hard-120",
+      "w-hard-121",
+      "w-hard-122",
+      "w-hard-123",
+      "w-hard-124",
+      "w-hard-125",
+      "w-hard-126"
+    ],
+    "exerciseIds": [
+      "ls-hard-12",
+      "wr-hard-12"
+    ],
+    "grammarNote": {
+      "title": "Advice with sollte and könnte",
+      "bodyMarkdown": "To give advice politely, use the **Konjunktiv II** of *sollen* and *können*:\n\n| person | sollen | können |\n|---|---|---|\n| ich | sollte | könnte |\n| du | solltest | könntest |\n| er/sie/es | sollte | könnte |\n| wir | sollten | könnten |\n| ihr | solltet | könntet |\n| sie/Sie | sollten | könnten |\n\n***sollte*** = a clear recommendation (*you should*):\n*Du **solltest** mehr schlafen.*\n\n***könnte*** = a softer suggestion (*you could*):\n*Du **könntest** mal einen Spaziergang machen.*\n\nAnother typical pattern is **An deiner Stelle würde ich ...** (If I were you, I would ...):\n*An deiner Stelle **würde** ich den Job **annehmen**.*\n\nTo ask for advice: *Was **würdest** du mir **empfehlen**? Was **soll** ich machen?*\n\nNote that the forms of *sollte* look like the Präteritum. The context shows the meaning.",
+      "examples": [
+        {
+          "de": "Du solltest dich bald entscheiden.",
+          "en": "You should decide soon."
+        },
+        {
+          "de": "Ihr könntet am Wochenende einen Ausflug machen.",
+          "en": "You could go on a trip at the weekend."
+        },
+        {
+          "de": "An deiner Stelle würde ich die Stelle annehmen.",
+          "en": "If I were you, I would take the job."
+        }
+      ]
+    },
+    "culturalTip": "Germans often give advice quite directly (\"Du solltest ...\"). It is meant to be helpful, not bossy.",
+    "review": null
+  },
+  {
+    "id": "day-079",
+    "day": 79,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Wie bist du?",
+    "theme": "personality",
+    "objectives": [
+      "Describe personality and character",
+      "Use relative clauses in the nominative and accusative"
+    ],
+    "newWordIds": [
+      "w-hard-127",
+      "w-hard-128",
+      "w-hard-129",
+      "w-hard-130",
+      "w-hard-131",
+      "w-hard-132",
+      "w-hard-133"
+    ],
+    "exerciseIds": [
+      "rd-hard-13",
+      "ls-hard-13"
+    ],
+    "grammarNote": {
+      "title": "Relative clauses (nominative and accusative)",
+      "bodyMarkdown": "A **relative clause** gives more information about a noun. It starts with a **relative pronoun** and the verb goes to the **end**. The pronoun has the **gender and number** of the noun, and the **case** depends on its role in the relative clause:\n\n| | masculine | neuter | feminine | plural |\n|---|---|---|---|---|\n| nominative | **der** | **das** | **die** | **die** |\n| accusative | **den** | **das** | **die** | **die** |\n\nNominative (the pronoun is the subject):\n*Ich habe einen Freund, **der** sehr geduldig **ist**.*\n\nAccusative (the pronoun is the object):\n*Das ist der Kollege, **den** ich sehr **mag**.*\n\nThe relative clause is always separated by **commas**. It usually comes directly after the noun:\n\n*Die Frau, **die** neben mir **wohnt**, ist sehr höflich.*\n\nOnly masculine singular changes between nominative and accusative (*der* → *den*).",
+      "examples": [
+        {
+          "de": "Ich suche eine Mitbewohnerin, die zuverlässig ist.",
+          "en": "I am looking for a flatmate who is reliable."
+        },
+        {
+          "de": "Der Kollege, den ich gestern getroffen habe, ist sehr neugierig.",
+          "en": "The colleague whom I met yesterday is very curious."
+        },
+        {
+          "de": "Das ist eine Eigenschaft, die ich sehr schätze.",
+          "en": "That is a quality that I value very much."
+        }
+      ]
+    },
+    "culturalTip": "In Germany, \"du\" is used among friends, family and young people. In most workplaces, colleagues agree to use \"du\" after a while, but you should wait for the older or more senior person to offer it.",
+    "review": null
+  },
+  {
+    "id": "day-080",
+    "day": 80,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Ausbildung oder Studium?",
+    "theme": "education",
+    "objectives": [
+      "Talk about education and qualifications",
+      "Use relative clauses in the dative and with prepositions"
+    ],
+    "newWordIds": [
+      "w-hard-134",
+      "w-hard-135",
+      "w-hard-136",
+      "w-hard-137",
+      "w-hard-138",
+      "w-hard-139",
+      "w-hard-140"
+    ],
+    "exerciseIds": [
+      "wr-hard-13",
+      "rd-hard-14"
+    ],
+    "grammarNote": {
+      "title": "Relative clauses: dative and prepositions",
+      "bodyMarkdown": "In the **dative**, the relative pronouns are:\n\n| masculine | neuter | feminine | plural |\n|---|---|---|---|\n| **dem** | **dem** | **der** | **denen** |\n\n*Das ist die Lehrerin, **der** ich viel **verdanke**.*\n*Die Studenten, **denen** ich helfe, kommen aus Indien.*\n\nIf the verb needs a **preposition**, the preposition comes **first**, and the pronoun takes the case of that preposition:\n\n*Das ist die Schule, **an der** ich mein Abitur gemacht habe.* (an + dative)\n*Der Kurs, **für den** ich mich interessiere, beginnt im Mai.* (für + accusative)\n*Die Prüfung, **auf die** ich mich vorbereite, ist schwer.* (sich vorbereiten auf + accusative)\n\nRemember: gender and number come from the noun; the case comes from the verb or preposition in the relative clause.\n\nNote the special plural dative form **denen**, which is different from the article *den*.",
+      "examples": [
+        {
+          "de": "Das ist die Universität, an der ich studiert habe.",
+          "en": "That is the university where I studied."
+        },
+        {
+          "de": "Die Prüfung, auf die ich mich vorbereite, ist im Juni.",
+          "en": "The exam I am preparing for is in June."
+        },
+        {
+          "de": "Die Kollegen, mit denen ich arbeite, haben alle eine Ausbildung gemacht.",
+          "en": "The colleagues I work with have all completed an apprenticeship."
+        }
+      ]
+    },
+    "culturalTip": "Germany is known for its \"duale Ausbildung\": apprentices spend part of the week in a company and part at a vocational school. It takes two to three and a half years.",
+    "review": null
+  },
+  {
+    "id": "day-081",
+    "day": 81,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Wohnungssuche",
+    "theme": "flat hunting",
+    "objectives": [
+      "Read and compare flat ads",
+      "Use comparatives and superlatives before nouns"
+    ],
+    "newWordIds": [
+      "w-hard-141",
+      "w-hard-142",
+      "w-hard-143",
+      "w-hard-144",
+      "w-hard-145",
+      "w-hard-146"
+    ],
+    "exerciseIds": [
+      "ls-hard-14",
+      "wr-hard-14"
+    ],
+    "grammarNote": {
+      "title": "Comparatives and superlatives before nouns",
+      "bodyMarkdown": "When a comparative or superlative stands **before a noun**, it needs a normal **adjective ending** as well:\n\n| base | comparative | superlative |\n|---|---|---|\n| eine **große** Wohnung | eine **größere** Wohnung | die **größte** Wohnung |\n| ein **günstiges** Zimmer | ein **günstigeres** Zimmer | das **günstigste** Zimmer |\n| den **guten** Ort | einen **besseren** Ort | den **besten** Ort |\n\nSo the order is: **stem + -er/-(e)st + ending**.\n\n*Wir suchen eine **größere** Wohnung in einer **ruhigeren** Lage.*\n*Das ist das **schönste** Zimmer, das ich gesehen habe.*\n\nIrregular forms keep their irregular stem: *gut – besser – best-, viel – mehr – meist-, hoch – höher – höchst-*.\n\nNote: **mehr** and **weniger** have **no ending**: *Ich brauche **mehr** Platz und **weniger** Lärm.*",
+      "examples": [
+        {
+          "de": "Wir suchen eine größere Wohnung mit Balkon.",
+          "en": "We are looking for a bigger flat with a balcony."
+        },
+        {
+          "de": "Das ist das günstigste möblierte Zimmer in der Anzeige.",
+          "en": "That is the cheapest furnished room in the ad."
+        },
+        {
+          "de": "Die Wohnung in der besseren Lage ist leider teurer.",
+          "en": "The flat in the better location is unfortunately more expensive."
+        }
+      ]
+    },
+    "culturalTip": "In German flat ads, \"Kaltmiete\" is the rent without heating and service costs; \"Warmmiete\" includes them. Unfurnished flats sometimes come without a kitchen.",
+    "review": null
+  },
+  {
+    "id": "day-082",
+    "day": 82,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Gesund leben",
+    "theme": "healthy living",
+    "objectives": [
+      "Talk about healthy habits",
+      "Use verbs with zu + infinitive"
+    ],
+    "newWordIds": [
+      "w-hard-147",
+      "w-hard-148",
+      "w-hard-149",
+      "w-hard-150",
+      "w-hard-151",
+      "w-hard-152"
+    ],
+    "exerciseIds": [
+      "rd-hard-15",
+      "ls-hard-15"
+    ],
+    "grammarNote": {
+      "title": "Verbs + zu + infinitive",
+      "bodyMarkdown": "Some verbs are often followed by **zu + infinitive**. The infinitive group goes to the **end**:\n\n| verb | example |\n|---|---|\n| **versuchen** | Ich versuche, mich mehr **zu bewegen**. |\n| **anfangen** | Ich habe angefangen, früher **aufzustehen**. |\n| **aufhören** | Er hat aufgehört, Zucker **zu essen**. |\n| **vergessen** | Vergiss nicht, Wasser **zu trinken**! |\n| **vorhaben** | Wir haben vor, regelmäßig Sport **zu machen**. |\n| **beschließen** | Sie hat beschlossen, auf Fleisch **zu verzichten**. |\n\nWith separable verbs, *zu* goes in the **middle**: aufstehen → auf**zu**stehen.\n\nWith reflexive verbs, the pronoun comes **before** *zu*: *Ich versuche, **mich** zu entspannen.*\n\nRemember: modal verbs (*müssen, wollen, können ...*) never take *zu*: *Ich **will** gesünder **leben**.*",
+      "examples": [
+        {
+          "de": "Ich versuche, mich jeden Tag zu bewegen.",
+          "en": "I try to be active every day."
+        },
+        {
+          "de": "Mein Vater hat aufgehört zu rauchen.",
+          "en": "My father has stopped smoking."
+        },
+        {
+          "de": "Wir haben vor, regelmäßig zusammen zu kochen.",
+          "en": "We plan to cook together regularly."
+        }
+      ]
+    },
+    "culturalTip": "Many Germans love walking and hiking (\"wandern\"). Every region has marked trails, and a Sunday walk (\"Sonntagsspaziergang\") is a classic family tradition.",
+    "review": null
+  },
+  {
+    "id": "day-083",
+    "day": 83,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Ehrenamt",
+    "theme": "volunteering",
+    "objectives": [
+      "Talk about volunteering and clubs",
+      "Express purpose with um ... zu and damit"
+    ],
+    "newWordIds": [
+      "w-hard-153",
+      "w-hard-154",
+      "w-hard-155",
+      "w-hard-156",
+      "w-hard-157",
+      "w-hard-158"
+    ],
+    "exerciseIds": [
+      "wr-hard-15",
+      "rd-hard-16"
+    ],
+    "grammarNote": {
+      "title": "um ... zu vs. damit",
+      "bodyMarkdown": "Both **um ... zu** and **damit** express a **purpose** (in order to, so that).\n\nUse **um ... zu + infinitive** when the subject of both parts is the **same**:\n*Ich engagiere mich im Verein, **um** neue Leute kennen**zu**lernen.* (I engage, I get to know)\n\nUse **damit** + subordinate clause when the subjects are **different**:\n*Ich helfe im Verein, **damit** die Kinder Hilfe bei den Hausaufgaben **bekommen**.* (I help, the children get help)\n\nWith the same subject, *damit* is also possible, but *um ... zu* sounds better.\n\nWord order:\n- *um* starts the group, *zu + infinitive* comes at the **end**.\n- After *damit*, the conjugated verb goes to the **end**.\n\nAsk for a purpose with **Wozu?** or **Warum?**:\n*Wozu brauchst du das Geld? – **Um** ein Fahrrad **zu** kaufen.*",
+      "examples": [
+        {
+          "de": "Sie ist Mitglied im Verein, um anderen Menschen zu helfen.",
+          "en": "She is a member of the club in order to help other people."
+        },
+        {
+          "de": "Wir sammeln Geld, damit die Schule neue Bücher kaufen kann.",
+          "en": "We are collecting money so that the school can buy new books."
+        },
+        {
+          "de": "Viele engagieren sich, um die Gesellschaft zu verbessern.",
+          "en": "Many people get involved in order to improve society."
+        }
+      ]
+    },
+    "culturalTip": "Germany has over 600,000 registered clubs (\"Vereine\"), from football and choirs to gardening. Joining one is a great way to meet people and practise German.",
+    "review": null
+  },
+  {
+    "id": "day-084",
+    "day": 84,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Ich möchte mich beschweren",
+    "theme": "complaints",
+    "objectives": [
+      "Make a complaint politely",
+      "Use Konjunktiv II for polite requests"
+    ],
+    "newWordIds": [
+      "w-hard-159",
+      "w-hard-160",
+      "w-hard-161",
+      "w-hard-162",
+      "w-hard-163",
+      "w-hard-164"
+    ],
+    "exerciseIds": [
+      "ls-hard-16",
+      "wr-hard-16"
+    ],
+    "grammarNote": {
+      "title": "Polite requests with Konjunktiv II",
+      "bodyMarkdown": "In complaints and formal situations, requests sound much **more polite** in the Konjunktiv II:\n\n| direct | polite |\n|---|---|\n| Schicken Sie mir Ersatz! | **Könnten** Sie mir bitte Ersatz schicken? |\n| Ich will mein Geld zurück. | Ich **hätte** gern mein Geld zurück. |\n| Rufen Sie mich an. | **Würden** Sie mich bitte zurückrufen? |\n| Ist das möglich? | **Wäre** es möglich, ...? |\n\nUseful phrases:\n- ***Wären** Sie so freundlich, mir die Rechnung zu schicken?*\n- ***Ich würde** Sie **bitten**, den Schaden zu prüfen.*\n- ***Es wäre** schön, wenn Sie sich bald melden **könnten**.*\n\nThe structure is the same as with other modal verbs: **könnten / würden** in position 2 (or 1 in a question), **infinitive at the end**.\n\nA good complaint is polite but clear: describe the problem, say what you want, and give a deadline.",
+      "examples": [
+        {
+          "de": "Könnten Sie mir bitte eine neue Lieferung schicken?",
+          "en": "Could you please send me a new delivery?"
+        },
+        {
+          "de": "Ich hätte gern Ersatz für das kaputte Gerät.",
+          "en": "I would like a replacement for the broken device."
+        },
+        {
+          "de": "Wäre es möglich, den Schaden bis Freitag zu reparieren?",
+          "en": "Would it be possible to repair the damage by Friday?"
+        }
+      ]
+    },
+    "culturalTip": "In the EU you can return most products bought online within 14 days without giving a reason (\"Widerrufsrecht\"). For faulty products, the seller must repair or replace them.",
+    "review": null
+  },
+  {
+    "id": "day-085",
+    "day": 85,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Große Erfindungen",
+    "theme": "technology",
+    "objectives": [
+      "Talk about inventions and technology",
+      "Use the passive in the past"
+    ],
+    "newWordIds": [
+      "w-hard-165",
+      "w-hard-166",
+      "w-hard-167",
+      "w-hard-168",
+      "w-hard-169",
+      "w-hard-170"
+    ],
+    "exerciseIds": [
+      "rd-hard-17",
+      "ls-hard-17"
+    ],
+    "grammarNote": {
+      "title": "Passive voice: past",
+      "bodyMarkdown": "The passive in the past is formed with **wurde(n) + past participle**:\n\n| present | Präteritum |\n|---|---|\n| Das Auto **wird** gebaut. | Das Auto **wurde** gebaut. |\n| Die Geräte **werden** entwickelt. | Die Geräte **wurden** entwickelt. |\n\nForms of *werden* in the Präteritum: ich wurde, du wurdest, er/sie/es **wurde**, wir wurden, ihr wurdet, sie **wurden**.\n\nThe person who did it is added with **von + dative**:\n*Das Telefon **wurde** von Philipp Reis **erfunden**.*\n\nWhen or where something happened is often more important than who did it:\n*Der erste Computer **wurde** 1941 in Berlin **gebaut**.*\n\nThis form is very common in history texts, museum guides and news reports.\n\nThe Perfekt passive also exists: *Das Fahrrad **ist** 1817 **erfunden worden**.* Note that *worden* has no *ge-* here.",
+      "examples": [
+        {
+          "de": "Das Fahrrad wurde 1817 in Mannheim erfunden.",
+          "en": "The bicycle was invented in Mannheim in 1817."
+        },
+        {
+          "de": "Die App wurde von einem kleinen Team entwickelt.",
+          "en": "The app was developed by a small team."
+        },
+        {
+          "de": "Früher wurden Briefe mit der Hand geschrieben.",
+          "en": "In the past letters were written by hand."
+        }
+      ]
+    },
+    "culturalTip": "Many everyday inventions come from Germany: the printing press (Gutenberg), the car (Benz), the MP3 format and even the gummy bear (Haribo, 1922).",
+    "review": null
+  },
+  {
+    "id": "day-086",
+    "day": 86,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Kultur erleben",
+    "theme": "culture",
+    "objectives": [
+      "Talk about events and exhibitions",
+      "Use two-part connectors"
+    ],
+    "newWordIds": [
+      "w-hard-171",
+      "w-hard-172",
+      "w-hard-173",
+      "w-hard-174",
+      "w-hard-175",
+      "w-hard-176"
+    ],
+    "exerciseIds": [
+      "wr-hard-17",
+      "rd-hard-18"
+    ],
+    "grammarNote": {
+      "title": "Two-part connectors",
+      "bodyMarkdown": "Two-part connectors link two pieces of information:\n\n| connector | meaning | example |\n|---|---|---|\n| **nicht nur ... sondern auch** | not only ... but also | *Das Museum ist **nicht nur** groß, **sondern auch** modern.* |\n| **sowohl ... als auch** | both ... and | ***Sowohl** Kinder **als auch** Erwachsene haben Spaß.* |\n| **entweder ... oder** | either ... or | *Wir gehen **entweder** ins Theater **oder** ins Kino.* |\n| **weder ... noch** | neither ... nor | *Ich habe **weder** Zeit **noch** Geld.* |\n| **zwar ... aber** | admittedly ... but | *Der Eintritt ist **zwar** teuer, **aber** es lohnt sich.* |\n\nThese connectors usually do **not** change the word order: the verb stays in position 2.\n\nIf **entweder** stands in position 1, the verb can follow directly: ***Entweder** gehen wir heute, oder wir gehen morgen.*\n\nWhen *sowohl ... als auch* connects two subjects, the verb is usually **plural**.",
+      "examples": [
+        {
+          "de": "Die Ausstellung war nicht nur interessant, sondern auch beeindruckend.",
+          "en": "The exhibition was not only interesting but also impressive."
+        },
+        {
+          "de": "Sowohl das Publikum als auch die Musiker waren begeistert.",
+          "en": "Both the audience and the musicians were thrilled."
+        },
+        {
+          "de": "Der Eintritt ist zwar teuer, aber die Veranstaltung lohnt sich.",
+          "en": "Admission is expensive, admittedly, but the event is worth it."
+        }
+      ]
+    },
+    "culturalTip": "On the \"Lange Nacht der Museen\" in many German cities, museums stay open until after midnight, and one ticket gets you into all of them.",
+    "review": null
+  },
+  {
+    "id": "day-087",
+    "day": 87,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Geld und Bank",
+    "theme": "money",
+    "objectives": [
+      "Deal with banking and bills",
+      "Use wegen and trotz with the genitive"
+    ],
+    "newWordIds": [
+      "w-hard-177",
+      "w-hard-178",
+      "w-hard-179",
+      "w-hard-180",
+      "w-hard-181",
+      "w-hard-182"
+    ],
+    "exerciseIds": [
+      "ls-hard-18",
+      "wr-hard-18"
+    ],
+    "grammarNote": {
+      "title": "wegen and trotz",
+      "bodyMarkdown": "**wegen** (because of) and **trotz** (despite) are prepositions with the **genitive** in written German:\n\n| preposition | example |\n|---|---|\n| **wegen** + genitive | ***Wegen des** Streiks kam die Rechnung zu spät.* |\n| **trotz** + genitive | ***Trotz der** hohen Miete wohnen wir gern hier.* |\n\nMasculine and neuter nouns get **-(e)s**: *wegen des Regen**s**, trotz des Wetter**s***.\n\nIn everyday spoken German, many people use the **dative** instead: *wegen dem Regen*. In writing, use the genitive.\n\nCompare the meaning with conjunctions:\n- *wegen* + noun = *weil* + clause: *Wegen der Kosten ... = Weil die Kosten hoch sind, ...*\n- *trotz* + noun = *obwohl* + clause: *Trotz der Versicherung ... = Obwohl ich versichert bin, ...*\n\nA prepositional phrase is shorter, so it is typical in letters and news.",
+      "examples": [
+        {
+          "de": "Wegen der hohen Kosten können wir uns kein Auto leisten.",
+          "en": "Because of the high costs we cannot afford a car."
+        },
+        {
+          "de": "Trotz der Versicherung mussten wir viel selbst bezahlen.",
+          "en": "Despite the insurance we had to pay a lot ourselves."
+        },
+        {
+          "de": "Ich überweise die Rechnung monatlich.",
+          "en": "I transfer the bill monthly."
+        }
+      ]
+    },
+    "culturalTip": "Germans still like to pay in cash, although card payments are growing. Bank transfers (\"Überweisung\") are the normal way to pay rent and bills.",
+    "review": null
+  },
+  {
+    "id": "day-088",
+    "day": 88,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Probleme lösen",
+    "theme": "problem solving",
+    "objectives": [
+      "Describe causes and consequences",
+      "Use deshalb, sodass and wegen"
+    ],
+    "newWordIds": [
+      "w-hard-183",
+      "w-hard-184",
+      "w-hard-185",
+      "w-hard-186",
+      "w-hard-187",
+      "w-hard-188"
+    ],
+    "exerciseIds": [
+      "rd-hard-19",
+      "ls-hard-19"
+    ],
+    "grammarNote": {
+      "title": "Cause and effect",
+      "bodyMarkdown": "There are several ways to connect a **cause** and its **effect**, each with a different word order:\n\n| connector | type | word order | example |\n|---|---|---|---|\n| **weil** | conjunction | verb at the end | *Ich bin müde, weil ich schlecht **geschlafen habe**.* |\n| **deshalb / deswegen** | adverb | verb directly after it | *Ich habe schlecht geschlafen, deshalb **bin** ich müde.* |\n| **sodass** | conjunction (result) | verb at the end | *Es regnete stark, sodass das Spiel ausfallen **musste**.* |\n| **wegen** | preposition | + genitive noun | *Wegen des Regens fiel das Spiel aus.* |\n\nUseful nouns to describe causes and effects:\n*Die **Ursache** des Problems war ... / Die **Folge** davon ist, dass ... / Das **Ergebnis** war ...*\n\nTip: *sodass* can also be written in two words, *so dass*, or split around an adjective: *Es war **so** laut, **dass** ich nicht schlafen konnte.*",
+      "examples": [
+        {
+          "de": "Die Ursache des Problems war ein alter Computer.",
+          "en": "The cause of the problem was an old computer."
+        },
+        {
+          "de": "Der Zug hatte Verspätung, deshalb kam ich zu spät.",
+          "en": "The train was delayed, so I was late."
+        },
+        {
+          "de": "Wir haben lange diskutiert, sodass wir am Ende eine Lösung gefunden haben.",
+          "en": "We discussed for a long time, so that in the end we found a solution."
+        }
+      ]
+    },
+    "culturalTip": "German trains are famous but not always punctual. If a long-distance train is more than an hour late, you can get part of your ticket price back.",
+    "review": null
+  },
+  {
+    "id": "day-089",
+    "day": 89,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Arbeit und Freizeit",
+    "theme": "work-life balance",
+    "objectives": [
+      "Talk about working hours and balance",
+      "Use je ... desto"
+    ],
+    "newWordIds": [
+      "w-hard-189",
+      "w-hard-190",
+      "w-hard-191",
+      "w-hard-192",
+      "w-hard-193",
+      "w-hard-194"
+    ],
+    "exerciseIds": [
+      "wr-hard-19",
+      "rd-hard-20"
+    ],
+    "grammarNote": {
+      "title": "je ... desto",
+      "bodyMarkdown": "**je ... desto** (the more ... the more) connects two comparisons. Both parts use a **comparative**:\n\n*Je mehr ich arbeite, desto müder bin ich.*\n(The more I work, the more tired I am.)\n\nWord order is special:\n- The **je** part is a subordinate clause: the verb goes to the **end**.\n- The **desto** part starts with *desto* + comparative, and then the **verb follows directly**, before the subject.\n\n| je part | desto part |\n|---|---|\n| Je **länger** ich im Homeoffice **arbeite**, | desto **besser kann** ich mich konzentrieren. |\n| Je **flexibler** die Arbeitszeit **ist**, | desto **zufriedener sind** die Mitarbeiter. |\n\n*umso* can be used instead of *desto*: *Je früher, **umso** besser.*\n\nShort version without verbs: ***Je früher, desto besser!*** (The sooner, the better!)",
+      "examples": [
+        {
+          "de": "Je mehr Überstunden ich mache, desto weniger Freizeit habe ich.",
+          "en": "The more overtime I do, the less free time I have."
+        },
+        {
+          "de": "Je ruhiger das Büro ist, desto besser kann ich mich konzentrieren.",
+          "en": "The quieter the office is, the better I can concentrate."
+        },
+        {
+          "de": "Je flexibler die Arbeitszeit, desto besser.",
+          "en": "The more flexible the working hours, the better."
+        }
+      ]
+    },
+    "culturalTip": "In Germany, working time is limited by law to about 48 hours per week, and many employers record overtime so that it can be taken as time off later.",
+    "review": null
+  },
+  {
+    "id": "day-090",
+    "day": 90,
+    "level": "HARD",
+    "kind": "LEARN",
+    "title": "Blick in die Zukunft",
+    "theme": "future",
+    "objectives": [
+      "Talk about plans and predictions",
+      "Use the Futur I"
+    ],
+    "newWordIds": [
+      "w-hard-195",
+      "w-hard-196",
+      "w-hard-197",
+      "w-hard-198",
+      "w-hard-199",
+      "w-hard-200"
+    ],
+    "exerciseIds": [
+      "ls-hard-20",
+      "wr-hard-20"
+    ],
+    "grammarNote": {
+      "title": "Futur I",
+      "bodyMarkdown": "The **Futur I** is formed with **werden + infinitive** (at the end):\n\n| person | werden | example |\n|---|---|---|\n| ich | werde | Ich **werde** mehr Deutsch **sprechen**. |\n| du | wirst | Du **wirst** es **schaffen**. |\n| er/sie/es | wird | Es **wird** morgen **regnen**. |\n| wir | werden | Wir **werden** umziehen. |\n| ihr | werdet | Ihr **werdet** sehen. |\n| sie/Sie | werden | Sie **werden** sich freuen. |\n\nWhen do Germans use it? Often the **present tense** is enough for the future, especially with a time expression: *Morgen **fahre** ich nach Köln.*\n\nThe Futur I is used for:\n- **promises and plans**: *Ich **werde** jeden Tag üben.*\n- **predictions**: *Das **wird** eine große Herausforderung.*\n- **assumptions** (often with *wohl*): *Sie **wird** wohl im Büro sein.*\n\nIn a subordinate clause, *werden* goes to the very end: *Ich glaube, dass ich die Prüfung bestehen **werde**.*",
+      "examples": [
+        {
+          "de": "In Zukunft werde ich jeden Tag Deutsch sprechen.",
+          "en": "In future I will speak German every day."
+        },
+        {
+          "de": "Das wird eine große Veränderung für uns.",
+          "en": "That will be a big change for us."
+        },
+        {
+          "de": "Ich bin optimistisch, dass wir es schaffen werden.",
+          "en": "I am optimistic that we will manage it."
+        }
+      ]
+    },
+    "culturalTip": "The B1 certificate (\"Zertifikat Deutsch\") is accepted for many purposes in Germany, including some visa and citizenship requirements. Congratulations on reaching this level!",
+    "review": null
+  }
+]

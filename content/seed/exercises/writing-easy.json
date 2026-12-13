@@ -1,0 +1,702 @@
+[
+  {
+    "id": "wr-easy-01",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Neu im Kurs",
+    "topic": "introductions",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-002",
+      "w-easy-003",
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-006",
+      "w-easy-007",
+      "w-easy-008"
+    ],
+    "writing": {
+      "promptEn": "You are new in a German course. Write a short message to the group: greet everyone, say your name and how old you are, and ask one person a question.",
+      "requiredWordIds": [
+        "w-easy-001",
+        "w-easy-008",
+        "w-easy-005"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Hallo! Mein Name ist Ravi. Ich bin neu im Kurs. Ich bin 28 Jahre alt und ich bin Ingenieur. Wie heißt du? Bist du auch neu? Tschüss und bis morgen!",
+      "rubricFocus": [
+        "sein: ich bin / du bist",
+        "verb in second position"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-02",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Mein Profil",
+    "topic": "origin",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-003",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-011"
+    ],
+    "writing": {
+      "promptEn": "Write a short profile for a language-exchange website: your name, where you come from, where you live now, and where a friend or family member lives.",
+      "requiredWordIds": [
+        "w-easy-003",
+        "w-easy-009",
+        "w-easy-010"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Hallo! Ich heiße Mei. Ich komme aus China, aus Shanghai. Jetzt wohne ich in Düsseldorf. Meine Familie wohnt in Shanghai. Mein Freund Paul kommt aus Frankreich. Er wohnt auch in Düsseldorf. Woher kommst du?",
+      "rubricFocus": [
+        "present tense endings (ich -e, du -st, er -t)",
+        "W-questions"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-03",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Ein Poster über mich",
+    "topic": "numbers",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-010",
+      "w-easy-013",
+      "w-easy-015",
+      "w-easy-018",
+      "w-easy-020"
+    ],
+    "writing": {
+      "promptEn": "Write a few lines about yourself for a class poster: your name, your age, where you live, and how many languages you speak (and which ones).",
+      "requiredWordIds": [
+        "w-easy-020",
+        "w-easy-018",
+        "w-easy-013"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Ich heiße Carlos und ich bin zweiundzwanzig Jahre alt. Ich komme aus Mexiko und wohne jetzt in Bonn. Ich spreche zwei Sprachen: Spanisch und Englisch. Deutsch lerne ich seit einem Jahr. Meine Schwester ist neunzehn.",
+      "rubricFocus": [
+        "numbers",
+        "sein + age (Ich bin ... Jahre alt)"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-04",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Meine Familie",
+    "topic": "family",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-003",
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-020",
+      "w-easy-021",
+      "w-easy-022",
+      "w-easy-023",
+      "w-easy-024"
+    ],
+    "writing": {
+      "promptEn": "Describe your family to a new friend: who is in your family, their names and ages, and where you live.",
+      "requiredWordIds": [
+        "w-easy-021",
+        "w-easy-024",
+        "w-easy-022"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Meine Familie ist nicht groß. Ich habe eine Mutter, einen Vater und einen Bruder. Meine Mutter heißt Anjali und ist fünfzig Jahre alt. Mein Vater heißt Raj. Mein Bruder ist siebzehn. Wir wohnen in Pune. Hast du auch Geschwister?",
+      "rubricFocus": [
+        "haben: ich habe / du hast",
+        "ein / eine / einen"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-05",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Was isst du?",
+    "topic": "food",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-021",
+      "w-easy-025",
+      "w-easy-029",
+      "w-easy-030",
+      "w-easy-031",
+      "w-easy-032"
+    ],
+    "writing": {
+      "promptEn": "What do you eat and drink on a normal day? Write about breakfast, lunch and dinner.",
+      "requiredWordIds": [
+        "w-easy-029",
+        "w-easy-030",
+        "w-easy-032"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Am Morgen esse ich Brot mit Käse und ich trinke Tee. Am Mittag esse ich Reis mit Gemüse. Ich trinke Wasser. Am Abend isst meine Familie zusammen. Wir essen oft Suppe und Brot. Mein Bruder trinkt Saft.",
+      "rubricFocus": [
+        "essen: ich esse / er isst",
+        "verb in second position"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-06",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Im Café",
+    "topic": "cafe",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-030",
+      "w-easy-033",
+      "w-easy-034",
+      "w-easy-035",
+      "w-easy-036"
+    ],
+    "writing": {
+      "promptEn": "A colleague invites you for a drink. Write what you like and don't like to drink, and what you usually order in a café.",
+      "requiredWordIds": [
+        "w-easy-036",
+        "w-easy-033",
+        "w-easy-034"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Ich trinke gern Tee, am liebsten mit Milch. Kaffee trinke ich nicht so gern. Er ist zu stark für mich. Im Café trinke ich oft einen Kakao. Mein Kollege Jan trinkt gern Kaffee mit Milch. Was trinkst du gern?",
+      "rubricFocus": [
+        "gern + verb",
+        "nicht gern"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-07",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Meine Wohnung",
+    "topic": "home",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-024",
+      "w-easy-036",
+      "w-easy-039",
+      "w-easy-041",
+      "w-easy-042",
+      "w-easy-043"
+    ],
+    "writing": {
+      "promptEn": "Describe your flat or house: where it is, how big it is, and what you like or don't like about it.",
+      "requiredWordIds": [
+        "w-easy-042",
+        "w-easy-043",
+        "w-easy-039"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Ich wohne in einer Wohnung in Mannheim. Die Wohnung ist nicht groß, aber sie ist schön. Sie hat ein Zimmer, eine Küche und ein Bad. Die Küche ist sehr klein. Das Haus ist alt. Ich wohne gern hier.",
+      "rubricFocus": [
+        "adjectives after sein",
+        "negation with nicht"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-08",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Meine WG",
+    "topic": "home",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-024",
+      "w-easy-042",
+      "w-easy-043",
+      "w-easy-044",
+      "w-easy-045",
+      "w-easy-046"
+    ],
+    "writing": {
+      "promptEn": "You have moved into a shared flat. Write a message to a friend about the rooms: your room, the kitchen and the other rooms.",
+      "requiredWordIds": [
+        "w-easy-044",
+        "w-easy-045",
+        "w-easy-046"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Hallo Lena, ich wohne jetzt in einer WG in Freiburg! Die Wohnung hat vier Zimmer. Mein Zimmer ist klein, aber hell. Die Küche ist groß und neu. Wir kochen oft zusammen. Das Bad ist leider sehr klein. Liebe Grüße, Aisha",
+      "rubricFocus": [
+        "plural forms",
+        "adjectives after sein"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-09",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Neue Möbel",
+    "topic": "colors",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-038",
+      "w-easy-044",
+      "w-easy-047",
+      "w-easy-048",
+      "w-easy-049",
+      "w-easy-050",
+      "w-easy-051",
+      "w-easy-052"
+    ],
+    "writing": {
+      "promptEn": "You are buying new things for your room. Write what you buy and what colour each thing is.",
+      "requiredWordIds": [
+        "w-easy-050",
+        "w-easy-051",
+        "w-easy-047"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Heute kaufe ich neue Möbel für mein Zimmer. Ich kaufe einen Tisch und einen Stuhl. Der Tisch ist weiß und der Stuhl ist blau. Ich nehme auch das Bett. Es ist rot. Rot ist eine schöne Farbe!",
+      "rubricFocus": [
+        "accusative: einen / den",
+        "colours after sein"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-10",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Meine Woche",
+    "topic": "week",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-021",
+      "w-easy-024",
+      "w-easy-030",
+      "w-easy-034",
+      "w-easy-053",
+      "w-easy-054",
+      "w-easy-055"
+    ],
+    "writing": {
+      "promptEn": "Describe your week: what you do on different days. Start some sentences with a day (Am Montag ...).",
+      "requiredWordIds": [
+        "w-easy-053",
+        "w-easy-054",
+        "w-easy-055"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Meine Woche ist voll. Am Montag und am Mittwoch arbeite ich im Büro. Am Dienstag habe ich Deutschkurs. Am Donnerstag koche ich für meine Familie. Heute ist Freitag. Heute Abend trinke ich Tee mit Freunden. Am Wochenende schlafe ich lange. Jeder Tag ist anders!",
+      "rubricFocus": [
+        "verb in second position after a time word",
+        "am + day"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-11",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Mein Tag",
+    "topic": "routine",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-029",
+      "w-easy-030",
+      "w-easy-032",
+      "w-easy-033",
+      "w-easy-056",
+      "w-easy-059",
+      "w-easy-060",
+      "w-easy-061"
+    ],
+    "writing": {
+      "promptEn": "Describe a normal day: what you do in the morning and in the evening, and when you go to sleep.",
+      "requiredWordIds": [
+        "w-easy-059",
+        "w-easy-060",
+        "w-easy-061"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Am Morgen stehe ich um sieben Uhr auf. Ich trinke Kaffee und esse Brot. Dann fahre ich zur Arbeit. Am Abend koche ich und höre Musik. Um elf Uhr schlafe ich. Am Sonntag schlafe ich bis zehn Uhr.",
+      "rubricFocus": [
+        "am Morgen / am Abend",
+        "time first, then verb"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-12",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Nach der Arbeit",
+    "topic": "activities",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-004",
+      "w-easy-056",
+      "w-easy-060",
+      "w-easy-062",
+      "w-easy-063",
+      "w-easy-064"
+    ],
+    "writing": {
+      "promptEn": "Write an email to a friend about your normal workday and what you do after work.",
+      "requiredWordIds": [
+        "w-easy-064",
+        "w-easy-062",
+        "w-easy-063"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Hallo Tom, wie geht's? Ich arbeite jetzt in einem Hotel in Bonn. Ich arbeite von acht bis vier Uhr. Nach der Arbeit gehe ich oft in den Park. Am Abend mache ich Sport oder ich koche. Was machst du jetzt? Viele Grüße, Sanjay",
+      "rubricFocus": [
+        "arbeiten: du arbeitest / er arbeitet",
+        "verb in second position"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-13",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Eine Postkarte",
+    "topic": "weather",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-053",
+      "w-easy-059",
+      "w-easy-068",
+      "w-easy-069",
+      "w-easy-070"
+    ],
+    "writing": {
+      "promptEn": "Write a short postcard from a holiday to someone in your family: where you are and what the weather is like.",
+      "requiredWordIds": [
+        "w-easy-068",
+        "w-easy-069",
+        "w-easy-070"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Liebe Mama, viele Grüße aus Oslo! Das Wetter ist hier sehr kalt. Es ist nur fünf Grad. Aber die Sonne scheint jeden Tag. Die Stadt ist sehr schön. Morgen fahre ich nach Bergen. Deine Meera",
+      "rubricFocus": [
+        "impersonal es",
+        "adjectives after sein"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-14",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Sommer zu Hause",
+    "topic": "seasons",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-009",
+      "w-easy-039",
+      "w-easy-070",
+      "w-easy-071",
+      "w-easy-072",
+      "w-easy-073"
+    ],
+    "writing": {
+      "promptEn": "Write about the weather in your home country in summer and in winter, and compare it with Germany.",
+      "requiredWordIds": [
+        "w-easy-073",
+        "w-easy-071",
+        "w-easy-072"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Ich komme aus Kerala in Indien. Dort ist es im Sommer sehr warm, oft 35 Grad. Im Juni regnet es viel. Im Winter ist es nicht kalt. In Deutschland ist der Sommer nicht so heiß. Ich mag den Sommer in Deutschland!",
+      "rubricFocus": [
+        "im Sommer / im Winter",
+        "impersonal es (es regnet)"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-15",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Ein Geschenk kaufen",
+    "topic": "prepositions",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-009",
+      "w-easy-024",
+      "w-easy-026",
+      "w-easy-030",
+      "w-easy-033",
+      "w-easy-035",
+      "w-easy-038",
+      "w-easy-077",
+      "w-easy-078",
+      "w-easy-079"
+    ],
+    "writing": {
+      "promptEn": "You are going shopping for a friend's birthday. Write who goes with you, how you get there, and what you buy for whom.",
+      "requiredWordIds": [
+        "w-easy-078",
+        "w-easy-079",
+        "w-easy-038"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Am Samstag hat meine Freundin Zoe Geburtstag. Ich fahre mit dem Bus in die Stadt. Meine Schwester kommt mit. Für Zoe kaufe ich ein Buch. Meine Schwester kauft Blumen für sie. Dann trinken wir Kaffee mit Milch.",
+      "rubricFocus": [
+        "für + accusative",
+        "mit + dative"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-16",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Wie geht es dir?",
+    "topic": "describing",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-004",
+      "w-easy-005",
+      "w-easy-039",
+      "w-easy-055",
+      "w-easy-060",
+      "w-easy-063",
+      "w-easy-064",
+      "w-easy-068",
+      "w-easy-080",
+      "w-easy-081",
+      "w-easy-082"
+    ],
+    "writing": {
+      "promptEn": "A friend sends you the message \"Wie geht es dir?\". Reply: say how you are today and why, and ask a question back.",
+      "requiredWordIds": [
+        "w-easy-080",
+        "w-easy-082",
+        "w-easy-081"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Hallo Mia, danke für deine Nachricht! Heute geht es mir nicht so gut. Ich bin sehr müde, denn ich arbeite viel. Aber das Wetter ist schön. Am Abend gehe ich in den Park. Und wie geht es dir? Bis bald, Omar",
+      "rubricFocus": [
+        "sehr / nicht so + adjective",
+        "Wie geht es dir?"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-17",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Meine Hobbys",
+    "topic": "hobbies",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-001",
+      "w-easy-005",
+      "w-easy-015",
+      "w-easy-036",
+      "w-easy-060",
+      "w-easy-084",
+      "w-easy-086",
+      "w-easy-087",
+      "w-easy-088"
+    ],
+    "writing": {
+      "promptEn": "Write a short post for a language-exchange app about your hobbies: what you read, what music you listen to, and when.",
+      "requiredWordIds": [
+        "w-easy-086",
+        "w-easy-087",
+        "w-easy-088"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Hallo! Ich bin Ana aus Portugal. Meine Hobbys sind Musik und Bücher. Ich höre gern Pop und Fado. Am Abend lese ich oft. Im Moment lese ich ein Buch auf Deutsch. Was liest du gern?",
+      "rubricFocus": [
+        "lesen: du liest / er liest",
+        "gern + verb"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-18",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Mein Lieblingsfrühstück",
+    "topic": "breakfast",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-029",
+      "w-easy-034",
+      "w-easy-035",
+      "w-easy-089",
+      "w-easy-090",
+      "w-easy-091"
+    ],
+    "writing": {
+      "promptEn": "Describe your favourite breakfast: what you eat and drink, who makes it, and when.",
+      "requiredWordIds": [
+        "w-easy-089",
+        "w-easy-090",
+        "w-easy-091"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Mein Lieblingsfrühstück gibt es am Sonntag. Dann kocht mein Mann Poha, ein Gericht aus Indien. Es ist sehr lecker. Ich koche Tee mit Milch und Ingwer. Zum Frühstück essen wir auch Obst. Das Frühstück dauert eine Stunde.",
+      "rubricFocus": [
+        "zum Frühstück",
+        "verb in second position"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-19",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Mein Deutschkurs",
+    "topic": "school",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-015",
+      "w-easy-024",
+      "w-easy-053",
+      "w-easy-081",
+      "w-easy-095",
+      "w-easy-096",
+      "w-easy-097"
+    ],
+    "writing": {
+      "promptEn": "Write about your German course or school: where it is, what you learn, and what is new for you.",
+      "requiredWordIds": [
+        "w-easy-095",
+        "w-easy-096",
+        "w-easy-097"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Ich lerne Deutsch in einer Sprachschule in Berlin. Die Schule ist neu und sehr schön. Mein Kurs hat zwölf Leute. Wir lernen jeden Tag neue Wörter. Die Grammatik ist neu für mich und ein bisschen schwer. Meine Lehrerin ist sehr nett.",
+      "rubricFocus": [
+        "mein / dein / Ihr",
+        "present tense"
+      ]
+    }
+  },
+  {
+    "id": "wr-easy-20",
+    "type": "WRITING",
+    "level": "EASY",
+    "title": "Mein Weg zur Arbeit",
+    "topic": "town",
+    "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+    "estimatedMinutes": 8,
+    "wordIds": [
+      "w-easy-005",
+      "w-easy-010",
+      "w-easy-024",
+      "w-easy-039",
+      "w-easy-053",
+      "w-easy-062",
+      "w-easy-073",
+      "w-easy-080",
+      "w-easy-098",
+      "w-easy-099",
+      "w-easy-100"
+    ],
+    "writing": {
+      "promptEn": "How do you get to work, school or the town centre? Write about the transport you use and why.",
+      "requiredWordIds": [
+        "w-easy-100",
+        "w-easy-099",
+        "w-easy-098"
+      ],
+      "minWords": 25,
+      "maxWords": 60,
+      "minSentences": 3,
+      "modelAnswerDe": "Ich wohne nicht in der Stadt, ich wohne in einem Dorf. Ich habe kein Auto. Jeden Tag fahre ich mit dem Bus zur Arbeit. Die Fahrt dauert dreißig Minuten. Im Sommer fahre ich mit dem Fahrrad. Das ist gut und es macht Spaß.",
+      "rubricFocus": [
+        "fahren: du fährst / er fährt",
+        "mit + transport"
+      ]
+    }
+  }
+]

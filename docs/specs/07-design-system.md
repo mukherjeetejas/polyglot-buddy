@@ -27,6 +27,16 @@ Typography does most of the work; color is used to carry meaning (levels, articl
 ```
 Score colors: < 50 `--die`, 50–69 `--senf`, ≥ 70 `--tanne`.
 
+Dark-mode additions (so colored text keeps AA contrast on dark cards):
+```css
+[data-theme="dark"] {
+  --der: #7AAEEB; --die: #F0837B; --das: #66C08F;
+  --line-easy: #4FA796; --line-medium: #E9A23F; --line-hard: #E2665A;
+}
+```
+Derived helper tokens (both themes): `--on-signal` (text on signal buttons), `--ink-3-text` (a darker
+`--ink-3` for small text that must pass AA), `--shadow-lift` (popovers, sheets) and `--grain` (the paper noise).
+
 ## Type
 - Display / headings: **Fraunces** (variable; opsz 72–144 for hero, weight 600). Slightly soft (`SOFT` 50).
 - UI: **Manrope** 400/500/700.

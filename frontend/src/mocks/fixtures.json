@@ -1,0 +1,1308 @@
+{
+ "words": [
+  {
+   "id": "w-easy-001",
+   "level": "EASY",
+   "theme": "greetings",
+   "lemma": "Hallo",
+   "article": null,
+   "partOfSpeech": "PHRASE",
+   "plural": null,
+   "forms": [
+    "hallo"
+   ],
+   "translation": "hello",
+   "altTranslations": [
+    "hi"
+   ],
+   "ipa": "/haˈloː/",
+   "pronunciationHint": "ha-LOH; stress on the second syllable, long 'o' as in 'go' but without the glide",
+   "exampleDe": "Hallo, ich bin Anna.",
+   "exampleEn": "Hello, I am Anna.",
+   "introducedOnDay": 1
+  },
+  {
+   "id": "w-easy-002",
+   "level": "EASY",
+   "theme": "greetings",
+   "lemma": "Tschüss",
+   "article": null,
+   "partOfSpeech": "PHRASE",
+   "plural": null,
+   "forms": [
+    "tschüss",
+    "tschüs"
+   ],
+   "translation": "bye",
+   "altTranslations": [
+    "see you",
+    "goodbye"
+   ],
+   "ipa": "/tʃʏs/",
+   "pronunciationHint": "'ch' as in 'church', then 'ü': say 'ee' while rounding your lips",
+   "exampleDe": "Tschüss, bis morgen!",
+   "exampleEn": "Bye, see you tomorrow!",
+   "introducedOnDay": 1
+  },
+  {
+   "id": "w-easy-003",
+   "level": "EASY",
+   "theme": "greetings",
+   "lemma": "heißen",
+   "article": null,
+   "partOfSpeech": "VERB",
+   "plural": null,
+   "forms": [
+    "heißen",
+    "heiße",
+    "heißt",
+    "hieß",
+    "geheißen"
+   ],
+   "translation": "to be called",
+   "altTranslations": [
+    "to be named"
+   ],
+   "ipa": "/ˈhaɪ̯sn̩/",
+   "pronunciationHint": "HIGH-sen; 'ei' sounds like English 'eye', and ß is a sharp 's'",
+   "exampleDe": "Ich heiße Mehmet.",
+   "exampleEn": "My name is Mehmet.",
+   "introducedOnDay": 1
+  },
+  {
+   "id": "w-easy-004",
+   "level": "EASY",
+   "theme": "greetings",
+   "lemma": "wie",
+   "article": null,
+   "partOfSpeech": "ADVERB",
+   "plural": null,
+   "forms": [
+    "wie"
+   ],
+   "translation": "how",
+   "altTranslations": [
+    "what (in \"Wie heißt du?\")",
+    "like"
+   ],
+   "ipa": "/viː/",
+   "pronunciationHint": "like English 'vee'; German 'w' is always a 'v' sound",
+   "exampleDe": "Wie heißt du?",
+   "exampleEn": "What is your name?",
+   "introducedOnDay": 1
+  },
+  {
+   "id": "w-easy-005",
+   "level": "EASY",
+   "theme": "introductions",
+   "lemma": "sein",
+   "article": null,
+   "partOfSpeech": "VERB",
+   "plural": null,
+   "forms": [
+    "sein",
+    "bin",
+    "bist",
+    "ist",
+    "sind",
+    "seid",
+    "war",
+    "gewesen"
+   ],
+   "translation": "to be",
+   "altTranslations": [],
+   "ipa": "/zaɪ̯n/",
+   "pronunciationHint": "like 'zine'; an 's' before a vowel buzzes like a 'z'",
+   "exampleDe": "Ich bin Priya, und du bist Jonas.",
+   "exampleEn": "I am Priya, and you are Jonas.",
+   "introducedOnDay": 2
+  },
+  {
+   "id": "w-easy-006",
+   "level": "EASY",
+   "theme": "introductions",
+   "lemma": "ich",
+   "article": null,
+   "partOfSpeech": "PRONOUN",
+   "plural": null,
+   "forms": [
+    "ich",
+    "mich",
+    "mir"
+   ],
+   "translation": "I",
+   "altTranslations": [],
+   "ipa": "/ɪç/",
+   "pronunciationHint": "the 'ch' is a soft hiss like the 'h' in 'huge', never 'k' and never 'sh'",
+   "exampleDe": "Ich bin Lena.",
+   "exampleEn": "I am Lena.",
+   "introducedOnDay": 2
+  },
+  {
+   "id": "w-easy-008",
+   "level": "EASY",
+   "theme": "introductions",
+   "lemma": "Name",
+   "article": "der",
+   "partOfSpeech": "NOUN",
+   "plural": "die Namen",
+   "forms": [
+    "Name",
+    "Namen"
+   ],
+   "translation": "name",
+   "altTranslations": [],
+   "ipa": "/ˈnaːmə/",
+   "pronunciationHint": "NAH-muh; long 'a' as in 'father', the final 'e' is a short 'uh'",
+   "exampleDe": "Mein Name ist Fatima.",
+   "exampleEn": "My name is Fatima.",
+   "introducedOnDay": 2
+  },
+  {
+   "id": "w-easy-015",
+   "level": "EASY",
+   "theme": "languages",
+   "lemma": "Deutsch",
+   "article": "das",
+   "partOfSpeech": "NOUN",
+   "plural": "—",
+   "forms": [
+    "Deutsch"
+   ],
+   "translation": "German (the language)",
+   "altTranslations": [
+    "German"
+   ],
+   "ipa": "/dɔʏ̯tʃ/",
+   "pronunciationHint": "'doytch': 'eu' rhymes with 'boy', then 'tsch' as in 'church'",
+   "exampleDe": "Anna spricht gut Deutsch.",
+   "exampleEn": "Anna speaks German well.",
+   "introducedOnDay": 4
+  },
+  {
+   "id": "w-easy-016",
+   "level": "EASY",
+   "theme": "languages",
+   "lemma": "Land",
+   "article": "das",
+   "partOfSpeech": "NOUN",
+   "plural": "die Länder",
+   "forms": [
+    "Land",
+    "Länder",
+    "Ländern"
+   ],
+   "translation": "country",
+   "altTranslations": [
+    "land",
+    "countryside"
+   ],
+   "ipa": "/lant/",
+   "pronunciationHint": "like 'lunt'; a 'd' at the end of a word is said as 't'",
+   "exampleDe": "Deutschland ist ein Land in Europa.",
+   "exampleEn": "Germany is a country in Europe.",
+   "introducedOnDay": 4
+  },
+  {
+   "id": "w-easy-022",
+   "level": "EASY",
+   "theme": "family",
+   "lemma": "Mutter",
+   "article": "die",
+   "partOfSpeech": "NOUN",
+   "plural": "die Mütter",
+   "forms": [
+    "Mutter",
+    "Mütter",
+    "Müttern"
+   ],
+   "translation": "mother",
+   "altTranslations": [
+    "mum",
+    "mom"
+   ],
+   "ipa": "/ˈmʊtɐ/",
+   "pronunciationHint": "MOOT-uh; short 'u' as in 'put', the final '-er' is a light 'uh'",
+   "exampleDe": "Meine Mutter heißt Sabine.",
+   "exampleEn": "My mother is called Sabine.",
+   "introducedOnDay": 6
+  }
+ ],
+ "exercises": [
+  {
+   "id": "rd-easy-01",
+   "type": "READING",
+   "level": "EASY",
+   "title": "Der erste Tag im Kurs",
+   "topic": "greetings",
+   "instructions": "Read the text and answer the questions.",
+   "estimatedMinutes": 6,
+   "wordIds": [
+    "w-easy-001",
+    "w-easy-002",
+    "w-easy-003",
+    "w-easy-004"
+   ],
+   "reading": {
+    "passageDe": "Heute ist der erste Tag im Deutschkurs. Die Lehrerin sagt: „Hallo! Ich heiße Frau Becker. Wie heißen Sie?“ Ein Mann antwortet: „Ich heiße Mehmet Yılmaz.“ Dann fragt eine Frau ihren Nachbarn: „Hallo, wie heißt du?“ Er sagt: „Ich heiße Luca. Und wie heißt du?“ Sie antwortet: „Ich heiße Priya.“ Der Kurs ist von neun bis zwölf Uhr. Um zwölf Uhr sagt Frau Becker: „Tschüss, bis morgen!“ Alle sagen: „Tschüss, Frau Becker!“",
+    "passageEn": "Today is the first day of the German course. The teacher says: \"Hello! My name is Ms Becker. What are your names?\" A man answers: \"My name is Mehmet Yılmaz.\" Then a woman asks her neighbour: \"Hi, what's your name?\" He says: \"My name is Luca. And what's your name?\" She answers: \"My name is Priya.\" The course is from nine to twelve o'clock. At twelve o'clock Ms Becker says: \"Bye, see you tomorrow!\" Everyone says: \"Bye, Ms Becker!\"",
+    "questions": [
+     {
+      "id": "q1",
+      "kind": "MCQ",
+      "prompt": "Wie heißt die Lehrerin?",
+      "options": [
+       "Frau Becker",
+       "Frau Schmidt",
+       "Priya",
+       "Frau Müller"
+      ],
+      "answerIndex": 0,
+      "explanation": "The teacher says: \"Ich heiße Frau Becker.\""
+     },
+     {
+      "id": "q2",
+      "kind": "TRUE_FALSE",
+      "prompt": "Der Mann heißt Mehmet.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answerIndex": 0,
+      "explanation": "A man answers: \"Ich heiße Mehmet Yılmaz.\""
+     },
+     {
+      "id": "q3",
+      "kind": "MCQ",
+      "prompt": "Wie heißt die Frau?",
+      "options": [
+       "Luca",
+       "Priya",
+       "Frau Becker",
+       "Mehmet"
+      ],
+      "answerIndex": 1,
+      "explanation": "She answers: \"Ich heiße Priya.\""
+     },
+     {
+      "id": "q4",
+      "kind": "TRUE_FALSE",
+      "prompt": "Der Kurs ist am Abend.",
+      "options": [
+       "Richtig",
+       "Falsch"
+      ],
+      "answerIndex": 1,
+      "explanation": "The text says: \"Der Kurs ist von neun bis zwölf Uhr.\" That is in the morning."
+     },
+     {
+      "id": "q5",
+      "kind": "MCQ",
+      "prompt": "Was sagt Frau Becker um zwölf Uhr?",
+      "options": [
+       "„Guten Morgen!“",
+       "„Wie heißen Sie?“",
+       "„Tschüss, bis morgen!“",
+       "„Ich heiße Luca.“"
+      ],
+      "answerIndex": 2,
+      "explanation": "At twelve: \"Um zwölf Uhr sagt Frau Becker: „Tschüss, bis morgen!“\""
+     }
+    ]
+   }
+  },
+  {
+   "id": "ls-easy-01",
+   "type": "LISTENING",
+   "level": "EASY",
+   "title": "Hallo, wie heißt du?",
+   "topic": "greetings",
+   "instructions": "Listen to the recording (you can replay it), then answer. For dictation items, type exactly what you hear.",
+   "estimatedMinutes": 5,
+   "wordIds": [
+    "w-easy-001",
+    "w-easy-002",
+    "w-easy-003",
+    "w-easy-004"
+   ],
+   "listening": {
+    "audioText": "Im Kurs sagt eine Frau: Hallo! Ich heiße Anna. Wie heißt du? Ein Mann antwortet: Hallo, Anna. Ich heiße Ravi. Anna fragt: Wie bitte? Ravi sagt langsam: Ich heiße Ravi. Anna lacht: Ah, Ravi! Am Abend sagt Ravi: Tschüss, Anna! Bis morgen!",
+    "speechRate": 0.85,
+    "items": [
+     {
+      "id": "i1",
+      "kind": "DICTATION",
+      "prompt": "Write sentence 2 exactly as you hear it.",
+      "segmentText": "Ich heiße Anna.",
+      "acceptedAnswers": [
+       "Ich heiße Anna."
+      ]
+     },
+     {
+      "id": "i2",
+      "kind": "MCQ",
+      "prompt": "Wie heißt der Mann?",
+      "options": [
+       "Ravi",
+       "Anna",
+       "Rafi",
+       "Robert"
+      ],
+      "answerIndex": 0
+     },
+     {
+      "id": "i3",
+      "kind": "DICTATION",
+      "prompt": "Write sentence 3 exactly as you hear it.",
+      "segmentText": "Wie heißt du?",
+      "acceptedAnswers": [
+       "Wie heißt du?"
+      ]
+     },
+     {
+      "id": "i4",
+      "kind": "MCQ",
+      "prompt": "Was sagt Ravi am Abend?",
+      "options": [
+       "Hallo, Anna!",
+       "Tschüss, Anna! Bis morgen!",
+       "Wie bitte?",
+       "Guten Morgen!"
+      ],
+      "answerIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "wr-easy-01",
+   "type": "WRITING",
+   "level": "EASY",
+   "title": "Neu im Kurs",
+   "topic": "introductions",
+   "instructions": "Write your answer in German. Use all the required words and stay within the word limit.",
+   "estimatedMinutes": 8,
+   "wordIds": [
+    "w-easy-001",
+    "w-easy-002",
+    "w-easy-003",
+    "w-easy-004",
+    "w-easy-005",
+    "w-easy-006",
+    "w-easy-007",
+    "w-easy-008"
+   ],
+   "writing": {
+    "promptEn": "You are new in a German course. Write a short message to the group: greet everyone, say your name and how old you are, and ask one person a question.",
+    "requiredWordIds": [
+     "w-easy-001",
+     "w-easy-008",
+     "w-easy-005"
+    ],
+    "minWords": 25,
+    "maxWords": 60,
+    "minSentences": 3,
+    "modelAnswerDe": "Hallo! Mein Name ist Ravi. Ich bin neu im Kurs. Ich bin 28 Jahre alt und ich bin Ingenieur. Wie heißt du? Bist du auch neu? Tschüss und bis morgen!",
+    "rubricFocus": [
+     "sein: ich bin / du bist",
+     "verb in second position"
+    ]
+   }
+  }
+ ],
+ "lessons": [
+  {
+   "id": "day-001",
+   "day": 1,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Hallo, Deutsch!",
+   "theme": "greetings",
+   "objectives": [
+    "Greet people and say goodbye",
+    "Ask for and say a name"
+   ],
+   "newWordIds": [
+    "w-easy-001",
+    "w-easy-002",
+    "w-easy-003",
+    "w-easy-004"
+   ],
+   "exerciseIds": [
+    "rd-easy-01",
+    "ls-easy-01"
+   ],
+   "grammarNote": {
+    "title": "Du vs. Sie",
+    "bodyMarkdown": "German has two words for \"you\".\n\n- **du** is informal: use it with friends, family, children and other students.\n- **Sie** (always with a capital S) is formal: use it with adults you don't know, in shops, at the office and with officials.\n\nThe verb changes too:\n\n| | heißen |\n|---|---|\n| ich | heiß**e** |\n| du | heiß**t** |\n| Sie | heiß**en** |\n\nTo ask for a name, say **Wie heißt du?** (informal) or **Wie heißen Sie?** (formal). The answer is **Ich heiße ...**. If you are not sure, start with *Sie*. The other person will offer *du* if they want to.",
+    "examples": [
+     {
+      "de": "Hallo! Wie heißt du?",
+      "en": "Hi! What's your name? (informal)"
+     },
+     {
+      "de": "Guten Tag! Wie heißen Sie?",
+      "en": "Good day! What's your name? (formal)"
+     },
+     {
+      "de": "Ich heiße Priya. Tschüss!",
+      "en": "I'm called Priya. Bye!"
+     }
+    ]
+   },
+   "culturalTip": "In Germany people often shake hands when they meet someone formally. \"Tschüss\" is informal; in shops and offices you will also hear \"Auf Wiedersehen\".",
+   "review": null
+  },
+  {
+   "id": "day-002",
+   "day": 2,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Ich bin ...",
+   "theme": "introductions",
+   "objectives": [
+    "Use ich bin / du bist",
+    "Introduce yourself with your name"
+   ],
+   "newWordIds": [
+    "w-easy-005",
+    "w-easy-006",
+    "w-easy-008"
+   ],
+   "exerciseIds": [
+    "wr-easy-01",
+    "rd-easy-01"
+   ],
+   "grammarNote": {
+    "title": "The verb sein (to be)",
+    "bodyMarkdown": "**sein** is the most important verb in German, and it is irregular. Learn these forms by heart:\n\n| person | sein |\n|---|---|\n| ich | **bin** |\n| du | **bist** |\n| er / sie / es | **ist** |\n| wir | **sind** |\n| ihr | **seid** |\n| sie / Sie | **sind** |\n\nUse it to say who you are, where you are and how you are: *Ich bin Anna. Du bist Tom.*\n\nNote: **ich** is written with a small letter, unlike English \"I\". Only the formal **Sie** is always capitalised. Two ways to say your name: *Ich bin Anna.* or *Mein Name ist Anna.*",
+    "examples": [
+     {
+      "de": "Ich bin Mehmet.",
+      "en": "I am Mehmet."
+     },
+     {
+      "de": "Bist du Lena?",
+      "en": "Are you Lena?"
+     },
+     {
+      "de": "Mein Name ist Fatima.",
+      "en": "My name is Fatima."
+     }
+    ]
+   },
+   "culturalTip": "Germans usually introduce themselves with their first name in informal settings, but with their surname at work: \"Guten Tag, Schmidt\" is a common way to answer the phone.",
+   "review": null
+  },
+  {
+   "id": "day-003",
+   "day": 3,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Woher kommst du?",
+   "theme": "origin",
+   "objectives": [
+    "Say where you come from",
+    "Say where you live"
+   ],
+   "newWordIds": [
+    "w-easy-015",
+    "w-easy-016"
+   ],
+   "exerciseIds": [
+    "ls-easy-01",
+    "wr-easy-01"
+   ],
+   "grammarNote": {
+    "title": "Regular verbs in the present tense",
+    "bodyMarkdown": "Most German verbs follow one pattern. Take the infinitive (**wohnen**), remove **-en**, and add an ending:\n\n| person | ending | wohnen | kommen |\n|---|---|---|---|\n| ich | -e | wohn**e** | komm**e** |\n| du | -st | wohn**st** | komm**st** |\n| er / sie / es | -t | wohn**t** | komm**t** |\n| wir | -en | wohn**en** | komm**en** |\n| ihr | -t | wohn**t** | komm**t** |\n| sie / Sie | -en | wohn**en** | komm**en** |\n\n**W-questions** start with the question word, then the verb: *Wo wohnst du?* *Woher kommst du?*\nAnswer with **in** for places you live and **aus** for where you come from: *Ich wohne in Hamburg. Ich komme aus Indien.*",
+    "examples": [
+     {
+      "de": "Woher kommst du? – Ich komme aus Brasilien.",
+      "en": "Where do you come from? – I come from Brazil."
+     },
+     {
+      "de": "Wo wohnt Luca? – Er wohnt in München.",
+      "en": "Where does Luca live? – He lives in Munich."
+     }
+    ]
+   },
+   "culturalTip": "Many people in Germany have roots in other countries, so \"Woher kommst du?\" is a common small-talk question. A friendly answer with your city or country is all that is expected.",
+   "review": null
+  },
+  {
+   "id": "day-004",
+   "day": 4,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Sprichst du Deutsch?",
+   "theme": "languages",
+   "objectives": [
+    "Talk about languages",
+    "Ask yes/no questions"
+   ],
+   "newWordIds": [
+    "w-easy-022"
+   ],
+   "exerciseIds": [
+    "rd-easy-01",
+    "ls-easy-01"
+   ],
+   "grammarNote": {
+    "title": "Yes/no questions: the verb comes first",
+    "bodyMarkdown": "In a statement, the verb is in **position 2**: *Du sprichst Deutsch.*\nIn a yes/no question, the verb moves to **position 1**: *Sprichst du Deutsch?*\n\nThe answer begins with **Ja** or **Nein**: *Ja, ich spreche Deutsch. Nein, ich spreche Englisch.*\n\n**sprechen** changes its vowel with *du* and *er/sie/es*:\n\n| ich | spreche |\n|---|---|\n| du | spr**i**chst |\n| er / sie / es | spr**i**cht |\n| wir / sie / Sie | sprechen |\n\nUseful classroom sentences: *Ich verstehe das nicht.* (I don't understand that.) *Sprechen Sie bitte langsam.* (Please speak slowly.) Use them often: teachers expect them!",
+    "examples": [
+     {
+      "de": "Sprechen Sie Englisch? – Ja, ein bisschen.",
+      "en": "Do you speak English? – Yes, a little."
+     },
+     {
+      "de": "Versteht Tom Deutsch? – Ja, gut.",
+      "en": "Does Tom understand German? – Yes, well."
+     },
+     {
+      "de": "Ich verstehe das nicht.",
+      "en": "I don't understand that."
+     }
+    ]
+   },
+   "culturalTip": "German is an official language in Germany, Austria, Switzerland, Liechtenstein and Luxembourg. Swiss German sounds very different, but the Swiss also understand standard German.",
+   "review": null
+  },
+  {
+   "id": "day-005",
+   "day": 5,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Zahlen von 0 bis 20",
+   "theme": "numbers",
+   "objectives": [
+    "Count from 0 to 20",
+    "Say how old you are"
+   ],
+   "newWordIds": [],
+   "exerciseIds": [
+    "wr-easy-01",
+    "ls-easy-01"
+   ],
+   "grammarNote": {
+    "title": "Numbers 0–20 and age",
+    "bodyMarkdown": "**0–12** must be learned by heart: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf.\n\n**13–19** are the small number + **zehn**: dreizehn, vierzehn, fünfzehn, **sechzehn** (no -s), **siebzehn** (no -en), achtzehn, neunzehn. **20** is zwanzig.\n\nWhen you count, you say **eins**. Before a noun it becomes **ein/eine**: *ein Kind, eine Schwester*.\n\nTo talk about age, use **sein** + number + **Jahre alt**:\n*Wie alt bist du? – Ich bin neunzehn Jahre alt.*\nYou can also leave out \"Jahre alt\": *Ich bin neunzehn.*",
+    "examples": [
+     {
+      "de": "Wie alt bist du? – Ich bin zwanzig Jahre alt.",
+      "en": "How old are you? – I am twenty years old."
+     },
+     {
+      "de": "Das Kind zählt: eins, zwei, drei.",
+      "en": "The child counts: one, two, three."
+     }
+    ]
+   },
+   "culturalTip": "On the phone, Germans often say \"zwo\" instead of \"zwei\" so it does not sound like \"drei\".",
+   "review": null
+  }
+ ],
+ "track": [
+  {
+   "day": 1,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Hallo, Deutsch!",
+   "theme": "greetings"
+  },
+  {
+   "day": 2,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Ich bin ...",
+   "theme": "introductions"
+  },
+  {
+   "day": 3,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Woher kommst du?",
+   "theme": "origin"
+  },
+  {
+   "day": 4,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Sprichst du Deutsch?",
+   "theme": "languages"
+  },
+  {
+   "day": 5,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Zahlen von 0 bis 20",
+   "theme": "numbers"
+  },
+  {
+   "day": 6,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Meine Familie",
+   "theme": "family"
+  },
+  {
+   "day": 7,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Geschwister",
+   "theme": "family"
+  },
+  {
+   "day": 8,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Essen und Trinken",
+   "theme": "food"
+  },
+  {
+   "day": 9,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Im Café",
+   "theme": "cafe"
+  },
+  {
+   "day": 10,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Einkaufen: nicht oder kein?",
+   "theme": "shopping"
+  },
+  {
+   "day": 11,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Mein Haus, meine Wohnung",
+   "theme": "home"
+  },
+  {
+   "day": 12,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Zimmer und Küche",
+   "theme": "home"
+  },
+  {
+   "day": 13,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Möbel kaufen",
+   "theme": "furniture"
+  },
+  {
+   "day": 14,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Farben",
+   "theme": "colors"
+  },
+  {
+   "day": 15,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Die Woche",
+   "theme": "week"
+  },
+  {
+   "day": 16,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Wie spät ist es?",
+   "theme": "time"
+  },
+  {
+   "day": 17,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Mein Tag",
+   "theme": "routine"
+  },
+  {
+   "day": 18,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Was machst du?",
+   "theme": "activities"
+  },
+  {
+   "day": 19,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Der Körper",
+   "theme": "body"
+  },
+  {
+   "day": 20,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Das Wetter",
+   "theme": "weather"
+  },
+  {
+   "day": 21,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Jahreszeiten",
+   "theme": "seasons"
+  },
+  {
+   "day": 22,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Fragen stellen",
+   "theme": "questions"
+  },
+  {
+   "day": 23,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "In, mit, für",
+   "theme": "prepositions"
+  },
+  {
+   "day": 24,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Wie geht es dir?",
+   "theme": "describing"
+  },
+  {
+   "day": 25,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Freunde",
+   "theme": "friends"
+  },
+  {
+   "day": 26,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Hobbys",
+   "theme": "hobbies"
+  },
+  {
+   "day": 27,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Frühstück",
+   "theme": "breakfast"
+  },
+  {
+   "day": 28,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Im Restaurant",
+   "theme": "restaurant"
+  },
+  {
+   "day": 29,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Schule und Lernen",
+   "theme": "school"
+  },
+  {
+   "day": 30,
+   "level": "EASY",
+   "kind": "LEARN",
+   "title": "Unterwegs in der Stadt",
+   "theme": "town"
+  },
+  {
+   "day": 31,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Wie komme ich zum Bahnhof?",
+   "theme": "city"
+  },
+  {
+   "day": 32,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Mit Bus und Bahn",
+   "theme": "transport"
+  },
+  {
+   "day": 33,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Der Zug hat Verspätung",
+   "theme": "transport"
+  },
+  {
+   "day": 34,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Mein Alltag",
+   "theme": "daily routine"
+  },
+  {
+   "day": 35,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Was kannst du? Was musst du?",
+   "theme": "rules & abilities"
+  },
+  {
+   "day": 36,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Was kostet das?",
+   "theme": "shopping"
+  },
+  {
+   "day": 37,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Auf dem Markt",
+   "theme": "groceries"
+  },
+  {
+   "day": 38,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Kleidung kaufen",
+   "theme": "clothing"
+  },
+  {
+   "day": 39,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Passt die Hose?",
+   "theme": "clothing"
+  },
+  {
+   "day": 40,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Ich bin krank",
+   "theme": "health"
+  },
+  {
+   "day": 41,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Beim Arzt",
+   "theme": "health"
+  },
+  {
+   "day": 42,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Mein Wochenende",
+   "theme": "weekend"
+  },
+  {
+   "day": 43,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Urlaub am Meer",
+   "theme": "travel"
+  },
+  {
+   "day": 44,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Hotel und Koffer",
+   "theme": "travel"
+  },
+  {
+   "day": 45,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Arbeit und Beruf",
+   "theme": "work"
+  },
+  {
+   "day": 46,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Im Büro",
+   "theme": "office"
+  },
+  {
+   "day": 47,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Die Prüfung",
+   "theme": "school"
+  },
+  {
+   "day": 48,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Warum? Weil ...",
+   "theme": "reasons"
+  },
+  {
+   "day": 49,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Sport und Hobbys",
+   "theme": "hobbies"
+  },
+  {
+   "day": 50,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Hast du Lust?",
+   "theme": "going out"
+  },
+  {
+   "day": 51,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Gefühle",
+   "theme": "feelings"
+  },
+  {
+   "day": 52,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Ich glaube, dass ...",
+   "theme": "opinions"
+  },
+  {
+   "day": 53,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "In der Natur",
+   "theme": "nature"
+  },
+  {
+   "day": 54,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Wie oft?",
+   "theme": "habits"
+  },
+  {
+   "day": 55,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Umziehen",
+   "theme": "moving house"
+  },
+  {
+   "day": 56,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Hausarbeit",
+   "theme": "chores"
+  },
+  {
+   "day": 57,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Erledigungen",
+   "theme": "errands"
+  },
+  {
+   "day": 58,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Wo ist mein Schlüssel?",
+   "theme": "at home"
+  },
+  {
+   "day": 59,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Wir feiern!",
+   "theme": "celebrations"
+  },
+  {
+   "day": 60,
+   "level": "MEDIUM",
+   "kind": "LEARN",
+   "title": "Nachrichten schreiben",
+   "theme": "messages"
+  },
+  {
+   "day": 61,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Meiner Meinung nach ...",
+   "theme": "opinions"
+  },
+  {
+   "day": 62,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Wir diskutieren",
+   "theme": "discussion"
+  },
+  {
+   "day": 63,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Zeitung und Fernsehen",
+   "theme": "media"
+  },
+  {
+   "day": 64,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Digitales Leben",
+   "theme": "digital life"
+  },
+  {
+   "day": 65,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Unsere Umwelt",
+   "theme": "environment"
+  },
+  {
+   "day": 66,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Weniger Müll",
+   "theme": "environment"
+  },
+  {
+   "day": 67,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Stress und Erholung",
+   "theme": "wellbeing"
+  },
+  {
+   "day": 68,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Ich freue mich darauf!",
+   "theme": "plans & feelings"
+  },
+  {
+   "day": 69,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Die Bewerbung",
+   "theme": "job search"
+  },
+  {
+   "day": 70,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Im Job",
+   "theme": "workplace"
+  },
+  {
+   "day": 71,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Sätze verbinden",
+   "theme": "connecting ideas"
+  },
+  {
+   "day": 72,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Als ich klein war",
+   "theme": "life story"
+  },
+  {
+   "day": 73,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Liebe und Beziehungen",
+   "theme": "relationships"
+  },
+  {
+   "day": 74,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Streit und Versöhnung",
+   "theme": "conflict"
+  },
+  {
+   "day": 75,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Auf dem Amt",
+   "theme": "bureaucracy"
+  },
+  {
+   "day": 76,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Können Sie mir sagen, ...?",
+   "theme": "bureaucracy"
+  },
+  {
+   "day": 77,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Wenn ich reich wäre ...",
+   "theme": "wishes"
+  },
+  {
+   "day": 78,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Guter Rat",
+   "theme": "advice"
+  },
+  {
+   "day": 79,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Wie bist du?",
+   "theme": "personality"
+  },
+  {
+   "day": 80,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Ausbildung oder Studium?",
+   "theme": "education"
+  },
+  {
+   "day": 81,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Wohnungssuche",
+   "theme": "flat hunting"
+  },
+  {
+   "day": 82,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Gesund leben",
+   "theme": "healthy living"
+  },
+  {
+   "day": 83,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Ehrenamt",
+   "theme": "volunteering"
+  },
+  {
+   "day": 84,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Ich möchte mich beschweren",
+   "theme": "complaints"
+  },
+  {
+   "day": 85,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Große Erfindungen",
+   "theme": "technology"
+  },
+  {
+   "day": 86,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Kultur erleben",
+   "theme": "culture"
+  },
+  {
+   "day": 87,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Geld und Bank",
+   "theme": "money"
+  },
+  {
+   "day": 88,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Probleme lösen",
+   "theme": "problem solving"
+  },
+  {
+   "day": 89,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Arbeit und Freizeit",
+   "theme": "work-life balance"
+  },
+  {
+   "day": 90,
+   "level": "HARD",
+   "kind": "LEARN",
+   "title": "Blick in die Zukunft",
+   "theme": "future"
+  },
+  {
+   "day": 91,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Alltag und Menschen",
+   "theme": "review"
+  },
+  {
+   "day": 92,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Arbeit und Termine",
+   "theme": "review"
+  },
+  {
+   "day": 93,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Perfekt und Präteritum",
+   "theme": "review"
+  },
+  {
+   "day": 94,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Nebensätze",
+   "theme": "review"
+  },
+  {
+   "day": 95,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Meinungen und Diskussionen",
+   "theme": "review"
+  },
+  {
+   "day": 96,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Ämter und Formulare",
+   "theme": "review"
+  },
+  {
+   "day": 97,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Wünsche und Ratschläge",
+   "theme": "review"
+  },
+  {
+   "day": 98,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Gesellschaft und Umwelt",
+   "theme": "review"
+  },
+  {
+   "day": 99,
+   "level": "HARD",
+   "kind": "REVIEW",
+   "title": "Wiederholung: Bereit für die Prüfung",
+   "theme": "review"
+  },
+  {
+   "day": 100,
+   "level": "HARD",
+   "kind": "FINAL",
+   "title": "Abschlusstest",
+   "theme": "final test"
+  }
+ ]
+}

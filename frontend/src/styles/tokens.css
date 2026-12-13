@@ -1,0 +1,37 @@
+/* Wortweg "Fahrplan" design tokens: docs/specs/07-design-system.md.
+   Tailwind reads these through tailwind.config.ts. */
+:root {
+  --paper: #F6F1E7;  --paper-2: #EFE7D8;  --card: #FFFDF8;
+  --ink: #1B1A17;    --ink-2: #4A463E;    --ink-3: #8A8478;   --rule: #DCD3C2;
+  --signal: #E2462C;   /* primary accent: CTAs, today marker */
+  --senf: #E3A93B;     /* streak, XP */
+  --tanne: #2F5D50;    /* success, mastered */
+  --line-easy: #2F7D6D;  --line-medium: #D98A1E;  --line-hard: #B8352A;   /* track lines per level */
+  --der: #2B6CB0;  --die: #C53B3B;  --das: #2F855A;                      /* article colors */
+  --radius: 14px; --radius-lg: 22px;
+  --shadow: 0 1px 0 rgba(27,26,23,.04), 0 8px 24px -12px rgba(27,26,23,.18);
+
+  /* Derived tokens (additions, see 07 §Tokens changelog note) */
+  --on-signal: #FFFDF8;
+  --ink-3-text: #6F695E;  /* --ink-3 darkened for AA on small text over paper */
+  --shadow-lift: 0 1px 0 rgba(27,26,23,.05), 0 18px 40px -18px rgba(27,26,23,.35);
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.03 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --paper: #14130F; --paper-2: #1C1B16; --card: #201F1A;
+  --ink: #F3EEE3; --ink-2: #C9C2B3; --ink-3: #8D877A; --rule: #34322B;
+  --signal: #FF6A4D; --senf: #F0BC55; --tanne: #5FA897;
+
+  /* Brighter article/line colors so text keeps AA contrast on dark cards */
+  --der: #7AAEEB; --die: #F0837B; --das: #66C08F;
+  --line-easy: #4FA796; --line-medium: #E9A23F; --line-hard: #E2665A;
+  --on-signal: #14130F;
+  --ink-3-text: #A39D90;
+  --shadow: 0 1px 0 rgba(0,0,0,.25), 0 10px 28px -14px rgba(0,0,0,.7);
+  --shadow-lift: 0 1px 0 rgba(0,0,0,.3), 0 20px 44px -18px rgba(0,0,0,.8);
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.025 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  color-scheme: dark;
+}

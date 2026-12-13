@@ -162,3 +162,16 @@ Index: unique `{userId:1, day:1}`.
 ### `activity_days` (heatmap)
 `{ "userId": "...", "date": "2026-12-13", "xp": 85, "answers": 40, "minutes": 22 }`. Unique `{userId:1, date:1}`.
 `minutes` is approximated from the time between the first and last activity in a session, capped at 10 minutes per gap.
+
+---
+## Implementation additions (backend)
+Extra stored fields; they don't change any API shape.
+- `lesson_progress`: `warmupWordIds` (frozen at start), `exerciseIds` (the run's exercises, frozen at start),
+  `quizAnswers` / `quizValue` (new-word quiz tally for the lesson score), `passed` (FINAL pass flag).
+- `activity_days`: `activeSeconds`, `firstActivityAt`, `lastActivityAt` (for the capped-gap `minutes`),
+  `vocabCorrect` (Σ answer values), `wordsIntroduced`, `skillScores: {READING|WRITING|LISTENING: {count, sum}}`
+  (for `/stats/history`).
+- `user_stats.skills.*`: also `scoreSum` (exercise types) and `correctValue` (VOCAB) to keep exact averages.
+- `exercise_attempts`: `durationSec`, `xpEarned`; `writingFeedback.ai.scoreAdjustment` is stored but not returned.
+- Index names follow MongoDB's default naming, plus a unique `{email:1}` on `users`.
+

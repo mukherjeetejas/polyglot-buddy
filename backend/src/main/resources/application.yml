@@ -1,0 +1,60 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: wortweg
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/wortweg}
+      auto-index-creation: false
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    deserialization:
+      fail-on-unknown-properties: false
+  mvc:
+    problemdetails:
+      enabled: false
+
+app:
+  seed:
+    path: ${SEED_PATH:../content/seed}
+  jwt:
+    secret: ${JWT_SECRET:}
+    ttl-days: 7
+  cors:
+    origins: ${CORS_ORIGINS:http://localhost:5173}
+  ai:
+    enabled: ${AI_ENABLED:}
+    api-key: ${ANTHROPIC_API_KEY:}
+    model: ${ANTHROPIC_MODEL:claude-sonnet-5-5}
+    timeout-seconds: 30
+    base-url: https://api.anthropic.com
+  rate-limit:
+    login-per-minute: 10
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+logging:
+  level:
+    root: INFO
+    com.wortweg: INFO
+    org.mongodb.driver: WARN

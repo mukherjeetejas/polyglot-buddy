@@ -155,3 +155,29 @@ box 0, due now). `complete` needs all four steps to be true (otherwise 409
 | GET | `/stats/history?metric=vocabAccuracy\|wordsIntroduced\|skillScore&type=` | `{date, value}[]` (daily, last 90 days) |
 
 OpenAPI docs are served at `/swagger-ui.html` and must match this file.
+
+---
+## Behaviour notes (clarifications, no shape change)
+- Optional fields marked `?` are **omitted** when absent; fields typed `| null` are always present (may be `null`).
+- `VocabAnswerResult.promoted` = the word's status went up (LEARNING → REVIEW → MASTERED); `becameWeak` = the word
+  was not weak before this answer and is weak after it. `POST /vocab/answers` for a word that wasn't introduced yet
+  introduces it first.
+- `VocabSession.composition`: each item is counted once; filler items (lowest box) count as `due`, so
+  `due + weak + recent == items.length`.
+- `LessonRun` on `start`: steps that have nothing to do are pre-set to `true` (`warmup` when no due/weak words,
+  `newWords` for REVIEW/FINAL, `grammar` when `grammarNote` is null, `exercises` when there are none).
+  `start` is idempotent for IN_PROGRESS/COMPLETED runs (except a FINAL that wasn't passed: then it resets the run).
+  `GET /lessons/{day}/run` for a lesson that wasn't started returns its computed status with all steps `false`.
+  Steps/complete on a lesson that wasn't started: 409 `LESSON_LOCKED` if locked, else 409 `VALIDATION_FAILED`.
+  Unknown step name: 400 `VALIDATION_FAILED`.
+- Send `lessonDay` with vocab answers and exercise attempts made inside a lesson: answers on the lesson's words
+  feed the quiz accuracy, attempts feed `exerciseScores` (best score per exercise in this run). Completing a lesson
+  again (replay) keeps the first `completedLocalDate`, keeps the best score and earns 0 XP.
+  `LessonCompletion.nextUnlocksOn` is `null` when the next day is already available.
+- `GET /stats/activity` defaults to the last 84 days (12 weeks) and returns only days with activity;
+  `answers` counts vocab answers. `GET /stats/history`: `vocabAccuracy` (0–1) and `skillScore` (0–100, optional `type`)
+  return days with data only; `wordsIntroduced` is cumulative and has one point per day (90 points).
+- `/stats/overview.currentStreak` is shown as 0 once the last active day is before yesterday; `trackPercent` is an
+  integer 0–100.
+- `GET /exercises/progress` lists only exercises the user has attempted.
+

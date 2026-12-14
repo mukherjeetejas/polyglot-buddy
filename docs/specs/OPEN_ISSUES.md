@@ -20,3 +20,21 @@ Agents log problems they can't fix in their own area here. Format:
   whenever the server includes it. Suggested: add `forms: string[]` to `Word` in 04 (it's not an answer key, and
   additive, so no client breaks) and return it from `/content/words`.
 
+- [ ] **[MAJOR] Dictation prompts don't match the graded segment (23/120 items)** · found by `integration-reviewer` · owner `content-agent` · 2026-12-14
+  Prompts say "Write sentence N", but sentence N of `audioText` includes narration ("Ein Mann fragt sie: Sprechen Sie
+  Englisch?") while `segmentText`/`acceptedAnswers` hold only the quoted speech. Typing the full sentence scores 0.
+  Examples: ls-easy-03/i1, ls-easy-03/i3, ls-easy-06/i2, ls-easy-06/i3, ls-easy-07/i1, ls-easy-08/i1, ls-easy-09/i1,
+  ls-easy-11/i1. Fix: reword the prompts or add the full sentence to `acceptedAnswers`. Add a validator check that sentence N ends
+  with `segmentText`. See docs/reviews/review-round-1.md M1.
+
+- [ ] **[MAJOR] Text contrast below AA (07 requires AA for all text)** · found by `integration-reviewer` · owner `frontend-agent` · 2026-12-14
+  `text-ink-3` (#8A8478) is used for small text in 110 places: 3.65:1 on card, 3.02:1 on paper-2. The AA-safe `--ink-3-text`
+  is used in only 7. Primary button `bg-signal text-on-signal` (Button.tsx:15) is 4.01:1 at 16px bold. Lighthouse color-contrast
+  failures: dashboard 23, track 205, words 150 nodes. Fix: use `text-ink-3-text` for text; darken the signal fill for the button
+  (or use a larger label). See review M2.
+
+- [ ] **[MAJOR] Rubric writing grader can be gamed to 100** · found by `integration-reviewer` · owner `backend-agent` (spec 06 first) · 2026-12-14
+  `"Hallo Name sein. "` repeated 10 times scores 100/passed on wr-easy-01 with no AI key. The rubric (06 §5,
+  WritingRubricGrader.java) has no variety check, and writing scores feed lesson score and the day-100 FINAL pass. Fix: add a
+  distinct-sentence/distinct-token rule to 06 §5 (log it in CHANGELOG), then implement it with a test. See review M3.
+

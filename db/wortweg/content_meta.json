@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "seed",
+    "version": "1.0.1",
+    "checksum": "d6a4509389fa7265390ab59ec970cae4d26662ca581e1dd399258d7a55d968f1",
+    "seededAt": {
+      "$date": "2026-12-14T08:26:16.142Z"
+    },
+    "counts": {
+      "words": 450,
+      "exercises": 180,
+      "lessons": 100
+    },
+    "_class": "com.wortweg.content.ContentMeta"
+  }
+]

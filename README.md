@@ -181,6 +181,7 @@ docs/
   specs/               the contract: product, architecture, data model, API, content, engine, design
   reviews/             integration-reviewer reports (round 1, round 2)
   guide/               the documentation below
+db/                    content-only MongoDB export (Extended JSON) + restore steps; no user data
 docker-compose.yml     optional MongoDB 7
 ```
 

@@ -1,0 +1,83 @@
+{
+  "words": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "level": 1
+      },
+      "name": "level_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "theme": 1
+      },
+      "name": "theme_1"
+    },
+    {
+      "v": 2,
+      "key": {
+        "_fts": "text",
+        "_ftsx": 1
+      },
+      "name": "lemma_translation_text",
+      "weights": {
+        "lemma": 1,
+        "translation": 1
+      },
+      "default_language": "english",
+      "language_override": "language",
+      "textIndexVersion": 3
+    }
+  ],
+  "exercises": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "type": 1,
+        "level": 1
+      },
+      "name": "type_1_level_1"
+    }
+  ],
+  "lessons": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "day": 1
+      },
+      "name": "day_1",
+      "unique": true
+    }
+  ],
+  "content_meta": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  ]
+}

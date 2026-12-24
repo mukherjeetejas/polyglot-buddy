@@ -1,6 +1,7 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, BookOpen, Clock, Ear, PenLine, Play, RotateCcw, Zap } from 'lucide-react';
+import { ArrowRight, BookOpen, CircleHelp, Clock, Ear, PenLine, Play, RotateCcw, X, Zap } from 'lucide-react';
 import { useToday, useTrack } from '@/api/lessons';
 import { useActivity, useStatsOverview } from '@/api/stats';
 import { useWeakWords } from '@/api/vocab';
@@ -52,6 +53,8 @@ export function DashboardPage() {
         {stats.data ? <StreakXp stats={stats.data} /> : <Skeleton className="h-10 w-48 !rounded-full" />}
       </motion.header>
 
+      {stats.data && stats.data.lessonsCompleted < 3 && <BeginnerBanner />}
+
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
         <motion.div variants={riseItem}>
           {todayQ.isLoading ? (
@@ -70,7 +73,7 @@ export function DashboardPage() {
             <div className="mt-6 flex items-center justify-between gap-3 rounded-[14px] bg-paper-2 p-3 pl-4">
               <div>
                 <p className="num text-[22px] font-bold leading-none text-ink">{stats.data?.dueNow ?? '–'}</p>
-                <p className="mt-1 text-[12px] font-bold text-ink-3">due for review now</p>
+                <p className="mt-1 text-[12px] font-bold text-ink-3-text">due for review now</p>
               </div>
               <ButtonLink to="/app/practice" variant="ink" size="md" icon={<Zap size={16} />}>
                 Üben
@@ -82,7 +85,7 @@ export function DashboardPage() {
                 className="mt-3 flex min-h-[48px] items-center justify-between rounded-[14px] border border-rule px-4 text-[13px] font-bold text-ink-2 hover:border-ink-3 hover:text-ink"
               >
                 <span>
-                  <span className="num text-die">{stats.data.weakCount}</span> words to revisit
+                  <span className="num text-die-ink">{stats.data.weakCount}</span> words to revisit
                 </span>
                 <ArrowRight size={15} aria-hidden />
               </Link>
@@ -139,6 +142,46 @@ export function DashboardPage() {
   );
 }
 
+const BEGINNER_KEY = 'wortweg.beginnerBanner';
+
+/** F7: shown while lessonsCompleted < 3; dismissal is per device. */
+function BeginnerBanner() {
+  const [hidden, setHidden] = useState(() => {
+    try {
+      return localStorage.getItem(BEGINNER_KEY) === 'dismissed';
+    } catch {
+      return false;
+    }
+  });
+  if (hidden) return null;
+  return (
+    <motion.div variants={riseItem} className="tint-senf flex flex-wrap items-center gap-3 rounded-[16px] border border-rule p-3 pl-4 sm:flex-nowrap sm:gap-4">
+      <CircleHelp size={20} className="shrink-0 self-start text-ink-2 sm:self-center" aria-hidden />
+      <p className="min-w-0 flex-1 basis-[calc(100%-5.5rem)] text-[14.5px] leading-snug text-ink-2 sm:basis-auto">
+        <span className="font-bold text-ink">Complete beginner?</span> Learn how the app works and the 25 words you need first. It takes about 2 minutes.
+      </p>
+      <ButtonLink to="/app/start" variant="ink" size="sm" iconRight={<ArrowRight size={15} />} className="order-last ml-8 shrink-0 sm:order-none sm:ml-0">
+        Start here
+      </ButtonLink>
+      <button
+        type="button"
+        aria-label="Hide the beginner tip"
+        className="-ml-1 inline-flex self-start sm:self-center h-9 w-9 shrink-0 items-center justify-center rounded-full text-ink-3 hover:text-ink"
+        onClick={() => {
+          try {
+            localStorage.setItem(BEGINNER_KEY, 'dismissed');
+          } catch {
+            /* storage unavailable: hide for this visit only */
+          }
+          setHidden(true);
+        }}
+      >
+        <X size={16} />
+      </button>
+    </motion.div>
+  );
+}
+
 function TodayHero({ data, today, track }: { data: TodayResponse; today: string; track?: import('@/types/api').TrackStation[] }) {
   const { station, lesson } = data;
   const status = station.status;
@@ -154,14 +197,14 @@ function TodayHero({ data, today, track }: { data: TodayResponse; today: string;
       style={{ background: 'linear-gradient(180deg, var(--card) 0%, var(--card) 60%, color-mix(in srgb, var(--paper-2) 70%, var(--card)) 100%)' }}
     >
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <span className="smallcaps !text-signal">{allDone ? 'Fahrplan' : 'Heute'}</span>
+        <span className="smallcaps !text-signal-ink">{allDone ? 'Fahrplan' : 'Heute'}</span>
         <span className="text-ink-3" aria-hidden>·</span>
         <LevelBadge level={station.level} long />
         <span className="text-ink-3" aria-hidden>·</span>
-        <span className="text-[12px] font-bold text-ink-3">{KIND_LABEL[lesson.kind]}</span>
+        <span className="text-[12px] font-bold text-ink-3-text">{KIND_LABEL[lesson.kind]}</span>
       </div>
       <h2 id="today-title" lang="de" className="display mt-4 text-[40px] text-ink sm:text-[56px]">
-        <span className="num text-ink-3">Tag {station.day}</span>
+        <span className="num text-ink-3-text">Tag {station.day}</span>
         <span className="text-rule"> · </span>
         <br className="sm:hidden" />
         {station.title}
@@ -190,7 +233,7 @@ function TodayHero({ data, today, track }: { data: TodayResponse; today: string;
             </span>
           );
         })}
-        <span className="inline-flex h-8 items-center gap-1.5 rounded-full px-2 text-[12.5px] font-bold text-ink-3">
+        <span className="inline-flex h-8 items-center gap-1.5 rounded-full px-2 text-[12.5px] font-bold text-ink-3-text">
           <Clock size={13} aria-hidden /> ~{Math.round(minutes)} min
         </span>
       </div>

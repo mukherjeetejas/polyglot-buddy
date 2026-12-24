@@ -35,7 +35,7 @@ function AuthShell({ title, subtitle, children, footer }: { title: string; subti
           <p lang="de" className="german-serif text-[26px] leading-snug text-ink">
             „Der Weg ist das Ziel.“
           </p>
-          <p className="mt-2 text-[14px] text-ink-3">The journey is the destination.</p>
+          <p className="mt-2 text-[14px] text-ink-3-text">The journey is the destination.</p>
         </blockquote>
       </aside>
     </div>

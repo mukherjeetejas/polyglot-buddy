@@ -6,7 +6,7 @@ import type { ActivityDay, StatsOverview, TrackStation, WeakWord, WordStatus } f
 import { GermanWord, Last5Dots } from '@/components/ui/German';
 import { Bar } from '@/components/ui/ScoreRing';
 import { SpeakIcon } from '@/components/ui/Audio';
-import { addDays, formatDate, pct, scoreColor } from '@/lib/format';
+import { addDays, formatDate, pct, scoreInk } from '@/lib/format';
 import { EASE } from '@/lib/motion';
 import { useCountUp } from '@/lib/hooks';
 import { StationNode, TrainBadge } from '@/components/track/RailTrack';
@@ -81,7 +81,7 @@ export function WordsRing({ stats, size = 148 }: { stats: StatsOverview; size?: 
         <div className="absolute inset-0 grid place-items-center text-center">
           <div>
             <div className="num text-[30px] font-bold leading-none text-ink">{introduced}</div>
-            <div className="mt-1 text-[11px] font-bold text-ink-3">
+            <div className="mt-1 text-[11px] font-bold text-ink-3-text">
               of <span className="num">{total}</span> words
             </div>
           </div>
@@ -111,12 +111,12 @@ export function WeakWordsList({ words, compact }: { words: WeakWord[]; compact?:
           >
             <span className="min-w-0 flex-1">
               <GermanWord word={w.word} className="block truncate text-[16px] font-bold text-ink" />
-              <span className="block truncate text-[13px] text-ink-3">{w.word.translation}</span>
+              <span className="block truncate text-[13px] text-ink-3-text">{w.word.translation}</span>
             </span>
             <span className="flex shrink-0 flex-col items-end gap-1">
               <Last5Dots last5={w.last5} size="sm" />
               {!compact && (
-                <span className="num text-[11px] font-bold" style={{ color: scoreColor((w.recentAccuracy ?? 0) * 100) }}>
+                <span className="num text-[11px] font-bold" style={{ color: scoreInk((w.recentAccuracy ?? 0) * 100) }}>
                   {pct(w.recentAccuracy)}
                 </span>
               )}
@@ -142,14 +142,14 @@ export function SkillBars({ stats }: { stats: StatsOverview }) {
         <li key={r.en}>
           <div className="mb-1.5 flex items-baseline justify-between gap-2">
             <span className="text-[14px] font-bold text-ink">
-              <span lang="de">{r.de}</span> <span className="font-medium text-ink-3">· {r.en}</span>
+              <span lang="de">{r.de}</span> <span className="font-medium text-ink-3-text">· {r.en}</span>
             </span>
-            <span className="num text-[14px] font-bold" style={{ color: r.n ? scoreColor(r.value) : 'var(--ink-3)' }}>
+            <span className="num text-[14px] font-bold" style={{ color: r.n ? scoreInk(r.value) : 'var(--ink-3-text)' }}>
               {r.n ? r.value : '–'}
             </span>
           </div>
           <Bar value={r.n ? r.value : 0} label={`${r.en} average ${r.n ? r.value : 'not yet'}`} />
-          <p className="num mt-1 text-[11.5px] text-ink-3">
+          <p className="num mt-1 text-[11.5px] text-ink-3-text">
             {r.n} {r.unit}
           </p>
         </li>
@@ -178,7 +178,7 @@ export function Heatmap({ days, today }: { days: ActivityDay[]; today: string })
   return (
     <div>
       <div className="flex gap-2.5">
-        <div className="grid shrink-0 grid-rows-[repeat(7,18px)] gap-[4px] pt-[20px] text-[10px] font-bold text-ink-3" aria-hidden>
+        <div className="grid shrink-0 grid-rows-[repeat(7,18px)] gap-[4px] pt-[20px] text-[10px] font-bold text-ink-3-text" aria-hidden>
           {['Mo', '', 'Mi', '', 'Fr', '', 'So'].map((d, i) => (
             <span key={i} className="flex h-full items-center leading-none">
               {d}
@@ -186,7 +186,7 @@ export function Heatmap({ days, today }: { days: ActivityDay[]; today: string })
           ))}
         </div>
         <div className="min-w-0">
-          <div className="mb-1.5 grid h-[14px] grid-cols-[repeat(12,18px)] gap-[4px] whitespace-nowrap text-[10px] font-bold text-ink-3" aria-hidden>
+          <div className="mb-1.5 grid h-[14px] grid-cols-[repeat(12,18px)] gap-[4px] whitespace-nowrap text-[10px] font-bold text-ink-3-text" aria-hidden>
             {Array.from({ length: 12 }, (_, w) => {
               const d = cells[w * 7];
               const show = w === 0 || d.slice(8) <= '07';
@@ -216,7 +216,7 @@ export function Heatmap({ days, today }: { days: ActivityDay[]; today: string })
           </div>
         </div>
       </div>
-      <div className="mt-3 flex items-center gap-1.5 text-[11px] text-ink-3" aria-hidden>
+      <div className="mt-3 flex items-center gap-1.5 text-[11px] text-ink-3-text" aria-hidden>
         <span>less</span>
         {fills.map((f, i) => (
           <span key={i} className="h-3 w-3 rounded-[3px]" style={{ background: f }} />
@@ -246,7 +246,7 @@ export function MiniLine({ stations, today }: { stations: TrackStation[]; today:
               {s.day === today && <TrainBadge className="absolute -top-[26px] left-1/2 -translate-x-1/2" />}
               <StationNode station={s} isToday={s.day === today} />
             </span>
-            <span className={`num mt-0.5 text-[11px] font-bold ${s.day === today ? 'text-signal' : 'text-ink-3'}`}>{s.day}</span>
+            <span className={`num mt-0.5 text-[11px] font-bold ${s.day === today ? 'text-signal-ink' : 'text-ink-3-text'}`}>{s.day}</span>
           </div>
         ))}
       </div>
@@ -276,7 +276,7 @@ export function ActivitySummary({ days }: { days: ActivityDay[] }) {
     <dl className="grid grid-cols-3 gap-3">
       {rows.map(([de, en, v]) => (
         <div key={de} className="rounded-[14px] bg-paper-2 px-4 py-3">
-          <dt className="text-[11px] font-bold text-ink-3">
+          <dt className="text-[11px] font-bold text-ink-3-text">
             <span lang="de" className="uppercase tracking-[0.1em]">{de}</span>
             <span className="mt-0.5 hidden font-medium normal-case tracking-normal sm:block">{en}</span>
           </dt>

@@ -12,11 +12,11 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-signal text-on-signal shadow-[0_1px_0_rgba(0,0,0,.06),0_10px_22px_-12px_var(--signal)] hover:brightness-[1.06] hover:shadow-[0_1px_0_rgba(0,0,0,.06),0_14px_26px_-12px_var(--signal)]',
+    'bg-signal-ink text-on-signal shadow-[0_1px_0_rgba(0,0,0,.06),0_10px_22px_-12px_var(--signal)] hover:brightness-[1.06] hover:shadow-[0_1px_0_rgba(0,0,0,.06),0_14px_26px_-12px_var(--signal)]',
   secondary: 'bg-card text-ink border border-rule hover:border-ink-3 shadow-card',
   ghost: 'bg-transparent text-ink-2 hover:bg-paper-2 hover:text-ink',
   ink: 'bg-ink text-paper hover:opacity-90',
-  danger: 'bg-transparent text-die border border-rule hover:border-die',
+  danger: 'bg-transparent text-die-ink border border-rule hover:border-die',
 };
 
 const sizes: Record<Size, string> = {

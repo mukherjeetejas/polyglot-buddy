@@ -60,14 +60,26 @@ All scores are integers 0–100. `passed = score ≥ 70`.
   `correct = itemScore ≥ 0.85`.
 `score = round(100 · mean(itemScores))`.
 
-**Writing (RUBRIC, always runs)**: 100 points:
+**Writing (RUBRIC, always runs)**: 100 points. First compute three factors (all in [0, 1]):
+- `tokenVariety`: `TTR = distinct tokens / tokens` (tokens lower-cased and umlaut-folded);
+  `tokenVariety = clamp((TTR − 0.2) / (0.5 − 0.2), 0, 1)`, i.e. full credit at TTR ≥ 0.5, none at ≤ 0.2.
+- `sentenceVariety = distinct sentences / sentences` (sentences split on `.!?`; two sentences are the same
+  if they are equal after lower-casing, umlaut folding, dropping punctuation and collapsing whitespace).
+  `variety = min(tokenVariety, sentenceVariety)`.
+- `coverage = min(1, words / minWords)`.
+
 | Criterion | Max | Rule |
 |---|---|---|
-| Length | 20 | within [min,max] → 20; else 20 × (words/min) if short, 10 if too long |
-| Required words | 30 | 30 × (found / required); a word counts as found if any of its `forms` or its lemma appears (case-insensitive, umlaut-folded) |
-| Sentences | 15 | ≥ minSentences sentences (split on `.!?`) → 15; otherwise proportional |
-| German-ness | 15 | share of tokens not in a small English stopword list (the, and, is, I, you, ...) and containing no English-only patterns; ≥ 0.95 → 15, linear down to 0 at 0.6 |
-| Capitalised nouns | 20 | of the required words/nouns that appear, the share written with a capital letter |
+| Length | 20 | base: within [min,max] → 20; else 20 × (words/min) if short, 10 if too long. Score = base × `variety` |
+| Required words | 30 | 30 × (found / required); a word counts as found if any of its `forms` or its lemma appears (case-insensitive, umlaut-folded). Each required word counts at most once, however often it is repeated |
+| Sentences | 15 | only **distinct** sentences count: 15 × min(1, distinct / minSentences) × `tokenVariety` |
+| German-ness | 15 | share of tokens not in a small English stopword list (the, and, is, I, you, ...) and containing no English-only patterns; ≥ 0.95 → 15, linear down to 0 at 0.6. Then × min(`coverage`, `variety`) |
+| Capitalised nouns | 20 | of the required words/nouns that appear, the share written with a capital letter. Then × min(`coverage`, `variety`) |
+
+Each criterion is rounded to an integer after its multiplier. The variety and coverage factors stop
+repeated filler (e.g. "Hallo Name sein." × 10) and a bare list of the required words from passing:
+German-ness and capitalisation are only earned in proportion to a real, varied text. All thresholds
+(0.2, 0.5) live in `EngineConfig`.
 `graderType = RUBRIC`.
 
 **Writing (AI, optional)**: if `app.ai.enabled`, call the Claude Messages API once per

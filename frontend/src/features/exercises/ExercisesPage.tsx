@@ -9,7 +9,7 @@ import { PageHeader } from '@/components/ui/Card';
 import { LevelBadge } from '@/components/ui/German';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { EmptyState, ErrorState } from '@/components/ui/States';
-import { capitalize, scoreColor, TYPE_LABEL } from '@/lib/format';
+import { capitalize, scoreInk, TYPE_LABEL } from '@/lib/format';
 import { useDocumentTitle } from '@/lib/hooks';
 import type { ExerciseProgress, ExerciseSummary, ExerciseType, Level } from '@/types/api';
 
@@ -110,23 +110,23 @@ function ExerciseCard({ ex, progress }: { ex: ExerciseSummary; progress?: Exerci
         <LevelBadge level={ex.level} />
         <Icon size={16} className="text-ink-3" aria-hidden />
       </div>
-      <h3 lang="de" className="mt-4 text-[21px] text-ink group-hover:text-signal">
+      <h3 lang="de" className="mt-4 text-[21px] text-ink group-hover:text-signal-ink">
         {ex.title}
       </h3>
-      <p className="mt-1 text-[13px] text-ink-3">{capitalize(ex.topic)}</p>
+      <p className="mt-1 text-[13px] text-ink-3-text">{capitalize(ex.topic)}</p>
       <div className="mt-auto flex items-end justify-between pt-6">
         <span className="inline-flex items-center gap-1.5 text-[13px] font-bold text-ink-2">
           <Clock size={14} aria-hidden /> {ex.estimatedMinutes} min
         </span>
         {progress ? (
           <span className="text-right">
-            <span className="block text-[10.5px] font-bold uppercase tracking-[0.1em] text-ink-3">Best</span>
-            <span className="num text-[24px] font-bold leading-none" style={{ color: scoreColor(progress.bestScore) }}>
+            <span className="block text-[10.5px] font-bold uppercase tracking-[0.1em] text-ink-3-text">Best</span>
+            <span className="num text-[24px] font-bold leading-none" style={{ color: scoreInk(progress.bestScore) }}>
               {progress.bestScore}
             </span>
           </span>
         ) : (
-          <span className="text-[12px] font-bold text-ink-3">Not tried yet</span>
+          <span className="text-[12px] font-bold text-ink-3-text">Not tried yet</span>
         )}
       </div>
     </Link>

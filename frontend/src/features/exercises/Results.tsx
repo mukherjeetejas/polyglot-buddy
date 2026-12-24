@@ -4,7 +4,7 @@ import clsx from 'clsx';
 import { Award, Check, ChevronDown, Info, Sparkles, X } from 'lucide-react';
 import type { AiIssue, AttemptResult, IssueCategory } from '@/types/api';
 import { ScoreRing, Bar } from '@/components/ui/ScoreRing';
-import { scoreColor } from '@/lib/format';
+import { scoreColor, scoreInk } from '@/lib/format';
 import { usePrefersReducedMotion } from '@/lib/hooks';
 import { EASE } from '@/lib/motion';
 
@@ -59,28 +59,28 @@ export function ItemResults({ result, prompts }: { result: AttemptResult; prompt
             </span>
             <div className="min-w-0 flex-1">
               <p className="text-[14px] font-bold text-ink">
-                <span className="num text-ink-3">{i + 1}. </span>
+                <span className="num text-ink-3-text">{i + 1}. </span>
                 <span lang="de">{prompts[r.id] ?? ''}</span>
               </p>
               <dl className="mt-1.5 grid gap-1 text-[14px]">
                 {!r.correct && (
                   <div className="flex gap-2">
-                    <dt className="w-20 shrink-0 text-ink-3">You</dt>
+                    <dt className="w-20 shrink-0 text-ink-3-text">You</dt>
                     <dd lang="de" className="text-ink-2 line-through decoration-[var(--die)] decoration-2">
                       {r.given || '—'}
                     </dd>
                   </div>
                 )}
                 <div className="flex gap-2">
-                  <dt className="w-20 shrink-0 text-ink-3">{r.correct ? 'Answer' : 'Correct'}</dt>
+                  <dt className="w-20 shrink-0 text-ink-3-text">{r.correct ? 'Answer' : 'Correct'}</dt>
                   <dd lang="de" className="font-bold text-ink">
                     {r.expected}
                   </dd>
                 </div>
                 {r.score > 0 && r.score < 1 && (
                   <div className="flex gap-2">
-                    <dt className="w-20 shrink-0 text-ink-3">Match</dt>
-                    <dd className="num font-bold" style={{ color: scoreColor(r.score * 100) }}>
+                    <dt className="w-20 shrink-0 text-ink-3-text">Match</dt>
+                    <dd className="num font-bold" style={{ color: scoreInk(r.score * 100) }}>
                       {Math.round(r.score * 100)}%
                     </dd>
                   </div>
@@ -134,12 +134,12 @@ export function WritingFeedbackView({ result, text }: { result: AttemptResult; t
             <li key={c.key}>
               <div className="mb-1.5 flex items-baseline justify-between gap-3">
                 <span className="text-[14px] font-bold text-ink">{c.label}</span>
-                <span className="num text-[13px] font-bold" style={{ color: scoreColor((c.score / c.max) * 100) }}>
+                <span className="num text-[13px] font-bold" style={{ color: scoreInk((c.score / c.max) * 100) }}>
                   {c.score} / {c.max}
                 </span>
               </div>
               <Bar value={c.score} max={c.max} label={`${c.label}: ${c.score} of ${c.max}`} color={scoreColor((c.score / c.max) * 100)} />
-              {c.comment && <p className="mt-1 text-[13px] text-ink-3">{c.comment}</p>}
+              {c.comment && <p className="mt-1 text-[13px] text-ink-3-text">{c.comment}</p>}
             </li>
           ))}
         </ul>
@@ -156,16 +156,16 @@ export function WritingFeedbackView({ result, text }: { result: AttemptResult; t
             <ul className="mt-4 space-y-2.5">
               {fb.ai.issues.map((i, k) => (
                 <li key={k} className="flex gap-3 text-[14px]">
-                  <span className="mt-0.5 shrink-0 rounded-full bg-paper-2 px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.06em] text-ink-3">{CAT[i.category]}</span>
+                  <span className="mt-0.5 shrink-0 rounded-full bg-paper-2 px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.06em] text-ink-3-text">{CAT[i.category]}</span>
                   <span className="text-ink-2">
-                    <del lang="de" className="text-die decoration-2">
+                    <del lang="de" className="text-die-ink decoration-2">
                       {i.original}
                     </del>{' '}
                     →{' '}
                     <ins lang="de" className="font-bold text-tanne no-underline">
                       {i.correction}
                     </ins>
-                    <span className="block text-[13px] text-ink-3">{i.explanation}</span>
+                    <span className="block text-[13px] text-ink-3-text">{i.explanation}</span>
                   </span>
                 </li>
               ))}
@@ -212,7 +212,7 @@ export function InlineCorrections({ text, issues }: { text: string; issues: AiIs
       {parts.map((p, k) =>
         'del' in p ? (
           <span key={k}>
-            <del className="rounded-[3px] px-0.5 text-die decoration-2" style={{ background: 'color-mix(in srgb, var(--die) 10%, transparent)' }}>
+            <del className="rounded-[3px] px-0.5 text-die-ink decoration-2" style={{ background: 'color-mix(in srgb, var(--die) 10%, transparent)' }}>
               {p.del}
             </del>
             <ins className="rounded-[3px] px-0.5 font-semibold text-tanne no-underline" style={{ background: 'color-mix(in srgb, var(--tanne) 12%, transparent)' }}>

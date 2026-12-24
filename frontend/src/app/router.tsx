@@ -21,6 +21,7 @@ const ExercisesPage = named(() => import('@/features/exercises/ExercisesPage'), 
 const ExercisePage = named(() => import('@/features/exercises/ExercisePage'), 'ExercisePage');
 const ProgressPage = named(() => import('@/features/progress/ProgressPage'), 'ProgressPage');
 const SettingsPage = named(() => import('@/features/settings/SettingsPage'), 'SettingsPage');
+const StartPage = named(() => import('@/features/start/StartPage'), 'StartPage');
 const CertificatePage = named(() => import('@/features/certificate/CertificatePage'), 'CertificatePage');
 
 function Standalone({ children }: { children: ReactNode }) {
@@ -119,6 +120,7 @@ export const router = createBrowserRouter([
           { path: 'exercises/:id', element: <ExercisePage />, errorElement: <RouteError /> },
           { path: 'progress', element: <ProgressPage />, errorElement: <RouteError /> },
           { path: 'settings', element: <SettingsPage />, errorElement: <RouteError /> },
+          { path: 'start', element: <StartPage />, errorElement: <RouteError /> },
         ],
       },
     ],

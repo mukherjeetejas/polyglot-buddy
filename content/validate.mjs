@@ -284,6 +284,20 @@ for (const [xid, x] of exercises) {
         dict++;
         if (!L.audioText.includes(it.segmentText)) err(f, `${xid}/${it.id}: segmentText not found verbatim in audioText`);
         if (!it.acceptedAnswers || it.acceptedAnswers[0] !== it.segmentText) err(f, `${xid}/${it.id}: acceptedAnswers[0] must equal segmentText`);
+        // Prompt/segment consistency (review round 1, M1): if the prompt points at "sentence N",
+        // sentence N of audioText (split after . ! ?) must equal segmentText or end with it.
+        // If it is only a tail (e.g. quoted speech after "X sagt:"), the prompt must say "only".
+        const ref = /\bsentence\s+(\d+)\b/i.exec(it.prompt || '');
+        if (ref) {
+          const sentences = (L.audioText.match(/[^.!?]+[.!?]+/g) || []).map((s) => s.trim());
+          const n = Number(ref[1]);
+          const sn = sentences[n - 1];
+          if (sn === undefined) err(f, `${xid}/${it.id}: prompt refers to sentence ${n}, but audioText has only ${sentences.length} sentences`);
+          else if (sn !== it.segmentText) {
+            if (!sn.endsWith(it.segmentText)) err(f, `${xid}/${it.id}: sentence ${n} of audioText ("${sn}") does not equal or end with segmentText ("${it.segmentText}")`);
+            else if (!/\bonly\b/i.test(it.prompt)) err(f, `${xid}/${it.id}: segmentText is only part of sentence ${n} ("${sn}"); the prompt must ask for only that part`);
+          }
+        }
       } else {
         if (it.answerIndex >= it.options.length) err(f, `${xid}/${it.id}: answerIndex out of range`);
         if (new Set(it.options).size !== it.options.length) err(f, `${xid}/${it.id}: duplicate options`);

@@ -233,7 +233,7 @@ export function LandingPage() {
             <div>
               <p className="smallcaps">Every noun, colour-coded</p>
               <h2 className="mt-2 text-[30px] text-ink sm:text-[38px]">
-                See the article. <span className="text-ink-3">Hear the word.</span>
+                See the article. <span className="text-ink-3-text">Hear the word.</span>
               </h2>
               <p className="mt-4 max-w-[44ch] text-[15.5px] leading-relaxed text-ink-2">
                 <ArticleText article="der" /> is blue, <ArticleText article="die" /> is red, <ArticleText article="das" /> is green: everywhere a
@@ -249,18 +249,18 @@ export function LandingPage() {
                 <ArticleText article="der" className="font-semibold" /> Bahnhof
               </p>
               <p className="ipa mt-3 text-[15px]">/ˈbaːnˌhoːf/</p>
-              <p className="mt-1 text-[14px] text-ink-3">BAHN-hohf · the train station</p>
+              <p className="mt-1 text-[14px] text-ink-3-text">BAHN-hohf · the train station</p>
               <p lang="de" className="german-serif mt-5 border-t border-rule pt-4 text-[18px] text-ink">
                 Der Zug fährt um acht Uhr vom Bahnhof ab.
               </p>
-              <p className="mt-1 text-[14px] text-ink-3">The train leaves the station at eight.</p>
+              <p className="mt-1 text-[14px] text-ink-3-text">The train leaves the station at eight.</p>
             </div>
           </div>
         </section>
       </main>
 
       <footer className="border-t border-rule">
-        <div className="mx-auto flex max-w-[1200px] flex-col justify-between gap-2 px-5 py-8 text-[13px] text-ink-3 sm:flex-row sm:px-8">
+        <div className="mx-auto flex max-w-[1200px] flex-col justify-between gap-2 px-5 py-8 text-[13px] text-ink-3-text sm:flex-row sm:px-8">
           <span>Wortweg · learn German on a 100-day track</span>
           <span lang="de">Gute Reise.</span>
         </div>

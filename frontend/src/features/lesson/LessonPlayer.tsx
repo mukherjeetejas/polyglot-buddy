@@ -87,7 +87,7 @@ export function LessonPlayer() {
           </span>
           <div className="min-w-0 flex-1">
             <p className="truncate text-[13px] font-bold text-ink">
-              <span className="num text-ink-3">Tag {day}</span>
+              <span className="num text-ink-3-text">Tag {day}</span>
               {lesson.data && (
                 <>
                   {' · '}
@@ -164,7 +164,7 @@ function StepBar({ index, done, skip }: { index: number; done: boolean; skip: st
                 opacity: skip.includes(s.key) && state !== 'current' ? 0.45 : 1,
               }}
             />
-            <span className={clsx('mt-1 hidden truncate text-[10.5px] font-bold sm:block', state === 'current' ? 'text-ink' : 'text-ink-3')}>
+            <span className={clsx('mt-1 hidden truncate text-[10.5px] font-bold sm:block', state === 'current' ? 'text-ink' : 'text-ink-3-text')}>
               <span lang="de">{s.de}</span>
               <span className="sr-only">
                 {' '}
@@ -368,7 +368,7 @@ function GrammarStep({ lesson, onDone, pending }: { lesson: LessonDetail; onDone
                       <p lang="de" className="german-serif text-[19px] text-ink">
                         {ex.de}
                       </p>
-                      <p className="text-[14px] text-ink-3">{ex.en}</p>
+                      <p className="text-[14px] text-ink-3-text">{ex.en}</p>
                     </div>
                     <PlayButtons text={ex.de} size="sm" showSlow={false} label={ex.de} />
                   </li>
@@ -423,7 +423,7 @@ function ExercisesStep({ run, fresh, onDone, pending, error }: { run: LessonRun;
         <Button className="mt-7" size="lg" onClick={onDone} loading={pending} iconRight={<ArrowRight size={17} />}>
           Lektion abschließen
         </Button>
-        {!!error && <p className="mt-3 text-[13px] text-die">{isApiError(error) ? error.message : 'Something went wrong.'}</p>}
+        {!!error && <p className="mt-3 text-[13px] text-die-ink">{isApiError(error) ? error.message : 'Something went wrong.'}</p>}
       </div>
     );
   return (

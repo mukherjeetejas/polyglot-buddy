@@ -17,7 +17,7 @@ function Row({ label, hint, children, htmlFor }: { label: string; hint?: string;
         <label htmlFor={htmlFor} className="text-[15px] font-bold text-ink">
           {label}
         </label>
-        {hint && <p className="mt-0.5 text-[13px] text-ink-3">{hint}</p>}
+        {hint && <p className="mt-0.5 text-[13px] text-ink-3-text">{hint}</p>}
       </div>
       <div className="sm:flex sm:justify-end">{children}</div>
     </div>
@@ -174,7 +174,7 @@ export function SettingsPage() {
       <Card className="mt-6 flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <div>
           <p className="text-[15px] font-bold text-ink">{me.data?.displayName}</p>
-          <p className="text-[13px] text-ink-3">{me.data?.email}</p>
+          <p className="text-[13px] text-ink-3-text">{me.data?.email}</p>
         </div>
         <Button
           variant="danger"

@@ -116,10 +116,10 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
             <p lang="de" className="truncate text-[14px] font-bold text-ink">
               {label.de}
             </p>
-            <p className="truncate text-[12px] text-ink-3">{label.en}</p>
+            <p className="truncate text-[12px] text-ink-3-text">{label.en}</p>
           </div>
           {position && (
-            <span className="num shrink-0 text-[13px] font-bold text-ink-3">
+            <span className="num shrink-0 text-[13px] font-bold text-ink-3-text">
               {position.index + 1} / {position.total}
             </span>
           )}
@@ -144,7 +144,7 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
             )}
             {item.mode === 'DE_TO_EN_CHOICE' && word?.ipa && <p className="ipa mt-2 text-[15px]">{word.ipa}</p>}
             {item.mode === 'LISTEN_TYPE' && (
-              <p className="mt-4 text-[13px] text-ink-3">
+              <p className="mt-4 text-[13px] text-ink-3-text">
                 Press <Kbd>Space</Kbd> with an empty field to replay
               </p>
             )}
@@ -154,7 +154,7 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
                   type="button"
                   onClick={() => void say(audioText)}
                   aria-label={`Play ${item.prompt}`}
-                  className="inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-[13px] font-bold text-ink-3 hover:bg-paper-2 hover:text-ink"
+                  className="inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-[13px] font-bold text-ink-3-text hover:bg-paper-2 hover:text-ink"
                 >
                   <Volume2 size={16} aria-hidden /> Hören
                 </button>
@@ -221,7 +221,7 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
                     <button
                       type="button"
                       onClick={() => submit(text)}
-                      className="min-h-[44px] rounded-[10px] px-2 text-[13px] font-bold text-ink-3 hover:text-ink"
+                      className="min-h-[44px] rounded-[10px] px-2 text-[13px] font-bold text-ink-3-text hover:text-ink"
                       disabled={answer.isPending}
                     >
                       I don’t know
@@ -234,7 +234,7 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
               </form>
             )}
             {answer.isError && (
-              <p role="alert" className="mt-4 text-center text-[13px] font-medium text-die">
+              <p role="alert" className="mt-4 text-center text-[13px] font-medium text-die-ink">
                 {isApiError(answer.error) ? answer.error.message : 'Could not check that answer.'}{' '}
                 <button type="button" className="underline" onClick={() => chosen !== null && (answer.reset(), setChosen(null))}>
                   Try again
@@ -242,7 +242,7 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
               </p>
             )}
             {item.options && !result && (
-              <p className="mt-5 hidden text-center text-[12px] text-ink-3 sm:block">
+              <p className="mt-5 hidden text-center text-[12px] text-ink-3-text sm:block">
                 Press <Kbd>1</Kbd>–<Kbd>{item.options.length}</Kbd> to answer
               </p>
             )}
@@ -288,7 +288,7 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
                         </span>
                       )}
                       {result.becameWeak && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-card px-2.5 py-1 text-[12px] font-bold text-die">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-card px-2.5 py-1 text-[12px] font-bold text-die-ink">
                           <TrendingDown size={13} aria-hidden /> Added to words to revisit
                         </span>
                       )}
@@ -365,7 +365,7 @@ function OptionButton({
     >
       <span
         className={clsx(
-          'num grid h-7 w-7 shrink-0 place-items-center rounded-[8px] border border-rule bg-paper text-[12px] font-bold text-ink-3',
+          'num grid h-7 w-7 shrink-0 place-items-center rounded-[8px] border border-rule bg-paper text-[12px] font-bold text-ink-3-text',
           big && 'absolute left-3 top-3 h-6 w-6 text-[11px]',
         )}
         aria-hidden

@@ -12,7 +12,7 @@ import { Sheet } from '@/components/ui/Dialog';
 import { LevelBadge } from '@/components/ui/German';
 import { Skeleton, SkeletonText } from '@/components/ui/Skeleton';
 import { ErrorState } from '@/components/ui/States';
-import { formatDate, KIND_LABEL, localDate, relativeDay, scoreColor, STATION_LABEL, TYPE_LABEL } from '@/lib/format';
+import { formatDate, KIND_LABEL, localDate, relativeDay, scoreInk, STATION_LABEL, TYPE_LABEL } from '@/lib/format';
 import { useDocumentTitle, useIsDesktop } from '@/lib/hooks';
 import type { ExerciseType, TrackStation } from '@/types/api';
 
@@ -34,7 +34,7 @@ export function TrackPage() {
         {track.data && (
           <div className="flex items-baseline gap-2">
             <span className="num font-display text-[40px] font-semibold leading-none text-ink">{done}</span>
-            <span className="text-[14px] font-bold text-ink-3">/ 100 stations</span>
+            <span className="text-[14px] font-bold text-ink-3-text">/ 100 stations</span>
           </div>
         )}
       </PageHeader>
@@ -122,7 +122,7 @@ export function LessonSheet({ station, isToday, onClose }: { station: TrackStati
             <div className="flex items-center gap-2">
               <span className="smallcaps num">Tag {s.day}</span>
               <LevelBadge level={s.level} />
-              {isToday && <span className="smallcaps !text-signal">· Heute</span>}
+              {isToday && <span className="smallcaps !text-signal-ink">· Heute</span>}
             </div>
             <h2 lang="de" className="mt-1.5 text-[28px] text-ink">
               {s.title}
@@ -160,7 +160,7 @@ export function LessonSheet({ station, isToday, onClose }: { station: TrackStati
               <span className="text-[13px] font-bold text-ink-2">
                 Completed {s.completedAt ? formatDate(s.completedAt, { day: 'numeric', month: 'long' }) : ''}
               </span>
-              <span className="num text-[22px] font-bold" style={{ color: scoreColor(s.score) }}>
+              <span className="num text-[22px] font-bold" style={{ color: scoreInk(s.score) }}>
                 {s.score ?? '–'}
               </span>
             </div>

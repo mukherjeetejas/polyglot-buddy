@@ -141,7 +141,7 @@ export function WordsPage() {
               placeholder="Suchen · search German or English"
               spellCheck={false}
               autoCapitalize="off"
-              className="h-11 w-full rounded-[12px] border border-rule bg-card pl-10 pr-3 text-[15px] text-ink placeholder:text-ink-3 focus:border-ink-3 focus:outline-none"
+              className="h-11 w-full rounded-[12px] border border-rule bg-card pl-10 pr-3 text-[15px] text-ink placeholder:text-ink-3-text focus:border-ink-3 focus:outline-none"
             />
           </label>
           <div className="flex flex-wrap gap-2">
@@ -174,7 +174,7 @@ export function WordsPage() {
       {selected.size > 0 && (
         <div className="card sticky bottom-20 z-20 mb-4 flex items-center justify-between gap-3 p-3 pl-5 md:bottom-4">
           <span className="text-[14px] font-bold text-ink">
-            <span className="num">{selected.size}</span> selected <span className="font-medium text-ink-3">(max 20)</span>
+            <span className="num">{selected.size}</span> selected <span className="font-medium text-ink-3-text">(max 20)</span>
           </span>
           <div className="flex gap-2">
             <Button variant="ghost" size="sm" onClick={() => setSelected(new Set())}>
@@ -201,7 +201,7 @@ export function WordsPage() {
         </Card>
       ) : (
         <>
-          <p className="num mb-3 text-[13px] text-ink-3">
+          <p className="num mb-3 text-[13px] text-ink-3-text">
             {filtered.length} {filtered.length === 1 ? 'word' : 'words'}
           </p>
           <WordTable words={filtered.slice(0, limit)} progress={progressMap} selected={selected} onToggle={toggle} />
@@ -266,7 +266,7 @@ function WordTable({ words, progress, selected, onToggle }: ListProps) {
     <div className="card hidden overflow-hidden md:block">
       <table className="w-full border-collapse text-left">
         <thead>
-          <tr className="border-b border-rule bg-paper-2 text-[11px] font-bold uppercase tracking-[0.1em] text-ink-3">
+          <tr className="border-b border-rule bg-paper-2 text-[11px] font-bold uppercase tracking-[0.1em] text-ink-3-text">
             <th scope="col" className="w-10 py-3 pl-5">
               <span className="sr-only">Select</span>
             </th>
@@ -293,9 +293,9 @@ function WordTable({ words, progress, selected, onToggle }: ListProps) {
                   <ArticleChip article={w.article} />
                 </td>
                 <td className="py-2 pr-4">
-                  <Link to={`/app/words/${w.id}`} lang="de" className="block py-1.5 text-[16px] font-bold text-ink hover:text-signal">
+                  <Link to={`/app/words/${w.id}`} lang="de" className="block py-1.5 text-[16px] font-bold text-ink hover:text-signal-ink">
                     {w.lemma}
-                    {w.plural && <span className="ml-2 text-[12px] font-medium text-ink-3">pl. {w.plural.replace(/^die\s+/, '')}</span>}
+                    {w.plural && <span className="ml-2 text-[12px] font-medium text-ink-3-text">pl. {w.plural.replace(/^die\s+/, '')}</span>}
                   </Link>
                 </td>
                 <td className="max-w-[260px] truncate py-2 pr-4 text-[14px] text-ink-2">{w.translation}</td>
@@ -335,7 +335,7 @@ function WordCards({ words, progress, selected, onToggle }: ListProps) {
                   {w.lemma}
                 </span>
               </span>
-              <span className="mt-0.5 block truncate text-[13px] text-ink-3">{w.translation}</span>
+              <span className="mt-0.5 block truncate text-[13px] text-ink-3-text">{w.translation}</span>
               <span className="mt-2 flex items-center gap-3">
                 <StatusPill status={p.status} />
                 <Last5Dots last5={p.last5} size="sm" />

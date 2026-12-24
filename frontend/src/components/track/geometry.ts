@@ -58,3 +58,8 @@ export function currentStationDay(stations: TrackStation[]): number | null {
   const next = stations.find((s) => s.status !== 'COMPLETED');
   return next ? next.day : null;
 }
+
+/** Text-safe level color (AA on paper/card); use levelColor() for lines, dots and fills. */
+export function levelInk(level: Level): string {
+  return level === 'EASY' ? 'var(--line-easy-ink)' : level === 'MEDIUM' ? 'var(--line-medium-ink)' : 'var(--line-hard)';
+}

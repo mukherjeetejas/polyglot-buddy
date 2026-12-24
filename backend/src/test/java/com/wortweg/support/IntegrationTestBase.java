@@ -79,6 +79,15 @@ public abstract class IntegrationTestBase {
     @Autowired
     protected Clock injectedClock;
 
+    /** The content version from the real seed manifest (so tests don't break when content-agent bumps it). */
+    protected String seedVersion() {
+        try {
+            return json.readTree(new java.io.File("../content/seed/manifest.json")).get("version").asText();
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
     @BeforeEach
     void resetUserData() {
         clock.set(T0);

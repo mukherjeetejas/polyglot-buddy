@@ -24,7 +24,7 @@ class ContentIT extends IntegrationTestBase {
     @Test
     void versionAndCounts() throws Exception {
         JsonNode v = getOk("/content/version", null);
-        assertThat(v.get("version").asText()).isEqualTo("1.0.0");
+        assertThat(v.get("version").asText()).isEqualTo(seedVersion());
         assertThat(v.at("/counts/words").asInt()).isEqualTo(450);
         assertThat(v.at("/counts/exercises").asInt()).isEqualTo(180);
         assertThat(v.at("/counts/lessons").asInt()).isEqualTo(100);
@@ -34,9 +34,10 @@ class ContentIT extends IntegrationTestBase {
 
     @Test
     void wordsAndEtag() throws Exception {
+        String etag = "\"" + seedVersion() + "\"";
         mvc.perform(get("/content/words"))
                 .andExpect(status().isOk())
-                .andExpect(header().string("ETag", "\"1.0.0\""))
+                .andExpect(header().string("ETag", etag))
                 .andExpect(header().string("Cache-Control", "max-age=86400, public"));
         assertThat(getOk("/content/words", null)).hasSize(450);
         assertThat(getOk("/content/words?level=MEDIUM", null)).hasSize(150);
@@ -46,9 +47,9 @@ class ContentIT extends IntegrationTestBase {
         assertThat(w.has("article")).as("null article is present").isTrue();
         assertThat(w.get("introducedOnDay").asInt()).isEqualTo(1);
 
-        mvc.perform(get("/content/words").header("If-None-Match", "\"1.0.0\""))
+        mvc.perform(get("/content/words").header("If-None-Match", etag))
                 .andExpect(status().isNotModified())
-                .andExpect(header().string("ETag", "\"1.0.0\""));
+                .andExpect(header().string("ETag", etag));
         mvc.perform(get("/content/lessons/1").header("If-None-Match", "\"0.0.1\""))
                 .andExpect(status().isOk());
         call(get("/content/words?level=WRONG"), null, null, status().isBadRequest());

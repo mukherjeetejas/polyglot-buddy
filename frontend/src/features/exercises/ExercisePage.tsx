@@ -5,7 +5,7 @@ import { useAttempts, useExerciseProgress } from '@/api/exercises';
 import { LevelBadge } from '@/components/ui/German';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { ErrorState } from '@/components/ui/States';
-import { capitalize, formatDate, scoreColor, TYPE_LABEL } from '@/lib/format';
+import { capitalize, formatDate, scoreColor, scoreInk, TYPE_LABEL } from '@/lib/format';
 import { useDocumentTitle } from '@/lib/hooks';
 import { ExercisePlayer } from './ExercisePlayer';
 
@@ -40,7 +40,7 @@ export function ExercisePage() {
               {TYPE_LABEL[e.type].de} · {TYPE_LABEL[e.type].en}
             </span>
             <LevelBadge level={e.level} />
-            <span className="inline-flex items-center gap-1 text-[12px] font-bold text-ink-3">
+            <span className="inline-flex items-center gap-1 text-[12px] font-bold text-ink-3-text">
               <Clock size={12} aria-hidden /> {e.estimatedMinutes} min
             </span>
           </div>
@@ -55,7 +55,7 @@ export function ExercisePage() {
           <div className="flex items-end gap-5">
             <div>
               <p className="smallcaps">Best</p>
-              <p className="num text-[30px] font-bold leading-none" style={{ color: scoreColor(prev?.bestScore ?? null) }}>
+              <p className="num text-[30px] font-bold leading-none" style={{ color: scoreInk(prev?.bestScore ?? null) }}>
                 {prev?.bestScore ?? Math.max(...attempts.data.map((a) => a.score))}
               </p>
             </div>
@@ -67,7 +67,7 @@ export function ExercisePage() {
                     key={a.attemptId}
                     title={formatDate(a.submittedAt)}
                     className="num grid h-8 min-w-[36px] place-items-center rounded-[8px] px-1.5 text-[12px] font-bold"
-                    style={{ color: scoreColor(a.score), background: `color-mix(in srgb, ${scoreColor(a.score)} 12%, var(--card))` }}
+                    style={{ color: scoreInk(a.score), background: `color-mix(in srgb, ${scoreColor(a.score)} 12%, var(--card))` }}
                   >
                     {a.score}
                   </li>

@@ -302,7 +302,7 @@
         {
           "id": "i3",
           "kind": "DICTATION",
-          "prompt": "Write sentence 3 exactly as you hear it.",
+          "prompt": "Sentence 3: write only what the customer says (after the colon), exactly as you hear it.",
           "segmentText": "Oh, das ist mir zu teuer.",
           "acceptedAnswers": [
             "Oh, das ist mir zu teuer."
@@ -467,7 +467,7 @@
         {
           "id": "i2",
           "kind": "DICTATION",
-          "prompt": "Write sentence 4 exactly as you hear it.",
+          "prompt": "Sentence 4: write only what he says (after the colon), exactly as you hear it.",
           "segmentText": "Die Hose gefällt mir, aber sie passt mir nicht.",
           "acceptedAnswers": [
             "Die Hose gefällt mir, aber sie passt mir nicht."
@@ -500,7 +500,7 @@
         {
           "id": "i5",
           "kind": "DICTATION",
-          "prompt": "Write sentence 8 exactly as you hear it.",
+          "prompt": "Sentence 8: write only what Herr Akın says (after the colon), exactly as you hear it.",
           "segmentText": "Schwarz ist auch gut.",
           "acceptedAnswers": [
             "Schwarz ist auch gut."
@@ -661,7 +661,7 @@
         {
           "id": "i4",
           "kind": "DICTATION",
-          "prompt": "Write sentence 7 exactly as you hear it.",
+          "prompt": "Sentence 7: write only what Kemal says (after the colon), exactly as you hear it.",
           "segmentText": "Ich habe gestern Fußball gespielt und danach Freunde getroffen.",
           "acceptedAnswers": [
             "Ich habe gestern Fußball gespielt und danach Freunde getroffen."
@@ -824,7 +824,7 @@
         {
           "id": "i3",
           "kind": "DICTATION",
-          "prompt": "Write sentence 5 exactly as you hear it.",
+          "prompt": "Sentence 5: write only what Frau Haddad says (after the colon), exactly as you hear it.",
           "segmentText": "Früher war ich Lehrerin in Beirut.",
           "acceptedAnswers": [
             "Früher war ich Lehrerin in Beirut."
@@ -970,7 +970,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 2 exactly as you hear it.",
+          "prompt": "Sentence 2: write only what Ana says (after the colon), exactly as you hear it.",
           "segmentText": "Ich lerne Deutsch, weil mein Mann aus Österreich kommt.",
           "acceptedAnswers": [
             "Ich lerne Deutsch, weil mein Mann aus Österreich kommt."
@@ -1258,7 +1258,7 @@
         {
           "id": "i4",
           "kind": "DICTATION",
-          "prompt": "Write sentence 9 exactly as you hear it.",
+          "prompt": "Sentence 9: write only what Frau Ali says (after the colon), exactly as you hear it.",
           "segmentText": "Ich hoffe, dass die Bäckerei auch Kaffee verkauft!",
           "acceptedAnswers": [
             "Ich hoffe, dass die Bäckerei auch Kaffee verkauft!"
@@ -1317,7 +1317,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 3 exactly as you hear it.",
+          "prompt": "Sentence 3: write only the teacher's answer (after the colon), exactly as you hear it.",
           "segmentText": "Lieber oft und kurz als selten und lang.",
           "acceptedAnswers": [
             "Lieber oft und kurz als selten und lang."

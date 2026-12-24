@@ -60,6 +60,10 @@ public final class EngineConfig {
     public static final double RUBRIC_GERMAN_FULL = 0.95;
     public static final double RUBRIC_GERMAN_ZERO = 0.6;
     public static final int RUBRIC_CAPITALS_MAX = 20;
+    /** Type-token ratio at or above which a text gets full variety credit (06 §5). */
+    public static final double RUBRIC_TTR_FULL = 0.5;
+    /** Type-token ratio at or below which a text gets no variety credit (06 §5). */
+    public static final double RUBRIC_TTR_ZERO = 0.2;
     public static final int AI_SCORE_ADJ_MIN = -20;
     public static final int AI_SCORE_ADJ_MAX = 10;
     public static final int AI_MAX_TOKENS = 1500;

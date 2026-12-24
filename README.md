@@ -1,93 +1,219 @@
-# Wortweg: Claude Code agent setup
+# Wortweg
 
-This folder is a **ready-to-run Claude Code project**. It holds the specs and five agents
-that build **Wortweg**, a 100-day German (A1 → B1) learning app with:
+**Wortweg** ("word path") is a multi-user web app that takes you from zero German to a B1 foundation on a
+**100-day track**: one lesson per calendar day, 450 words with IPA and audio, 180 graded reading, writing and
+listening exercises, and a spaced-repetition engine that keeps bringing back the words you get wrong. All
+content is written ahead of time and stored once in MongoDB, answers are graded on the server (answer keys never
+reach the browser), and the app works fully offline from AI: an optional Claude API key only adds corrections to
+writing feedback.
 
-- 450 vocabulary words (100 easy / 150 medium / 200 hard) with IPA, pronunciation hints and audio
-- spaced repetition that tracks each word's last 5 answers and keeps bringing weak words back
-- 180 graded exercises: 20 reading, 20 writing and 20 listening per level
-- a 100-day track with one lesson per day
-- multiple users, progress tracking, and content stored once in MongoDB (not fetched every time)
-- React frontend + Spring Boot (Java 21) backend + local MongoDB
+| Landing | Dashboard | Track ("Fahrplan") |
+|---|---|---|
+| ![Landing page](frontend/screenshots/landing-1440-light.png) | ![Dashboard](frontend/screenshots/dashboard-1440-light.png) | ![The 100-day track](frontend/screenshots/track-1440-light.png) |
 
-> The app code isn't in this zip. The agents write it when you run them on your machine.
+| Practice | Reading | Lesson summary | Mobile (390px, dark) |
+|---|---|---|---|
+| ![Vocabulary practice](frontend/screenshots/practice-1440-light.png) | ![Reading exercise](frontend/screenshots/reading-1440-light.png) | ![Lesson summary](frontend/screenshots/lesson-summary-1440-light.png) | ![Dashboard on a phone](frontend/screenshots/dashboard-390-dark.png) |
 
-## What's inside
-
-```
-.claude/
-  agents/
-    content-agent.md         writes all German seed content + a validator
-    backend-agent.md         Spring Boot API, MongoDB, SRS engine, graders, JWT auth
-    frontend-agent.md        React app with the "Fahrplan" rail-line design
-    integration-reviewer.md  runs everything, checks acceptance criteria, reports bugs
-    docs-agent.md            writes documentation + showcase (run later)
-  commands/
-    build-app.md             /build-app   → runs the whole build in order
-    review.md                /review      → runs the reviewer
-    write-docs.md            /write-docs  → generates documentation
-    add-content.md           /add-content → add or fix words/exercises/lessons
-  settings.json              pre-approved safe commands (npm, mvnw, mongosh, curl...)
-CLAUDE.md                    project rules every agent follows
-docs/specs/                  the contract: product, architecture, data model, API, content, engine, design
-content/schemas/             JSON Schemas for the seed files
-.env.example                 environment variables
-```
-
-## Prerequisites
-- **Claude Code**, logged in with your organization's Claude Console account (so usage goes to your org credit)
-- **Java 21** (Temurin recommended) and **Node.js 20+**
-- **MongoDB Community** running locally on `mongodb://localhost:27017` (plus `mongosh`).
-  Docker is optional: the backend agent also creates a `docker-compose.yml` with Mongo as a fallback.
-- Optional: an `ANTHROPIC_API_KEY` for AI feedback on writing exercises. The app works without it.
-
-## How to run it
-
-```bash
-unzip wortweg-agents.zip && cd wortweg
-git init && git add -A && git commit -m "Specs and agents"    # so you can see what the agents change
-claude
-```
-
-Inside Claude Code:
-
-```
-/agents          # check that the 5 agents are listed
-/build-app       # builds everything: content → backend + frontend → review
-```
-
-Or run the steps one at a time, which is easier to watch:
-
-```
-> Use the content-agent to create all seed content and make the validator pass.
-> Use the backend-agent and the frontend-agent in parallel to build the app.
-> /review
-> /write-docs        # later, when you want the documentation
-```
-
-Expect the content step to take the longest: 450 words and 180 exercises are written in batches
-and proofread. If it stops early, ask: *"content-agent: continue from content/PLAN.md"*.
-
-## After the build: start the app
-```bash
-cd backend  && ./mvnw spring-boot:run        # http://localhost:8080/swagger-ui.html
-cd frontend && npm install && npm run dev    # http://localhost:5173
-```
-
-## Decisions already made (change them in `docs/specs/` before building if you want)
-| Topic | Decision |
+| Complete beginner? ("Erste Schritte") | Mobile (390px, dark) |
 |---|---|
-| Language | German (Germany standard), A1/A2/B1 = easy/medium/hard |
-| "20 every level" | 20 exercises **per type** per level (180 total) |
-| Track | Days 1–30 easy, 31–60 medium, 61–90 hard, 91–99 personalized review, 100 final test |
-| Daily unlock | the next lesson unlocks on the next calendar day in your timezone (default Asia/Kolkata) |
-| Pronunciation | IPA + plain-English hint + the browser's German speech voice (free, no audio files); optional "Say it" mic check |
-| Content | pre-written JSON seed files, loaded into MongoDB once (re-seeded only when the files change) |
-| AI at runtime | only for writing feedback, optional, and stored once per attempt |
-| Auth | email + password, JWT |
-| App name | Wortweg ("word path"). Search and replace to rename |
+| ![Beginner start page: how the app works and 25 starter words](frontend/screenshots/start-1440-light.png) | ![Beginner start page on a phone](frontend/screenshots/start-390-dark.png) |
 
-## Tips
-- Content quality matters most: skim `content/PROOFREAD_LOG.md` and some words once the content agent is done.
-- Edit the specs, not the code, when you want behavior changes; then ask the owning agent to apply them.
-- For a better German voice on Windows, install the German speech pack (Settings → Time & language → Speech).
+> Most screenshots are generated by `npm run screenshots` in `frontend/` against the in-browser mock backend
+> (demo user "Lena Fischer", day 24), so the numbers are demo data, not real learner data. The two "Erste Schritte"
+> shots were taken against the real backend with a fresh account. The full set is in
+> [`frontend/screenshots/`](frontend/screenshots/).
+
+## How it works
+
+**For a learner**
+
+1. **Register** and land on *Heute* (today). New here? *Complete beginner?* explains the app in six lines and
+   teaches the 25 German words you'll see on screen, with audio and a quick self-check.
+2. **Do today's lesson** (about 15 minutes): warm-up review → new words with pronunciation → a short grammar
+   note → two skill exercises (reading, listening or writing) → summary with score, XP and streak.
+3. **Come back tomorrow.** The next stop on the 100-day *Fahrplan* unlocks the next calendar day in your
+   timezone. Meanwhile *Üben* (practise) brings back due words, and words you keep missing become
+   *Schwache Wörter* (weak words) until you get them right.
+4. **Day 100**: a final test and a printable B1-foundation certificate.
+
+**Under the hood**
+
+```
+content/seed/*.json ──(checksum changed?)──▶ Spring Boot seeder ──▶ MongoDB (content, read-only)
+                                                                      │
+React (Vite) ◀── /api/v1 JSON, JWT ──▶ Spring Boot API ──▶ MongoDB (user data, scoped by userId)
+   │                                       │
+   └ caches content forever per            └ grades every answer server-side,
+     contentVersion (TanStack Query)         runs spaced repetition + lesson unlocking
+```
+
+- **Content and user data are separate.** Words, exercises and lessons are JSON files validated by
+  `content/validate.mjs`, loaded into MongoDB once (only when their checksum changes) and cached in memory.
+  User progress only references content by ID, so re-seeding never touches anyone's data.
+- **Answers are graded on the server.** The browser never receives answer keys.
+- **Spaced repetition**: Leitner boxes plus last-5-answers accuracy decide what comes back and when.
+- **AI is optional.** With `ANTHROPIC_API_KEY` set, writing exercises also get Claude feedback; without it a
+  rule-based rubric grades everything.
+
+## Features
+
+- **Beginner start**: a "Complete beginner?" page with a TL;DR of the app, 25 starter words (audio, examples
+  from real exercises) and an unscored quick check, linked from the dashboard and navigation.
+- **100-day track**: days 1-30 A1, 31-60 A2, 61-90 B1, 91-99 personalised review, day 100 final test with a certificate.
+  A new lesson unlocks each calendar day in your own timezone.
+- **Vocabulary**: 450 words (100 / 150 / 200 by level) with article colours (der blue, die red, das green), plural,
+  IPA, a plain-English pronunciation hint, an example sentence and browser text-to-speech (normal and slow).
+  Optional "Say it" check with the browser's speech recognition where it exists.
+- **Spaced repetition**: Leitner boxes, "last 5 answers" weighted accuracy, and **weak words** that are always
+  mixed into practice sessions (at least 30% when you have any). Four practice modes: choose the English,
+  type the German, listen and type, pick the article.
+- **Graded exercises**: 60 reading, 60 writing and 60 listening exercises. Reading passages are tappable, listening
+  uses speech synthesis with dictation, writing gets a rule-based rubric and, if you configure a key, AI corrections.
+- **Progress**: streak, XP, words by status, skill averages, a 12-week activity heatmap, accuracy over time.
+- **Accounts**: email and password, JWT, per-user settings (theme, speech rate, voice, timezone). Every user-data
+  query is scoped to the user id in the token.
+- **Accessible and responsive**: Lighthouse accessibility 96-100 on the audited pages, usable at 375px, light and dark themes.
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React 18, TypeScript, Vite, TanStack Query (persisted content cache), React Router, Tailwind CSS, Framer Motion, Radix UI, Recharts, Zustand |
+| Backend | Java 21, Spring Boot 3.5, Maven, Spring Data MongoDB, Spring Security + JWT (jjwt), Caffeine, springdoc-openapi |
+| Database | MongoDB (local install; `docker-compose.yml` is an optional fallback) |
+| Optional AI | Claude Messages API, writing feedback only, one call per attempt, result stored |
+| Tests | JUnit 5 + Spring Boot Test (Testcontainers or embedded Mongo), Vitest + Testing Library, Playwright, MSW mocks |
+
+## Quick start (about 5 minutes)
+
+**Prerequisites:** Java 21, Node.js 20+, MongoDB Community running on `localhost:27017`. No Maven install needed
+(the repo has the wrapper).
+
+### Windows (PowerShell)
+
+```powershell
+# 1. MongoDB: check that it is running (installed as a Windows service)
+Get-Service MongoDB            # Status should be Running; otherwise: net start MongoDB
+#    No local MongoDB? From the repo root:  docker compose up -d mongo
+
+# 2. Backend (terminal 1). Seeds the content on first start.
+cd backend
+.\mvnw.cmd spring-boot:run
+
+# 3. Frontend (terminal 2)
+cd frontend
+npm install
+npm run dev
+
+# 4. Check it
+curl.exe http://localhost:8080/api/v1/content/version
+```
+
+### macOS / Linux
+
+```bash
+# 1. MongoDB (pick the one that matches your install)
+brew services start mongodb-community      # macOS, Homebrew
+sudo systemctl start mongod                # Linux, systemd
+# No local MongoDB? From the repo root:  docker compose up -d mongo
+
+# 2. Backend (terminal 1). Seeds the content on first start.
+cd backend
+./mvnw spring-boot:run
+
+# 3. Frontend (terminal 2)
+cd frontend
+npm install
+npm run dev
+
+# 4. Check it
+curl http://localhost:8080/api/v1/content/version
+```
+
+Expected output of the check: `{"version":"1.0.1","counts":{"words":450,"exercises":180,"lessons":100}}`.
+Open <http://localhost:5173>, create an account, and press **Lektion starten**. Swagger UI is at
+<http://localhost:8080/api/v1/swagger-ui.html>.
+
+Want to look around without a backend? `cd frontend && npm run dev:mock` runs the whole UI against in-browser mocks
+(demo login `demo@wortweg.app` / `wortweg123`).
+
+Verification note: the content check (`node content/validate.mjs`), the API calls and the `curl.exe` check were run
+against a freshly seeded database while writing these docs, and the backend jar starts and seeds cleanly. The
+`mvnw spring-boot:run` and `npm run dev` lines are the documented ways to start the two servers (the maintainer's
+instances were already running from them); the Homebrew, systemd and `docker compose` lines were not run on this machine.
+
+## Environment variables
+
+The backend reads real environment variables (it does not load `.env` files; `.env.example` is a template to copy
+from). Set them in the shell that starts the backend, e.g. `$env:JWT_SECRET = "..."` in PowerShell or
+`export JWT_SECRET=...` in bash.
+
+| Variable | Default | Used by | Meaning |
+|---|---|---|---|
+| `MONGODB_URI` | `mongodb://localhost:27017/wortweg` | backend | Database connection |
+| `SEED_PATH` | `../content/seed` | backend | Seed folder, relative to `backend/` |
+| `JWT_SECRET` | built-in dev secret (warning logged) | backend | Set a long random value (32+ chars) outside development |
+| `CORS_ORIGINS` | `http://localhost:5173` | backend | Comma-separated allowed browser origins |
+| `ANTHROPIC_API_KEY` | empty | backend | Optional. Enables AI writing feedback |
+| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | backend | Model for writing feedback |
+| `AI_ENABLED` | on if a key is set | backend | `false` switches AI off even with a key |
+| `SERVER_PORT` | `8080` | backend | HTTP port (base path is always `/api/v1`) |
+| `VITE_API_BASE_URL` | `http://localhost:8080/api/v1` | frontend | API base URL |
+| `VITE_USE_MOCKS` | `false` | frontend | `true` replaces the API with in-browser mocks |
+
+## Repository map
+
+```
+.claude/agents/        five Claude Code agents that built this app (see guide/07)
+.claude/commands/      /build-app, /review, /add-content, /write-docs
+CLAUDE.md              project rules every agent follows
+content/
+  seed/                words, exercises, lessons, manifest.json (the content, v1.0.1)
+  schemas/             JSON Schemas for the seed files
+  validate.mjs         schema + count + cross-reference + rule checks
+backend/               Spring Boot API (com.wortweg.*: content, seed, vocab, exercise, lesson, stats, user, security, ai)
+frontend/
+  src/                 app, api, components, features, lib, mocks, store, styles, types
+  e2e/                 Playwright smoke test and the screenshot generator
+  screenshots/         the PNGs used in these docs
+docs/
+  specs/               the contract: product, architecture, data model, API, content, engine, design
+  reviews/             integration-reviewer reports (round 1, round 2)
+  guide/               the documentation below
+docker-compose.yml     optional MongoDB 7
+```
+
+## Documentation
+
+| Guide | What is in it |
+|---|---|
+| [01 How it works](docs/guide/01-how-it-works.md) | One learner's day, step by step, with screenshots |
+| [02 Architecture](docs/guide/02-architecture.md) | System diagram, request flows, caching strategy, content vs user data |
+| [03 Data model](docs/guide/03-data-model.md) | Collections, references, example documents |
+| [04 Learning engine](docs/guide/04-learning-engine.md) | Leitner boxes, weak words, sessions, graders, unlocking, with worked numbers |
+| [05 API reference](docs/guide/05-api-reference.md) | Every endpoint plus curl examples |
+| [06 Content authoring](docs/guide/06-content-authoring.md) | Add words and exercises, validate, bump the version, add a second language |
+| [07 Agents](docs/guide/07-agents.md) | How the project was built with Claude Code agents |
+| [08 Testing and quality](docs/guide/08-testing-and-quality.md) | Test layers, commands, acceptance criteria status |
+| [Known differences](docs/guide/known-differences.md) | Where the code differs from the specs, and open minor issues |
+
+The binding specs are in [`docs/specs/`](docs/specs/); the latest QA report is
+[`docs/reviews/review-round-2.md`](docs/reviews/review-round-2.md).
+
+## Known limitations
+
+Short version; details and the full list are in [known-differences.md](docs/guide/known-differences.md).
+
+- Writing without an AI key is graded by a **rule-based rubric**. It stops spam and English text, but word salad or
+  off-topic German can still pass, and the model answer is shown after the first attempt.
+- On the track, the "today" marker can sit on a day that is still "unlocks tomorrow" (it looks playable; starting it
+  is correctly refused).
+- Browser speech depends on the voices installed on your device; without a German voice the app shows a banner.
+- Reading passages link inflected words by a heuristic because the public `Word` type does not carry `forms`.
+
+## Working on the project
+
+Specs are the contract: change `docs/specs/` first (and log it in `docs/specs/CHANGELOG.md`), then the code.
+Each folder has an owning agent (`CLAUDE.md`). To run the checks yourself see
+[08 Testing and quality](docs/guide/08-testing-and-quality.md).

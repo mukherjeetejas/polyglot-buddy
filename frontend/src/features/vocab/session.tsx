@@ -107,7 +107,7 @@ export function SessionSummary({ outcome, title = 'Gut gemacht!' }: { outcome: S
 function Stat({ icon, label, value, tone }: { icon: React.ReactNode; label: string; value: number | string; tone?: string }) {
   return (
     <div className="rounded-[14px] border border-rule bg-card p-4">
-      <dt className="flex items-center justify-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.1em] text-ink-3">
+      <dt className="flex items-center justify-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.1em] text-ink-3-text">
         <span aria-hidden style={{ color: tone }}>
           {icon}
         </span>

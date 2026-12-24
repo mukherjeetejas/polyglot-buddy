@@ -75,7 +75,7 @@ export function UmlautBar({
         type="button"
         onMouseDown={(e) => e.preventDefault()}
         onClick={() => setExpanded((x) => !x)}
-        className="ml-1 hidden h-11 items-center gap-1.5 rounded-[10px] px-2 text-[12px] text-ink-3 hover:text-ink sm:inline-flex"
+        className="ml-1 hidden h-11 items-center gap-1.5 rounded-[10px] px-2 text-[12px] text-ink-3-text hover:text-ink sm:inline-flex"
         aria-pressed={expanded}
       >
         {expanded ? 'Fewer' : 'Capitals'} <Kbd>Ctrl</Kbd>
@@ -86,7 +86,7 @@ export function UmlautBar({
 }
 
 const fieldBase =
-  'w-full rounded-[14px] border border-rule bg-card px-4 text-ink placeholder:text-ink-3 outline-none transition-[border-color,box-shadow] duration-200 ' +
+  'w-full rounded-[14px] border border-rule bg-card px-4 text-ink placeholder:text-ink-3-text outline-none transition-[border-color,box-shadow] duration-200 ' +
   'focus:border-ink-3 focus:shadow-[0_0_0_3px_color-mix(in_srgb,var(--signal)_22%,transparent)] focus-visible:outline-none disabled:opacity-70';
 
 type GermanInputProps = Omit<InputHTMLAttributes<HTMLInputElement>, 'value' | 'onChange' | 'size'> & {
@@ -176,7 +176,7 @@ export function TextField({
         {...rest}
       />
       {error ? (
-        <p id={`${id}-err`} className="mt-1.5 text-[13px] font-medium text-die">
+        <p id={`${id}-err`} className="mt-1.5 text-[13px] font-medium text-die-ink">
           {error}
         </p>
       ) : hint ? (

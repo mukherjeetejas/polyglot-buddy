@@ -9,12 +9,12 @@ import { Bar } from '@/components/ui/ScoreRing';
 import { LevelBadge } from '@/components/ui/German';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { EmptyState } from '@/components/ui/States';
-import { formatDate, scoreColor, TYPE_LABEL } from '@/lib/format';
+import { formatDate, scoreInk, TYPE_LABEL } from '@/lib/format';
 import { useDocumentTitle } from '@/lib/hooks';
 import type { HistoryPoint } from '@/types/api';
 import { WordsRing } from '@/features/dashboard/widgets';
 
-const axis = { fontSize: 11, fill: 'var(--ink-3)', fontFamily: 'Manrope' };
+const axis = { fontSize: 11, fill: 'var(--ink-3-text)', fontFamily: 'Manrope' };
 
 function ChartTooltip({ active, payload, label, unit }: { active?: boolean; payload?: { value: number; name?: string; color?: string }[]; label?: string; unit?: string }) {
   if (!active || !payload?.length) return null;
@@ -68,7 +68,7 @@ export function ProgressPage() {
             <>
               <p className="mt-5 flex items-baseline gap-2">
                 <span className="num font-display text-[64px] font-semibold leading-none text-ink">{Math.round(stats.data.trackPercent)}</span>
-                <span className="text-[18px] font-bold text-ink-3">%</span>
+                <span className="text-[18px] font-bold text-ink-3-text">%</span>
               </p>
               <div className="mt-4">
                 <Bar value={stats.data.trackPercent} label="Track completion" color="var(--signal)" height={10} />
@@ -80,7 +80,7 @@ export function ProgressPage() {
                   ['Best streak', stats.data.longestStreak],
                 ].map(([k, v]) => (
                   <div key={k as string} className="rounded-[14px] bg-paper-2 p-3">
-                    <dt className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-ink-3">{k}</dt>
+                    <dt className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-ink-3-text">{k}</dt>
                     <dd className="num mt-1 text-[22px] font-bold text-ink">{(v as number).toLocaleString('en')}</dd>
                   </div>
                 ))}
@@ -195,16 +195,16 @@ function ExerciseList({ title, en, items }: { title: string; en: string; items: 
         <ol className="mt-4 divide-y divide-[var(--rule)]">
           {items.map((p) => (
             <li key={p.exerciseId}>
-              <Link to={`/app/exercises/${p.exerciseId}`} className="flex min-h-[56px] items-center gap-3 py-2 hover:text-signal">
+              <Link to={`/app/exercises/${p.exerciseId}`} className="flex min-h-[56px] items-center gap-3 py-2 hover:text-signal-ink">
                 <span className="min-w-0 flex-1">
                   <span lang="de" className="block truncate text-[15px] font-bold text-ink">
                     {p.ex?.title}
                   </span>
-                  <span className="mt-0.5 flex items-center gap-2 text-[12px] text-ink-3">
+                  <span className="mt-0.5 flex items-center gap-2 text-[12px] text-ink-3-text">
                     {p.ex && <LevelBadge level={p.ex.level} />} · <span lang="de">{p.ex && TYPE_LABEL[p.ex.type].de}</span> · {p.attempts}×
                   </span>
                 </span>
-                <span className="num text-[22px] font-bold" style={{ color: scoreColor(p.bestScore) }}>
+                <span className="num text-[22px] font-bold" style={{ color: scoreInk(p.bestScore) }}>
                   {p.bestScore}
                 </span>
               </Link>

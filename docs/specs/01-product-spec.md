@@ -93,6 +93,23 @@ Totals: 450 words, 180 graded exercises (20 of each type per level), 100 lessons
 ### F6 · Landing page
 - Public page with app pitch, the track visual, and register/login CTAs.
 
+### F7 · Beginner start ("Complete beginner?")
+Day 1 already asks questions in German ("Wie heißt die Lehrerin?", "Richtig / Falsch") and the UI uses German
+labels ("Lektion starten", "Weiter", "Üben"). A complete beginner gets a two-minute on-ramp first.
+- Route `/app/start`, page "Erste Schritte · Complete beginner?".
+- **How it works (TL;DR)**: at most 6 one-line points covering the daily stop, the lesson steps, audio and
+  umlaut buttons, review/weak words, pass mark and retries, and article colours.
+- **25 starter words** in four groups: on-screen words (Heute, der Tag, die Lektion, starten, weiter, üben,
+  wiederholen, die Übung, das Wort), skills (lesen, hören, schreiben), question words (wer, was, wie, wo,
+  wie viel) and answers/glue (richtig, falsch, ja, nein, ist, und, nicht, sagt). Each shows German, English,
+  a plain-English sound-it-out hint, ▶ / ▶ slow, and one example taken from the app's own UI or exercises.
+- **Quick check**: 10 random starter words, German → pick the English from 4. Self-check only: not
+  graded by the server, not stored, no XP, no effect on SRS or streaks.
+- The starter words are **UI copy**, not learning content: they live in the frontend, are not seeded,
+  do not count toward the 450 words and never create user data.
+- Entry points: a dashboard banner while `lessonsCompleted < 3` (dismissible, per device), plus a
+  permanent link in the side rail (desktop) and a help icon in the top bar (mobile).
+
 ## Acceptance criteria (high level)
 - AC1: A fresh install with local MongoDB, after seeding, has exactly 450 words, 180 exercises and 100 lessons.
 - AC2: Two users can use the app at the same time without seeing each other's data.

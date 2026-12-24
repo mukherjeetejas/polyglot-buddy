@@ -98,13 +98,13 @@ export function PracticePage() {
         </div>
       ) : (
         <>
-          <p className="mb-4 text-[13px] text-ink-3">
-            {session.data.composition.weak > 0 && <span className="font-bold text-die">{session.data.composition.weak} weak</span>}
+          <p className="mb-4 text-[13px] text-ink-3-text">
+            {session.data.composition.weak > 0 && <span className="font-bold text-die-ink">{session.data.composition.weak} weak</span>}
             {session.data.composition.weak > 0 && ' · '}
             {session.data.composition.due} due · {session.data.composition.recent} recent
           </p>
           <VocabRunner key={`${focus}-${round}`} items={session.data.items} words={words.map} onFinish={setOutcome} />
-          <p className="mt-6 hidden items-center justify-center gap-4 text-[12px] text-ink-3 sm:flex">
+          <p className="mt-6 hidden items-center justify-center gap-4 text-[12px] text-ink-3-text sm:flex">
             <span>
               <Kbd>Enter</Kbd> submit / continue
             </span>

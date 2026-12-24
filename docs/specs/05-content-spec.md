@@ -85,6 +85,10 @@ Passiv basics, Relativsätze). Each grammar note: 80–200 words of markdown + 2
 - `speechRate`: A1 0.85, A2 0.95, B1 1.0.
 - 4 items (A1), 5 (A2), 6 (B1); at least 2 DICTATION (each `segmentText` is a sentence that appears
   word for word in `audioText`; `acceptedAnswers[0] == segmentText`, plus variants like numerals vs words).
+  If a DICTATION prompt refers to "sentence N", sentence N of `audioText` (split after `.`, `!`, `?`)
+  must equal `segmentText` or end with it. If it only ends with it (e.g. quoted speech after
+  "Ben sagt:"), the prompt must ask for **only** that part ("Sentence 4: write only what Ben says
+  (after the colon), exactly as you hear it."). The validator enforces both.
 
 **Writing**
 - `promptEn` is concrete and personal (email to a friend, describe your flat, complain about a

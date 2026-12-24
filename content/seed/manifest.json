@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "de",
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "files": [
     "words/easy.json",
     "words/medium.json",

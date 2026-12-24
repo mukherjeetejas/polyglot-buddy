@@ -165,6 +165,58 @@ class GradersTest {
         }
 
         @Test
+        void repeatedSentenceSpamScoresWellBelowPass() {
+            Word sein = new Word("w4", Level.EASY, "basics", "sein", null, "VERB", null,
+                    List.of("sein", "bin", "bist", "ist"), "to be", List.of(), "/x/", "h", "e", "e", 1);
+            Exercise.Writing easy01 = new Exercise.Writing("New in the course", List.of("w1", "w3", "w4"),
+                    25, 60, 3, "Hallo!", List.of("V2"));
+            String spam = "Hallo Name sein. ".repeat(10); // 30 words, 10 sentences, 1 distinct (M3 repro)
+            WritingRubricGrader.Rubric r = WritingRubricGrader.grade(easy01, spam, List.of(hallo, name, sein), List.of(name));
+            assertThat(score(r, "requiredWords")).as("each required word counts once").isEqualTo(30);
+            assertThat(score(r, "length")).isZero();
+            assertThat(score(r, "sentences")).isZero();
+            assertThat(score(r, "german")).isZero();
+            assertThat(score(r, "capitalisation")).isZero();
+            assertThat(r.total()).isEqualTo(30).isLessThan(70 - 30);
+            assertThat(r.criteria().get(2).comment()).contains("Only 1 different");
+
+            // two alternating sentences do not help either
+            String alt = "Hallo Name sein. Hallo Name sein gut. ".repeat(4);
+            assertThat(WritingRubricGrader.grade(easy01, alt, List.of(hallo, name, sein), List.of(name)).total())
+                    .isLessThan(50);
+
+            // the bare required words once: too short to earn the quality criteria
+            WritingRubricGrader.Rubric bare = WritingRubricGrader.grade(easy01, "Hallo Name sein.",
+                    List.of(hallo, name, sein), List.of(name));
+            assertThat(bare.total()).isLessThan(50);
+        }
+
+        @Test
+        void varietyFactors() {
+            assertThat(WritingRubricGrader.tokenVariety(List.of("a", "b", "c", "d"))).isEqualTo(1.0); // TTR 1
+            assertThat(WritingRubricGrader.tokenVariety(List.of("a", "b", "a", "b"))).isEqualTo(1.0); // TTR 0.5
+            assertThat(WritingRubricGrader.tokenVariety(List.of("a", "a", "a", "a", "a"))).isZero(); // TTR 0.2
+            // 7 distinct of 20 tokens: TTR 0.35 → halfway between 0.2 and 0.5
+            List<String> t = new java.util.ArrayList<>();
+            for (int i = 0; i < 20; i++) {
+                t.add(i < 6 ? "w" + i : "x");
+            }
+            assertThat(WritingRubricGrader.tokenVariety(t)).isCloseTo(0.5, within(1e-9));
+            assertThat(WritingRubricGrader.sentenceKeys("Ich bin müde! ich bin  MUEDE. Du nicht?"))
+                    .containsExactly("ich bin muede", "ich bin muede", "du nicht");
+            assertThat(WritingRubricGrader.sentenceVariety(List.of("a", "a", "b"))).isCloseTo(2.0 / 3, within(1e-9));
+            assertThat(WritingRubricGrader.sentenceVariety(List.of())).isZero();
+        }
+
+        @Test
+        void simpleButVariedBeginnerTextIsNotPenalised() {
+            // repeated sentence frame, but different sentences and enough distinct words
+            String text = "Ich mag Pizza. Ich mag Pasta. Ich mag Eis. Mein Name ist Anna. Hallo!";
+            WritingRubricGrader.Rubric r = WritingRubricGrader.grade(task, text, List.of(hallo, name), List.of(name));
+            assertThat(r.total()).isEqualTo(100);
+        }
+
+        @Test
         void emptyTextScoresZero() {
             assertThat(WritingRubricGrader.grade(task, "", List.of(hallo), List.of(name)).total()).isZero();
         }

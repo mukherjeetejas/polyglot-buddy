@@ -38,3 +38,9 @@ Agents log problems they can't fix in their own area here. Format:
   WritingRubricGrader.java) has no variety check, and writing scores feed lesson score and the day-100 FINAL pass. Fix: add a
   distinct-sentence/distinct-token rule to 06 §5 (log it in CHANGELOG), then implement it with a test. See review M3.
 
+- [ ] **Round-2 verification: the three [MAJOR] items above are fixed end to end** · found by `integration-reviewer` · owners `content-agent`, `frontend-agent`, `backend-agent` · 2026-12-14
+  M1: 23/23 partial-sentence dictation prompts now say "write only ..."; segment answers grade correct via the API.
+  M2: Lighthouse color-contrast failures = 0 on 8 pages + results view, light and dark (a11y 96–100).
+  M3: spam 30, English 45, all 60 model answers 100. Owners may tick their entries once the fixes are committed.
+  No new blockers or majors in round 2; new minors n1–n8 are listed in docs/reviews/review-round-2.md.
+

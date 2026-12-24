@@ -6,7 +6,7 @@ import com.wortweg.content.Exercise;
 import com.wortweg.content.Word;
 
 import java.util.ArrayList;
-import java.util.Arrays;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
@@ -16,7 +16,8 @@ import java.util.regex.Pattern;
 
 /**
  * Rule-based writing rubric (06 §5), always runs. 100 points: length 20, required words 30, sentences 15,
- * German-ness 15, capitalised nouns 20. Pure.
+ * German-ness 15, capitalised nouns 20. A variety factor (distinct tokens and distinct sentences) and a
+ * coverage factor (words / minWords) scale the credit so repeated filler cannot pass. Pure.
  */
 public final class WritingRubricGrader {
 
@@ -52,6 +53,8 @@ public final class WritingRubricGrader {
 
     private static final Pattern SENTENCE_SPLIT = Pattern.compile("[.!?]+");
     private static final Pattern RAW_TOKEN_TRIM = Pattern.compile("^[^\\p{L}\\p{N}']+|[^\\p{L}\\p{N}']+$");
+    private static final Pattern NON_WORD = Pattern.compile("[^\\p{L}\\p{N}\\s]+");
+    private static final Pattern SPACES = Pattern.compile("\\s+");
 
     private WritingRubricGrader() {
     }
@@ -64,14 +67,81 @@ public final class WritingRubricGrader {
         String raw = text == null ? "" : text;
         List<String> rawTokens = rawTokens(raw);
         int wordCount = rawTokens.size();
+        List<String> sentences = wordCount == 0 ? List.of() : sentenceKeys(raw);
+        double tokenVariety = tokenVariety(rawTokens);
+        double sentenceVariety = sentenceVariety(sentences);
+        double variety = Math.min(tokenVariety, sentenceVariety);
+        double quality = Math.min(coverage(w, wordCount), variety);
         List<Criterion> criteria = new ArrayList<>();
-        criteria.add(length(w, wordCount));
+        criteria.add(length(w, wordCount, variety));
         criteria.add(required(raw, requiredWords));
-        criteria.add(sentences(w, raw, wordCount));
-        criteria.add(germanness(rawTokens));
-        criteria.add(capitals(raw, wordCount, requiredWords, exerciseWords));
+        criteria.add(sentences(w, sentences, tokenVariety));
+        criteria.add(scaled(germanness(rawTokens), quality));
+        criteria.add(scaled(capitals(raw, wordCount, requiredWords, exerciseWords), quality));
         return new Rubric(criteria);
     }
+
+    // ---- variety and coverage factors (06 §5) ----
+
+    /** Type-token ratio (lower-cased, umlaut-folded), mapped linearly to [0, 1] between TTR_ZERO and TTR_FULL. */
+    static double tokenVariety(List<String> rawTokens) {
+        if (rawTokens.isEmpty()) {
+            return 0;
+        }
+        Set<String> types = new HashSet<>();
+        for (String t : rawTokens) {
+            types.add(GermanText.foldUmlauts(t.toLowerCase(Locale.GERMAN)));
+        }
+        double ttr = (double) types.size() / rawTokens.size();
+        return ramp(ttr, EngineConfig.RUBRIC_TTR_ZERO, EngineConfig.RUBRIC_TTR_FULL);
+    }
+
+    /** Share of distinct sentences; 0 when there are none. */
+    static double sentenceVariety(List<String> sentenceKeys) {
+        if (sentenceKeys.isEmpty()) {
+            return 0;
+        }
+        return (double) new HashSet<>(sentenceKeys).size() / sentenceKeys.size();
+    }
+
+    /** {@code min(1, words / minWords)}. */
+    static double coverage(Exercise.Writing w, int words) {
+        return Math.min(1.0, (double) words / Math.max(1, w.minWords()));
+    }
+
+    /** Sentences split on {@code .!?}, normalized for comparison (lower case, umlaut-folded, no punctuation). */
+    static List<String> sentenceKeys(String raw) {
+        List<String> out = new ArrayList<>();
+        for (String s : SENTENCE_SPLIT.split(raw)) {
+            if (s.chars().anyMatch(Character::isLetter)) {
+                String key = NON_WORD.matcher(GermanText.foldUmlauts(s.toLowerCase(Locale.GERMAN))).replaceAll(" ");
+                out.add(SPACES.matcher(key.trim()).replaceAll(" "));
+            }
+        }
+        return out;
+    }
+
+    private static double ramp(double x, double zero, double full) {
+        if (x >= full) {
+            return 1;
+        }
+        if (x <= zero) {
+            return 0;
+        }
+        return (x - zero) / (full - zero);
+    }
+
+    private static Criterion scaled(Criterion c, double factor) {
+        if (factor >= 1) {
+            return c;
+        }
+        int score = (int) Math.round(c.score() * factor);
+        String comment = score < c.score() ? c.comment() + REPETITION_NOTE : c.comment();
+        return new Criterion(c.key(), c.label(), score, c.max(), comment);
+    }
+
+    private static final String REPETITION_NOTE =
+            " Credit reduced: the text is too short or repeats the same words or sentences.";
 
     static List<String> rawTokens(String raw) {
         List<String> out = new ArrayList<>();
@@ -82,6 +152,19 @@ public final class WritingRubricGrader {
             }
         }
         return out;
+    }
+
+    /** Length credit multiplied by {@code variety} (06 §5). */
+    static Criterion length(Exercise.Writing w, int words, double variety) {
+        Criterion base = length(w, words);
+        if (variety >= 1) {
+            return base;
+        }
+        int score = (int) Math.round(base.score() * variety);
+        String comment = score < base.score()
+                ? base.comment() + " Credit reduced: too many repeated words or sentences."
+                : base.comment();
+        return new Criterion(base.key(), base.label(), score, base.max(), comment);
     }
 
     static Criterion length(Exercise.Writing w, int words) {
@@ -135,15 +218,21 @@ public final class WritingRubricGrader {
         return false;
     }
 
-    static Criterion sentences(Exercise.Writing w, String raw, int wordCount) {
+    /** Only distinct sentences count; the credit is multiplied by {@code tokenVariety} (06 §5). */
+    static Criterion sentences(Exercise.Writing w, List<String> sentenceKeys, double tokenVariety) {
         int max = EngineConfig.RUBRIC_SENTENCES_MAX;
-        long count = wordCount == 0 ? 0 : Arrays.stream(SENTENCE_SPLIT.split(raw))
-                .filter(s -> s.chars().anyMatch(Character::isLetter))
-                .count();
+        int count = sentenceKeys.size();
+        int distinct = new HashSet<>(sentenceKeys).size();
         int min = Math.max(1, w.minSentences());
-        int score = count >= min ? max : (int) Math.round(max * ((double) count / min));
-        return new Criterion("sentences", "Sentences", score, max,
-                count + " sentence" + (count == 1 ? "" : "s") + " (at least " + min + " expected).");
+        double share = Math.min(1.0, (double) distinct / min);
+        int score = (int) Math.round(max * share * Math.min(1.0, tokenVariety));
+        String comment = count + " sentence" + (count == 1 ? "" : "s") + " (at least " + min + " expected).";
+        if (distinct < count) {
+            comment += " Only " + distinct + " different; repeated sentences count once.";
+        } else if (tokenVariety < 1 && count > 0) {
+            comment += " Credit reduced: too many repeated words.";
+        }
+        return new Criterion("sentences", "Sentences", score, max, comment);
     }
 
     static Criterion germanness(List<String> rawTokens) {

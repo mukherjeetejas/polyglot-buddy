@@ -30,7 +30,7 @@ export function RouteError() {
         >
           Reload
         </button>
-        <Link to="/app" className="inline-flex min-h-[44px] items-center rounded-[12px] bg-signal px-5 text-[14px] font-bold text-on-signal">
+        <Link to="/app" className="inline-flex min-h-[44px] items-center rounded-[12px] bg-signal-ink px-5 text-[14px] font-bold text-on-signal">
           Zu Heute
         </Link>
       </div>

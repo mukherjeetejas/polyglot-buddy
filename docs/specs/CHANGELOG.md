@@ -3,6 +3,37 @@
 Every change to a file in `docs/specs/` gets an entry here (newest first).
 Prefix changes to the API contract with `API CHANGE:`.
 
+## 1.0.6 · 2026-12-24
+- 01-product-spec.md: new feature F7 "Beginner start" (`/app/start`): a TL;DR of how the app works, 25 starter
+  words with audio, and an ungraded quick check. The starter words are frontend UI copy, not seeded content,
+  so content counts (AC1) and user data are unchanged.
+- 07-design-system.md: key screen 10 (Erste Schritte) and the dashboard beginner banner. No API change.
+
+## 1.0.5 · 2026-12-14 (backend-agent)
+- 06-learning-engine.md §5: added a variety and coverage rule to the writing rubric (review round 1, M3:
+  "Hallo Name sein." × 10 scored 100). `tokenVariety` ramps the type-token ratio from 0 at ≤ 0.2 to 1 at ≥ 0.5;
+  `variety = min(tokenVariety, distinct sentences / sentences)`; `coverage = min(1, words / minWords)`.
+  Length × `variety`; sentences count only distinct ones, × `tokenVariety`; German-ness and capitalisation
+  × min(`coverage`, `variety`); each required word counts once. The spam now scores 30, all 60 model answers
+  still score 100. Criteria keys, maxima and the response shape are unchanged. No API change.
+
+## 1.0.4 · 2026-12-14 (frontend-agent)
+- 07-design-system.md: AA contrast fix (review round 1, M2). `--ink-3-text` darkened #6F695E → #67615A (was 4.43:1
+  on `--paper-2`, now 4.98:1). New token `--signal-ink` (#BE3720 light, #FF6A4D dark) for primary button fills
+  and small signal-colored text (white on `--signal` was 4.01:1, now 5.50:1). Added the usage rule: `--ink-3` /
+  `--signal` for icons, borders and decoration only. Base palette unchanged. No API change.
+- Same fix, extended to status/article/level text colors that failed AA in light mode: new text-safe tokens
+  `--senf-ink` #816022 (`--senf` was 1.71–2.06:1), `--die-ink` #B93737 (`--die` 4.21:1 on `--paper-2`),
+  `--der-ink` #2A69AB (4.41:1), `--das-ink` #29744E (3.70:1), `--line-easy-ink` #2B7263 (4.00:1),
+  `--line-medium-ink` #8F5B14 (2.25:1). All now ≥ 4.6:1 on paper, paper-2, card and their tints. In dark mode
+  they equal the base colors, which already pass. Score numbers use the `-ink` colors; rings and bars keep
+  the base colors.
+
+## 1.0.3 · 2026-12-14 (content-agent)
+- 05-content-spec.md: added the DICTATION prompt/segment rule (review round 1, M1): a prompt that names
+  "sentence N" must match sentence N of `audioText`, or ask for "only" its tail when `segmentText` is quoted
+  speech. Enforced by `content/validate.mjs`. Content version bumped to 1.0.1 (23 prompts reworded). No API change.
+
 ## 1.0.2 · 2026-12-14 (frontend-agent)
 - 07-design-system.md: added dark-mode overrides for the article and line colors (the light values fail AA as text
   on dark cards) and listed the derived helper tokens the frontend uses (`--on-signal`, `--ink-3-text`,

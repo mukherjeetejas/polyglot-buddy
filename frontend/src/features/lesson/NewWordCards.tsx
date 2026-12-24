@@ -61,7 +61,7 @@ export function NewWordCards({ words, onDone }: { words: Word[]; onDone: () => v
           />
           <div className="flex items-center justify-between">
             <LevelBadge level={w.level} />
-            <span className="text-[12px] font-bold text-ink-3">{posLabel(w.partOfSpeech)}</span>
+            <span className="text-[12px] font-bold text-ink-3-text">{posLabel(w.partOfSpeech)}</span>
           </div>
           {!flipped ? (
             <div className="mt-8">
@@ -69,12 +69,12 @@ export function NewWordCards({ words, onDone }: { words: Word[]; onDone: () => v
                 <GermanWord word={w} />
               </h2>
               {w.plural && (
-                <p lang="de" className="mt-2 text-[15px] text-ink-3">
+                <p lang="de" className="mt-2 text-[15px] text-ink-3-text">
                   Plural: {w.plural}
                 </p>
               )}
               <p className="ipa mt-3 text-[19px]">{w.ipa}</p>
-              <p className="mt-1 text-[14px] text-ink-3">{w.pronunciationHint}</p>
+              <p className="mt-1 text-[14px] text-ink-3-text">{w.pronunciationHint}</p>
               <div className="mt-5">
                 <PlayButtons text={spoken} label={w.lemma} />
               </div>
@@ -86,9 +86,9 @@ export function NewWordCards({ words, onDone }: { words: Word[]; onDone: () => v
             <div className="mt-8">
               <p className="smallcaps">English</p>
               <h2 className="mt-2 font-display text-[44px] font-semibold leading-tight text-ink sm:text-[54px]">{w.translation}</h2>
-              {w.altTranslations.length > 0 && <p className="mt-1 text-[15px] text-ink-3">also: {w.altTranslations.join(', ')}</p>}
+              {w.altTranslations.length > 0 && <p className="mt-1 text-[15px] text-ink-3-text">also: {w.altTranslations.join(', ')}</p>}
               <p className="mt-7 border-t border-rule pt-5 text-[17px] text-ink-2">{w.exampleEn}</p>
-              <p lang="de" className="german-serif mt-2 text-[17px] text-ink-3">
+              <p lang="de" className="german-serif mt-2 text-[17px] text-ink-3-text">
                 {w.exampleDe}
               </p>
             </div>
@@ -114,7 +114,7 @@ export function NewWordCards({ words, onDone }: { words: Word[]; onDone: () => v
           {last ? 'Zum Quiz' : 'Weiter'}
         </Button>
       </div>
-      <p className="mt-4 hidden justify-center gap-4 text-[12px] text-ink-3 sm:flex">
+      <p className="mt-4 hidden justify-center gap-4 text-[12px] text-ink-3-text sm:flex">
         <span>
           <Kbd>Space</Kbd> hören
         </span>

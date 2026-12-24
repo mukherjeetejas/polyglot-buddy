@@ -2,7 +2,7 @@ import clsx from 'clsx';
 import type { Article, Level, Word, WordStatus } from '@/types/api';
 import { LEVEL_LABEL, STATUS_LABEL } from '@/lib/format';
 
-export const articleColor = (a: Article | null | undefined) => (a ? `var(--${a})` : 'var(--ink)');
+export const articleColor = (a: Article | null | undefined) => (a ? `var(--${a}-ink)` : 'var(--ink)');
 
 /** The noun's article in its color. Color is never the only signal: the text is always there. */
 export function ArticleText({ article, className }: { article: Article; className?: string }) {
@@ -82,7 +82,7 @@ export function LevelBadge({ level, className, long }: { level: Level; className
     <span className={clsx('inline-flex items-center gap-1.5 text-[12px] font-bold text-ink-2', className)}>
       <span className="h-2.5 w-2.5 rounded-full" style={{ background: l.color }} aria-hidden />
       <span className="num">{l.cefr}</span>
-      {long && <span className="font-medium text-ink-3">· {l.name}</span>}
+      {long && <span className="font-medium text-ink-3-text">· {l.name}</span>}
     </span>
   );
 }

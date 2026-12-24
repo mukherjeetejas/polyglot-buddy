@@ -81,7 +81,7 @@ class SeederIT extends IntegrationTestBase {
 
         ContentSeeder.SeedResult second = seeder.seed(tmp);
         assertThat(second.status()).isEqualTo(ContentSeeder.Status.SKIPPED);
-        assertThat(output.getOut()).contains("Content up to date (version 1.0.0)");
+        assertThat(output.getOut()).contains("Content up to date (version " + seedVersion() + ")");
 
         // change one file + plant a stale content doc
         Path easy = tmp.resolve("words/easy.json");

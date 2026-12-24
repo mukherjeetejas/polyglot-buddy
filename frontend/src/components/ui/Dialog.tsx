@@ -37,7 +37,7 @@ export function Sheet({
                 <div>{title}</div>
               </D.Title>
               {description ? (
-                <D.Description className="mt-1 text-[13px] text-ink-3">{description}</D.Description>
+                <D.Description className="mt-1 text-[13px] text-ink-3-text">{description}</D.Description>
               ) : (
                 <D.Description className="sr-only">Details</D.Description>
               )}

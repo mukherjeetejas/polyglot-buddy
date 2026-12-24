@@ -4,13 +4,14 @@ import * as Tooltip from '@radix-ui/react-tooltip';
 import clsx from 'clsx';
 import { Check, Lock } from 'lucide-react';
 import type { TrackStation } from '@/types/api';
-import { LEVEL_LABEL, formatDate, scoreColor } from '@/lib/format';
+import { LEVEL_LABEL, formatDate, scoreInk } from '@/lib/format';
 import { EASE, drawVariants } from '@/lib/motion';
 import { usePrefersReducedMotion } from '@/lib/hooks';
 import {
   SERP,
   currentStationDay,
   levelColor,
+  levelInk,
   serpentineHeight,
   serpentinePoint,
   serpentineSegment,
@@ -134,7 +135,7 @@ function SerpentineTrack({
             style={{
               left: p.x > W / 2 ? `calc(${(p.x / W) * 100}% + 12px)` : `calc(${(p.x / W) * 100}% - 12px)`,
               top: `calc(${(p.y / H) * 100}% - 38px)`,
-              color: idx === 90 ? 'var(--ink-3-text)' : levelColor(s.level),
+              color: idx === 90 ? 'var(--ink-3-text)' : levelInk(s.level),
             }}
           >
             {label} · Tag {s.day}
@@ -189,9 +190,9 @@ function StationButton({
           <span
             className={clsx(
               'num pointer-events-none absolute left-1/2 top-[40px] -translate-x-1/2 whitespace-nowrap text-[11px] font-bold leading-none',
-              s.status === 'COMPLETED' ? '' : isToday ? 'text-signal' : 'text-ink-3',
+              s.status === 'COMPLETED' ? '' : isToday ? 'text-signal-ink' : 'text-ink-3-text',
             )}
-            style={s.status === 'COMPLETED' ? { color: scoreColor(s.score) } : undefined}
+            style={s.status === 'COMPLETED' ? { color: scoreInk(s.score) } : undefined}
           >
             {final ? 'B1' : s.status === 'COMPLETED' && s.score !== null ? s.score : s.day}
           </span>
@@ -251,7 +252,7 @@ export function StationNode({ station: s, isToday, big }: { station: TrackStatio
         </>
       )}
       {big && s.status !== 'COMPLETED' && !isToday && (
-        <text x={c} y={c + 4} textAnchor="middle" fontSize="11" fontWeight="700" fill="var(--ink-3)" fontFamily="Manrope">
+        <text x={c} y={c + 4} textAnchor="middle" fontSize="11" fontWeight="700" fill="var(--ink-3-text)" fontFamily="Manrope">
           ★
         </text>
       )}
@@ -304,7 +305,7 @@ function VerticalTrack({
         return (
           <li key={s.day} ref={isToday ? todayRef : undefined}>
             {levelStart && (
-              <p className="smallcaps flex h-10 items-end pb-1.5 pl-[60px]" style={{ color: s.kind === 'REVIEW' ? undefined : levelColor(s.level) }}>
+              <p className="smallcaps flex h-10 items-end pb-1.5 pl-[60px]" style={{ color: s.kind === 'REVIEW' ? undefined : levelInk(s.level) }}>
                 {s.kind === 'REVIEW' ? 'Wiederholung' : `${LEVEL_LABEL[s.level].cefr} · ${LEVEL_LABEL[s.level].name}`}
               </p>
             )}
@@ -356,19 +357,19 @@ function VerticalTrack({
               </span>
               <span className="min-w-0 flex-1 py-2">
                 <span className="flex items-baseline gap-2">
-                  <span className={clsx('num text-[12px] font-bold', isToday ? 'text-signal' : 'text-ink-3')}>Tag {s.day}</span>
-                  {isToday && <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-signal">Heute</span>}
+                  <span className={clsx('num text-[12px] font-bold', isToday ? 'text-signal-ink' : 'text-ink-3-text')}>Tag {s.day}</span>
+                  {isToday && <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-signal-ink">Heute</span>}
                 </span>
-                <span lang="de" className={clsx('block truncate text-[15px] font-bold', s.status === 'LOCKED' ? 'text-ink-3' : 'text-ink')}>
+                <span lang="de" className={clsx('block truncate text-[15px] font-bold', s.status === 'LOCKED' ? 'text-ink-3-text' : 'text-ink')}>
                   {s.title}
                 </span>
                 {s.status === 'UNLOCKS_TOMORROW' && (
-                  <span className="block text-[12px] text-ink-3">Unlocks {s.unlocksOn ? formatDate(s.unlocksOn, { weekday: 'long' }) : 'tomorrow'}</span>
+                  <span className="block text-[12px] text-ink-3-text">Unlocks {s.unlocksOn ? formatDate(s.unlocksOn, { weekday: 'long' }) : 'tomorrow'}</span>
                 )}
               </span>
               <span className="shrink-0" aria-hidden>
                 {s.status === 'COMPLETED' ? (
-                  <span className="num inline-flex items-center gap-1 text-[14px] font-bold" style={{ color: scoreColor(s.score) }}>
+                  <span className="num inline-flex items-center gap-1 text-[14px] font-bold" style={{ color: scoreInk(s.score) }}>
                     <Check size={14} strokeWidth={3} />
                     {s.score ?? ''}
                   </span>

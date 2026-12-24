@@ -147,7 +147,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 2 exactly as you hear it.",
+          "prompt": "Sentence 2: write only the man's question (after the colon), exactly as you hear it.",
           "segmentText": "Sprechen Sie Englisch?",
           "acceptedAnswers": [
             "Sprechen Sie Englisch?"
@@ -168,7 +168,7 @@
         {
           "id": "i3",
           "kind": "DICTATION",
-          "prompt": "Write sentence 5 exactly as you hear it.",
+          "prompt": "Sentence 5: write only what Priya says (after the colon), exactly as you hear it.",
           "segmentText": "Entschuldigung, ich verstehe das nicht.",
           "acceptedAnswers": [
             "Entschuldigung, ich verstehe das nicht."
@@ -357,7 +357,7 @@
         {
           "id": "i2",
           "kind": "DICTATION",
-          "prompt": "Write sentence 4 exactly as you hear it.",
+          "prompt": "Sentence 4: write only what Ben says (after the colon), exactly as you hear it.",
           "segmentText": "Ich trinke gern Kaffee.",
           "acceptedAnswers": [
             "Ich trinke gern Kaffee."
@@ -366,7 +366,7 @@
         {
           "id": "i3",
           "kind": "DICTATION",
-          "prompt": "Write sentence 7 exactly as you hear it.",
+          "prompt": "Sentence 7: write only Ben's answer (after the colon), exactly as you hear it.",
           "segmentText": "Nein, ohne Milch, danke.",
           "acceptedAnswers": [
             "Nein, ohne Milch, danke."
@@ -411,7 +411,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 2 exactly as you hear it.",
+          "prompt": "Sentence 2: write only what he says (after the colon), exactly as you hear it.",
           "segmentText": "Es gibt kein Brot mehr.",
           "acceptedAnswers": [
             "Es gibt kein Brot mehr."
@@ -477,7 +477,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 2 exactly as you hear it.",
+          "prompt": "Sentence 2: write only what she says (after the colon), exactly as you hear it.",
           "segmentText": "Meine Wohnung hat zwei Zimmer.",
           "acceptedAnswers": [
             "Meine Wohnung hat zwei Zimmer.",
@@ -542,7 +542,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 3 exactly as you hear it.",
+          "prompt": "Sentence 3: write only what Herr Klein says (after the colon), exactly as you hear it.",
           "segmentText": "Ich suche einen Tisch und vier Stühle.",
           "acceptedAnswers": [
             "Ich suche einen Tisch und vier Stühle.",
@@ -673,7 +673,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 1 exactly as you hear it.",
+          "prompt": "Sentence 1: write only the man's question (after the colon), exactly as you hear it.",
           "segmentText": "Entschuldigung, wie spät ist es?",
           "acceptedAnswers": [
             "Entschuldigung, wie spät ist es?"
@@ -739,7 +739,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 2 exactly as you hear it.",
+          "prompt": "Sentence 2: write only what Can says (after the colon), exactly as you hear it.",
           "segmentText": "Ich arbeite bis vier Uhr.",
           "acceptedAnswers": [
             "Ich arbeite bis vier Uhr.",
@@ -761,7 +761,7 @@
         {
           "id": "i3",
           "kind": "DICTATION",
-          "prompt": "Write sentence 5 exactly as you hear it.",
+          "prompt": "Sentence 5: write only what Elif says (after the colon), exactly as you hear it.",
           "segmentText": "Ich arbeite heute nicht.",
           "acceptedAnswers": [
             "Ich arbeite heute nicht."
@@ -940,7 +940,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 2 exactly as you hear it.",
+          "prompt": "Sentence 2: write only the child's question (after the colon), exactly as you hear it.",
           "segmentText": "Wer ist da?",
           "acceptedAnswers": [
             "Wer ist da?"
@@ -1044,7 +1044,7 @@
         {
           "id": "i4",
           "kind": "DICTATION",
-          "prompt": "Write sentence 8 exactly as you hear it.",
+          "prompt": "Sentence 8: write only Sara's answer (after the colon), exactly as you hear it.",
           "segmentText": "Mir geht es gut, danke.",
           "acceptedAnswers": [
             "Mir geht es gut, danke."
@@ -1217,7 +1217,7 @@
         {
           "id": "i1",
           "kind": "DICTATION",
-          "prompt": "Write sentence 3 exactly as you hear it.",
+          "prompt": "Sentence 3: write only Lisa's order (after the colon), exactly as you hear it.",
           "segmentText": "Ich möchte die Tomatensuppe, bitte.",
           "acceptedAnswers": [
             "Ich möchte die Tomatensuppe, bitte."
@@ -1238,7 +1238,7 @@
         {
           "id": "i3",
           "kind": "DICTATION",
-          "prompt": "Write sentence 5 exactly as you hear it.",
+          "prompt": "Sentence 5: write only what Lisa says (after the colon), exactly as you hear it.",
           "segmentText": "Ich möchte bitte bezahlen.",
           "acceptedAnswers": [
             "Ich möchte bitte bezahlen."

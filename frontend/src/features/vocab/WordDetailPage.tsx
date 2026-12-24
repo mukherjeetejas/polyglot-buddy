@@ -10,7 +10,7 @@ import { PlayButtons } from '@/components/ui/Audio';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { ErrorState } from '@/components/ui/States';
 import { useToast } from '@/components/ui/Toast';
-import { formatDate, pct, posLabel, capitalize, scoreColor } from '@/lib/format';
+import { formatDate, pct, posLabel, capitalize, scoreInk } from '@/lib/format';
 import { isRecognitionSupported, listen, type ListenHandle } from '@/lib/speech';
 import { looseKey } from '@/lib/normalize';
 import { useDocumentTitle } from '@/lib/hooks';
@@ -54,11 +54,11 @@ export function WordDetailPage() {
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
             <LevelBadge level={w.level} long />
             <span className="text-ink-3" aria-hidden>·</span>
-            <span className="text-[12px] font-bold text-ink-3">{posLabel(w.partOfSpeech)}</span>
+            <span className="text-[12px] font-bold text-ink-3-text">{posLabel(w.partOfSpeech)}</span>
             <span className="text-ink-3" aria-hidden>·</span>
-            <span className="text-[12px] font-bold text-ink-3">{capitalize(w.theme)}</span>
+            <span className="text-[12px] font-bold text-ink-3-text">{capitalize(w.theme)}</span>
             <span className="text-ink-3" aria-hidden>·</span>
-            <span className="text-[12px] font-bold text-ink-3">Tag {w.introducedOnDay}</span>
+            <span className="text-[12px] font-bold text-ink-3-text">Tag {w.introducedOnDay}</span>
           </div>
           <h1 className="mt-5 font-display text-[54px] font-semibold leading-[1.02] tracking-[-0.025em] text-ink sm:text-[76px]">
             <GermanWord word={w} />
@@ -69,7 +69,7 @@ export function WordDetailPage() {
             </p>
           )}
           <p className="mt-4 text-[22px] text-ink">{w.translation}</p>
-          {w.altTranslations.length > 0 && <p className="mt-1 text-[14px] text-ink-3">also: {w.altTranslations.join(', ')}</p>}
+          {w.altTranslations.length > 0 && <p className="mt-1 text-[14px] text-ink-3-text">also: {w.altTranslations.join(', ')}</p>}
 
           <div className="mt-6 flex flex-col gap-4 rounded-[16px] bg-paper-2 p-5 sm:flex-row sm:items-center sm:justify-between">
             <div>
@@ -86,7 +86,7 @@ export function WordDetailPage() {
             <blockquote lang="de" className="german-serif text-[21px] leading-[1.5] text-ink">
               {w.exampleDe}
             </blockquote>
-            <figcaption className="mt-1.5 text-[15px] text-ink-3">{w.exampleEn}</figcaption>
+            <figcaption className="mt-1.5 text-[15px] text-ink-3-text">{w.exampleEn}</figcaption>
             <div className="mt-3">
               <PlayButtons text={w.exampleDe} label="the example sentence" size="sm" />
             </div>
@@ -112,14 +112,14 @@ export function WordDetailPage() {
               </div>
               <div>
                 <p className="smallcaps">Recent accuracy</p>
-                <p className="num mt-1 text-[24px] font-bold" style={{ color: p.recentAccuracy === null ? 'var(--ink-3)' : scoreColor(p.recentAccuracy * 100) }}>
+                <p className="num mt-1 text-[24px] font-bold" style={{ color: p.recentAccuracy === null ? 'var(--ink-3-text)' : scoreInk(p.recentAccuracy * 100) }}>
                   {pct(p.recentAccuracy)}
                 </p>
               </div>
               <div>
                 <p className="smallcaps">Seen · right</p>
                 <p className="num mt-1 text-[24px] font-bold text-ink">
-                  {p.timesSeen} <span className="text-ink-3">·</span> {p.timesCorrect}
+                  {p.timesSeen} <span className="text-ink-3" aria-hidden>·</span> {p.timesCorrect}
                 </p>
               </div>
             </div>
@@ -160,7 +160,7 @@ export function WordDetailPage() {
                   {h.correct ? <Check size={13} strokeWidth={3} /> : <X size={13} strokeWidth={3} />}
                 </span>
                 <span className="flex-1 text-ink-2">{MODE_SHORT[h.mode]}</span>
-                <span className="num text-ink-3">{formatDate(h.at, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span>
+                <span className="num text-ink-3-text">{formatDate(h.at, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span>
               </li>
             ))}
           </ol>
@@ -208,10 +208,10 @@ function SayIt({ word }: { word: Word }) {
           <span lang="de" className="font-bold text-ink">
             „{transcript}“
           </span>{' '}
-          {state === 'done' && <span className={match ? 'text-tanne' : 'text-die'}>{match ? '· match' : '· try again'}</span>}
+          {state === 'done' && <span className={match ? 'text-tanne' : 'text-die-ink'}>{match ? '· match' : '· try again'}</span>}
         </span>
       )}
-      {state === 'error' && <span className="text-[13px] text-ink-3">Microphone unavailable.</span>}
+      {state === 'error' && <span className="text-[13px] text-ink-3-text">Microphone unavailable.</span>}
     </span>
   );
 }

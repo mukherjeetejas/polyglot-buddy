@@ -2,7 +2,7 @@ import { Suspense, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import clsx from 'clsx';
-import { BarChart3, BookOpenText, Flame, LogOut, PenLine, Settings, Sun, TrainTrack, VolumeX, X } from 'lucide-react';
+import { BarChart3, BookOpenText, CircleHelp, Flame, LogOut, PenLine, Settings, Sun, TrainTrack, VolumeX, X } from 'lucide-react';
 import { Wordmark } from '@/components/Logo';
 import { PageSkeleton } from '@/components/ui/Skeleton';
 import { useLogout, useMe } from '@/api/auth';
@@ -70,7 +70,7 @@ function SideRail() {
                       <span lang="de" className="text-[15px] font-bold">
                         {de}
                       </span>
-                      <span className="text-[10px] font-bold uppercase tracking-[0.12em] text-ink-3">{en}</span>
+                      <span className="text-[10px] font-bold uppercase tracking-[0.12em] text-ink-3-text">{en}</span>
                     </span>
                   </>
                 )}
@@ -78,6 +78,18 @@ function SideRail() {
             </li>
           ))}
         </ul>
+        <NavLink
+          to="/app/start"
+          className={({ isActive }) =>
+            clsx(
+              'mt-4 flex min-h-[44px] items-center gap-3 rounded-[12px] border border-dashed px-3 text-[13px] font-bold transition-colors',
+              isActive ? 'border-signal text-ink' : 'border-rule text-ink-2 hover:border-ink-3 hover:text-ink',
+            )
+          }
+        >
+          <CircleHelp size={17} className="text-signal" aria-hidden />
+          Complete beginner?
+        </NavLink>
       </nav>
       <div className="m-3 rounded-[16px] border border-rule bg-card p-4">
         <div className="flex items-center gap-3">
@@ -86,7 +98,7 @@ function SideRail() {
           </span>
           <div className="min-w-0 flex-1">
             <p className="truncate text-[13px] font-bold text-ink">{me.data?.displayName ?? '…'}</p>
-            <p className="num flex items-center gap-1 truncate whitespace-nowrap text-[12px] text-ink-3">
+            <p className="num flex items-center gap-1 truncate whitespace-nowrap text-[12px] text-ink-3-text">
               <Flame size={12} className="text-senf" aria-hidden />
               {stats.data ? `${stats.data.currentStreak} Tage · ${stats.data.xp.toLocaleString('en')} XP` : ' '}
             </p>
@@ -98,7 +110,7 @@ function SideRail() {
             logout();
             window.location.assign('/');
           }}
-          className="mt-3 inline-flex min-h-[40px] w-full items-center justify-center gap-2 rounded-[10px] text-[13px] font-bold text-ink-3 transition-colors hover:bg-paper-2 hover:text-ink"
+          className="mt-3 inline-flex min-h-[40px] w-full items-center justify-center gap-2 rounded-[10px] text-[13px] font-bold text-ink-3-text transition-colors hover:bg-paper-2 hover:text-ink"
         >
           <LogOut size={15} aria-hidden /> Log out
         </button>
@@ -113,6 +125,16 @@ function MobileTopBar() {
       <Link to="/app" aria-label="Wortweg, go to Heute">
         <Wordmark />
       </Link>
+      <div className="flex items-center">
+      <NavLink
+        to="/app/start"
+        aria-label="Erste Schritte (complete beginner? start here)"
+        className={({ isActive }) =>
+          clsx('inline-flex h-11 w-11 items-center justify-center rounded-full', isActive ? 'text-signal' : 'text-ink-2')
+        }
+      >
+        <CircleHelp size={20} aria-hidden />
+      </NavLink>
       <NavLink
         to="/app/settings"
         aria-label="Einstellungen (settings)"
@@ -122,6 +144,7 @@ function MobileTopBar() {
       >
         <Settings size={20} aria-hidden />
       </NavLink>
+      </div>
     </header>
   );
 }
@@ -142,7 +165,7 @@ function BottomTabs() {
               className={({ isActive }) =>
                 clsx(
                   'relative flex min-h-[60px] flex-col items-center justify-center gap-1 text-[10.5px] font-bold transition-colors',
-                  isActive ? 'text-signal' : 'text-ink-3',
+                  isActive ? 'text-signal-ink' : 'text-ink-3-text',
                 )
               }
             >

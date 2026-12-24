@@ -60,7 +60,7 @@ type InnerProps = ExercisePlayerProps & { onRetry: () => void };
 function SubmitError({ error }: { error: unknown }) {
   if (!error) return null;
   return (
-    <p role="alert" className="mt-3 text-[13.5px] font-medium text-die">
+    <p role="alert" className="mt-3 text-[13.5px] font-medium text-die-ink">
       {isApiError(error) ? error.message : 'Could not submit. Please try again.'}
     </p>
   );
@@ -128,7 +128,7 @@ function QuestionShell({ n, prompt, children }: { n: number; prompt: string; chi
   return (
     <fieldset className="border-b border-rule pb-6 last:border-0 last:pb-0">
       <legend className="mb-3 flex gap-2 text-[15.5px] font-bold text-ink">
-        <span className="num text-ink-3">{n}.</span>
+        <span className="num text-ink-3-text">{n}.</span>
         <span lang="de">{prompt}</span>
       </legend>
       {children}
@@ -191,7 +191,7 @@ function ReadingPlayer({ exercise, lessonDay, previouslyPassed, onContinue, cont
               ))}
             </div>
             <div className="mt-7 flex items-center justify-between gap-3">
-              <span className="text-[13px] text-ink-3">{complete ? 'Ready when you are.' : 'Answer every question to submit.'}</span>
+              <span className="text-[13px] text-ink-3-text">{complete ? 'Ready when you are.' : 'Answer every question to submit.'}</span>
               <Button type="submit" disabled={!complete} loading={att.pending} data-testid="exercise-submit">
                 Abgeben
               </Button>
@@ -234,7 +234,7 @@ function ListeningPlayer({ exercise, lessonDay, previouslyPassed, onContinue, co
           disabled={!supported}
           aria-label={plays ? 'Replay the recording' : 'Play the recording'}
           className={clsx(
-            'relative grid h-[104px] w-[104px] shrink-0 place-items-center rounded-full bg-signal text-on-signal shadow-lift transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] disabled:opacity-40',
+            'relative grid h-[104px] w-[104px] shrink-0 place-items-center rounded-full bg-signal-ink text-on-signal shadow-lift transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] disabled:opacity-40',
           )}
           data-testid="listening-play"
         >
@@ -261,7 +261,7 @@ function ListeningPlayer({ exercise, lessonDay, previouslyPassed, onContinue, co
             <span className="num inline-flex h-11 items-center gap-1.5 rounded-full bg-paper-2 px-4 text-[13px] font-bold text-ink-2" aria-live="polite">
               <Headphones size={15} aria-hidden /> {plays}× played
             </span>
-            <span className="hidden text-[12px] text-ink-3 sm:inline">
+            <span className="hidden text-[12px] text-ink-3-text sm:inline">
               <Kbd>Space</Kbd> replay
             </span>
           </div>
@@ -338,7 +338,7 @@ function ListeningPlayer({ exercise, lessonDay, previouslyPassed, onContinue, co
               ))}
             </div>
             <div className="mt-7 flex items-center justify-between gap-3">
-              <span className="text-[13px] text-ink-3">{complete ? 'Ready when you are.' : 'Answer every item to submit.'}</span>
+              <span className="text-[13px] text-ink-3-text">{complete ? 'Ready when you are.' : 'Answer every item to submit.'}</span>
               <Button type="submit" disabled={!complete} loading={att.pending} iconRight={<CornerDownLeft size={15} />} data-testid="exercise-submit">
                 Abgeben
               </Button>
@@ -432,13 +432,13 @@ function WritingPlayer({ exercise, lessonDay, previouslyPassed, onContinue, cont
                   {r.ok && <Check size={10} strokeWidth={4} />}
                 </span>
                 <span lang="de">{r.lemma}</span>
-                <span className="text-[12px] font-medium text-ink-3">{r.translation}</span>
+                <span className="text-[12px] font-medium text-ink-3-text">{r.translation}</span>
               </li>
             ))}
           </ul>
         </div>
         {w.rubricFocus.length > 0 && (
-          <p className="mt-4 text-[13px] text-ink-3">
+          <p className="mt-4 text-[13px] text-ink-3-text">
             Focus: <span className="text-ink-2">{w.rubricFocus.join(' · ')}</span>
           </p>
         )}
@@ -455,9 +455,9 @@ function WritingPlayer({ exercise, lessonDay, previouslyPassed, onContinue, cont
               <span className="num text-[18px]" style={{ color: tooLong ? 'var(--die)' : count >= w.minWords ? 'var(--tanne)' : 'var(--ink)' }}>
                 {count}
               </span>{' '}
-              words <span className="font-medium text-ink-3">· aim for {w.minWords}–{w.maxWords}</span>
+              words <span className="font-medium text-ink-3-text">· aim for {w.minWords}–{w.maxWords}</span>
             </span>
-            <span className="num text-ink-3">
+            <span className="num text-ink-3-text">
               {sentences} / {w.minSentences}+ sentences
             </span>
           </div>
@@ -473,7 +473,7 @@ function WritingPlayer({ exercise, lessonDay, previouslyPassed, onContinue, cont
           </div>
         </div>
         <div className="mt-6 flex flex-col-reverse items-stretch justify-between gap-3 sm:flex-row sm:items-center">
-          <span className="text-[13px] text-ink-3">
+          <span className="text-[13px] text-ink-3-text">
             {count < w.minWords ? `${w.minWords - count} more word${w.minWords - count === 1 ? '' : 's'} to go.` : tooLong ? 'A little long, but you can still submit.' : 'Looks good. Submit when ready.'}
           </span>
           <Button type="submit" disabled={!canSubmit} loading={att.pending} data-testid="exercise-submit">

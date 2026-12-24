@@ -201,7 +201,7 @@
         {
           "id": "i6",
           "kind": "DICTATION",
-          "prompt": "Write sentence 11 exactly as you hear it.",
+          "prompt": "Sentence 11: write only the weather report (after the colon), exactly as you hear it.",
           "segmentText": "Im Norden bleibt es sonnig, im Süden regnet es am Nachmittag.",
           "acceptedAnswers": [
             "Im Norden bleibt es sonnig, im Süden regnet es am Nachmittag."

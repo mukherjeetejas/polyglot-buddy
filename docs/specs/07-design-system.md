@@ -35,7 +35,37 @@ Dark-mode additions (so colored text keeps AA contrast on dark cards):
 }
 ```
 Derived helper tokens (both themes): `--on-signal` (text on signal buttons), `--ink-3-text` (a darker
-`--ink-3` for small text that must pass AA), `--shadow-lift` (popovers, sheets) and `--grain` (the paper noise).
+`--ink-3` for small text that must pass AA), `--signal-ink` (an AA-safe `--signal` for button fills and
+small signal-colored text), `--shadow-lift` (popovers, sheets) and `--grain` (the paper noise).
+
+```css
+:root {
+  --on-signal: #FFFDF8;
+  --ink-3-text: #67615A;  /* >= 4.5:1 on --paper, --paper-2, --card and the tint surfaces */
+  --signal-ink: #BE3720;  /* 5.5:1 under --on-signal; >= 4.5:1 as text on --paper, --paper-2, --card */
+  /* Text-safe status/article/level colors: >= 4.6:1 on --paper, --paper-2, --card and 11-22% tints */
+  --senf-ink: #816022;  --die-ink: #B93737;  --der-ink: #2A69AB;  --das-ink: #29744E;
+  --line-easy-ink: #2B7263;  --line-medium-ink: #8F5B14;
+}
+[data-theme="dark"] {
+  --on-signal: #14130F;
+  --ink-3-text: #A39D90;  /* >= 6.1:1 on dark paper/card */
+  --signal-ink: #FF6A4D;  /* same as --signal: 6.6:1 under --on-signal */
+  /* The dark base colors already pass as text, so the -ink tokens equal them */
+  --senf-ink: #F0BC55;  --die-ink: #F0837B;  --der-ink: #7AAEEB;  --das-ink: #66C08F;
+  --line-easy-ink: #4FA796;  --line-medium-ink: #E9A23F;
+}
+```
+Usage rule: `--ink-3`, `--signal`, `--senf`, `--der`/`--die`/`--das` and the `--line-*` colors stay for
+icons, borders, rules, strokes, bars, dots, rings, chart lines and other decoration. Text uses the
+matching text-safe token: `--ink-3-text`, `--signal-ink`, `--senf-ink`, `--der-ink`/`--die-ink`/`--das-ink`
+(article-colored nouns and chips, error messages), `--line-easy-ink`/`--line-medium-ink` (level labels).
+`--signal-ink` is required below large-text size (24px, or 18.66px bold); the other `-ink` tokens are used
+for all text so colors stay consistent. `--tanne` (>= 6.1:1) and `--line-hard` (>= 4.7:1) already pass as
+text. Score colors follow the same split: rings and bars use the base colors, score numbers use the `-ink`
+colors (< 50 `--die-ink`, 50–69 `--senf-ink`, >= 70 `--tanne`).
+Primary buttons fill with `--signal-ink`; `--signal` remains the brand red for the today marker, logo,
+focus rings, progress bars and display-size type.
 
 ## Type
 - Display / headings: **Fraunces** (variable; opsz 72–144 for hero, weight 600). Slightly soft (`SOFT` 50).
@@ -77,6 +107,11 @@ Load via Google Fonts with `display=swap`; preconnect.
    inline corrections (strikethrough red → green insert) when AI feedback exists.
 8. **Results**: score as a large tabular number with a ring; confetti only on first-time pass (subtle, 1 s).
 9. **Certificate (day 100)**: printable, Fraunces, the user's name, a rail line ending in a "B1" station.
+10. **Erste Schritte (beginner start, F7)**: page header "Erste Schritte · Complete beginner?"; a numbered
+    TL;DR card (rail-style numbered dots in `--signal`); four word groups as compact cards (lemma with
+    article colour, English, sound-it-out hint, ▶ / slow, example in the serif font); a quick-check card that
+    reuses the vocab-practice feedback tints. The dashboard banner is a slim `tint-senf` card with a
+    "Start here" button and a dismiss ×.
 
 ## Motion
 Framer Motion; 150–250 ms; ease `[0.2, 0.8, 0.2, 1]`. Page transitions: fade + 8px rise.

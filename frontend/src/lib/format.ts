@@ -35,7 +35,7 @@ export const KIND_LABEL: Record<LessonKind, string> = {
 
 /** Score colors: < 50 die, 50–69 senf, ≥ 70 tanne. */
 export function scoreColor(score: number | null | undefined): string {
-  if (score === null || score === undefined) return 'var(--ink-3)';
+  if (score === null || score === undefined) return 'var(--ink-3-text)';
   if (score < 50) return 'var(--die)';
   if (score < 70) return 'var(--senf)';
   return 'var(--tanne)';
@@ -103,4 +103,12 @@ export function capitalize(s: string): string {
 
 export function posLabel(pos: string): string {
   return capitalize(pos.toLowerCase().replace(/_/g, ' '));
+}
+
+/** Text-safe score colors (AA on paper/card); use scoreColor() for rings, bars and fills. */
+export function scoreInk(score: number | null | undefined): string {
+  if (score === null || score === undefined) return 'var(--ink-3-text)';
+  if (score < 50) return 'var(--die-ink)';
+  if (score < 70) return 'var(--senf-ink)';
+  return 'var(--tanne)';
 }

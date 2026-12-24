@@ -75,7 +75,7 @@ function WordPop({ token, word, progress }: { token: string; word: Word; progres
           </p>
           <p className="ipa mt-1 text-[14px]">{word.ipa}</p>
           <p className="mt-2 text-[15px] text-ink">{word.translation}</p>
-          {word.plural && <p lang="de" className="mt-0.5 text-[13px] text-ink-3">pl. {word.plural}</p>}
+          {word.plural && <p lang="de" className="mt-0.5 text-[13px] text-ink-3-text">pl. {word.plural}</p>}
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <PlayButtons text={word.article ? `${word.article} ${word.lemma}` : word.lemma} label={word.lemma} size="sm" />
           </div>

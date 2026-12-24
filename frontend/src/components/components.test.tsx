@@ -27,7 +27,7 @@ describe('article colors', () => {
   it('always shows the article text with its color', () => {
     render(<GermanWord word={{ article: 'die', lemma: 'Mutter' }} />);
     const art = screen.getByText('die');
-    expect(art).toHaveStyle({ color: 'var(--die)' });
+    expect(art).toHaveStyle({ color: 'var(--die-ink)' });
     expect(art.closest('[lang="de"]')).not.toBeNull();
   });
   it('renders a dash chip for non-nouns', () => {

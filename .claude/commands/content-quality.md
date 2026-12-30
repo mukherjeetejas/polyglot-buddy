@@ -18,9 +18,10 @@ and its report goes to the gitignored `tools/content-quality/.demo-reports/` (pa
 ## 1. Analyze
 `node tools/content-quality/analyze.mjs [--db …] [--window …] [--min-users …] [--out …]`
 - Exit code 2 means MongoDB is down: stop and say so.
-- It writes `<out>/<today>.json` and `.md` (default out: `docs/reviews/content-quality/`). Read the JSON.
-- If `enoughData` is false or `findings` is empty: report that in one line and stop. No branch, no PR,
-  and do not commit the report.
+- When there is something to review it writes `<out>/<today>.json` and `.md` (default out:
+  `docs/reviews/content-quality/`). Read the JSON.
+- If it printed "nothing to review, no files written" (too little data, or no findings): report that in one
+  line and stop. No branch, no PR, nothing to clean up.
 
 ## 2. Triage every finding (you, not a subagent)
 For each finding, open the exercise or word in `content/seed/` and decide **FIX** or **NO_CHANGE** with a

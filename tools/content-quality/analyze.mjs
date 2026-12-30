@@ -5,6 +5,7 @@
 //
 //   node tools/content-quality/analyze.mjs [--uri mongodb://localhost:27017] [--db wortweg]
 //        [--date YYYY-MM-DD] [--out docs/reviews/content-quality] [--window 28] [--min-users 8] [--stdout]
+//        [--always-write]   (by default no files are written when there is nothing to review)
 //
 // Exit codes: 0 report written · 2 MongoDB unreachable · 1 other error.
 
@@ -87,9 +88,11 @@ async function main() {
   const report = { generatedAt: new Date().toISOString(), contentVersion: manifest.version, database: dbName, ...result };
 
   const md = renderMarkdown(report);
+  // Nothing to review → write no files, so a thin-data week leaves the working tree clean (spec 08 §5).
+  const nothing = !report.enoughData || report.findings.length === 0;
   if (a.stdout) {
     process.stdout.write(md);
-  } else {
+  } else if (!nothing || a['always-write']) {
     fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(path.join(outDir, `${date}.json`), JSON.stringify(report, null, 2) + '\n');
     fs.writeFileSync(path.join(outDir, `${date}.md`), md);
@@ -98,7 +101,7 @@ async function main() {
   console.error(
     `content-quality: ${report.findings.length} finding(s) ${JSON.stringify(counts)} · enoughData=${report.enoughData} · ` +
       `${report.totals.learners} learners · ${report.totals.firstAttempts} first attempts` +
-      (a.stdout ? '' : ` · wrote ${path.relative(ROOT, path.join(outDir, date))}.{json,md}`),
+      (a.stdout ? '' : nothing && !a['always-write'] ? ' · nothing to review, no files written' : ` · wrote ${path.relative(ROOT, path.join(outDir, date))}.{json,md}`),
   );
 }
 

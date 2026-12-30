@@ -66,7 +66,8 @@ the weak share or the near-miss share).
 ## 5. Outputs
 - `docs/reviews/content-quality/YYYY-MM-DD.json`: `{ generatedAt, window, contentVersion, totals, findings[] }`.
 - `docs/reviews/content-quality/YYYY-MM-DD.md`: summary table, then one section per finding with its evidence.
-- When the data is too thin (no finding has `n ≥ minUsers`), the report says so and the run stops: no PR.
+- When the data is too thin (nothing reached the sample gate) or there are no findings, the analyzer prints
+  the summary and writes **no files**, so the working tree stays clean for next week. The run stops: no PR.
 
 ## 6. The `/content-quality` run
 1. Run the analyzer. Stop if MongoDB is unreachable or there are no findings.

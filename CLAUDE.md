@@ -33,7 +33,8 @@ are produced by the agents in `.claude/agents/`, following the specs in `docs/sp
 | `frontend/**` | `frontend-agent` |
 | `docs/guide/**`, `README.md` (app section) | `docs-agent` |
 | `docs/specs/**` | any agent, but changes must be logged in `docs/specs/CHANGELOG.md` |
-| review reports in `docs/reviews/` | `integration-reviewer` |
+| review reports in `docs/reviews/` (except `content-quality/`) | `integration-reviewer` |
+| `tools/content-quality/**`, `docs/reviews/content-quality/**` | the `/content-quality` run (fixes to `content/**` still go through `content-agent`) |
 
 Agents do not edit files owned by another agent. They note the problem in
 `docs/specs/OPEN_ISSUES.md` instead.
@@ -47,7 +48,8 @@ Agents do not edit files owned by another agent. They note the problem in
 4. `integration-reviewer`: runs everything end to end and files issues
 5. `docs-agent`: documentation and showcase (last)
 
-The `/build-app` command runs this whole sequence.
+The `/build-app` command runs this whole sequence. After launch, `/content-quality` runs weekly: it finds
+suspect content from learners' answers and opens a PR with fixes (spec 08).
 
 ## Stack summary
 
@@ -69,4 +71,5 @@ The `/build-app` command runs this whole sequence.
 - `docs/specs/05-content-spec.md`: seed files, counts, German content rules
 - `docs/specs/06-learning-engine.md`: spaced repetition, weak-word logic, grading, lesson unlocking
 - `docs/specs/07-design-system.md`: visual direction, tokens, screens
+- `docs/specs/08-content-quality.md`: the weekly content-quality loop (signals, privacy, PR workflow)
 - `content/schemas/*.schema.json`: JSON Schemas for seed files

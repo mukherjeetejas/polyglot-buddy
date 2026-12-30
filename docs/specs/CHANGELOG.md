@@ -3,6 +3,12 @@
 Every change to a file in `docs/specs/` gets an entry here (newest first).
 Prefix changes to the API contract with `API CHANGE:`.
 
+## 1.0.7 · 2026-12-30
+- New 08-content-quality.md: weekly agent loop that flags suspect content from first-attempt answer statistics
+  (8 signals with sample-size gates), keeps a decision memory in `tools/content-quality/reviewed.json`, applies
+  fixes through `content-agent` behind `validate.mjs`, and opens a PR. Aggregates only; no user data in output.
+  CLAUDE.md: ownership and spec index updated. No API change; reads MongoDB read-only.
+
 ## 1.0.6 · 2026-12-24
 - 01-product-spec.md: new feature F7 "Beginner start" (`/app/start`): a TL;DR of how the app works, 25 starter
   words with audio, and an ungraded quick check. The starter words are frontend UI copy, not seeded content,

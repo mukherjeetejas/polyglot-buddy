@@ -10,3 +10,5 @@ frontend/screenshots/*.tmp
 test-results/
 playwright-report/
 .claude/settings.local.json
+tools/content-quality/.demo-reports/
+tools/content-quality/.logs/

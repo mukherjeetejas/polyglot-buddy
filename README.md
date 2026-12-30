@@ -70,6 +70,10 @@ React (Vite) ◀── /api/v1 JSON, JWT ──▶ Spring Boot API ──▶ Mon
   type the German, listen and type, pick the article.
 - **Graded exercises**: 60 reading, 60 writing and 60 listening exercises. Reading passages are tappable, listening
   uses speech synthesis with dictation, writing gets a rule-based rubric and, if you configure a key, AI corrections.
+- **Content-quality loop**: a weekly Claude Code agent run reads learners' answer statistics, flags suspect
+  content (wrong answer keys, misleading distractors, missing accepted answers, words most learners struggle with),
+  fixes it through the content agent behind the validator and opens a PR for review. See
+  [`tools/content-quality/`](tools/content-quality/README.md).
 - **Progress**: streak, XP, words by status, skill averages, a 12-week activity heatmap, accuracy over time.
 - **Accounts**: email and password, JWT, per-user settings (theme, speech rate, voice, timezone). Every user-data
   query is scoped to the user id in the token.
@@ -181,6 +185,7 @@ docs/
   specs/               the contract: product, architecture, data model, API, content, engine, design
   reviews/             integration-reviewer reports (round 1, round 2)
   guide/               the documentation below
+tools/content-quality/ weekly content-quality analyzer, demo data, scheduler (spec 08)
 db/                    content-only MongoDB export (Extended JSON) + restore steps; no user data
 docker-compose.yml     optional MongoDB 7
 ```

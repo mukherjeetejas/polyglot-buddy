@@ -1,0 +1,14 @@
+{
+  "name": "wortweg-content-quality",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weekly content-quality analyzer for Wortweg (docs/specs/08-content-quality.md)",
+  "scripts": {
+    "analyze": "node analyze.mjs",
+    "test": "node --test test/analyze.test.mjs"
+  },
+  "dependencies": {
+    "mongodb": "6.10.0"
+  }
+}

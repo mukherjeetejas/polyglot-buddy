@@ -156,10 +156,10 @@ encoding problem with umlauts in `-d` strings: put German text in a UTF-8 file a
 
 ```bash
 curl -s $B/content/version
-# {"version":"1.0.1","counts":{"words":450,"exercises":180,"lessons":100}}
+# {"version":"1.0.2","counts":{"words":450,"exercises":180,"lessons":100}}
 
-curl -si $B/content/words/w-easy-008 | head -8        # note ETag: "1.0.1" and Cache-Control: max-age=86400, public
-curl -s -o /dev/null -w "%{http_code}\n" -H 'If-None-Match: "1.0.1"' $B/content/words      # 304
+curl -si $B/content/words/w-easy-008 | head -8        # note ETag: "1.0.2" and Cache-Control: max-age=86400, public
+curl -s -o /dev/null -w "%{http_code}\n" -H 'If-None-Match: "1.0.2"' $B/content/words      # 304
 ```
 
 ### Register and log in

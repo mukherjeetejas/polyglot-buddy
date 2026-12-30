@@ -21,7 +21,7 @@ content/
   PROOFREAD_LOG.md                     notes from the German proofreading pass
 ```
 
-Current state: version **1.0.1**, 450 words, 180 exercises, 100 lessons.
+Current state: version **1.0.2**, 450 words, 180 exercises, 100 lessons.
 
 | Thing | ID pattern | Example |
 |---|---|---|
@@ -73,7 +73,7 @@ Because these rules hard-code the shape of the 100-day plan, **small edits are e
 
 1. Open `content/seed/words/easy.json`, find `w-easy-008`, change `exampleDe`.
 2. `cd content && npm run validate`. It must end with `0 error(s)`.
-3. In `content/seed/manifest.json` change `"version": "1.0.1"` to `"1.0.2"` (and `generatedAt` if you like).
+3. In `content/seed/manifest.json` change `"version": "1.0.2"` to `"1.0.3"` (and `generatedAt` if you like).
 4. Restart the backend. You should see `Seeded content version 1.0.2: 450 words, 180 exercises, 100 lessons`.
 5. Reload the app. The browser calls `GET /content/version`, sees a new version, drops the old content queries and refetches.
 6. Restart once more: `Content up to date (version 1.0.2)`, no writes.

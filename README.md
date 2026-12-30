@@ -135,7 +135,7 @@ npm run dev
 curl http://localhost:8080/api/v1/content/version
 ```
 
-Expected output of the check: `{"version":"1.0.1","counts":{"words":450,"exercises":180,"lessons":100}}`.
+Expected output of the check: `{"version":"1.0.2","counts":{"words":450,"exercises":180,"lessons":100}}`.
 Open <http://localhost:5173>, create an account, and press **Lektion starten**. Swagger UI is at
 <http://localhost:8080/api/v1/swagger-ui.html>.
 
@@ -173,7 +173,7 @@ from). Set them in the shell that starts the backend, e.g. `$env:JWT_SECRET = ".
 .claude/commands/      /build-app, /review, /add-content, /write-docs
 CLAUDE.md              project rules every agent follows
 content/
-  seed/                words, exercises, lessons, manifest.json (the content, v1.0.1)
+  seed/                words, exercises, lessons, manifest.json (the content, v1.0.2)
   schemas/             JSON Schemas for the seed files
   validate.mjs         schema + count + cross-reference + rule checks
 backend/               Spring Boot API (com.wortweg.*: content, seed, vocab, exercise, lesson, stats, user, security, ai)

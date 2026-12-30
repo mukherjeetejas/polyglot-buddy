@@ -18,7 +18,7 @@
       "w-easy-008"
     ],
     "writing": {
-      "promptEn": "You are new in a German course. Write a short message to the group: greet everyone, say your name and how old you are, and ask one person a question.",
+      "promptEn": "You are new in a German course. Write a short message to the group: greet everyone, say your name and how old you are, and ask one person a question. Use \"Mein Name ist …\" for your name.",
       "requiredWordIds": [
         "w-easy-001",
         "w-easy-008",

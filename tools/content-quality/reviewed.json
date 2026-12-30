@@ -1,1 +1,23 @@
-{}
+{
+  "AMBIGUOUS_OPTION:rd-easy-01/q3": {
+    "decision": "FIX",
+    "reason": "\"die Frau\" also fits the teacher Frau Becker; prompt now names Luca's question (triaged from the demo dry run on synthetic answers; the content problem itself is real)",
+    "at": "2026-12-30",
+    "rate": 0.4,
+    "fixedAt": "2026-12-30T18:01:27Z"
+  },
+  "WRITING_CRITERION_LOW:wr-easy-01#required": {
+    "decision": "FIX",
+    "reason": "prompt invited \"Ich heiße\", skipping required word Name; now asks for \"Mein Name ist …\" (triaged from the demo dry run on synthetic answers; the content problem itself is real)",
+    "at": "2026-12-30",
+    "rate": 0.8,
+    "fixedAt": "2026-12-30T18:01:27Z"
+  },
+  "WORD_SPELLING_TRAP:w-easy-002": {
+    "decision": "FIX",
+    "reason": "hint now covers spelling: ü (or ue) and double s (triaged from the demo dry run on synthetic answers; the content problem itself is real)",
+    "at": "2026-12-30",
+    "rate": 0.5,
+    "fixedAt": "2026-12-30T18:01:27Z"
+  }
+}

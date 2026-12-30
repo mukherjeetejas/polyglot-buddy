@@ -217,6 +217,28 @@ export interface VocabAnswerResult {
   xpEarned: number;
 }
 
+// ---------- Explanations ("Why was I wrong?", spec 09) ----------
+export type ExplainRequest =
+  | { kind: 'VOCAB'; wordId: string; mode: VocabMode; answer: string }
+  | { kind: 'EXERCISE'; attemptId: string; itemId: string };
+export interface ExplanationExample {
+  de: string;
+  en: string;
+}
+export interface Explanation {
+  summary: string;
+  rule: string | null;
+  examples: ExplanationExample[];
+  tip: string | null;
+}
+export interface ExplainResult {
+  source: 'AI' | 'BASIC';
+  cached: boolean;
+  explanation: Explanation;
+  aiUnavailableReason?: string;
+  remainingToday: number | null;
+}
+
 // ---------- Exercises ----------
 export type Answers =
   | { kind: 'READING'; choices: Record<string, number> }

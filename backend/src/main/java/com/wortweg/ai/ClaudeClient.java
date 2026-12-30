@@ -1,24 +1,28 @@
 package com.wortweg.ai;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import com.anthropic.client.AnthropicClient;
+import com.anthropic.client.okhttp.AnthropicOkHttpClient;
+import com.anthropic.errors.AnthropicIoException;
+import com.anthropic.errors.AnthropicServiceException;
+import com.anthropic.errors.RateLimitException;
+import com.anthropic.models.messages.Message;
+import com.anthropic.models.messages.MessageCreateParams;
+import com.anthropic.models.messages.OutputConfig;
+import com.anthropic.models.messages.StopReason;
+import com.anthropic.models.messages.StructuredMessage;
+import com.anthropic.models.messages.StructuredMessageCreateParams;
+import com.anthropic.models.messages.StructuredOutputConfig;
 import com.wortweg.config.AppProperties;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.http.MediaType;
-import org.springframework.http.client.JdkClientHttpRequestFactory;
 import org.springframework.stereotype.Component;
-import org.springframework.web.client.ResourceAccessException;
-import org.springframework.web.client.RestClient;
-import org.springframework.web.client.RestClientResponseException;
 
-import java.net.http.HttpClient;
 import java.time.Duration;
-import java.util.List;
-import java.util.Map;
 
 /**
- * Minimal Claude Messages API client (optional; used for writing feedback only).
+ * Claude client (official Anthropic Java SDK). Optional: every AI feature has a non-AI fallback (spec 09).
  * The API key is read from configuration (env {@code ANTHROPIC_API_KEY}) and is never logged.
+ * Learner text always goes in the user message, never in the system prompt.
  */
 @Component
 public class ClaudeClient {
@@ -26,21 +30,13 @@ public class ClaudeClient {
     private static final Logger log = LoggerFactory.getLogger(ClaudeClient.class);
 
     private final AppProperties.Ai config;
-    private final RestClient rest;
+    private volatile AnthropicClient client;
 
-    public ClaudeClient(AppProperties props, RestClient.Builder builder) {
+    public ClaudeClient(AppProperties props) {
         this.config = props.ai();
-        Duration timeout = Duration.ofSeconds(Math.max(1, config.timeoutSeconds()));
-        HttpClient http = HttpClient.newBuilder().connectTimeout(timeout).build();
-        JdkClientHttpRequestFactory factory = new JdkClientHttpRequestFactory(http);
-        factory.setReadTimeout(timeout);
-        this.rest = builder.clone()
-                .baseUrl(config.baseUrl())
-                .requestFactory(factory)
-                .build();
-        log.info("AI writing feedback {}", config.isEnabled()
-                ? "enabled (model " + config.model() + ")"
-                : "disabled (no ANTHROPIC_API_KEY): writing uses the rubric grader only");
+        log.info("AI features {}", config.isEnabled()
+                ? "enabled (writing model " + config.model() + ", explain model " + config.explainModel() + ")"
+                : "disabled (no ANTHROPIC_API_KEY): rubric grading and basic explanations only");
     }
 
     public boolean isEnabled() {
@@ -51,51 +47,105 @@ public class ClaudeClient {
         return config.model();
     }
 
+    public String explainModel() {
+        return config.explainModel();
+    }
+
+    private AnthropicClient client() {
+        AnthropicClient c = client;
+        if (c == null) {
+            synchronized (this) {
+                if (client == null) {
+                    client = AnthropicOkHttpClient.builder()
+                            .apiKey(config.apiKey())
+                            .baseUrl(config.baseUrl())
+                            .timeout(Duration.ofSeconds(Math.max(1, config.timeoutSeconds())))
+                            .maxRetries(1)
+                            .build();
+                }
+                c = client;
+            }
+        }
+        return c;
+    }
+
     /**
-     * Sends one message. The learner's text goes in {@code userContent}, never in the system prompt.
+     * Plain text completion (writing feedback, 06 §5), using the configured writing model.
      *
      * @return the concatenated text blocks of the reply
      */
     public String complete(String systemPrompt, String userContent, int maxTokens) throws AiUnavailableException {
+        requireEnabled();
+        MessageCreateParams params = MessageCreateParams.builder()
+                .model(config.model())
+                .maxTokens(maxTokens)
+                .system(systemPrompt)
+                .addUserMessage(userContent)
+                .build();
+        Message response = call(() -> client().messages().create(params));
+        StringBuilder text = new StringBuilder();
+        response.content().forEach(block -> block.text().ifPresent(t -> text.append(t.text())));
+        if (text.isEmpty()) {
+            throw new AiUnavailableException("AI service returned no text");
+        }
+        return text.toString();
+    }
+
+    /**
+     * Structured output: the reply is constrained to the JSON schema derived from {@code type} and parsed into it.
+     */
+    public <T> T structured(String model, String systemPrompt, String userContent, Class<T> type, long maxTokens,
+                            OutputConfig.Effort effort) throws AiUnavailableException {
+        requireEnabled();
+        StructuredMessageCreateParams<T> params = MessageCreateParams.builder()
+                .model(model)
+                .maxTokens(maxTokens)
+                .outputConfig(StructuredOutputConfig.<T>builder().format(type).effort(effort).build())
+                .system(systemPrompt)
+                .addUserMessage(userContent)
+                .build();
+        StructuredMessage<T> response = call(() -> client().messages().create(params));
+        StopReason stop = response.stopReason().orElse(null);
+        if (!StopReason.END_TURN.equals(stop)) {
+            log.warn("Claude structured call stopped with {}", stop);
+            throw new AiUnavailableException("AI reply was not usable");
+        }
+        try {
+            return response.content().stream()
+                    .flatMap(block -> block.text().stream())
+                    .reduce((earlier, last) -> last)
+                    .map(typed -> typed.text())
+                    .orElseThrow(() -> new AiUnavailableException("AI service returned no text"));
+        } catch (AiUnavailableException e) {
+            throw e;
+        } catch (RuntimeException e) {
+            log.warn("Claude structured reply could not be parsed: {}", e.getClass().getSimpleName());
+            throw new AiUnavailableException("AI reply could not be read");
+        }
+    }
+
+    private void requireEnabled() throws AiUnavailableException {
         if (!isEnabled()) {
             throw new AiUnavailableException("AI feedback is not configured");
         }
-        Map<String, Object> body = Map.of(
-                "model", config.model(),
-                "max_tokens", maxTokens,
-                "system", systemPrompt,
-                "messages", List.of(Map.of("role", "user", "content", userContent)));
+    }
+
+    private interface Call<R> {
+        R run();
+    }
+
+    private static <R> R call(Call<R> call) throws AiUnavailableException {
         try {
-            JsonNode response = rest.post()
-                    .uri("/v1/messages")
-                    .header("x-api-key", config.apiKey())
-                    .header("anthropic-version", "2023-06-01")
-                    .contentType(MediaType.APPLICATION_JSON)
-                    .accept(MediaType.APPLICATION_JSON)
-                    .body(body)
-                    .retrieve()
-                    .body(JsonNode.class);
-            if (response == null || !response.path("content").isArray()) {
-                throw new AiUnavailableException("AI service returned an empty response");
-            }
-            StringBuilder text = new StringBuilder();
-            for (JsonNode block : response.path("content")) {
-                if ("text".equals(block.path("type").asText())) {
-                    text.append(block.path("text").asText());
-                }
-            }
-            if (text.isEmpty()) {
-                throw new AiUnavailableException("AI service returned no text");
-            }
-            return text.toString();
-        } catch (RestClientResponseException e) {
-            log.warn("Claude API call failed with HTTP {}", e.getStatusCode().value());
-            throw new AiUnavailableException("AI service error (HTTP " + e.getStatusCode().value() + ")");
-        } catch (ResourceAccessException e) {
+            return call.run();
+        } catch (RateLimitException e) {
+            log.warn("Claude API rate limited");
+            throw new AiUnavailableException("AI service is busy, try again later");
+        } catch (AnthropicServiceException e) {
+            log.warn("Claude API call failed with HTTP {}", e.statusCode());
+            throw new AiUnavailableException("AI service error (HTTP " + e.statusCode() + ")");
+        } catch (AnthropicIoException e) {
             log.warn("Claude API call failed: {}", e.getClass().getSimpleName());
             throw new AiUnavailableException("AI service timed out or is unreachable");
-        } catch (AiUnavailableException e) {
-            throw e;
         } catch (RuntimeException e) {
             log.warn("Claude API call failed: {}", e.getClass().getSimpleName());
             throw new AiUnavailableException("AI service error");

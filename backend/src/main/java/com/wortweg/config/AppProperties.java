@@ -43,13 +43,20 @@ public record AppProperties(
     }
 
     /**
-     * @param enabled null/blank means "auto": enabled only if an API key is present.
+     * @param enabled           null/blank means "auto": enabled only if an API key is present.
+     * @param model             writing feedback model (06 §5)
+     * @param explainModel      "Why was I wrong?" model (09 §2)
+     * @param explainDailyLimit AI explanation calls per user per local day; cache hits are free (09 §4)
+     * @param prewarmMaxPerRun  explanations generated per weekly pre-warm run; 0 turns it off (09 §3)
      */
     public record Ai(String enabled,
                      String apiKey,
                      @DefaultValue("claude-sonnet-5-5") String model,
                      @DefaultValue("30") int timeoutSeconds,
-                     @DefaultValue("https://api.anthropic.com") String baseUrl) {
+                     @DefaultValue("https://api.anthropic.com") String baseUrl,
+                     @DefaultValue("claude-opus-5-6") String explainModel,
+                     @DefaultValue("30") int explainDailyLimit,
+                     @DefaultValue("40") int prewarmMaxPerRun) {
 
         public boolean hasKey() {
             return apiKey != null && !apiKey.isBlank();
@@ -65,7 +72,8 @@ public record AppProperties(
         @Override
         public String toString() {
             // Never print the key.
-            return "Ai[enabled=" + isEnabled() + ", model=" + model + ", timeoutSeconds=" + timeoutSeconds + "]";
+            return "Ai[enabled=" + isEnabled() + ", model=" + model + ", explainModel=" + explainModel
+                    + ", timeoutSeconds=" + timeoutSeconds + "]";
         }
     }
 

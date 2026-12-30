@@ -53,8 +53,9 @@ React (Vite) ◀── /api/v1 JSON, JWT ──▶ Spring Boot API ──▶ Mon
   User progress only references content by ID, so re-seeding never touches anyone's data.
 - **Answers are graded on the server.** The browser never receives answer keys.
 - **Spaced repetition**: Leitner boxes plus last-5-answers accuracy decide what comes back and when.
-- **AI is optional.** With `ANTHROPIC_API_KEY` set, writing exercises also get Claude feedback; without it a
-  rule-based rubric grades everything.
+- **AI is optional.** With `ANTHROPIC_API_KEY` set, writing exercises also get Claude feedback and every wrong
+  answer gets a **"Warum? · Why was I wrong?"** explanation (shared cache, daily limit per user). Without it a
+  rule-based rubric grades everything and explanations come from the content.
 
 ## Features
 
@@ -161,6 +162,9 @@ from). Set them in the shell that starts the backend, e.g. `$env:JWT_SECRET = ".
 | `CORS_ORIGINS` | `http://localhost:5173` | backend | Comma-separated allowed browser origins |
 | `ANTHROPIC_API_KEY` | empty | backend | Optional. Enables AI writing feedback |
 | `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | backend | Model for writing feedback |
+| `ANTHROPIC_EXPLAIN_MODEL` | `claude-opus-5-6` | backend | Model for "Why was I wrong?" (`claude-haiku-5-5` is cheaper) |
+| `AI_EXPLAIN_DAILY_LIMIT` | `30` | backend | AI explanations per user per day (cache hits are free) |
+| `AI_PREWARM_MAX` | `40` | backend | Explanations pre-generated each Monday for common mistakes; `0` = off |
 | `AI_ENABLED` | on if a key is set | backend | `false` switches AI off even with a key |
 | `SERVER_PORT` | `8080` | backend | HTTP port (base path is always `/api/v1`) |
 | `VITE_API_BASE_URL` | `http://localhost:8080/api/v1` | frontend | API base URL |

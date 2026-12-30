@@ -45,6 +45,8 @@ public abstract class IntegrationTestBase {
     public static final Instant T0 = Instant.parse("2026-12-14T06:00:00Z"); // 11:30 in Asia/Kolkata
     public static final List<String> USER_COLLECTIONS = List.of(
             "users", "word_progress", "exercise_attempts", "lesson_progress", "user_stats", "activity_days");
+    /** AI collections (spec 09): reset per test too. */
+    public static final List<String> AI_COLLECTIONS = List.of("ai_usage", "ai_explanations");
 
     @TestConfiguration
     public static class TestBeans {
@@ -93,6 +95,9 @@ public abstract class IntegrationTestBase {
         clock.set(T0);
         rateLimiter.reset();
         for (String c : USER_COLLECTIONS) {
+            mongo.remove(new Query(), c);
+        }
+        for (String c : AI_COLLECTIONS) {
             mongo.remove(new Query(), c);
         }
     }

@@ -164,6 +164,17 @@ Index: unique `{userId:1, day:1}`.
 `minutes` is approximated from the time between the first and last activity in a session, capped at 10 minutes per gap.
 
 ---
+## AI collections (spec 09)
+### `ai_explanations` (shared cache, **no user fields**)
+`{ "_id": "<sha256>", "kind": "VOCAB|EXERCISE", "ref": "w-easy-001:EN_TO_DE_TYPE", "answer": "<normalized>",
+"promptVersion": "explain-v1", "model": "...", "explanation": {summary, rule, examples[{de,en}], tip}, "hits": 3,
+"createdAt": ISODate }`. Index `{kind:1, ref:1}`. Derived data: safe to drop at any time; re-seeding never touches it.
+
+### `ai_usage` (user data, one per user × feature × local day)
+`{ "userId": "...", "feature": "explain", "day": "2026-12-31", "count": 4, "updatedAt": ISODate }`.
+Unique `{userId:1, feature:1, day:1}`.
+
+---
 ## Implementation additions (backend)
 Extra stored fields; they don't change any API shape.
 - `lesson_progress`: `warmupWordIds` (frozen at start), `exerciseIds` (the run's exercises, frozen at start),

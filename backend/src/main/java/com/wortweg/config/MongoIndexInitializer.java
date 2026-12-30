@@ -71,6 +71,13 @@ public class MongoIndexInitializer implements ApplicationRunner {
         mongo.indexOps("activity_days").ensureIndex(
                 new CompoundIndexDefinition(new Document("userId", 1).append("date", 1)).unique().named("userId_1_date_1"));
 
+        // AI (09 §4): shared explanation cache has no user fields; usage counters are per user and day.
+        mongo.indexOps("ai_usage").ensureIndex(new CompoundIndexDefinition(
+                new Document("userId", 1).append("feature", 1).append("day", 1)).unique()
+                .named("userId_1_feature_1_day_1"));
+        mongo.indexOps("ai_explanations").ensureIndex(new CompoundIndexDefinition(
+                new Document("kind", 1).append("ref", 1)).named("kind_1_ref_1"));
+
         log.info("MongoDB indexes ensured");
     }
 }

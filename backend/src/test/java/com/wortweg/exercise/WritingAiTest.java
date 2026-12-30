@@ -7,7 +7,6 @@ import com.wortweg.content.Exercise;
 import com.wortweg.content.ExerciseType;
 import com.wortweg.content.Level;
 import org.junit.jupiter.api.Test;
-import org.springframework.web.client.RestClient;
 
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
@@ -34,7 +33,8 @@ class WritingAiTest {
 
         StubClient(String key) {
             super(new AppProperties(null, null, null,
-                    new AppProperties.Ai(null, key, "test-model", 30, "http://localhost:1"), null), RestClient.builder());
+                    new AppProperties.Ai(null, key, "test-model", 30, "http://localhost:1", "test-explain-model", 30, 0),
+                    null));
         }
 
         @Override

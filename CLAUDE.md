@@ -19,7 +19,9 @@ are produced by the agents in `.claude/agents/`, following the specs in `docs/sp
 3. **Fetch once, store in the DB, cache.** Content is loaded into MongoDB once at
    startup (only if the seed checksum changed), cached in memory on the backend, and
    cached on the frontend with an infinite stale time keyed by `contentVersion`. No
-   runtime calls to any AI service for content.
+   runtime calls to any AI service for content. Optional AI *feedback* (writing feedback,
+   "Why was I wrong?") is allowed only under the rules of `docs/specs/09-ai-features.md`:
+   always a non-AI fallback, shared cache, per-user daily limit, no personal data in prompts.
 4. **Never send answer keys to the browser.** Grading happens on the server.
 5. **Multi-user from day one.** Every user-data query is scoped by `userId` taken from
    the JWT, never from the request body.
@@ -59,8 +61,9 @@ suspect content from learners' answers and opens a PR with fixes (spec 08).
   Caffeine cache, springdoc-openapi. Port 8080, base path `/api/v1`.
 - Database: MongoDB (local install, `mongodb://localhost:27017/wortweg`).
   A `docker-compose.yml` with Mongo is optional, as a fallback.
-- Optional AI: Claude API for **writing feedback only** (`ANTHROPIC_API_KEY`). The app
-  must work fully without it, using the rule-based rubric grader.
+- Optional AI: Claude API via the official Java SDK, for **writing feedback** and **"Why was I
+  wrong?" explanations** (`ANTHROPIC_API_KEY`, spec 09). The app must work fully without it,
+  using the rule-based rubric grader and basic explanations built from content.
 
 ## Spec index
 
@@ -72,4 +75,5 @@ suspect content from learners' answers and opens a PR with fixes (spec 08).
 - `docs/specs/06-learning-engine.md`: spaced repetition, weak-word logic, grading, lesson unlocking
 - `docs/specs/07-design-system.md`: visual direction, tokens, screens
 - `docs/specs/08-content-quality.md`: the weekly content-quality loop (signals, privacy, PR workflow)
+- `docs/specs/09-ai-features.md`: optional runtime AI (rules, "Why was I wrong?", cache, limits, roadmap)
 - `content/schemas/*.schema.json`: JSON Schemas for seed files

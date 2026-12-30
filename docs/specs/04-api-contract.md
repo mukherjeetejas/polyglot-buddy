@@ -120,6 +120,25 @@ interface AttemptResult { attemptId: string; exerciseId: string; type: ExerciseT
 ```
 
 ---
+## Explanations (auth, spec 09)
+| Method | Path | Body | Response |
+|---|---|---|---|
+| POST | `/explain` | `ExplainRequest` | 200 `ExplainResult` |
+
+```ts
+type ExplainRequest =
+  | { kind: 'VOCAB'; wordId: string; mode: VocabMode; answer: string }   // answer ≤ 200 chars
+  | { kind: 'EXERCISE'; attemptId: string; itemId: string };            // the caller's own attempt
+interface ExplainResult { source: 'AI' | 'BASIC'; cached: boolean;
+  explanation: { summary: string; rule: string | null; examples: {de: string; en: string}[]; tip: string | null };
+  aiUnavailableReason?: string;        // set when source = BASIC
+  remainingToday: number | null; }     // AI calls left today; null when AI is not configured
+```
+Errors: 400 `VALIDATION_FAILED` when the answer or item is correct, fields are missing, or the attempt is a writing
+attempt; 404 `NOT_FOUND` for an unknown word, an unknown item, or an attempt that is not the caller's. An unavailable
+AI, a timeout or a used-up daily limit is **not** an error: the response is `source: 'BASIC'`.
+
+---
 ## Lessons / track (auth)
 | Method | Path | Body | Response |
 |---|---|---|---|

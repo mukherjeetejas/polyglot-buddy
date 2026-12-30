@@ -3,6 +3,16 @@
 Every change to a file in `docs/specs/` gets an entry here (newest first).
 Prefix changes to the API contract with `API CHANGE:`.
 
+## 1.0.8 · 2026-12-31
+- New 09-ai-features.md: rules for optional runtime AI (fallback always, feedback not content, after grading
+  only, no personal data, shared cache + per-user daily limit) and a phased roadmap. Phase 1 implemented:
+  "Why was I wrong?" plus a weekly cache pre-warm from common wrong answers.
+- API CHANGE: 04-api-contract.md: new `POST /explain` (`ExplainRequest` → `ExplainResult`). Additive.
+- 03-data-model.md: new `ai_explanations` (shared cache, no user fields) and `ai_usage` (per user and day).
+- CLAUDE.md golden rule 3 clarified: no runtime AI for *content*; optional AI *feedback* is allowed under spec 09.
+- Backend now calls Claude through the official Java SDK (`com.anthropic:anthropic-java`) instead of raw HTTP;
+  the writing feedback behaviour (06 §5) is unchanged.
+
 ## 1.0.7 · 2026-12-30
 - New 08-content-quality.md: weekly agent loop that flags suspect content from first-attempt answer statistics
   (8 signals with sample-size gates), keeps a decision memory in `tools/content-quality/reviewed.json`, applies

@@ -556,6 +556,39 @@ export const handlers = [
     );
   }),
 
+  // ----- Explanations (spec 09): the mock has no AI, like a server without a key -----
+  http.post(`${B}/explain`, async ({ request }) => {
+    await LAT();
+    const u = authUser(request);
+    if (!u) return err(401, 'UNAUTHORIZED', 'Please log in.', pathOf(request));
+    const body = (await request.json()) as { kind?: string; wordId?: string; answer?: string };
+    const reason = 'AI explanations are not configured on this server';
+    if (body.kind === 'VOCAB') {
+      const w = WORDS.find((x) => x.id === body.wordId);
+      if (!w) return err(404, 'NOT_FOUND', 'Word not found.', pathOf(request));
+      const target = w.article ? `${w.article} ${w.lemma}` : w.lemma;
+      return ok({
+        source: 'BASIC',
+        cached: false,
+        explanation: {
+          summary: `The right answer is “${target}”.${body.answer ? ` You answered “${body.answer}”.` : ''}`,
+          rule: w.article ? `German nouns come with their article. Learn “${target}” as one unit.` : null,
+          examples: w.exampleDe ? [{ de: w.exampleDe, en: w.exampleEn }] : [],
+          tip: w.pronunciationHint ?? null,
+        },
+        aiUnavailableReason: reason,
+        remainingToday: null,
+      });
+    }
+    return ok({
+      source: 'BASIC',
+      cached: false,
+      explanation: { summary: 'Compare your answer with the correct one above.', rule: null, examples: [], tip: null },
+      aiUnavailableReason: reason,
+      remainingToday: null,
+    });
+  }),
+
   // ----- Exercises -----
   http.post(`${B}/exercises/:id/attempts`, async ({ request, params }) => {
     await delay(450);

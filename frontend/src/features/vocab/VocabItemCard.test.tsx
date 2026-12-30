@@ -45,6 +45,36 @@ describe('VocabItemCard', () => {
     fetchMock.mockRestore();
   });
 
+  it('offers "Why was I wrong?" after a wrong answer and asks the server only when tapped', async () => {
+    const explained = {
+      source: 'AI', cached: false, remainingToday: 29,
+      explanation: { summary: 'Mutter is feminine, so it takes die.', rule: 'Most nouns for female people take die.', examples: [{ de: 'Die Mutter kocht.', en: 'The mother cooks.' }], tip: 'Think: die Frau, die Mutter.' },
+    };
+    const fetchMock = vi
+      .spyOn(globalThis, 'fetch')
+      .mockResolvedValueOnce(new Response(JSON.stringify(result), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify(explained), { status: 200 }));
+    render(
+      wrap(
+        <VocabItemCard
+          item={{ itemId: 'i3', wordId: 'm', mode: 'ARTICLE', prompt: 'Mutter', options: ['der', 'die', 'das'] }}
+          word={word('m', 'Mutter', 'mother', 'die')}
+          onNext={() => {}}
+        />,
+      ),
+    );
+    await userEvent.keyboard('1');
+    const why = await screen.findByTestId('why-wrong');
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    await userEvent.click(why);
+    expect(await screen.findByText('Mutter is feminine, so it takes die.')).toBeInTheDocument();
+    expect(screen.getByText('Die Mutter kocht.')).toBeInTheDocument();
+    expect(screen.getByText(/AI explanation/)).toBeInTheDocument();
+    expect(String(fetchMock.mock.calls[1][0])).toContain('/explain');
+    expect(JSON.parse(fetchMock.mock.calls[1][1]?.body as string)).toEqual({ kind: 'VOCAB', wordId: 'm', mode: 'ARTICLE', answer: 'der' });
+    fetchMock.mockRestore();
+  });
+
   it('typing items use a German input without spellcheck', () => {
     render(wrap(<VocabItemCard item={{ itemId: 'i2', wordId: 'm', mode: 'EN_TO_DE_TYPE', prompt: 'mother' }} onNext={() => {}} />));
     const input = screen.getByLabelText('Your answer in German');

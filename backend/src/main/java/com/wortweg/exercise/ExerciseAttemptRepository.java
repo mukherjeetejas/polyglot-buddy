@@ -33,6 +33,11 @@ public class ExerciseAttemptRepository {
         return mongo.insert(attempt);
     }
 
+    /** One attempt by id, only if it belongs to the user. */
+    public Optional<ExerciseAttempt> findOne(String userId, String attemptId) {
+        return Optional.ofNullable(mongo.findOne(Query.query(user(userId).and("_id").is(attemptId)), ExerciseAttempt.class));
+    }
+
     public List<ExerciseAttempt> findRecent(String userId, String exerciseId, int limit) {
         Query q = Query.query(user(userId).and("exerciseId").is(exerciseId))
                 .with(Sort.by(Sort.Direction.DESC, "submittedAt")).limit(limit);

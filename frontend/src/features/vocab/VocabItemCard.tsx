@@ -10,6 +10,7 @@ import { Kbd } from '@/components/ui/Card';
 import { GermanInput } from '@/components/ui/GermanInput';
 import { articleColor } from '@/components/ui/German';
 import { PlayButtons } from '@/components/ui/Audio';
+import { WhyWrong } from '@/components/WhyWrong';
 import { useHotkey, useSpeaker } from '@/lib/hooks';
 import { EASE } from '@/lib/motion';
 
@@ -305,6 +306,13 @@ export function VocabItemCard({ item, word, lessonDay, onNext, position }: Vocab
                   </Button>
                 </div>
               </div>
+              {tone !== 'right' && (
+                <WhyWrong
+                  key={item.itemId}
+                  className="mt-4"
+                  request={{ kind: 'VOCAB', wordId: item.wordId, mode: item.mode, answer: chosen ?? '' }}
+                />
+              )}
             </motion.div>
           )}
         </AnimatePresence>

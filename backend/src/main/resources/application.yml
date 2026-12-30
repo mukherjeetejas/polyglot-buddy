@@ -35,6 +35,9 @@ app:
     model: ${ANTHROPIC_MODEL:claude-sonnet-5-5}
     timeout-seconds: 30
     base-url: https://api.anthropic.com
+    explain-model: ${ANTHROPIC_EXPLAIN_MODEL:claude-opus-5-6}
+    explain-daily-limit: ${AI_EXPLAIN_DAILY_LIMIT:30}
+    prewarm-max-per-run: ${AI_PREWARM_MAX:40}
   rate-limit:
     login-per-minute: 10
 

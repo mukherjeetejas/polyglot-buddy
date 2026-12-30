@@ -43,7 +43,10 @@ Swagger UI: <http://localhost:8080/api/v1/swagger-ui.html> (OpenAPI JSON at `/ap
 | `JWT_SECRET` | built-in dev secret | **set this outside development**; a warning is logged while the default is in use. ≥ 32 bytes recommended |
 | `CORS_ORIGINS` | `http://localhost:5173` | comma-separated list |
 | `ANTHROPIC_API_KEY` | empty | optional; enables AI writing feedback. Without it the rubric grader is used (fully functional) |
-| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | |
+| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | writing feedback model |
+| `ANTHROPIC_EXPLAIN_MODEL` | `claude-opus-5-6` | "Why was I wrong?" model (spec 09) |
+| `AI_EXPLAIN_DAILY_LIMIT` | `30` | AI explanations per user per local day; cache hits are free |
+| `AI_PREWARM_MAX` | `40` | weekly pre-generated explanations for common mistakes; `0` turns it off |
 | `AI_ENABLED` | auto | set `false` to switch AI off even when a key is present |
 | `SERVER_PORT` | `8080` | |
 

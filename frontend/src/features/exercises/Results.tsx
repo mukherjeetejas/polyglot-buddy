@@ -7,6 +7,7 @@ import { ScoreRing, Bar } from '@/components/ui/ScoreRing';
 import { scoreColor, scoreInk } from '@/lib/format';
 import { usePrefersReducedMotion } from '@/lib/hooks';
 import { EASE } from '@/lib/motion';
+import { WhyWrong } from '@/components/WhyWrong';
 
 const GRADER: Record<AttemptResult['graderType'], string> = {
   AUTO: 'Auto-graded',
@@ -87,6 +88,13 @@ export function ItemResults({ result, prompts }: { result: AttemptResult; prompt
                 )}
               </dl>
               {r.explanation && <p className="mt-2 text-[13.5px] text-ink-2">{r.explanation}</p>}
+              {!r.correct && result.type !== 'WRITING' && (
+                <WhyWrong
+                  key={`${result.attemptId}-${r.id}`}
+                  className="mt-3"
+                  request={{ kind: 'EXERCISE', attemptId: result.attemptId, itemId: r.id }}
+                />
+              )}
             </div>
           </div>
         </li>
